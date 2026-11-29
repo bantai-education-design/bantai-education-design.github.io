@@ -44,3 +44,12 @@ body.db-visual-system{background:var(--db-paper)}
  .db-visual-system .db-traditional-topic .tg-roadmap{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){.db-visual-system :is(.nat-card,.ua-card,.db-entry-panel){transition:none}}
+
+/* Extend editorial identity to the remaining specialist portals. */
+.db-visual-system .ekiden-hero{background:linear-gradient(115deg,#10273c,#24495e);border-bottom:3px solid #c9a66a}
+.db-visual-system .ekiden-hero h1{font-family:var(--db-serif);letter-spacing:.025em;line-height:1.4}
+.db-visual-system .ekiden-hero h1 em{color:#efd39a}
+.db-visual-system :is(.team-detail,.series-card,.record-card,.ekiden-guide-entry){border-radius:12px;box-shadow:0 3px 13px #1428400b}
+.db-visual-system .ekiden-filters select{min-height:44px}
+.db-visual-system .page-hero--compact{border-bottom:3px solid #c9a66a}
+@media(max-width:640px){.db-visual-system .ekiden-hero{padding:28px 16px 20px}.db-visual-system .ekiden-hero h1{font-size:clamp(1.55rem,6vw,2.1rem)}}
