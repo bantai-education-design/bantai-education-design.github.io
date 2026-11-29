@@ -144,6 +144,7 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
     gtag('config', 'G-KPGJ0R2KXR');
   </script>
   <script src="/assets/js/analytics-events.js" defer></script>
+<link rel="stylesheet" href="/assets/css/database-entry.css">
 </head>
 <body>
 <header class="site-header">
@@ -168,19 +169,8 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
       <span class="uni-kicker">UNIVERSITY DATABASE</span>
       <h1>全国大学データベース</h1>
       <p class="uni-lead">首都圏1都3県の公式確認済み237大学を横断検索。さらに全国の大学の「運動・武道」「文化・演劇・音楽」の全国大会実績と出場ガイドもまとめて調べられます。</p>
-      <div class="uni-cta-row">
-        <a class="uni-cta-primary" href="/tools/university-database/tokyo/">大学を検索・比較する →</a>
-        <a class="uni-cta-ghost" href="/tools/university-database/awards/?tab=sports">🏆 運動・武道実績</a>
-        <a class="uni-cta-ghost" href="/tools/university-database/awards/?tab=culture">🎭 文化・音楽実績</a>
-        <a class="uni-cta-ghost" href="/tools/university-database/guide/">📅 大会出場ガイド</a>
-      </div>
-      <div class="uni-pref-pills">
-        <span class="uni-pref-pills-label">都県別:</span>
-        <a class="uni-pref-pill" href="/tools/university-database/tokyo/?pref=tokyo">東京都</a>
-        <a class="uni-pref-pill" href="/tools/university-database/tokyo/?pref=kanagawa">神奈川県</a>
-        <a class="uni-pref-pill" href="/tools/university-database/tokyo/?pref=saitama">埼玉県</a>
-        <a class="uni-pref-pill" href="/tools/university-database/tokyo/?pref=chiba">千葉県</a>
-      </div>
+      <div class="uni-cta-row"><a class="uni-cta-primary" href="/tools/university-database/tokyo/">大学を検索・比較する →</a></div>
+      
     </div>
 
     <div class="uni-stats-panel" aria-label="公開大学数サマリー">
@@ -205,45 +195,26 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
     </div>
   </section>
 
-  <section class="uni-doors" aria-label="入口を選ぶ">
-    <div class="uni-doors-head">
-      <h2>目的に合わせて入口を選ぶ</h2>
-      <span>すべて登録不要・無料で利用できます</span>
+  <section class="db-entry-nav" aria-labelledby="university-activity-heading">
+    <h2 id="university-activity-heading">部活動・大会の実績と出場ガイド</h2>
+    <div class="db-entry-grid">
+      <article class="db-entry-panel"><h3>運動・武道</h3><p>野球・サッカー・ラグビー・武道・陸上など。</p><ul>
+        <li><a href="/tools/university-database/awards/?tab=sports">全国大会実績を探す →</a></li>
+        <li><a href="/tools/university-database/guide/?domain=sports">大会出場ガイド →</a></li>
+        <li><a href="/tools/university-database/ekiden/">大学駅伝DB →</a></li>
+      </ul></article>
+      <article class="db-entry-panel"><h3>文化・音楽</h3><p>将棋・囲碁・ロボコン・かるた・ICPC・書道・軽音ジャズ・演劇・吹奏楽・合唱など。</p><ul>
+        <li><a href="/tools/university-database/awards/?tab=culture">文化活動の実績 →</a></li>
+        <li><a href="/tools/university-database/awards/?tab=music">音楽コンクールの実績 →</a></li>
+        <li><a href="/tools/university-database/guide/?domain=culture">大会出場ガイド →</a></li>
+        <li><a href="/tools/university-database/music/">大学音楽コンクールDB →</a></li>
+      </ul></article>
     </div>
-    <div class="door-grid">
-      <a class="door door-main" href="/tools/university-database/tokyo/">
-        <div class="door-top"><span class="door-icon">🏫</span><span class="door-tag">メイン検索</span></div>
-        <strong>大学を探す・比較する</strong>
-        <span class="door-text">分野・地域・設置区分・資格・最寄り駅から首都圏237大学を検索し、最大4校を横並び比較。</span>
-        <span class="door-go">大学を探す →</span>
-      </a>
-      <div class="door door-ekiden" style="cursor:default">
-        <div class="door-top"><span class="door-icon">🏆</span><span class="door-tag">運動・武道・駅伝</span></div>
-        <strong>大学スポーツの実績・ガイド</strong>
-        <span class="door-text">野球・サッカー・ラグビー・テニス・卓球・バドミントン・アメフト・武道・陸上・水泳・駅伝。</span>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px">
-          <a class="door-go" href="/tools/university-database/awards/?tab=sports" style="text-decoration:none;padding:4px 10px;border-radius:999px;background:#fef3c7">実績を見る →</a>
-          <a class="door-go" href="/tools/university-database/guide/?domain=sports" style="text-decoration:none;padding:4px 10px;border-radius:999px;background:#f1f5f9;color:#0f172a">出場ガイド →</a>
-          <a class="door-go" href="/tools/university-database/ekiden/" style="text-decoration:none;padding:4px 10px;border-radius:999px;background:#f1f5f9;color:#0f172a">駅伝DB →</a>
-        </div>
-      </div>
-      <div class="door door-music" style="cursor:default">
-        <div class="door-top"><span class="door-icon">🎭</span><span class="door-tag">文化・演劇・音楽</span></div>
-        <strong>大学文化・音楽の実績・ガイド</strong>
-        <span class="door-text">将棋・囲碁・ロボコン・かるた・ICPC・書道・軽音ジャズ・演劇・吹奏楽・合唱。</span>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px">
-          <a class="door-go" href="/tools/university-database/awards/?tab=culture" style="text-decoration:none;padding:4px 10px;border-radius:999px;background:#ede9fe">文化実績 →</a>
-          <a class="door-go" href="/tools/university-database/awards/?tab=music" style="text-decoration:none;padding:4px 10px;border-radius:999px;background:#fef3c7;color:#92400e">音楽実績 →</a>
-          <a class="door-go" href="/tools/university-database/guide/?domain=culture" style="text-decoration:none;padding:4px 10px;border-radius:999px;background:#f1f5f9;color:#0f172a">出場ガイド →</a>
-        </div>
-      </div>
-      <a class="door door-photo" href="/tools/university-database/tokyo/photo-submit/">
-        <div class="door-top"><span class="door-icon">📷</span><span class="door-tag">写真投稿</span></div>
-        <strong>大学写真を送る</strong>
-        <span class="door-text">大学名を確認して写真を選び、掲載に同意して送信するだけ。補正と登録は管理者が行います。</span>
-        <span class="door-go">写真を送る →</span>
-      </a>
-    </div>
+    <p style="margin:12px 0 0"><a class="db-entry-back" href="/tools/university-database/guide/">全分野の大会出場ガイド →</a></p>
+  </section>
+  <section class="db-entry-nav" aria-labelledby="university-contribute-heading">
+    <h2 id="university-contribute-heading">情報提供・写真投稿</h2>
+    <div class="db-entry-grid"><article class="db-entry-panel"><h3>大学写真を送る</h3><p>大学名を確認し、写真を選んで掲載に同意して送信。補正と登録は管理者が行います。</p><a href="/tools/university-database/tokyo/photo-submit/">写真投稿フォーム →</a></article></div>
   </section>
 
   <section class="uni-section" aria-label="大学データベースの特徴">
