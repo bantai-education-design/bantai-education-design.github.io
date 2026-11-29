@@ -9,6 +9,7 @@ from typing import Any
 
 
 ROOT = Path(__file__).resolve().parents[1]
+from booth_guide_links import add_booth_guide_links
 from ga4_snippet import inject_ga4  # noqa: E402
 
 DATA_DIR = ROOT / "data" / "product-details"
@@ -1470,6 +1471,7 @@ def build(slug: str) -> Path:
         home_floating=render_home_floating(data),
         script_html=script_html,
     )
+    output = add_booth_guide_links(output)
     output = inject_ga4(output)
     path = output_path(slug)
     path.parent.mkdir(parents=True, exist_ok=True)

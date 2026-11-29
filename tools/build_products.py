@@ -6,6 +6,7 @@ from html import escape
 from pathlib import Path
 from string import Template
 
+from booth_guide_links import add_booth_guide_links
 from ga4_snippet import inject_ga4
 
 
@@ -199,6 +200,7 @@ def main() -> None:
         featured_cards="\n".join(featured_cards),
         standard_cards="\n".join(standard_cards),
     )
+    output = add_booth_guide_links(output)
     output = inject_ga4(output)
     OUTPUT_PATH.write_text(output.rstrip() + "\n", encoding="utf-8", newline="\n")
     print(f"Generated {OUTPUT_PATH.relative_to(ROOT)} from data/products.json")
