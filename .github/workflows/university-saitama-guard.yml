@@ -274,12 +274,17 @@ jobs:
             // 静的に書かれた大学数（DBトップ・一覧の初期表示・サイトトップ）が実データと一致すること
             const prefN=p=>page.evaluate(x=>state.rows.filter(r=>((r.region_override&&r.region_override.prefecture)||r.prefecture||(r.headquarters&&r.headquarters.prefecture))===x).length,p);
             const tokyoN=await prefN('東京都'),saitamaN=await prefN('埼玉県');
-            const dbTop=fs.readFileSync('tools/university-database/index.html','utf8');
-            assert.ok(dbTop.includes(`<strong>${tokyoN}</strong><span>東京都の大学`),'DB top Tokyo count '+tokyoN);
-            assert.ok(dbTop.includes(`<strong>${saitamaN}</strong><span>埼玉県の大学`),'DB top Saitama count '+saitamaN);
-            assert.ok(dbTop.includes(`<strong>${kanagawa.length}</strong><span>神奈川県の大学`),'DB top Kanagawa count '+kanagawa.length);
-            assert.ok(dbTop.includes(`<strong>${chiba.length}</strong><span>千葉県の大学`),'DB top Chiba count '+chiba.length);
-            assert.ok(dbTop.includes(`<strong>${total}</strong><span>収録大学の合計`)&&dbTop.includes(`${total}大学 公式情報・所在地確認済み`),'DB top total '+total);
+            const hub=await browser.newPage();
+            await hub.goto('http://127.0.0.1:4173/tools/university-database/',{waitUntil:'networkidle'});
+            for(const [pref,n] of [['東京都',tokyoN],['埼玉県',saitamaN],['神奈川県',kanagawa.length],['千葉県',chiba.length]]){
+              const stat=hub.locator(`[data-pref-stat="${pref}"]`);
+              assert.equal(await stat.count(),1,'DB top unique region '+pref);
+              assert.equal((await stat.locator('strong').innerText()).trim(),String(n),'DB top region count '+pref);
+              assert.ok((await stat.innerText()).includes(pref),'DB top region label '+pref);
+            }
+            assert.equal((await hub.locator('[data-total-stat] strong').innerText()).trim(),String(total),'DB top total');
+            assert.ok((await hub.locator('[data-total-stat]').innerText()).includes('収録大学の合計'),'DB top total label');
+            await hub.close();
             assert.ok(fs.readFileSync('tools/university-database/tokyo/index.html','utf8').includes(`合計 <strong>${total}</strong> 大学`),'list static total '+total);
             assert.ok(fs.readFileSync('index.html','utf8').includes(`${total}校`),'site top count '+total);
             await page.setViewportSize({width:375,height:900});await page.waitForTimeout(300);
