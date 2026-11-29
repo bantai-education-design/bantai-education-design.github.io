@@ -12,3 +12,35 @@
 .db-entry-nav a:focus-visible{outline:3px solid #1766a1;outline-offset:3px}
 .db-entry-back{display:inline-block;margin:0 0 12px;color:#174e77;font-weight:700}
 @media(max-width:640px){.db-entry-grid{grid-template-columns:1fr}.db-entry-nav{padding:0 14px}.db-entry-panel{padding:16px}}
+
+/* Ban.Tai editorial design system: shared visual hierarchy, not decorative illustrations. */
+.db-main,.db-visual-system{--db-ink:#142840;--db-gold:#b48e49;--db-paper:#f7f6f2;--db-muted:#526477;--db-line:#dce2e7;--db-serif:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif}
+body.db-visual-system{background:var(--db-paper)}
+.db-visual-system :is(.uni-hero,.nat-hero,.tg-hero,.ua-hero,.ug-hero,.music-hero){background:linear-gradient(115deg,#10273c,#24495e);border-radius:16px;border-top:3px solid #c9a66a;box-shadow:0 8px 24px #1428401a}
+.db-visual-system :is(.uni-hero,.nat-hero,.tg-hero,.ua-hero,.ug-hero,.music-hero) h1{font-family:var(--db-serif);font-weight:700;line-height:1.45;letter-spacing:.025em;text-wrap:balance}
+.db-visual-system .page-hero.page-hero--compact h1{font-family:var(--db-serif);line-height:1.45;letter-spacing:.025em}
+.db-visual-system :is(.uni-wrap,.nat-wrap,.tg-wrap,.ua-wrap,.ug-wrap,.music-wrap){max-width:1160px}
+.db-visual-system :is(.nat-card,.ua-card,.tg-card,.ug-card,.music-card,.tg-cal-card,.ug-cal-card,.nat-viz-card,.ua-viz-card,.tg-controls,.ug-controls,.music-controls,.music-sources,.ua-sources){border-radius:12px;box-shadow:0 3px 13px #1428400b;min-width:0}
+.db-visual-system :is(.nat-card h3,.ua-card h3,.tg-card h2,.ug-card h2,.music-card h2){line-height:1.5;overflow-wrap:anywhere}
+.db-visual-system :is(.nat-controls,.ua-controls,.music-controls) :is(input,select),.db-visual-system :is(.tg-controls,.ug-controls) input{min-height:44px;max-width:100%;font-size:1rem}
+.db-visual-system :is(main a,main button,main input,main select,main summary):focus-visible{outline:3px solid #1766a1;outline-offset:3px}
+.db-visual-system :is(.db-entry-panel,.tg-card,.ug-card) p{line-height:1.8}
+.db-visual-system .db-entry-nav{padding-inline:0}
+.db-visual-system .db-entry-panel{border-top-color:var(--db-gold);border-radius:12px}
+.db-visual-system .db-entry-nav h2{border-left:3px solid var(--db-gold);padding-left:12px;font-family:var(--db-serif);line-height:1.5}
+.db-visual-system .db-entry-panel summary{padding:8px 0;min-height:44px}
+.db-traditional-topic{scroll-margin-top:24px;padding:16px 0;min-width:0}
+.db-traditional-topic+.db-traditional-topic{border-top:1px solid #dce2e7;margin-top:12px}
+.db-traditional-topic h2{font-size:1.25rem;margin:8px 0 12px}
+.db-entry-panel .db-traditional-topic ul{list-style:disc;padding-left:1.3em}
+.db-entry-panel .db-traditional-topic li{padding:5px 0;line-height:1.7}
+.db-entry-panel .db-traditional-topic .tg-step a{font-weight:600;font-size:.85rem}
+.db-visual-system .db-entry-panel a{min-height:44px}
+@media(max-width:640px){
+ .db-visual-system :is(.uni-hero,.nat-hero,.tg-hero,.ua-hero,.ug-hero,.music-hero){padding:20px 16px}
+ .db-visual-system :is(.uni-hero,.nat-hero,.tg-hero,.ua-hero,.ug-hero,.music-hero) h1{font-size:clamp(1.35rem,5.5vw,1.8rem)}
+ .db-visual-system :is(.nat-card,.ua-card,.tg-card,.ug-card,.tg-cal-card,.ug-cal-card){padding:15px}
+ .db-visual-system :is(.nat-card-foot,.ua-card-foot){flex-wrap:wrap;gap:8px}
+ .db-visual-system .db-traditional-topic .tg-roadmap{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){.db-visual-system :is(.nat-card,.ua-card,.db-entry-panel){transition:none}}
