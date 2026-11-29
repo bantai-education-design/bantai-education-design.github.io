@@ -9,51 +9,26 @@
 <link rel="stylesheet" href="/assets/style.css?v=product-image-links-20260722-1">
 <link rel="stylesheet" href="/assets/css/audience-hubs.css?v=20260815-visual1">
 <style>
-*{box-sizing:border-box}
-.db-main{background:#fff;min-height:100vh}
-.db-visual-menu{background:#031b2f}
-.db-artboard{position:relative;width:100%;max-width:1536px;margin:0 auto;line-height:0;background:#031b2f}
-.db-artboard>img{display:block;width:100%;height:auto}
-.db-hotspot{position:absolute;display:block;z-index:2;border-radius:18px;outline:2px solid transparent;transition:outline-color .18s,box-shadow .18s;cursor:pointer}
-.db-hotspot:hover,.db-hotspot:focus-visible,.db-hotspot:active{outline-color:#ffd66f;box-shadow:0 0 0 4px rgba(255,214,111,.35);cursor:pointer}
-.hot-school-card{left:45.90%;top:4.25%;width:14.40%;height:38.48%}
-.hot-stats-card{left:45.90%;top:49.70%;width:14.40%;height:38.77%}
-.hot-textbook-card{left:78.10%;top:5.88%;width:16.80%;height:37.05%}
-.hot-university-card{left:78.10%;top:49.85%;width:16.90%;height:39.09%}
-.hot-school-btn{left:4.50%;top:77.54%;width:10.90%;height:11.81%;border-radius:999px}
-.hot-textbook-btn{left:16.20%;top:77.54%;width:15.60%;height:11.81%;border-radius:999px}
-.hot-university-btn{left:32.45%;top:77.20%;width:12.10%;height:12.40%;border-radius:999px;display:flex;align-items:center;justify-content:center;background:#ffbd43;color:#102033;font-weight:800;font-size:clamp(10px,1.2vw,19px);line-height:1;box-shadow:0 4px 12px rgba(0,0,0,.18);text-decoration:none}
-
-/* High-contrast white quick links for new nationwide awards & guides */
-.db-quick-strip{background:#f8fafc;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:24px 18px}
-.db-quick-inner{max-width:1180px;margin:0 auto}
-.db-quick-title{margin:0 0 12px;font-size:.92rem;font-weight:800;color:#0f172a;letter-spacing:.03em}
-.db-quick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.db-quick-card{display:flex;flex-direction:column;gap:4px;padding:15px 18px;border-radius:14px;background:#fff;border:1px solid #dbe5ec;text-decoration:none;box-shadow:0 4px 12px rgba(15,39,61,.04);transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
-.db-quick-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,39,61,.08);border-color:#94a3b8}
-.db-quick-badge{display:inline-block;align-self:flex-start;padding:2px 9px;border-radius:999px;font-size:.72rem;font-weight:800}
-.db-quick-badge--awards{background:#e0f2fe;color:#0369a1}
-.db-quick-badge--sports{background:#dcfce7;color:#166534}
-.db-quick-badge--culture{background:#ede9fe;color:#5b21b6}
-.db-quick-card h3{margin:4px 0 2px;font-size:1rem;color:#0c1b33;line-height:1.35}
-.db-quick-card p{margin:0;font-size:.82rem;color:#475569;line-height:1.55}
-
-.db-mobile-fallback{display:none;padding:28px 16px 44px;background:linear-gradient(180deg,#fff,#f7fafc)}
-.db-mobile-fallback h2{margin:0 0 18px;text-align:center;color:#15364f;font-family:"Yu Mincho","Hiragino Mincho ProN",serif}
-.db-mobile-grid{display:grid;gap:14px;max-width:720px;margin:auto}
-.db-card{display:block;padding:18px;border:1px solid #dce5ec;border-radius:18px;background:#fff;color:#15364f;text-decoration:none;box-shadow:0 9px 24px rgba(21,49,72,.08)}
-.db-card small{color:#8c6d25;font-weight:900}
-.db-card h3{margin:6px 0 7px;color:#0c1b33}
-.db-card p{margin:0;color:#475569;line-height:1.65;font-size:.88rem}
-.db-card strong{display:inline-block;margin-top:10px;color:#0b4d73}
-@media(max-width:860px){
-  .db-quick-grid{grid-template-columns:1fr}
-}
-@media(max-width:700px){
-  .db-artboard{overflow-x:hidden}
-  .db-mobile-fallback{display:block}
-  .db-hotspot{border-radius:8px}
-}
+.db-main{background:#f3f6f9;color:#142840;min-height:70vh}
+.db-shell{max-width:1120px;margin:auto;padding:28px 20px 56px}
+.db-intro{background:#142840;color:#fff;border-radius:18px;padding:25px 28px;margin-bottom:24px}
+.db-intro h1{font-size:clamp(1.55rem,3vw,2.2rem);margin:0 0 9px;color:#fff}
+.db-intro p{margin:0;line-height:1.7;color:#e1e8f1}
+.db-group{margin:24px 0}
+.db-group h2{font-size:1.2rem;margin:0 0 12px;color:#142840}
+.db-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.db-panel{min-width:0;background:white;border:1px solid #d9e2ec;border-radius:14px;padding:20px;box-shadow:0 3px 12px rgba(20,40,64,.04)}
+.db-panel h3{font-size:1.12rem;margin:0 0 8px;color:#142840}
+.db-panel p{font-size:.9rem;line-height:1.7;margin:0 0 12px;color:#475569}
+.db-primary{display:block;text-decoration:none;color:#142840;border-top:4px solid #294d70}
+.db-primary strong{display:block;color:#145c89;font-size:.9rem}
+.db-links{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.db-links li+li{border-top:1px solid #e2e8f0}
+.db-links a{display:block;padding:11px 0;color:#174e77;text-decoration:none;font-weight:700;line-height:1.5}
+.db-panel a:hover,.db-primary:hover{text-decoration:underline}
+.db-shell a:focus-visible{outline:3px solid #1766a1;outline-offset:4px}
+.db-note{font-size:.83rem;color:#475569;line-height:1.6}
+@media(max-width:640px){.db-grid{grid-template-columns:1fr}.db-shell{padding:18px 14px 36px}.db-intro,.db-panel{padding:17px}}
 </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
@@ -116,52 +91,43 @@
   </div>
 </header>
 <main class="db-main">
-  <a href="/tools/university-database/tokyo/photo-submit/?v=20260904-1500" hidden aria-hidden="true" tabindex="-1">大学写真を送る</a>
-  <section class="db-visual-menu" aria-label="教育情報データベースの総合メニュー">
-    <div class="db-artboard">
-      <img id="database-gateway-art" src="/assets/images/databases-gateway-hero.jpg" width="1536" height="503" alt="教育情報を、探す・比べる・活かす。学校情報、教科書・年間指導計画、地域・統計データ、大学情報をひとつの教育データ基盤から探すメニュー">
-      <a class="db-hotspot hot-school-card" href="/tools/school-database/" aria-label="全国学校データベースを開く"></a>
-      <a class="db-hotspot hot-stats-card" href="/tools/school-database/analytics/" aria-label="全国47都道府県 教育・地域統計比較ダッシュボードを開く"></a>
-      <a class="db-hotspot hot-textbook-card" href="/resources/textbook-plans/" aria-label="教科書会社・年間指導計画を開く"></a>
-      <a class="db-hotspot hot-university-card" href="/tools/university-database/" aria-label="全国大学データベースを開く"></a>
-      <a class="db-hotspot hot-school-btn" href="/tools/school-database/" aria-label="学校を探す"></a>
-      <a class="db-hotspot hot-textbook-btn" href="/resources/textbook-plans/" aria-label="教科書・年間指導計画を見る"></a>
-      <a class="db-hotspot hot-university-btn" href="/tools/university-database/" aria-label="全国大学データベースを見る">全国大学DB&nbsp; →</a>
-    </div>
-  </section>
-
-  <section class="db-quick-strip" aria-label="全国大会実績・出場ガイドへの直通リンク">
-    <div class="db-quick-inner">
-      <p class="db-quick-title">注目の全国横断コンテンツ</p>
-      <div class="db-quick-grid">
-        <a class="db-quick-card" href="/tools/school-database/awards/">
-          <span class="db-quick-badge db-quick-badge--awards">全国827校</span>
-          <h3>全国横断 実績校検索 →</h3>
-          <p>スポーツ・武道・文化部・漢検・音楽コンクールの全国大会実績校をグラフと競技チップで横断検索できます。</p>
-        </a>
-        <a class="db-quick-card" href="/tools/school-database/sports-guide/">
-          <span class="db-quick-badge db-quick-badge--sports">12カテゴリー</span>
-          <h3>運動・武道 全国大会出場ガイド →</h3>
-          <p>甲子園・インターハイ・全中などの年間カレンダー、予選方法、エントリー手続き、現場アドバイスを掲載。</p>
-        </a>
-        <a class="db-quick-card" href="/tools/school-database/culture-guide/">
-          <span class="db-quick-badge db-quick-badge--culture">10カテゴリー</span>
-          <h3>文化部・音楽 全国大会出場ガイド →</h3>
-          <p>演劇・書道・将棋・囲碁・吹奏楽・合唱などの年間カレンダー、手続き、著作権や輸送のコツを掲載。</p>
-        </a>
+  <div class="db-shell">
+    <section class="db-intro" aria-labelledby="db-title">
+      <h1 id="db-title">教育情報データベース</h1>
+      <p>学校・大学を探す。活動を調べる。教育資料を活用する。</p>
+    </section>
+    <section class="db-group" aria-labelledby="db-find">
+      <h2 id="db-find">学校・大学を探す</h2>
+      <div class="db-grid">
+        <a class="db-panel db-primary" href="/tools/school-database/"><h3>全国学校DB</h3><p>小学校・中学校・高校などを全国47都道府県から探す。</p><strong>学校を探す →</strong></a>
+        <a class="db-panel db-primary" href="/tools/university-database/"><h3>全国大学DB</h3><p>大学・学部・学科を検索・比較する。基本検索は首都圏1都3県から公開中。</p><strong>大学を探す →</strong></a>
       </div>
-    </div>
-  </section>
-
-  <section class="db-mobile-fallback" aria-label="データベース一覧">
-    <h2>目的のデータベースを選ぶ</h2>
-    <div class="db-mobile-grid">
-      <a class="db-card" href="/tools/school-database/"><small>全国学校データベース</small><h3>学校を探す</h3><p>都道府県・市区町村・校種などから学校を検索できます。</p><strong>全国学校データベースを開く →</strong></a>
-      <a class="db-card" href="/tools/school-database/analytics/"><small>地域・統計データ</small><h3>教育・地域統計比較</h3><p>人口・学齢人口・1校あたり生徒数などを全国47都道府県で比較できます。</p><strong>地域・統計データを開く →</strong></a>
-      <a class="db-card" href="/resources/textbook-plans/"><small>教科書会社・年間指導計画</small><h3>学びの流れを見る</h3><p>教科書会社ごとの年間指導計画を確認できます。</p><strong>年間指導計画を開く →</strong></a>
-      <a class="db-card" href="/tools/university-database/"><small>全国大学データベース</small><h3>未来の学びを探す</h3><p>大学検索・比較・詳細情報へ進めます。</p><strong>全国大学DBを開く →</strong></a>
-    </div>
-  </section>
+    </section>
+    <section class="db-group" aria-labelledby="db-activities">
+      <h2 id="db-activities">部活動・大会・演奏活動を調べる</h2>
+      <div class="db-grid">
+        <article class="db-panel"><h3>学校の活動</h3><p>全国大会実績と参加方法を調べる。</p><ul class="db-links">
+          <li><a href="/tools/school-database/awards/">全国大会実績校を検索 →</a></li>
+          <li><a href="/tools/school-database/sports-guide/">運動・武道の大会ガイド →</a></li>
+          <li><a href="/tools/school-database/culture-guide/">文化部・音楽の大会ガイド →</a></li>
+        </ul></article>
+        <article class="db-panel"><h3>大学の活動</h3><p>全国の大学の競技・文化・音楽活動を調べる。</p><ul class="db-links">
+          <li><a href="/tools/university-database/awards/">全国大会実績を検索 →</a></li>
+          <li><a href="/tools/university-database/guide/">大会出場ガイド →</a></li>
+          <li><a href="/tools/university-database/ekiden/">大学駅伝DB →</a></li>
+          <li><a href="/tools/university-database/music/">大学音楽コンクールDB →</a></li>
+        </ul></article>
+      </div>
+    </section>
+    <section class="db-group" aria-labelledby="db-resources">
+      <h2 id="db-resources">教育統計・指導資料を活用する</h2>
+      <div class="db-grid">
+        <a class="db-panel db-primary" href="/tools/school-database/analytics/"><h3>教育・地域統計</h3><p>人口・学齢人口・学校数などを都道府県別に比較する。</p><strong>統計を見る →</strong></a>
+        <a class="db-panel db-primary" href="/resources/textbook-plans/"><h3>教科書・年間指導計画</h3><p>教科書会社ごとの年間指導計画を確認する。</p><strong>指導資料を見る →</strong></a>
+      </div>
+    </section>
+    <p class="db-note">各データベースの掲載範囲・更新状況はリンク先でご確認ください。大学写真の投稿は<a href="/tools/university-database/tokyo/photo-submit/?v=20260904-1500">写真投稿フォーム</a>から行えます。</p>
+  </div>
 </main>
 <footer class="footer">
   <div class="container footer-grid">
