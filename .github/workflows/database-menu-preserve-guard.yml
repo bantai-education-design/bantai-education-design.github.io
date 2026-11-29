@@ -6,6 +6,8 @@ on:
       - 'databases/**'
       - 'assets/site.js'
       - 'assets/style.css'
+      - 'assets/css/database-entry.css'
+      - 'tools/school-database/**'
       - 'assets/images/databases-gateway-hero.jpg'
       - 'tools/university-database/**'
       - '.github/workflows/database-menu-preserve-guard.yml'
@@ -15,6 +17,8 @@ on:
       - 'databases/**'
       - 'assets/site.js'
       - 'assets/style.css'
+      - 'assets/css/database-entry.css'
+      - 'tools/school-database/**'
       - 'assets/images/databases-gateway-hero.jpg'
       - 'tools/university-database/**'
       - '.github/workflows/database-menu-preserve-guard.yml'
@@ -54,24 +58,22 @@ jobs:
               assert.ok((await page.evaluate(()=>window.scrollY)) < 2, `${viewport.name}: direct load must start at page top`);
               assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),true,`${viewport.name}: horizontal overflow`);
 
-              // PR #595 restored the image menu. Verify its actual four accessible routes.
-              const gateway=page.locator('.db-visual-menu');
+              // The redesigned gateway uses actual text links, not image coordinates.
+              const gateway=page.locator('.db-shell');
               await gateway.waitFor({state:'visible'});
-              const art=gateway.locator('#database-gateway-art');
-              await art.waitFor({state:'visible'});
-              assert.ok(await art.evaluate(img=>img.complete&&img.naturalWidth>0&&img.naturalHeight>0),`${viewport.name}: gateway image failed to load`);
               const expected=[
-                ['.hot-school-card','/tools/school-database/','全国学校データベースを開く'],
-                ['.hot-textbook-card','/resources/textbook-plans/','教科書会社・年間指導計画を開く'],
-                ['.hot-stats-card','/tools/school-database/analytics/','全国47都道府県 教育・地域統計比較ダッシュボードを開く'],
-                ['.hot-university-card','/tools/university-database/','全国大学データベースを開く']
+                ['/tools/school-database/','全国学校DB'],
+                ['/resources/textbook-plans/','教科書・年間指導計画'],
+                ['/tools/school-database/analytics/','教育・地域統計'],
+                ['/tools/university-database/','全国大学DB']
               ];
-              for(const [selector,href,label] of expected){
-                const card=gateway.locator(selector);
-                assert.equal(await card.count(),1,`${viewport.name}: missing ${label}`);
-                assert.equal(await card.getAttribute('href'),href);
-                assert.equal(await card.getAttribute('aria-label'),label);
+              for(const [href,label] of expected){
+                const card=gateway.locator(`a.db-primary[href="${href}"]`);
+                assert.equal(await card.count(),1,`${viewport.name}: missing or duplicate ${label}`);
+                assert.ok((await card.innerText()).includes(label));
                 await card.click({trial:true});
+                await card.focus();
+                assert.equal(await card.evaluate(el=>el===document.activeElement),true);
               }
               const bodyText=await page.locator('body').innerText();
               assert.equal(bodyText.includes('東京144大学'),false,`${viewport.name}: obsolete Tokyo-only wording remains`);
@@ -92,7 +94,7 @@ jobs:
 
             const route=await browser.newPage({viewport:{width:904,height:633}});
             await route.goto('http://127.0.0.1:4173/databases/',{waitUntil:'networkidle'});
-            await route.locator('.hot-university-card').click();
+            await route.locator('.db-shell a.db-primary[href="/tools/university-database/"]').click();
             await route.waitForURL('**/tools/university-database/');
             const photoEntry=route.locator('a[href="/tools/university-database/tokyo/photo-submit/"]').first();
             await photoEntry.waitFor({state:'visible'});
