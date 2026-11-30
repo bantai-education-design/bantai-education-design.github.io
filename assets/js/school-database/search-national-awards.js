@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const DATA_URL = '/data/school-database/national-awards-index.json';
+  const DATA_URL = '/data/school-database/national-awards-index.json?v=20261130-names';
   const PAGE_SIZE = 48;
 
   const kpiAll = document.getElementById('kpi-all');
