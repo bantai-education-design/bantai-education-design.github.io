@@ -73,6 +73,27 @@
 @media(max-width:640px){.home-culture-entry{padding:18px}.home-culture-links{width:100%}.home-culture-links a{flex:1 1 100%}}
 </style>
   <style>.column-card-link{color:inherit;text-decoration:none}.column-card-link:hover,.column-card-link:focus-visible{text-decoration:underline}</style>
+  <style>
+    /* ホームは要点と入口だけ：スマホでは製品カードを横長の小型にする */
+    @media (max-width:640px){
+      #products .products-grid-v2{gap:12px}
+      #products .product-card-v2{display:grid;grid-template-columns:96px 1fr;align-items:center}
+      #products .product-card-v2 .card-image-box{height:100%;min-height:96px;aspect-ratio:auto}
+      #products .product-card-v2 .card-image-box img{height:100%;object-fit:cover}
+      #products .product-card-body-v2{padding:12px 14px}
+      #products .product-card-body-v2 > p,#products .target-users-row{display:none}
+      #products .product-card-v2 h3{font-size:1rem;margin:4px 0 8px}
+      #products .product-actions{gap:6px}
+      #products .product-card-v2 .product-actions .btn{padding:7px 12px;font-size:.82rem;min-height:0}
+      .hero-actions-v2 .btn-hero-light{display:none}
+      #school-address-db .db-points{display:none}
+    }
+    @media (min-width:1081px) and (max-width:1440px){.nav .menu a.mini{display:none}.nav .menu{gap:10px}.nav .menu a{font-size:13px;letter-spacing:0}}
+    @media (min-width:1081px) and (max-width:1300px){.nav .menu{flex-wrap:wrap;justify-content:flex-end;row-gap:2px;min-width:0;flex:1 1 auto}.nav{min-width:0}}
+    .contact-details > summary{list-style:none;display:inline-flex;cursor:pointer;margin:4px 0 8px}
+    .contact-details > summary::-webkit-details-marker{display:none}
+    .contact-details[open] > summary{display:none}
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -120,7 +141,7 @@
         <div class="hero-text">
           <div class="hero-kicker-pill">
             <span class="pill-dot">✨</span>
-            <span>教育関係者（先生・保護者）のための信頼と洗練のSaaSプラットフォーム</span>
+            <span>先生のための校務アプリと教育データベース</span>
           </div>
           <h1>
             学校の仕事を軽く。<br>
@@ -149,8 +170,8 @@
               <span>全国・東京都校宛先収録</span>
             </div>
             <div class="trust-item">
-              <strong>100%</strong>
-              <span>インストール不要・即日利用</span>
+              <strong>無料</strong>
+              <span>Webツール・モニター版あり</span>
             </div>
           </div>
         </div>
@@ -277,8 +298,8 @@
               <li>操作マニュアルPDF同梱</li>
             </ul>
             <div class="ed-cta-row">
-              <a class="ed-btn ed-btn-primary" href="#featured-ep-plans">
-                <span>製品版プラン・ご購入を見る</span>
+              <a class="ed-btn ed-btn-primary" href="/products/education-planning/">
+                <span>画面・プランを詳しく見る</span>
               </a>
               <a class="ed-btn ed-btn-outline" href="/products/education-planning/monitor-download/">
                 <span>まずは無料モニター版を試す</span>
@@ -292,192 +313,9 @@
           </figure>
         </div>
 
-        <div class="ed-gallery-block" aria-labelledby="ed-screens-heading">
-          <div class="ed-subhead">
-            <div>
-              <p class="ed-kicker" style="margin-bottom:8px;">ACTUAL SCREENS</p>
-              <h3 id="ed-screens-heading">実際の操作画面で見る、4つの特徴</h3>
-            </div>
-            <p>各画面をクリックすると拡大して細部までご確認いただけます。</p>
-          </div>
-
-          <div class="ed-screen-grid">
-            <article class="ed-screen-card">
-              <button type="button" class="ed-screen-media-btn" data-ed-zoom-src="/assets/images/education-planning-adjusted/adjusted-tabs-v107.webp" data-ed-zoom-title="01｜10の工程を実務順に一貫管理" data-ed-zoom-caption="初期設定・行事計画・授業計画・教育課程・授業編成・月別予定・振り返り・エクスポート・提出書類作成、さらに新制度の調整計画までを順番に進められます。">
-                <img src="/assets/images/education-planning-adjusted/adjusted-tabs-v107.webp" alt="1.初期設定から10.調整計画（新制度対応）までのタブが並ぶ実際の操作画面" loading="lazy">
-                <span class="ed-zoom-hint">拡大して見る</span>
-              </button>
-              <div class="ed-screen-body">
-                <span class="ed-screen-num">01 / WORKFLOW</span>
-                <h4>年度はじめから提出書類まで、10の工程を一貫管理</h4>
-                <p>初期設定・行事計画・授業計画・教育課程・月別予定・提出書類作成、さらに調整授業時数制度の計画まで、学校の1年の流れに沿ったタブ構成で迷わず進められます。</p>
-              </div>
-            </article>
-
-            <article class="ed-screen-card">
-              <button type="button" class="ed-screen-media-btn" data-ed-zoom-src="/assets/images/education-planning-adjusted/adjusted-table.webp" data-ed-zoom-title="02｜年間教育計画・授業時数対照表の自動照合" data-ed-zoom-caption="教科ごとの基準配当・削減・充当・調整後時数と計算整合を一覧で確認でき、時数不足の見落としを防ぎます。">
-                <img src="/assets/images/education-planning-adjusted/adjusted-table.webp" alt="国語・算数・理科などの基準配当時数・削減時数・充当時数・調整後時数・状態判定を自動集計した対照表の実画面" loading="lazy">
-                <span class="ed-zoom-hint">拡大して見る</span>
-              </button>
-              <div class="ed-screen-body">
-                <span class="ed-screen-num">02 / AUTO CHECK</span>
-                <h4>教科別の標準時数と過不足を、ひと目で自動照合</h4>
-                <p>基準配当・削減・充当・調整後時数と計算整合を自動で一覧化。Excelの数式破損や、学期末にまとめて数え直す負担と時数不足の見落としを防ぎます。</p>
-              </div>
-            </article>
-
-            <article class="ed-screen-card">
-              <button type="button" class="ed-screen-media-btn" data-ed-zoom-src="/assets/images/education-planning-adjusted/adjusted-details.webp" data-ed-zoom-title="03｜1/3コマ単位の削減・充当明細と探究学習対応" data-ed-zoom-caption="各教科の削減明細と、探究型地域プロジェクト・プログラミング教育などへの充当明細を左右に並べて設計できます。">
-                <img src="/assets/images/education-planning-adjusted/adjusted-details.webp" alt="削減明細一覧と充当明細一覧を左右に並べて1/3コマ単位で設計する実画面" loading="lazy">
-                <span class="ed-zoom-hint">拡大して見る</span>
-              </button>
-              <div class="ed-screen-body">
-                <span class="ed-screen-num">03 / FLEXIBLE DESIGN</span>
-                <h4>1/3コマ単位の柔軟な時数設計・探究学習にも対応</h4>
-                <p>国語・算数・理科などの削減明細と、探究型地域プロジェクトや情報活用・プログラミングへの充当明細を並べて管理。学校の特色ある教育課程づくりを支えます。</p>
-              </div>
-            </article>
-
-            <article class="ed-screen-card">
-              <button type="button" class="ed-screen-media-btn" data-ed-zoom-src="/assets/images/education-planning-adjusted/adjusted-weekplan-link.webp" data-ed-zoom-title="04｜担任の週案提出ファイル（JSON）を自動取込" data-ed-zoom-caption="担任が週案システムで出力した提出ファイルを取り込み、重複加算を防ぎつつ進捗を対照・自動保存します。">
-                <img src="/assets/images/education-planning-adjusted/adjusted-weekplan-link.webp" alt="週案システムで担任が出力した提出JSONを読み込み進捗を対照する実画面" loading="lazy">
-                <span class="ed-zoom-hint">拡大して見る</span>
-              </button>
-              <div class="ed-screen-body">
-                <span class="ed-screen-num">04 / TEAM LINK</span>
-                <h4>担任の週案データを自動取込し、書き写しゼロへ</h4>
-                <p>担任が週案システムから出力した提出ファイルをそのまま取り込み、進捗を対照。同じ版は重複加算せず訂正版は履歴を残して置換するため、教務と担任の連携が軽くなります。</p>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div id="featured-ep-plans" class="ed-plans-block" aria-labelledby="ed-plans-heading">
-          <div class="ed-subhead">
-            <div>
-              <p class="ed-kicker" style="margin-bottom:8px;">PRODUCT EDITIONS</p>
-              <h3 id="ed-plans-heading">製品版ラインナップ（BOOTH 買い切り）</h3>
-            </div>
-            <p>いずれも買い切り・操作マニュアル（PDF）付きです。用途に合わせてお選びいただけます。</p>
-          </div>
-
-          <div class="ed-plan-grid">
-            <article class="ed-plan-card">
-              <span class="ed-plan-badge">担任の先生向け</span>
-              <h4>週案システム 製品版</h4>
-              <div class="ed-plan-price">
-                <strong>3,000円</strong>
-                <span>買い切り</span>
-              </div>
-              <p class="ed-plan-desc">毎週の週案づくりと実施授業の記録を、基本時間割からの展開で手早く整えたい担任の先生向け。</p>
-              <ul class="ed-plan-points">
-                <li>基本時間割からの週案展開・単元入力</li>
-                <li>実施済み授業の記録と時数確認</li>
-                <li>教務提出用データの出力・操作マニュアルPDF同梱</li>
-              </ul>
-              <div class="ed-plan-footer">
-                <a class="ed-btn ed-btn-outline" href="https://bantai3.booth.pm/items/8893534" target="_blank" rel="noopener">BOOTHで購入する →</a>
-              </div>
-            </article>
-
-            <article class="ed-plan-card is-recommended">
-              <span class="ed-plan-badge">おすすめ・学校全体の一貫運用</span>
-              <h4>統合版（教務支援＋週案）</h4>
-              <div class="ed-plan-price">
-                <strong>7,000円</strong>
-                <span>買い切り（単体計より500円お得）</span>
-              </div>
-              <p class="ed-plan-desc">教務の年間計画・行事・時数管理と、担任の週案・実績記録を一つの流れで連携できるフルセットです。</p>
-              <ul class="ed-plan-points">
-                <li>教務支援システム＋週案システムの2本を同梱</li>
-                <li>年間計画→週案→時数集計→提出書類を完全連携</li>
-                <li>Excel形式・印刷用書類出力・操作マニュアルPDF同梱</li>
-              </ul>
-              <div class="ed-plan-footer">
-                <a class="ed-btn ed-btn-primary" href="https://bantai3.booth.pm/items/8893790" target="_blank" rel="noopener">BOOTHで統合版を購入する →</a>
-              </div>
-            </article>
-
-            <article class="ed-plan-card">
-              <span class="ed-plan-badge">教務主任・管理職向け</span>
-              <h4>教務支援システム 製品版</h4>
-              <div class="ed-plan-price">
-                <strong>4,500円</strong>
-                <span>買い切り</span>
-              </div>
-              <p class="ed-plan-desc">学校全体の年間教育計画・行事・標準時数の過不足確認と提出書類作成を整えたい教務担当向け。</p>
-              <ul class="ed-plan-points">
-                <li>学期・月・週・学校行事・基本時間割の一元管理</li>
-                <li>学年・教科別の標準時数と過不足の自動集計</li>
-                <li>Excel形式・印刷用書類出力・操作マニュアルPDF同梱</li>
-              </ul>
-              <div class="ed-plan-footer">
-                <a class="ed-btn ed-btn-outline" href="https://bantai3.booth.pm/items/8893762" target="_blank" rel="noopener">BOOTHで購入する →</a>
-              </div>
-            </article>
-          </div>
-
-          <div class="ed-assurance-bar">
-            <div class="ed-assurance-copy">
-              <strong>BOOTH（ブース）での購入が初めての方へ</strong>
-              <p>無料登録からお支払い、購入後のダウンロードまで、初めての方にも分かりやすくご案内します。</p>
-            </div>
-            <div class="ed-assurance-links">
-              <a class="ed-btn ed-btn-outline" href="/contact/#booth-guide">はじめてのBOOTHご利用ガイド →</a>
-            </div>
-          </div>
-
-          <div class="ed-assurance-bar">
-            <div class="ed-assurance-copy">
-              <strong>導入前に、実際のパソコンで全機能をお試しいただけます</strong>
-              <p>無料モニター版は名前・メールアドレスの登録やシリアル入力なしで、2027年3月31日までご利用いただけます。</p>
-            </div>
-            <div class="ed-assurance-links">
-              <a class="ed-btn ed-btn-outline" href="/products/education-planning/monitor-download/">無料モニター版を入手</a>
-              <a class="ed-btn ed-btn-outline" href="/products/education-planning/">43秒紹介動画・詳細を見る</a>
-            </div>
-          </div>
-        </div>
       </div>
 
-      <dialog id="ed-lightbox" class="ed-lightbox" aria-labelledby="ed-lightbox-title">
-        <div class="ed-lightbox-inner">
-          <div class="ed-lightbox-head">
-            <h3 id="ed-lightbox-title" class="ed-lightbox-title"></h3>
-            <button type="button" class="ed-lightbox-close" id="ed-lightbox-close" aria-label="拡大表示を閉じる">×</button>
-          </div>
-          <img id="ed-lightbox-img" class="ed-lightbox-img" src="" alt="">
-          <p id="ed-lightbox-caption" class="ed-lightbox-caption"></p>
-        </div>
-      </dialog>
-      <script>
-        (function(){
-          var dlg = document.getElementById('ed-lightbox');
-          if (!dlg) return;
-          var img = document.getElementById('ed-lightbox-img');
-          var title = document.getElementById('ed-lightbox-title');
-          var caption = document.getElementById('ed-lightbox-caption');
-          var closeBtn = document.getElementById('ed-lightbox-close');
-          var lastTrigger = null;
-          document.querySelectorAll('[data-ed-zoom-src]').forEach(function(btn){
-            btn.addEventListener('click', function(){
-              lastTrigger = btn;
-              img.src = btn.getAttribute('data-ed-zoom-src') || '';
-              img.alt = btn.getAttribute('data-ed-zoom-title') || '';
-              title.textContent = btn.getAttribute('data-ed-zoom-title') || '';
-              caption.textContent = btn.getAttribute('data-ed-zoom-caption') || '';
-              if (typeof dlg.showModal === 'function') dlg.showModal();
-            });
-          });
-          if (closeBtn) closeBtn.addEventListener('click', function(){ dlg.close(); });
-          dlg.addEventListener('click', function(e){
-            if (e.target === dlg) dlg.close();
-          });
-          dlg.addEventListener('close', function(){
-            if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus();
-          });
-        })();
-      </script>
+
     </section>
 
     <!-- ==================================================
@@ -571,7 +409,7 @@
               <p style="color:rgba(248,250,252,0.8); font-size:0.84rem; line-height:1.7; margin:0 0 16px;">
                 東京書籍、光村図書、教育出版、啓林館、日本文教出版、帝国書院などの公式年間指導計画・評価計画・指導資料へのダイレクトリンク集。
               </p>
-              <div style="background:rgba(0,0,0,0.25); border-radius:12px; padding:13px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.06);">
+              <div class="db-points" style="background:rgba(0,0,0,0.25); border-radius:12px; padding:13px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.06);">
                 <div style="color:#fde68a; font-size:0.76rem; font-weight:700; margin-bottom:6px;">主な活用ポイント:</div>
                 <ul style="margin:0; padding-left:16px; color:rgba(255,255,255,0.85); font-size:0.76rem; line-height:1.65;">
                   <li>令和6年度最新版の年間指導計画・単元配列</li>
@@ -597,7 +435,7 @@
               <p style="color:rgba(248,250,252,0.8); font-size:0.84rem; line-height:1.7; margin:0 0 16px;">
                 東京都145・埼玉県28・神奈川県36・千葉県28の国公立・私立全237校を網羅。学部・学科、取れる資格、最寄り駅、写真、最大4校の横並び比較に対応しています。
               </p>
-              <div style="background:rgba(0,0,0,0.25); border-radius:12px; padding:13px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.06);">
+              <div class="db-points" style="background:rgba(0,0,0,0.25); border-radius:12px; padding:13px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.06);">
                 <div style="color:#93c5fd; font-size:0.76rem; font-weight:700; margin-bottom:6px;">主な活用ポイント:</div>
                 <ul style="margin:0; padding-left:16px; color:rgba(255,255,255,0.85); font-size:0.76rem; line-height:1.65;">
                   <li>首都圏（東京・埼玉・神奈川・千葉）の全237大学を一次資料ベースで収録</li>
@@ -626,7 +464,7 @@
               <p style="color:rgba(248,250,252,0.8); font-size:0.84rem; line-height:1.7; margin:0 0 16px;">
                 全国47都道府県の小・中・高校・特別支援学校の住所・電話・宛名コピー・CSVダウンロード・Google Maps連携。
               </p>
-              <div style="background:rgba(0,0,0,0.25); border-radius:12px; padding:13px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.06);">
+              <div class="db-points" style="background:rgba(0,0,0,0.25); border-radius:12px; padding:13px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.06);">
                 <div style="color:#6ee7b7; font-size:0.76rem; font-weight:700; margin-bottom:6px;">主な活用ポイント:</div>
                 <ul style="margin:0; padding-left:16px; color:rgba(255,255,255,0.85); font-size:0.76rem; line-height:1.65;">
                   <li>東京都（3,509校）をはじめ全国47都道府県</li>
@@ -652,7 +490,7 @@
               <p style="color:rgba(248,250,252,0.8); font-size:0.84rem; line-height:1.7; margin:0 0 16px;">
                 文科省・国勢調査の確定値に基づく全国47都道府県の学齢人口、1校あたり生徒数、不登校率、最新人口動態の多角的な比較分析。
               </p>
-              <div style="background:rgba(0,0,0,0.25); border-radius:12px; padding:13px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.06);">
+              <div class="db-points" style="background:rgba(0,0,0,0.25); border-radius:12px; padding:13px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.06);">
                 <div style="color:#c4b5fd; font-size:0.76rem; font-weight:700; margin-bottom:6px;">主な活用ポイント:</div>
                 <ul style="margin:0; padding-left:16px; color:rgba(255,255,255,0.85); font-size:0.76rem; line-height:1.65;">
                   <li>文部科学省・国勢調査の確定公式統計</li>
@@ -683,155 +521,9 @@
       </div>
     </section>
 
-    <!-- ==================================================
-      3. 「校務の手間を減らし、子どもと触れ合う笑顔の時間を増やす」セクション
-    =================================================== -->
-    <section id="ecosystem" class="ecosystem-section">
-      <div class="container">
-        <div class="ecosystem-header">
-          <div class="hero-kicker-pill" style="margin-bottom:12px;">ECOSYSTEM CONCEPT</div>
-          <h2>校務の手間を減らし、<br>子どもと触れ合う笑顔の時間を増やす</h2>
-          <p>年間計画や週案作成・名簿・教材準備の手間を少しでも軽く。生まれた時間で、子どもたち一人ひとりとじっくり向き合える環境を支えます。</p>
-        </div>
+    
 
-        <div class="ecosystem-grid">
-          <!-- Card 1: 学校業務 -->
-          <div class="ecosystem-card">
-            <div class="ecosystem-icon-wrapper">🏫</div>
-            <h3>1. 学校業務支援</h3>
-            <p>年間計画・週案作成・授業時数管理をワンストップで統合し、教務と担任の事務負荷を解消。</p>
-            <div class="ecosystem-tags">
-              <span class="ecosystem-tag">教育計画</span>
-              <span class="ecosystem-tag">週案・時数</span>
-              <span class="ecosystem-tag">提出書類</span>
-            </div>
-          </div>
-
-          <!-- Card 2: 教材づくり -->
-          <div class="ecosystem-card">
-            <div class="ecosystem-icon-wrapper">📝</div>
-            <h3>2. 教材・プリント制作</h3>
-            <p>児童の発達段階に合わせて五線間隔、マス目、指示線をミリ単位でカスタマイズして印刷。</p>
-            <div class="ecosystem-tags">
-              <span class="ecosystem-tag">五線紙</span>
-              <span class="ecosystem-tag">漢字練習帳メーカー</span>
-              <span class="ecosystem-tag">観察カード</span>
-            </div>
-          </div>
-
-          <!-- Card 3: 学級づくり -->
-          <div class="ecosystem-card">
-            <div class="ecosystem-icon-wrapper">👦</div>
-            <h3>3. 学級運営アシスト</h3>
-            <p>名簿作成・班編成・座席レイアウトの自動化で、新学期や席替え時の担任の悩みをサポート。</p>
-            <div class="ecosystem-tags">
-              <span class="ecosystem-tag">学級名簿</span>
-              <span class="ecosystem-tag">座席デザイナー</span>
-              <span class="ecosystem-tag">自動配置</span>
-            </div>
-          </div>
-
-          <!-- Card 4: 教育情報・データ -->
-          <div class="ecosystem-card">
-            <div class="ecosystem-icon-wrapper">🔍</div>
-            <h3>4. 教育情報・データ活用</h3>
-            <p>全国・東京都の学校データベース検索、宛名コピー、学級だより用バナー作成をアシスト。</p>
-            <div class="ecosystem-tags">
-              <span class="ecosystem-tag">学校DB</span>
-              <span class="ecosystem-tag">宛名印刷</span>
-              <span class="ecosystem-tag">バナースタジオ</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="ecosystem-center-bar">
-          <div class="ecosystem-center-title">
-            <span class="dot-pulse"></span>
-            <span>Ban.Tai 教育エコシステム — 先生・児童・家庭をつなぐ実務基盤</span>
-          </div>
-          <a href="#products" class="btn-hero-primary" style="padding:8px 18px; font-size:0.85rem;">製品一覧を見る</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================================================
-      4. 「SCENES（使う場面）」セクションのカードUI刷新
-    =================================================== -->
-    <section id="scenes" class="scenes-section">
-      <div class="container">
-        <div class="section-heading">
-          <div class="sub" style="margin-bottom:8px;">SCENES</div>
-          <h2 style="font-family:'Noto Serif JP',serif; font-size:clamp(1.8rem,3vw,2.4rem);">使う場面</h2>
-          <p class="section-lead">朝の校務から授業の準備、放課後の情報処理まで。先生方の日常のさまざまなシーンによりそいます。</p>
-        </div>
-
-        <div class="scenes-grid">
-          <!-- Scene 1 -->
-          <article class="scene-card" data-href="/products/education-planning/" tabindex="0" role="link" aria-label="年間計画と週案・授業時数を一元化の詳細を見る">
-            <div class="scene-media-frame">
-              <img src="/assets/images/education-hero.webp" alt="小学校教育計画運営システムの画面">
-            </div>
-            <div class="scene-body">
-              <span class="scene-tag-badge">SCENE 01 / 朝・校務</span>
-              <h3>年間計画と週案・授業時数を一元化</h3>
-              <p>時数計算や週案提出の煩雑さを解消。教務主任と担任がスムーズにデータ連携できます。</p>
-              <a href="/products/education-planning/" class="scene-link">
-                <span>学校業務支援を見る</span>
-                <span class="arrow">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Scene 2 -->
-          <article class="scene-card" data-href="/products/staff-paper/" tabindex="0" role="link" aria-label="学習段階に応じた五線紙を即時発行の詳細を見る">
-            <div class="scene-media-frame">
-              <img src="/assets/images/staff-paper-v13-main.jpg" alt="五線紙作成メーカーの画面">
-            </div>
-            <div class="scene-body">
-              <span class="scene-tag-badge">SCENE 02 / 授業・音楽</span>
-              <h3>学習段階に応じた五線紙を即時発行</h3>
-              <p>幼児のなぞり書きから大人の楽譜まで、五線幅や段数を自由に調整して印刷できます。</p>
-              <a href="/products/staff-paper/" class="scene-link">
-                <span>五線紙作成ツールを見る</span>
-                <span class="arrow">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Scene 3 -->
-          <article class="scene-card" data-href="/products/kanji-practice/" tabindex="0" role="link" aria-label="個に応じたマス目でプリント自動作成の詳細を見る">
-            <div class="scene-media-frame">
-              <img src="/assets/images/kanji-practice/card-thumbnail.png" alt="漢字練習帳メーカーの画面">
-            </div>
-            <div class="scene-body">
-              <span class="scene-tag-badge">SCENE 03 / 放課後・プリント</span>
-              <h3>個に応じたマス目でプリント自動作成</h3>
-              <p>児童の発達レベルに合わせた漢字練習帳、方眼紙、観察カードをその場ですぐ印刷。</p>
-              <a href="/products/kanji-practice/" class="scene-link">
-                <span>教材作成ツールを見る</span>
-                <span class="arrow">→</span>
-              </a>
-            </div>
-          </article>
-
-          <!-- Scene 4 (Fixes the notebook background glitch) -->
-          <article class="scene-card" data-href="/tools/school-database/" tabindex="0" role="link" aria-label="全国学校データベースで宛名作成の詳細を見る">
-            <div class="scene-media-frame">
-              <img src="/assets/images/school-db-illustration.jpg" alt="Ban.Tai 全国学校データベースの画面イラスト">
-            </div>
-            <div class="scene-body">
-              <span class="scene-tag-badge">SCENE 04 / 情報・宛名</span>
-              <h3>全国学校データベースで宛名作成</h3>
-              <p>全国47都道府県・41,000+校の公立・私立学校を一発検索。宛名印刷やCSV出力に対応。</p>
-              <a href="/tools/school-database/" class="scene-link">
-                <span>学校データベースを見る</span>
-                <span class="arrow">→</span>
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
+    
 
     <!-- ==================================================
       PRODUCTS セクション (Refactored Unified Grid)
@@ -841,7 +533,7 @@
         <div class="section-heading">
           <div class="sub" style="margin-bottom:8px;">PRODUCTS</div>
           <h2 style="font-family:'Noto Serif JP',serif; font-size:clamp(1.8rem,3vw,2.4rem);">公開中・準備中の教育支援アプリ</h2>
-          <p class="section-lead">現場の「困った」から生まれた、高品質で信頼できる教育SaaSツール群。</p>
+          <p class="section-lead">現場の「困った」から生まれた、Windowsアプリとブラウザで使えるツールです。</p>
         </div>
 
         <div class="products-grid-v2">
@@ -861,6 +553,42 @@
               <div class="product-actions">
                 <a class="btn btn-secondary" href="/products/education-planning/">詳しく見る</a>
                 <a class="btn btn-primary" href="/monitor/">無料モニター版を見る</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Free: Banner Studio -->
+          <article class="product-card-v2" data-href="/products/banner-studio/" tabindex="0" role="link" aria-label="Ban.Tai バナースタジオの詳細を見る">
+            <div class="card-image-box">
+              <img src="/assets/images/banner-studio-screenshot.jpg" alt="Ban.Tai バナースタジオ" class="card-img" loading="lazy">
+            </div>
+            <div class="product-card-body-v2">
+              <div class="product-card-header-meta">
+                <span class="badge-status">無料ソフト</span>
+              </div>
+              <h3>Ban.Tai バナースタジオ v3.0.0</h3>
+              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">学校HP担当</span><span class="user-tag">note・ブログ</span></div>
+              <p>学校HPやnoteの見出し画像を、サイズ確認と安全領域ガイドを見ながらその場で作れます。</p>
+              <div class="product-actions">
+                <a class="btn btn-secondary" href="/products/banner-studio/">詳しく見る</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Free: Class Roster Maker -->
+          <article class="product-card-v2" data-href="/products/class-roster/" tabindex="0" role="link" aria-label="学級名簿メーカーの詳細を見る">
+            <div class="card-image-box">
+              <img src="/assets/images/class-roster-maker-thumbnail.svg" alt="学級名簿メーカー" class="card-img" loading="lazy">
+            </div>
+            <div class="product-card-body-v2">
+              <div class="product-card-header-meta">
+                <span class="badge-status">無料ソフト</span>
+              </div>
+              <h3>学級名簿メーカー</h3>
+              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">学級担任</span></div>
+              <p>出席番号順・五十音順・誕生日順の学級名簿を、選ぶだけですぐ用意できます。</p>
+              <div class="product-actions">
+                <a class="btn btn-secondary" href="/products/class-roster/">詳しく見る</a>
               </div>
             </div>
           </article>
@@ -1070,49 +798,10 @@
     </section>
 
     <!-- 無料ツール＆学級名簿メーカー -->
-    <section id="free-tools" class="section latest-release">
-      <div class="container latest-box">
-        <div>
-          <span class="latest-badge">最新公開・無料ツール</span>
-          <div class="sub">Header & Banner Studio</div>
-          <h2 style="font-family:'Noto Serif JP',serif;">Ban.Tai バナースタジオ v3.0.0</h2>
-          <p>学校HPの更新やBan.Tai公式HP・noteの運営で、画像を毎回サイズ調整する必要があった経験から、サイズ確認と安全領域ガイドを見ながらその場で作れるようにしました。</p>
-          <div class="actions">
-            <a class="btn-hero-primary" href="/downloads/BanTai_BannerStudio_v3.0.0.zip" download>v3.0.0を無料ダウンロード</a>
-            <a class="btn-hero-secondary" href="/products/banner-studio/">詳しい説明を見る</a>
-          </div>
-          <p class="direct-download-note">このボタンは、サイト内のZIPファイルを直接ダウンロードするためのリンクです。</p>
-        </div>
-        <div class="visual contain">
-          <a class="feature-image-link" href="/products/banner-studio/" aria-label="Ban.Tai バナースタジオの詳細を見る">
-            <img src="/assets/images/banner-studio-screenshot.jpg" alt="Ban.Tai バナースタジオ v3.0.0" width="1360" height="754" loading="lazy" decoding="async">
-          </a>
-        </div>
-      </div>
-    </section>
+    
 
     <!-- 学級名簿メーカー & 学級座席デザイナー -->
-    <section id="class-roster-maker" class="section class-roster-section">
-      <div class="container roster-feature">
-        <div class="roster-copy">
-          <span class="latest-badge">無料ソフト</span>
-          <h2 style="font-family:'Noto Serif JP',serif;">学級名簿メーカー</h2>
-          <p class="roster-lead">出席番号順・五十音順・誕生日順。用途ごとに作り直していた学級名簿を、選ぶだけですぐ用意できます。</p>
-          <div class="actions">
-            <a class="btn-hero-primary" href="https://bantai-education-design.github.io/downloads/ClassRosterMaker-v1.0.0-Windows.zip">Windows版を無料ダウンロード</a>
-            <a class="btn-hero-secondary" href="/products/class-roster/">詳細を見る</a>
-          </div>
-        </div>
-        <div class="roster-card">
-          <a href="/products/class-roster/" aria-label="学級名簿メーカーの詳細を見る">
-            <img src="/assets/images/class-roster-maker-thumbnail.svg" alt="学級名簿メーカーの画面イメージ">
-          </a>
-          <div class="free-label">無料で使えます</div>
-          <h3>インストール不要のWindows版</h3>
-          <p>ファイルを展開して、中のアプリを起動するだけですぐに使えます。</p>
-        </div>
-      </div>
-    </section>
+    
 
     <!-- 教育計画システム 無料モニター・製品版案内 -->
     <section class="section">
@@ -1237,6 +926,8 @@
               ツールの不具合報告、新しい教材・機能のリクエスト、取材や連携のご相談など、お気軽にお寄せください。
             </p>
           </div>
+          <details class="contact-details">
+          <summary class="btn btn-primary contact-details-open">お問い合わせフォームを開く</summary>
           <form id="contact-form" class="contact-form" novalidate>
             <div class="form-group">
               <label for="contact-name">お名前 / 学校名（任意）</label>
@@ -1279,6 +970,7 @@
             <textarea id="contact-result-body" class="form-control" rows="8" readonly></textarea>
             <button type="button" id="contact-copy-body" class="btn btn-light">本文をコピー</button>
           </div>
+          </details>
         </div>
       </div>
     </section>
