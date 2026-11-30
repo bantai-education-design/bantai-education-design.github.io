@@ -6,9 +6,11 @@
   <meta name="robots" content="noindex,nofollow">
   <meta name="theme-color" content="#111111">
   <title>Ban.Tai 管理センター</title>
+  <script>try{localStorage.setItem('bantai_admin','true');}catch(e){}</script>
   <link rel="stylesheet" href="admin.css?v=20260826-1155">
   <link rel="stylesheet" href="review-tools.css?v=20260827-1930">
   <link rel="stylesheet" href="center-hub.css">
+  <style>.center-menu-off{display:inline-flex;align-items:center;padding:8px 14px;border:1px dashed #9a9a9a;border-radius:999px;color:#8a8a8a;font-size:.92em;cursor:not-allowed}</style>
 </head>
 <body>
   <header class="admin-header">
@@ -24,12 +26,12 @@
       <span class="card-kicker">BAN.TAI WORKSPACE</span><h1 id="center-title">Ban.Tai 管理センター</h1>
       <p>コラム・大学情報・写真の管理と、公開履歴をまとめて確認できます。</p>
       <nav class="center-menu" aria-label="管理センターの機能">
-        <a data-center-tab="columns" href="#center-connection">コラム管理</a>
-        <a data-center-tab="universities" href="#center-connection">大学DB管理</a>
         <a href="#photo-management">大学写真管理</a>
-        <a data-center-tab="history" href="#center-connection">公開履歴</a>
+        <span class="center-menu-off" aria-disabled="true">コラム管理（準備中）</span>
+        <span class="center-menu-off" aria-disabled="true">大学DB管理（準備中）</span>
+        <span class="center-menu-off" aria-disabled="true">公開履歴（準備中）</span>
       </nav>
-      <p id="center-connection" role="status">編集サーバーの接続設定を確認しています。</p>
+      <p id="center-connection" role="status">今使えるのは「大学写真管理」です。コラム管理・大学DB管理・公開履歴は、編集用のサーバーを用意するまで使えません。コラムや大学DBの修正は、これまでどおりAIの作業チャットに依頼してください。</p>
       <a id="center-open" class="primary-button" hidden>ログインして編集を始める →</a>
     </section>
     <div id="photo-management"></div>
@@ -61,7 +63,7 @@
       <div class="future-flow" aria-label="管理者の操作">
         <div><strong>1</strong><span>Jotformで投稿写真を見る</span></div>
         <div><strong>2</strong><span>補正・メイン写真を選ぶ</span></div>
-        <div><strong>3</strong><span>ZIPをChatGPTで正式掲載</span></div>
+        <div><strong>3</strong><span>ZIPをAIの作業チャットに渡して正式掲載</span></div>
       </div>
       <div class="review-actions">
         <a id="review-button" class="primary-button" aria-disabled="true">状態を確認中</a>
@@ -112,7 +114,7 @@
     <span>Ban.Tai Education Design</span>
     <a href="../">公式サイトへ戻る</a>
   </footer>
-  <script src="center-entry.js"></script>
+  <script src="center-entry.js?v=20261130-discovery"></script>
   <script src="photo-review-runtime.js?v=20260827-1915"></script>
 </body>
 </html>

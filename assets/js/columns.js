@@ -317,6 +317,20 @@
 
     renderFilteredColumns();
     setupCategoryTabs();
+    renderColumnsArchive();
+  }
+
+  // すべての記事の一覧（検索エンジンと読者が全記事へたどれるように、ページ分けせずに出す）
+  function renderColumnsArchive() {
+    const list = document.getElementById('columns-archive-list');
+    const count = document.getElementById('columns-archive-count');
+    if (!list) return;
+    if (count) count.textContent = String(allColumns.length);
+    list.innerHTML = allColumns.map(item => {
+      const href = item.url || ('/columns/?article=' + item.id);
+      const click = item.url ? '' : ` onclick="event.preventDefault();window.openColumnModal('${item.id}');"`;
+      return `<li><time datetime="${item.date.replace(/\./g, '-')}">${item.date}</time><a href="${href}"${click}>${escapeHtml(item.title)}</a></li>`;
+    }).join('');
   }
 
   function renderFilteredColumns() {
@@ -428,7 +442,7 @@
             <time datetime="${item.date.replace(/\./g, '-')}">${item.date}</time>
             <span class="column-read-time">${item.readTime || ''}</span>
           </div>
-          <h3 class="column-title">${escapeHtml(item.title)}</h3>
+          <h3 class="column-title"><a class="column-card-link" href="${item.url || ('/columns/?article=' + item.id)}" onclick="event.stopPropagation();${item.url ? '' : `event.preventDefault();window.openColumnModal('${item.id}');`}">${escapeHtml(item.title)}</a></h3>
           <p class="column-excerpt">${escapeHtml(item.excerpt)}</p>
           <div class="column-card-footer">
             <span class="column-read-more">続きを読む <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>

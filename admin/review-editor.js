@@ -156,10 +156,10 @@ generate.addEventListener('click',async()=>{
       main_photo:manifestPhotos[0]?.output_filename||'',
       photos:manifestPhotos,
       reviewed_at:new Date().toISOString(),
-      next_action:'Attach this ZIP to ChatGPT for GitHub review, CI, PR and main merge. Do not write directly to main from this browser.'
+      next_action:'Attach this ZIP to the AI work chat for GitHub review, CI, PR and main merge. Do not write directly to main from this browser.'
     };
     entries.push({name:'manifest.json',data:enc.encode(JSON.stringify(manifest,null,2))});
-    entries.push({name:'README.txt',data:enc.encode('Ban.Tai 大学写真 審査済み掲載パッケージ\n\nこのZIPは公開DBへ直接反映しません。ChatGPTへ添付し、大学ID照合・既存写真との整合・CI・PR確認後にmainへ反映してください。\n')});
+    entries.push({name:'README.txt',data:enc.encode('Ban.Tai 大学写真 審査済み掲載パッケージ\n\nこのZIPは公開DBへ直接反映しません。AIの作業チャットへ添付し、大学ID照合・既存写真との整合・CI・PR確認後にmainへ反映してください。\n')});
     zipBlob=await makeZip(entries);downloadButton.disabled=false;exportStatus.textContent=`掲載用ZIPを生成しました（${ordered.length}枚・メイン1枚）。`;
   }catch(err){console.error(err);exportStatus.textContent=`生成に失敗しました: ${err.message||err}`;}
   finally{generate.textContent='掲載用ZIPを生成';updateGenerateState();}
