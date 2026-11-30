@@ -521,3 +521,42 @@
     }
   })();
 })();
+
+
+/* Ban.Tai external navigation policy. Independent of analytics and opt-out. */
+(function () {
+  'use strict';
+  if (window.BanTaiExternalLinks) return;
+  function isExternal(href) {
+    try {
+      if (!href || !/^(?:https?:\/\/|\/\/)/i.test(href.trim())) return false;
+      const url = new URL(href, location.href);
+      return /^https?:$/.test(url.protocol) &&
+        url.origin !== location.origin &&
+        url.hostname !== 'bantai-education-design.github.io';
+    } catch (_) { return false; }
+  }
+  function apply(link) {
+    if (!link || link.hasAttribute('download') || !isExternal(link.getAttribute('href'))) return;
+    if (link.getAttribute('target') !== '_blank') link.setAttribute('target', '_blank');
+    if (!link.relList.contains('noopener')) link.relList.add('noopener');
+  }
+  function scan(root) {
+    if (root.nodeType === 1 && root.matches('a[href]')) apply(root);
+    if (root.querySelectorAll) root.querySelectorAll('a[href]').forEach(apply);
+  }
+  window.BanTaiExternalLinks = { isExternal, apply };
+  scan(document);
+  new MutationObserver(records => {
+    for (const record of records) {
+      if (record.type === 'attributes') apply(record.target);
+      else record.addedNodes.forEach(scan);
+    }
+  }).observe(document.documentElement, {childList:true, subtree:true, attributes:true, attributeFilter:['href']});
+  // Synchronous fallback for links inserted immediately before activation.
+  for (const type of ['click','auxclick','contextmenu','focusin']) {
+    document.addEventListener(type, event => {
+      if (event.target.closest) apply(event.target.closest('a[href]'));
+    }, true);
+  }
+})();
