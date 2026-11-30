@@ -6,7 +6,6 @@
   <meta name="robots" content="noindex,nofollow">
   <meta name="theme-color" content="#111111">
   <title>Ban.Tai 管理センター</title>
-  <script>try{localStorage.setItem('bantai_admin','true');}catch(e){}</script>
   <link rel="stylesheet" href="admin.css?v=20260826-1155">
   <link rel="stylesheet" href="review-tools.css?v=20260827-1930">
   <link rel="stylesheet" href="center-hub.css">
@@ -31,7 +30,7 @@
         <span class="center-menu-off" aria-disabled="true">大学DB管理（準備中）</span>
         <span class="center-menu-off" aria-disabled="true">公開履歴（準備中）</span>
       </nav>
-      <p id="center-connection" role="status">今使えるのは「大学写真管理」です。コラム管理・大学DB管理・公開履歴は、編集用のサーバーを用意するまで使えません。コラムや大学DBの修正は、これまでどおりAIの作業チャットに依頼してください。</p>
+      <p id="center-connection" role="status">今使えるのは「大学写真管理」です。コラム管理・大学DB管理・公開履歴は、編集用の管理サーバーの接続設定後に使えます（今は未設定）。コラムや大学DBの修正は、これまでどおりAIの作業チャットに依頼してください。</p>
       <a id="center-open" class="primary-button" hidden>ログインして編集を始める →</a>
     </section>
     <div id="photo-management"></div>
@@ -116,5 +115,6 @@
   </footer>
   <script src="center-entry.js?v=20261130-discovery"></script>
   <script src="photo-review-runtime.js?v=20260827-1915"></script>
+<script src="/assets/js/external-links.js?v=20261130" defer></script>
 </body>
 </html>
