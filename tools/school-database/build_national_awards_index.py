@@ -57,10 +57,10 @@ def main() -> None:
             records.append({
                 "pref": pref_name,
                 "pref_slug": slug,
-                "name": sc.get("name", ""),
+                "name": sc.get("name") or sc.get("school_name") or "",
                 "type": sc.get("type") or sc.get("school_type") or "",
-                "establishment": sc.get("establishment") or sc.get("founder") or "",
-                "city": sc.get("city") or "",
+                "establishment": sc.get("establishment") or sc.get("establishment_type") or sc.get("founder") or "",
+                "city": sc.get("city") or sc.get("municipality") or "",
                 "address": sc.get("address") or "",
                 "sports_awards": sports,
                 "culture_awards": culture,
