@@ -61,6 +61,17 @@
   <script>!function(n){if(!window[n]){var o=window[n]=function(){var n=[].slice.call(arguments);return o.x?o.x.apply(0,n):o.q.push(n)};o.q=[],o.i=Date.now(),o.allow=function(){o.o="allow"},o.deny=function(){o.o="deny"}}}("krt")</script>
   <script async src="https://cdn-edge.karte.io/9b7377fac6a5e8e760f7e836a7dddbf3/edge.js"></script>
   <script src="/assets/js/analytics-events.js" defer></script>
+<style>
+#global-menu .db-menu-entry{background:#173450;color:#fff;border:1px solid #b99b63;border-radius:6px;padding:9px 14px;white-space:nowrap}
+#global-menu .db-menu-entry:hover,#global-menu .db-menu-entry:focus-visible{background:#294f68;color:#fff}
+.home-culture-entry{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:#f7f3e8;color:#142840;border-radius:12px;border-left:4px solid #b99b63;padding:24px;margin:0 0 20px}
+.home-culture-entry h3{font-family:"Noto Serif JP","Yu Mincho",serif;color:#142840;font-size:clamp(1.2rem,2.3vw,1.65rem);margin:6px 0;line-height:1.5}
+.home-culture-entry p{margin:0;color:#526477;line-height:1.7}.home-culture-entry p:first-child{font-size:.72rem;letter-spacing:.12em;color:#785b29;font-weight:700}
+.home-culture-links{display:flex;flex-wrap:wrap;gap:8px}.home-culture-links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid #b99b63;border-radius:6px;color:#142840;text-decoration:none;font-weight:700;background:#fff}
+.home-culture-links a:hover{background:#f0e3c8}.home-culture-links a:focus-visible{outline:3px solid #1766a1;outline-offset:3px}
+@media(min-width:861px){.site-header .nav{gap:14px}.site-header .menu{gap:12px;font-size:.85rem}}
+@media(max-width:640px){.home-culture-entry{padding:18px}.home-culture-links{width:100%}.home-culture-links a{flex:1 1 100%}}
+</style>
 </head>
 <body>
   <header class="site-header">
@@ -83,6 +94,7 @@
         <a class="active" href="/">ホーム</a>
         <a href="/products/">製品・教材</a>
         <a href="/books/">📖 書籍</a>
+        <a class="db-menu-entry" href="/databases/">教育情報DB</a>
         <a href="/resources/textbook-plans/">📚 教科書会社DB</a>
         <a href="/tools/university-database/">🎓 全国大学DB</a>
         <a href="/tools/school-database/">🏫 全国学校DB</a>
@@ -121,7 +133,8 @@
               <span>商品を見つける</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </a>
-            <a class="btn-hero-secondary" href="#school-address-db">4大教育データ基盤（学校・統計・教科書・大学）</a>
+            <a class="btn-hero-secondary" href="/databases/">教育情報DBを探す</a>
+            <a class="btn-hero-light" href="#school-address-db">学校・大学・統計の概要</a>
             <a class="btn-hero-light" href="/products/">すべての製品を見る</a>
           </div>
           <div class="hero-trust-bar">
@@ -654,6 +667,7 @@
 
         </div>
 
+        <section class="home-culture-entry" aria-label="日本の伝統文化"><div><p>JAPANESE CULTURE</p><h3>和太鼓・箏曲 ― 日本から世界へ</h3><p>学校・大学の伝統文化活動、全国大会、海外公演を知る。</p></div><div class="home-culture-links"><a href="/tools/school-database/culture-guide/#wadaiko">学校の和太鼓</a><a href="/tools/school-database/culture-guide/#traditional-koto">学校の箏曲・邦楽</a><a href="/tools/university-database/music/#traditional-music">大学の伝統文化</a></div></section>
         <!-- Bottom Gateway Bar -->
         <div class="db-discovery-feature" style="background:linear-gradient(115deg,#f7f3e8,#e6d2a5);border:1px solid #c7a465;border-radius:16px;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;">
           <div style="flex:1 1 280px;min-width:0">

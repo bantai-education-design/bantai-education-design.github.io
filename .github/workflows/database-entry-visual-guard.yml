@@ -70,13 +70,16 @@ jobs:
               '/tools/school-database/',
               '/tools/school-database/analytics/',
               '/resources/textbook-plans/',
-              '/tools/university-database/'
+              '/tools/university-database/',
+              '/tools/school-database/culture-guide/#wadaiko',
+              '/tools/school-database/culture-guide/#traditional-koto',
+              '/tools/university-database/music/#traditional-music'
             ];
             for(const [name,page] of [['pc',hub],['mobile',await browser.newPage({viewport:{width:375,height:900}})],['small',await browser.newPage({viewport:{width:320,height:800}})]]){
               if(name!=='pc') await page.goto('http://127.0.0.1:4173/databases/',{waitUntil:'networkidle'});
               const gateway=page.locator('.db-shell');
               await gateway.waitFor({state:'visible'});
-              assert.equal(await gateway.locator('a.db-primary').count(),4);
+              assert.equal(await gateway.locator('a.db-primary').count(),expected.length);
               assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),true,`${name}: horizontal overflow`);
               for(const href of expected){
                 const card=gateway.locator(`a.db-primary[href="${href}"]`);
