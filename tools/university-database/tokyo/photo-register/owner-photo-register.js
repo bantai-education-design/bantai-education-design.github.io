@@ -45,7 +45,7 @@ if(!intro){
   intro=document.createElement('div');
   intro.id='owner-register-intro';
   intro.className='owner-register-intro';
-  intro.innerHTML='<strong>Ban.Tai本人撮影の掲載準備</strong><span>黄色の「掲載用ZIPを作成（まだ公開されません）」を押すと掲載用ZIPを保存します。そのZIPをこのチャットに添付してください。大学DB反映・CI・PR・mainへのマージはChatGPT側で確認して行います。</span>';
+  intro.innerHTML='<strong>Ban.Tai本人撮影の掲載準備</strong><span>黄色の「掲載用ZIPを作成（まだ公開されません）」を押すと掲載用ZIPを保存します。そのZIPをAIの作業チャット（Claude など）に添付してください。大学DB反映・CI・PR・mainへのマージはAI側で確認して行います。</span>';
   (document.querySelector('#simple-register-workspace')||progress)?.insertAdjacentElement('beforebegin',intro);
 }
 
@@ -60,7 +60,7 @@ const badge=exportPanel.querySelector('.surface-badge');
 const register=document.querySelector('#generate-batch');
 setText(step,'STEP 4');
 setText(heading,'掲載用ZIPを作成');
-setText(lead,'大学・写真・メインを確認して掲載用ZIPを作成します。この時点では公開DBは変更されません。ZIPをこのチャットへ添付後、ChatGPT側でGitHub反映・CI・PR・mainマージを行います。');
+setText(lead,'大学・写真・メインを確認して掲載用ZIPを作成します。この時点では公開DBは変更されません。ZIPをこのチャットへ添付後、AI側でGitHub反映・CI・PR・mainマージを行います。');
 setText(badge,'GitHub反映前に確認');
 if(register){
   register.hidden=false;

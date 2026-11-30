@@ -52,6 +52,17 @@
     gtag('config', 'G-KPGJ0R2KXR');
   </script>
   <script src="/assets/js/analytics-events.js" defer></script>
+  <style>
+    .column-card-link{color:inherit;text-decoration:none}
+    .column-card-link:hover,.column-card-link:focus-visible{text-decoration:underline}
+    .columns-archive{margin:40px 0 0;border:1px solid rgba(0,0,0,.12);border-radius:10px;background:#fff;padding:0 18px}
+    .columns-archive summary{cursor:pointer;padding:14px 0;font-weight:700}
+    .columns-archive-list{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:6px}
+    .columns-archive-list li{display:flex;gap:12px;align-items:baseline;line-height:1.6}
+    .columns-archive-list time{flex:0 0 auto;font-variant-numeric:tabular-nums;color:#666;font-size:.88em}
+    .columns-archive-list a{color:inherit}
+    @media(max-width:560px){.columns-archive-list li{flex-direction:column;gap:0}}
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -130,6 +141,12 @@
 
         <!-- Columns Pagination -->
         <div id="columns-pagination" class="columns-pagination" aria-label="ページネーション"></div>
+
+        <!-- All articles (not paginated) -->
+        <details class="columns-archive">
+          <summary>すべての記事の一覧（<span id="columns-archive-count">—</span>本・新しい順）</summary>
+          <ol id="columns-archive-list" class="columns-archive-list"></ol>
+        </details>
       </div>
     </section>
   </main>
@@ -149,6 +166,6 @@
   </footer>
 
   <script src="/assets/site.js"></script>
-  <script src="/assets/js/columns.js?v=20261121-thumb-contain"></script>
+  <script src="/assets/js/columns.js?v=20261130-links"></script>
 </body>
 </html>

@@ -19,7 +19,7 @@ const resultNote=result.querySelector('p');
 
 if(step)step.textContent='STEP 4';
 if(heading)heading.textContent='この内容で大学DBへ登録';
-if(lead)lead.textContent='写真とメインを確認したら、このボタン1つで登録用データを準備します。公開反映はChatGPTで最終確認します。';
+if(lead)lead.textContent='写真とメインを確認したら、このボタン1つで登録用データを準備します。公開反映はAIで最終確認します。';
 if(badge)badge.textContent='安全確認後に反映';
 register.textContent='この内容で大学DBへ登録';
 register.classList.add('one-click-register-button');
@@ -32,7 +32,7 @@ for(const control of [downloadZip,downloadJson,copyJson]){
   control.setAttribute('aria-hidden','true');
   control.tabIndex=-1;
 }
-if(resultNote)resultNote.textContent='登録用データは自動で保存されます。保存された登録ファイルをこのチャットに添付してください。こちらで大学DBへの反映・CI・PR・mainへのマージまで行います。';
+if(resultNote)resultNote.textContent='登録用データは自動で保存されます。保存された登録ファイルをAIの作業チャット（Claude など）に添付してください。こちらで大学DBへの反映・CI・PR・mainへのマージまで行います。';
 
 document.documentElement.dataset.oneClickRegister='ready';
 let pending=false;
@@ -53,7 +53,7 @@ function finish(success,message){
     register.textContent='登録データを準備しました';
     result.hidden=false;
     if(resultHeading)resultHeading.textContent='登録データを準備しました';
-    if(resultNote)resultNote.textContent='登録用データを保存しました。次の大学はSTEP 1から新しく始められます。保存されたファイルをこのチャットに添付してください。';
+    if(resultNote)resultNote.textContent='登録用データを保存しました。次の大学はSTEP 1から新しく始められます。保存されたファイルをAIの作業チャット（Claude など）に添付してください。';
     document.documentElement.dataset.oneClickRegisterLast='success';
     window.dispatchEvent(new CustomEvent('bantai-photo-register-complete'));
     timer=setTimeout(restoreLabel,2600);

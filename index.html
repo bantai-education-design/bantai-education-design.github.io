@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="/assets/css/visual-depth.css?v=20260815-1">
   <link rel="stylesheet" href="/assets/css/visual-depth-phase3.css?v=20260815-1">
   <link rel="stylesheet" href="/assets/css/column-carousel.css?v=20261028-cards-3">
-  <link rel="stylesheet" href="/assets/css/admin-entry.css">
+  <link rel="stylesheet" href="/assets/css/admin-entry.css?v=20261130-discovery">
   <link rel="stylesheet" href="/assets/css/editorial-featured.css?v=20261120">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
@@ -72,6 +72,7 @@
 @media(min-width:861px){.site-header .nav{gap:14px}.site-header .menu{gap:12px;font-size:.85rem}}
 @media(max-width:640px){.home-culture-entry{padding:18px}.home-culture-links{width:100%}.home-culture-links a{flex:1 1 100%}}
 </style>
+  <style>.column-card-link{color:inherit;text-decoration:none}.column-card-link:hover,.column-card-link:focus-visible{text-decoration:underline}</style>
 </head>
 <body>
   <header class="site-header">
@@ -104,7 +105,8 @@
         <a href="/contact/">サポート</a>
         <a class="mini" href="/products/">全製品一覧</a>
       </nav>
-      <a class="admin-entry" href="/admin/">管理</a>
+      <a class="admin-entry" href="/admin/" hidden>管理</a>
+      <script>try{if(localStorage.getItem('bantai_admin')==='true')document.querySelector('.admin-entry').hidden=false;}catch(e){}</script>
     </div>
   </header>
 
@@ -1297,6 +1299,6 @@
   </footer>
   <script src="/assets/site.js?v=homepage-products-final-1"></script>
   <script src="/assets/js/contact-form.js" defer></script>
-  <script src="/assets/js/columns.js?v=20261121-thumb-contain"></script>
+  <script src="/assets/js/columns.js?v=20261130-links"></script>
 </body>
 </html>

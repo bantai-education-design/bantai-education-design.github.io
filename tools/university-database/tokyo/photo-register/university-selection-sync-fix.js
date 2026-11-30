@@ -87,11 +87,11 @@ queueMicrotask(()=>{assignFirstUniversityToUnassigned();syncFirstUniversityFromR
     addStyle('fresh-register-ui','fresh-register-ui.css?v=20260825-1056');
     await loadScript('fresh-register-ui','fresh-register-ui.js?v=20260825-1056');
     addStyle('one-click-register','one-click-register.css?v=20260825-1056');
-    await loadScript('one-click-register','one-click-register.js?v=20260825-1056');
+    await loadScript('one-click-register','one-click-register.js?v=20261130');
     addStyle('photo-register-mode-fix','photo-register-mode-fix.css?v=20260825-1624');
 
     if(ownerMode){
-      await loadScript('owner-photo-register','owner-photo-register.js?v=20260829-2230');
+      await loadScript('owner-photo-register','owner-photo-register.js?v=20261130');
       await loadScript('editor-drag-pan','editor-drag-pan.js?v=20260825-1230');
       await loadScript('owner-photo-set-export','owner-photo-set-export.js?v=20260829-2204');
       document.documentElement.dataset.communityUiSequence='owner-ready';
