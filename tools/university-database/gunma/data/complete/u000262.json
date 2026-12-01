@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000262",
+  "id": "u000262",
+  "name": "群馬県立県民健康科学大学",
+  "establishment_type": "public",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "群馬県",
+  "municipality": "前橋市",
+  "operator": "群馬県公立大学法人",
+  "feature_summary": "前橋市に本部を置き、看護学部・診療放射線学部の2学部と大学院2研究科で学ぶ大学です。",
+  "official_url": "https://www.gchs.ac.jp/",
+  "admissions_url": "https://www.gchs.ac.jp/admissionsinfo/",
+  "academic_field_tags": [
+    "看護・医療"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f700010",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "看護・医療"
+      ],
+      "campus_municipality": "前橋市",
+      "departments": [
+        {
+          "department_id": "d700021",
+          "name": "看護学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f700011",
+      "name": "診療放射線学部",
+      "academic_field_tags": [
+        "看護・医療"
+      ],
+      "campus_municipality": "前橋市",
+      "departments": [
+        {
+          "department_id": "d700022",
+          "name": "診療放射線学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g700012",
+      "name": "看護学研究科",
+      "programs": [
+        "看護学専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g700013",
+      "name": "診療放射線学研究科",
+      "programs": [
+        "診療放射線学専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "-",
+      "postal_code": "371-0052",
+      "address": "群馬県前橋市上沖町323-1",
+      "prefecture": "群馬県",
+      "municipality": "前橋市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_02.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "群馬県立県民健康科学大学 公式サイト",
+      "url": "https://www.gchs.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-admissions",
+      "title": "群馬県立県民健康科学大学 公式入試情報",
+      "url": "https://www.gchs.ac.jp/admissionsinfo/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "admissions_url",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

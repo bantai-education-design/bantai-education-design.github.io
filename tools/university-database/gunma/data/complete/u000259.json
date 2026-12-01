@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000259",
+  "id": "u000259",
+  "name": "高崎経済大学",
+  "establishment_type": "public",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "群馬県",
+  "municipality": "高崎市",
+  "operator": "公立大学法人高崎経済大学",
+  "feature_summary": "高崎市に本部を置き、経済学部・地域政策学部の2学部と大学院2研究科で学ぶ大学です。",
+  "official_url": "https://www.tcue.ac.jp/",
+  "admissions_url": "",
+  "academic_field_tags": [
+    "経済・経営・商学",
+    "国際関係",
+    "社会学",
+    "観光"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f700005",
+      "name": "経済学部",
+      "academic_field_tags": [
+        "経済・経営・商学",
+        "国際関係"
+      ],
+      "campus_municipality": "高崎市",
+      "departments": [
+        {
+          "department_id": "d700007",
+          "name": "経済学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700008",
+          "name": "経営学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700009",
+          "name": "国際学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f700006",
+      "name": "地域政策学部",
+      "academic_field_tags": [
+        "社会学",
+        "観光"
+      ],
+      "campus_municipality": "高崎市",
+      "departments": [
+        {
+          "department_id": "d700010",
+          "name": "地域政策学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700011",
+          "name": "地域づくり学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700012",
+          "name": "観光政策学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g700007",
+      "name": "地域政策研究科",
+      "programs": [
+        "地域政策専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g700008",
+      "name": "経済・経営研究科",
+      "programs": [
+        "現代社会経済システム専攻",
+        "現代経営ビジネス専攻",
+        "現代経済経営研究専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "-",
+      "postal_code": "370-0801",
+      "address": "群馬県高崎市上並榎町1300",
+      "prefecture": "群馬県",
+      "municipality": "高崎市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_02.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "高崎経済大学 公式サイト",
+      "url": "https://www.tcue.ac.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

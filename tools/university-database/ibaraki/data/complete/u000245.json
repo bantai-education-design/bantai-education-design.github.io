@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000245",
+  "id": "u000245",
+  "name": "つくば国際大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "茨城県",
+  "municipality": "土浦市",
+  "operator": "学校法人霞ケ浦学園",
+  "feature_summary": "土浦市に本部を置き、医療保健学部の1学部で学ぶ大学です。",
+  "official_url": "https://tius.ac.jp/",
+  "admissions_url": "",
+  "academic_field_tags": [
+    "看護・医療",
+    "食・栄養"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f500032",
+      "name": "医療保健学部",
+      "academic_field_tags": [
+        "看護・医療",
+        "食・栄養"
+      ],
+      "campus_municipality": "土浦市",
+      "departments": [
+        {
+          "department_id": "d500074",
+          "name": "理学療法学科",
+          "programs": []
+        },
+        {
+          "department_id": "d500075",
+          "name": "看護学科",
+          "programs": []
+        },
+        {
+          "department_id": "d500076",
+          "name": "保健栄養学科",
+          "programs": []
+        },
+        {
+          "department_id": "d500077",
+          "name": "診療放射線学科",
+          "programs": []
+        },
+        {
+          "department_id": "d500078",
+          "name": "臨床検査学科",
+          "programs": []
+        },
+        {
+          "department_id": "d500079",
+          "name": "医療技術学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "name": "つくば国際大学キャンパス",
+      "postal_code": "300-0051",
+      "address": "茨城県土浦市真鍋6-20-1",
+      "prefecture": "茨城県",
+      "municipality": "土浦市",
+      "nearest_stations": []
+    },
+    {
+      "name": "第2キャンパス",
+      "postal_code": "300-0051",
+      "address": "茨城県土浦市真鍋6-8-33",
+      "prefecture": "茨城県",
+      "municipality": "土浦市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "つくば国際大学 公式サイト",
+      "url": "https://tius.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

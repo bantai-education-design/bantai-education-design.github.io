@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000264",
+  "id": "u000264",
+  "name": "ぐんま未来大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "群馬県",
+  "municipality": "みどり市",
+  "operator": "学校法人桐丘学園",
+  "feature_summary": "みどり市に本部を置き、医療保健学部の1学部で学ぶ大学です。",
+  "official_url": "https://www.gmu.ac.jp/",
+  "admissions_url": "https://www.gmu.ac.jp/admission/",
+  "academic_field_tags": [
+    "看護・医療",
+    "食・栄養"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f700013",
+      "name": "医療保健学部",
+      "academic_field_tags": [
+        "看護・医療",
+        "食・栄養"
+      ],
+      "campus_municipality": "みどり市",
+      "departments": [
+        {
+          "department_id": "d700024",
+          "name": "看護学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700025",
+          "name": "栄養学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "name": "-",
+      "postal_code": "379-2392",
+      "address": "群馬県みどり市笠懸町阿左美606-7",
+      "prefecture": "群馬県",
+      "municipality": "みどり市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "ぐんま未来大学 公式サイト",
+      "url": "https://www.gmu.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-admissions",
+      "title": "ぐんま未来大学 公式入試情報",
+      "url": "https://www.gmu.ac.jp/admission/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "admissions_url",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  },
+  "note": "2026年4月1日に桐生大学から名称変更。"
+}

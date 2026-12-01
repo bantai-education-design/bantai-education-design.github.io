@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000247",
+  "id": "u000247",
+  "name": "日本ウェルネススポーツ大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "茨城県",
+  "municipality": "北相馬郡利根町",
+  "operator": "学校法人タイケン学園",
+  "feature_summary": "利根町に本部を置き、スポーツプロモーション学部の1学部で学ぶ大学です。",
+  "official_url": "https://www.nihonwellness.jp/",
+  "admissions_url": "https://www.nihonwellness.jp/admission/index.html",
+  "academic_field_tags": [
+    "体育・スポーツ"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f500034",
+      "name": "スポーツプロモーション学部",
+      "academic_field_tags": [
+        "体育・スポーツ"
+      ],
+      "campus_municipality": "利根町",
+      "departments": [
+        {
+          "department_id": "d500081",
+          "name": "スポーツプロモーション学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "name": "-",
+      "postal_code": "300-1622",
+      "address": "茨城県北相馬郡利根町布川1377",
+      "prefecture": "茨城県",
+      "municipality": "北相馬郡利根町",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "日本ウェルネススポーツ大学 公式サイト",
+      "url": "https://www.nihonwellness.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-admissions",
+      "title": "日本ウェルネススポーツ大学 公式入試情報",
+      "url": "https://www.nihonwellness.jp/admission/index.html",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "admissions_url",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

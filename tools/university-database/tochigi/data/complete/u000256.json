@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000256",
+  "id": "u000256",
+  "name": "自治医科大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "栃木県",
+  "municipality": "下野市",
+  "operator": "学校法人自治医科大学",
+  "feature_summary": "下野市に本部を置き、医学部・看護学部の2学部と大学院2研究科で学ぶ大学です。",
+  "official_url": "https://www.jichi.ac.jp/",
+  "admissions_url": "https://www.jichi.ac.jp/exam/",
+  "academic_field_tags": [
+    "医学",
+    "看護・医療"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f600028",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医学"
+      ],
+      "campus_municipality": "下野市",
+      "departments": [
+        {
+          "department_id": "d600052",
+          "name": "医学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f600029",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "看護・医療"
+      ],
+      "campus_municipality": "下野市",
+      "departments": [
+        {
+          "department_id": "d600053",
+          "name": "看護学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g600013",
+      "name": "医学研究科",
+      "programs": [
+        "地域医療学系専攻",
+        "人間生物学系専攻",
+        "環境生態学系専攻",
+        "医科学専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g600014",
+      "name": "看護学研究科",
+      "programs": [
+        "看護学専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "医学部・医学研究科",
+      "postal_code": "329-0498",
+      "address": "栃木県下野市薬師寺3311-1",
+      "prefecture": "栃木県",
+      "municipality": "下野市",
+      "nearest_stations": []
+    },
+    {
+      "name": "看護学部・看護学研究科",
+      "postal_code": "329-0498",
+      "address": "栃木県下野市薬師寺3311-159",
+      "prefecture": "栃木県",
+      "municipality": "下野市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "自治医科大学 公式サイト",
+      "url": "https://www.jichi.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-admissions",
+      "title": "自治医科大学 公式入試情報",
+      "url": "https://www.jichi.ac.jp/exam/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "admissions_url",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

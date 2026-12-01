@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000268",
+  "id": "u000268",
+  "name": "高崎商科大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "群馬県",
+  "municipality": "高崎市",
+  "operator": "学校法人高崎商科大学",
+  "feature_summary": "高崎市に本部を置き、商学部の1学部と大学院1研究科で学ぶ大学です。",
+  "official_url": "http://www.tuc.ac.jp/",
+  "admissions_url": "",
+  "academic_field_tags": [
+    "経済・経営・商学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f700026",
+      "name": "商学部",
+      "academic_field_tags": [
+        "経済・経営・商学"
+      ],
+      "campus_municipality": "高崎市",
+      "departments": [
+        {
+          "department_id": "d700045",
+          "name": "経営学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700046",
+          "name": "会計学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g700020",
+      "name": "商学研究科",
+      "programs": [
+        "商学専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "-",
+      "postal_code": "370-1214",
+      "address": "群馬県高崎市根小屋町741",
+      "prefecture": "群馬県",
+      "municipality": "高崎市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "高崎商科大学 公式サイト",
+      "url": "http://www.tuc.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

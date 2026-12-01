@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000265",
+  "id": "u000265",
+  "name": "群馬パース大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "群馬県",
+  "municipality": "高崎市",
+  "operator": "学校法人群馬パース大学",
+  "feature_summary": "高崎市に本部を置き、医療技術学部・リハビリテーション学部・看護学部の3学部と大学院1研究科で学ぶ大学です。",
+  "official_url": "https://www.paz.ac.jp/",
+  "admissions_url": "https://www.paz.ac.jp/juken/",
+  "academic_field_tags": [
+    "看護・医療",
+    "工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f700014",
+      "name": "医療技術学部",
+      "academic_field_tags": [
+        "看護・医療",
+        "工学"
+      ],
+      "campus_municipality": "高崎市",
+      "departments": [
+        {
+          "department_id": "d700026",
+          "name": "検査技術学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700027",
+          "name": "放射線学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700028",
+          "name": "臨床工学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f700015",
+      "name": "リハビリテーション学部",
+      "academic_field_tags": [
+        "看護・医療"
+      ],
+      "campus_municipality": "高崎市",
+      "departments": [
+        {
+          "department_id": "d700029",
+          "name": "理学療法学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700030",
+          "name": "作業療法学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700031",
+          "name": "言語聴覚学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f700016",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "看護・医療"
+      ],
+      "campus_municipality": "高崎市",
+      "departments": [
+        {
+          "department_id": "d700032",
+          "name": "看護学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g700014",
+      "name": "保健科学研究科",
+      "programs": [
+        "保健科学専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "1号館・2号館",
+      "postal_code": "370-0006",
+      "address": "群馬県高崎市問屋町1-7-1",
+      "prefecture": "群馬県",
+      "municipality": "高崎市",
+      "nearest_stations": []
+    },
+    {
+      "name": "4号館",
+      "postal_code": "370-0006",
+      "address": "群馬県高崎市問屋町3-3-4",
+      "prefecture": "群馬県",
+      "municipality": "高崎市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "群馬パース大学 公式サイト",
+      "url": "https://www.paz.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-admissions",
+      "title": "群馬パース大学 公式入試情報",
+      "url": "https://www.paz.ac.jp/juken/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "admissions_url",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}
