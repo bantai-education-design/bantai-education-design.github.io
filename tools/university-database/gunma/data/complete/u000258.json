@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000258",
+  "id": "u000258",
+  "name": "群馬大学",
+  "establishment_type": "national",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "群馬県",
+  "municipality": "前橋市",
+  "operator": "国立大学法人群馬大学",
+  "feature_summary": "前橋市に本部を置き、共同教育学部・情報学部・医学部・理工学部の4学部と大学院6研究科で学ぶ大学です。",
+  "official_url": "https://www.gunma-u.ac.jp/",
+  "admissions_url": "https://www.gunma-u.ac.jp/admission",
+  "academic_field_tags": [
+    "教育",
+    "情報・AI",
+    "医学",
+    "看護・医療",
+    "工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f700001",
+      "name": "共同教育学部",
+      "academic_field_tags": [
+        "教育"
+      ],
+      "campus_municipality": "前橋市",
+      "departments": [
+        {
+          "department_id": "d700001",
+          "name": "学校教育教員養成課程",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f700002",
+      "name": "情報学部",
+      "academic_field_tags": [
+        "情報・AI"
+      ],
+      "campus_municipality": "前橋市",
+      "departments": [
+        {
+          "department_id": "d700002",
+          "name": "情報学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f700003",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医学",
+        "看護・医療"
+      ],
+      "campus_municipality": "前橋市",
+      "departments": [
+        {
+          "department_id": "d700003",
+          "name": "医学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700004",
+          "name": "保健学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f700004",
+      "name": "理工学部",
+      "academic_field_tags": [
+        "工学"
+      ],
+      "campus_municipality": "桐生市",
+      "departments": [
+        {
+          "department_id": "d700005",
+          "name": "物質・環境類",
+          "programs": []
+        },
+        {
+          "department_id": "d700006",
+          "name": "電子・機械類",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g700001",
+      "name": "教育学研究科",
+      "programs": [
+        "教育実践高度化専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g700002",
+      "name": "医学系研究科",
+      "programs": [
+        "生命医科学専攻",
+        "医科学専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g700003",
+      "name": "保健学研究科",
+      "programs": [
+        "保健学専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g700004",
+      "name": "理工学府",
+      "programs": [
+        "理工学専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g700005",
+      "name": "情報学研究科",
+      "programs": [
+        "情報学専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g700006",
+      "name": "食健康科学研究科",
+      "programs": [
+        "食健康科学専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "荒牧キャンパス",
+      "postal_code": "371-8510",
+      "address": "群馬県前橋市荒牧町4-2",
+      "prefecture": "群馬県",
+      "municipality": "前橋市",
+      "nearest_stations": []
+    },
+    {
+      "name": "昭和キャンパス",
+      "postal_code": "371-8511",
+      "address": "群馬県前橋市昭和町3-39-22",
+      "prefecture": "群馬県",
+      "municipality": "前橋市",
+      "nearest_stations": []
+    },
+    {
+      "name": "桐生キャンパス",
+      "postal_code": "376-8515",
+      "address": "群馬県桐生市天神町1-5-1",
+      "prefecture": "群馬県",
+      "municipality": "桐生市",
+      "nearest_stations": []
+    },
+    {
+      "name": "太田キャンパス",
+      "postal_code": "373-0057",
+      "address": "群馬県太田市本町29-1",
+      "prefecture": "群馬県",
+      "municipality": "太田市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_01.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "群馬大学 公式サイト",
+      "url": "https://www.gunma-u.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-admissions",
+      "title": "群馬大学 公式入試情報",
+      "url": "https://www.gunma-u.ac.jp/admission",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "admissions_url",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

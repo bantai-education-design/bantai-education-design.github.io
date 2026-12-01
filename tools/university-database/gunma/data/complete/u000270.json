@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000270",
+  "id": "u000270",
+  "name": "関東学園大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "群馬県",
+  "municipality": "太田市",
+  "operator": "学校法人関東学園",
+  "feature_summary": "太田市に本部を置き、経済学部の1学部で学ぶ大学です。",
+  "official_url": "https://www.kanto-gakuen.ac.jp/univer/",
+  "admissions_url": "",
+  "academic_field_tags": [
+    "経済・経営・商学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f700029",
+      "name": "経済学部",
+      "academic_field_tags": [
+        "経済・経営・商学"
+      ],
+      "campus_municipality": "太田市",
+      "departments": [
+        {
+          "department_id": "d700050",
+          "name": "経済学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700051",
+          "name": "経営学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "name": "-",
+      "postal_code": "373-8515",
+      "address": "群馬県太田市藤阿久町200番地",
+      "prefecture": "群馬県",
+      "municipality": "太田市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20261021-mxt_daigakuc01-000050331_03-2.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "関東学園大学 公式サイト",
+      "url": "https://www.kanto-gakuen.ac.jp/univer/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

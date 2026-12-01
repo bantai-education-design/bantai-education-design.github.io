@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000248",
+  "id": "u000248",
+  "name": "アール医療専門職大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "茨城県",
+  "municipality": "土浦市",
+  "operator": "学校法人筑波学園",
+  "feature_summary": "土浦市に本部を置き、リハビリテーション学部の1学部で学ぶ大学です。",
+  "official_url": "https://a-ru.ac.jp/university/",
+  "admissions_url": "https://a-ru.ac.jp/university/admission/index.html",
+  "academic_field_tags": [
+    "看護・医療"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f500035",
+      "name": "リハビリテーション学部",
+      "academic_field_tags": [
+        "看護・医療"
+      ],
+      "campus_municipality": "土浦市",
+      "departments": [
+        {
+          "department_id": "d500082",
+          "name": "理学療法学科",
+          "programs": []
+        },
+        {
+          "department_id": "d500083",
+          "name": "作業療法学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "name": "本部棟",
+      "postal_code": "300-0032",
+      "address": "茨城県土浦市湖北2丁目10番35号",
+      "prefecture": "茨城県",
+      "municipality": "土浦市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "アール医療専門職大学 公式サイト",
+      "url": "https://a-ru.ac.jp/university/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-admissions",
+      "title": "アール医療専門職大学 公式入試情報",
+      "url": "https://a-ru.ac.jp/university/admission/index.html",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "admissions_url",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

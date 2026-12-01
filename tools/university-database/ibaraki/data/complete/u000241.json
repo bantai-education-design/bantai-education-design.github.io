@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000241",
+  "id": "u000241",
+  "name": "茨城県立医療大学",
+  "establishment_type": "public",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "茨城県",
+  "municipality": "稲敷郡阿見町",
+  "operator": "茨城県",
+  "feature_summary": "阿見町に本部を置き、保健医療学部の1学部と大学院1研究科で学ぶ大学です。",
+  "official_url": "https://www.ipu.ac.jp/",
+  "admissions_url": "https://www.ipu.ac.jp/entrance-exam-admission/",
+  "academic_field_tags": [
+    "看護・医療"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f500019",
+      "name": "保健医療学部",
+      "academic_field_tags": [
+        "看護・医療"
+      ],
+      "campus_municipality": "阿見町",
+      "departments": [
+        {
+          "department_id": "d500045",
+          "name": "看護学科",
+          "programs": []
+        },
+        {
+          "department_id": "d500046",
+          "name": "理学療法学科",
+          "programs": []
+        },
+        {
+          "department_id": "d500047",
+          "name": "作業療法学科",
+          "programs": []
+        },
+        {
+          "department_id": "d500048",
+          "name": "放射線技術科学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g500009",
+      "name": "保健医療科学研究科",
+      "programs": [
+        "保健医療科学専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "-",
+      "postal_code": "300-0394",
+      "address": "茨城県稲敷郡阿見町阿見4669-2",
+      "prefecture": "茨城県",
+      "municipality": "稲敷郡阿見町",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_02.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "茨城県立医療大学 公式サイト",
+      "url": "https://www.ipu.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-admissions",
+      "title": "茨城県立医療大学 公式入試情報",
+      "url": "https://www.ipu.ac.jp/entrance-exam-admission/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "admissions_url",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

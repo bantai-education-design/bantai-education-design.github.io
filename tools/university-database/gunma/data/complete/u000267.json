@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000267",
+  "id": "u000267",
+  "name": "高崎健康福祉大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "群馬県",
+  "municipality": "高崎市",
+  "operator": "学校法人高崎健康福祉大学",
+  "feature_summary": "高崎市に本部を置き、健康福祉学部・薬学部・保健医療学部・人間発達学部など5学部と大学院4研究科で学ぶ大学です。",
+  "official_url": "http://www.takasaki-u.ac.jp/",
+  "admissions_url": "",
+  "academic_field_tags": [
+    "社会福祉",
+    "看護・医療",
+    "情報・AI",
+    "社会学",
+    "食・栄養",
+    "薬学",
+    "教育",
+    "幼児教育・保育",
+    "農学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f700021",
+      "name": "健康福祉学部",
+      "academic_field_tags": [
+        "社会福祉",
+        "看護・医療",
+        "情報・AI",
+        "社会学",
+        "食・栄養"
+      ],
+      "campus_municipality": "高崎市",
+      "departments": [
+        {
+          "department_id": "d700037",
+          "name": "医療情報学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700038",
+          "name": "社会福祉学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700039",
+          "name": "健康栄養学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f700022",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "薬学"
+      ],
+      "campus_municipality": "高崎市",
+      "departments": [
+        {
+          "department_id": "d700040",
+          "name": "薬学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f700023",
+      "name": "保健医療学部",
+      "academic_field_tags": [
+        "看護・医療"
+      ],
+      "campus_municipality": "高崎市",
+      "departments": [
+        {
+          "department_id": "d700041",
+          "name": "看護学科",
+          "programs": []
+        },
+        {
+          "department_id": "d700042",
+          "name": "理学療法学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f700024",
+      "name": "人間発達学部",
+      "academic_field_tags": [
+        "教育",
+        "幼児教育・保育"
+      ],
+      "campus_municipality": "高崎市",
+      "departments": [
+        {
+          "department_id": "d700043",
+          "name": "子ども教育学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f700025",
+      "name": "農学部",
+      "academic_field_tags": [
+        "農学"
+      ],
+      "campus_municipality": "高崎市",
+      "departments": [
+        {
+          "department_id": "d700044",
+          "name": "生物生産学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g700016",
+      "name": "健康福祉学研究科",
+      "programs": [
+        "医療福祉情報学専攻",
+        "保健福祉学専攻",
+        "食品栄養学専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g700017",
+      "name": "薬学研究科",
+      "programs": [
+        "薬学専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g700018",
+      "name": "保健医療学研究科",
+      "programs": [
+        "看護学専攻",
+        "理学療法学専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g700019",
+      "name": "農学研究科",
+      "programs": [
+        "生物生産学専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "-",
+      "postal_code": "370-0033",
+      "address": "群馬県高崎市中大類町37-1",
+      "prefecture": "群馬県",
+      "municipality": "高崎市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "高崎健康福祉大学 公式サイト",
+      "url": "http://www.takasaki-u.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

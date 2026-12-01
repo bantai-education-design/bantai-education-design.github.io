@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000263",
+  "id": "u000263",
+  "name": "育英大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "群馬県",
+  "municipality": "高崎市",
+  "operator": "学校法人群馬育英学園",
+  "feature_summary": "高崎市に本部を置き、教育学部の1学部で学ぶ大学です。",
+  "official_url": "https://www.ikuei-g.ac.jp/university/",
+  "admissions_url": "",
+  "academic_field_tags": [
+    "教育"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f700012",
+      "name": "教育学部",
+      "academic_field_tags": [
+        "教育"
+      ],
+      "campus_municipality": "高崎市",
+      "departments": [
+        {
+          "department_id": "d700023",
+          "name": "教育学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "name": "-",
+      "postal_code": "370-0011",
+      "address": "群馬県高崎市京目町1656番地1",
+      "prefecture": "群馬県",
+      "municipality": "高崎市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "育英大学 公式サイト",
+      "url": "https://www.ikuei-g.ac.jp/university/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

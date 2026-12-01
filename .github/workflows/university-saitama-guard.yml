@@ -9,6 +9,9 @@ on:
       - 'tools/university-database/tokyo-additions/**'
       - 'tools/university-database/kanagawa/**'
       - 'tools/university-database/chiba/**'
+      - 'tools/university-database/ibaraki/**'
+      - 'tools/university-database/tochigi/**'
+      - 'tools/university-database/gunma/**'
       - 'tools/university-database/campuses/**'
       - 'tools/university-database/qualifications/**'
       - '.github/workflows/university-saitama-guard.yml'
@@ -113,7 +116,7 @@ jobs:
           const kcampuses=JSON.parse(fs.readFileSync(kdir+'kanagawa_campuses_01.json','utf8')).universities;
           const allCampuses=JSON.parse(fs.readFileSync('tools/university-database/campuses/campus_index.json','utf8')).universities;
           assert.equal(Object.keys(kcampuses).length,36,'Kanagawa campuses 36 universities');
-          assert.equal(Object.keys(allCampuses).length,237,'Total 237 universities in campus_index');
+          assert.equal(Object.keys(allCampuses).length,272,'Total 272 universities in campus_index');
           const kscIds=['u000050','u000175','u000176','u000177','u000178','u000179','u000180','u000181','u000182','u000183','u000184','u000185','u000186','u000187','u000188','u000189','u000190','u000191','u000192','u000193','u000194','u000195','u000196','u000197','u000198','u000199','u000200','u000201','u000202','u000203','u000204','u000205','u000206','u000207','u000208','u000209'];
           assert.equal(kcore.filter(x=>Number.isInteger(x.student_counts?.total)&&x.student_counts.total>0).length,36,'Kanagawa student counts verified');
           for(const id of kscIds){
@@ -160,7 +163,10 @@ jobs:
           const kanagawa=readRows('tools/university-database/kanagawa/data/universities_kanagawa_all.generated.json');
           const chiba=readRows('tools/university-database/chiba/data/universities_chiba_all.generated.json');
           const tokyoRows=readRows('tools/university-database/tokyo/data/universities_tokyo_all.generated.json');
-          const total=new Set([...tokyoRows,...saitama,...extra,...kanagawa,...chiba].map(x=>x.id)).size;
+          const ibaraki=readRows('tools/university-database/ibaraki/data/universities_ibaraki_all.generated.json');
+          const tochigi=readRows('tools/university-database/tochigi/data/universities_tochigi_all.generated.json');
+          const gunma=readRows('tools/university-database/gunma/data/universities_gunma_all.generated.json');
+          const total=new Set([...tokyoRows,...saitama,...extra,...kanagawa,...chiba,...ibaraki,...tochigi,...gunma].map(x=>x.id)).size;
           const movedToKanagawa=kanagawa.filter(k=>[...tokyoRows,...extra].some(x=>x.id===k.id)).length;
           const tokyoTotal=tokyoN+extra.filter(x=>x.prefecture==='東京都').length-movedToKanagawa;
           (async()=>{
@@ -276,7 +282,7 @@ jobs:
             const tokyoN=await prefN('東京都'),saitamaN=await prefN('埼玉県');
             const hub=await browser.newPage();
             await hub.goto('http://127.0.0.1:4173/tools/university-database/',{waitUntil:'networkidle'});
-            for(const [pref,n] of [['東京都',tokyoN],['埼玉県',saitamaN],['神奈川県',kanagawa.length],['千葉県',chiba.length]]){
+            for(const [pref,n] of [['東京都',tokyoN],['埼玉県',saitamaN],['神奈川県',kanagawa.length],['千葉県',chiba.length],['茨城県',ibaraki.length],['栃木県',tochigi.length],['群馬県',gunma.length]]){
               const stat=hub.locator(`[data-pref-stat="${pref}"]`);
               assert.equal(await stat.count(),1,'DB top unique region '+pref);
               assert.equal((await stat.locator('strong').innerText()).trim(),String(n),'DB top region count '+pref);
@@ -338,6 +344,7 @@ jobs:
             assert.equal(await entry.locator('a[href="/tools/university-database/tokyo/?pref=saitama"]').count(),1,'entry links to Saitama filter');
             assert.equal(await entry.locator('a[href="/tools/university-database/tokyo/?pref=kanagawa"]').count(),1,'entry links to Kanagawa filter');
             assert.equal(await entry.locator('a[href="/tools/university-database/tokyo/?pref=chiba"]').count(),1,'entry links to Chiba filter');
+            for(const slug of ['ibaraki','tochigi','gunma'])assert.equal(await entry.locator(`a[href="/tools/university-database/tokyo/?pref=${slug}"]`).count(),1,'entry links to '+slug+' filter');
             await entry.close();
             assert.deepEqual([...new Set(errors)],[],'no script errors or missing local files');
             await browser.close();

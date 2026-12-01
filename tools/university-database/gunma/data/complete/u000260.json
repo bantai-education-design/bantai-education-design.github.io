@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000260",
+  "id": "u000260",
+  "name": "前橋工科大学",
+  "establishment_type": "public",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "群馬県",
+  "municipality": "前橋市",
+  "operator": "公立大学法人前橋工科大学",
+  "feature_summary": "前橋市に本部を置き、工学部の1学部と大学院1研究科で学ぶ大学です。",
+  "official_url": "https://www.maebashi-it.ac.jp/",
+  "admissions_url": "https://www.maebashi-it.ac.jp/examinee/admission/",
+  "academic_field_tags": [
+    "工学",
+    "建築・デザイン",
+    "情報・AI"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f700007",
+      "name": "工学部",
+      "academic_field_tags": [
+        "工学",
+        "建築・デザイン",
+        "情報・AI"
+      ],
+      "campus_municipality": "前橋市",
+      "departments": [
+        {
+          "department_id": "d700013",
+          "name": "建築・都市・環境工学群",
+          "programs": []
+        },
+        {
+          "department_id": "d700014",
+          "name": "情報・生命工学群",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g700009",
+      "name": "工学研究科",
+      "programs": [
+        "環境・生命工学専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "-",
+      "postal_code": "371-0816",
+      "address": "群馬県前橋市上佐鳥町460-1",
+      "prefecture": "群馬県",
+      "municipality": "前橋市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_02.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "前橋工科大学 公式サイト",
+      "url": "https://www.maebashi-it.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-admissions",
+      "title": "前橋工科大学 公式入試情報",
+      "url": "https://www.maebashi-it.ac.jp/examinee/admission/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "admissions_url",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

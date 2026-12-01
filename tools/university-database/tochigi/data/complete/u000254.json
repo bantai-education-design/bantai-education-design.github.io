@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000254",
+  "id": "u000254",
+  "name": "宇都宮共和大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "栃木県",
+  "municipality": "宇都宮市",
+  "operator": "学校法人須賀学園",
+  "feature_summary": "宇都宮市に本部を置き、シティライフ学部・子ども生活学部の2学部で学ぶ大学です。",
+  "official_url": "http://www.kyowa-u.ac.jp/",
+  "admissions_url": "",
+  "academic_field_tags": [
+    "総合・教養",
+    "幼児教育・保育",
+    "家政・生活科学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f600025",
+      "name": "シティライフ学部",
+      "academic_field_tags": [
+        "総合・教養"
+      ],
+      "campus_municipality": "宇都宮市",
+      "departments": [
+        {
+          "department_id": "d600049",
+          "name": "シティライフ学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f600026",
+      "name": "子ども生活学部",
+      "academic_field_tags": [
+        "幼児教育・保育",
+        "家政・生活科学"
+      ],
+      "campus_municipality": "宇都宮市",
+      "departments": [
+        {
+          "department_id": "d600050",
+          "name": "子ども生活学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "name": "宇都宮シティキャンパス",
+      "postal_code": "320-0811",
+      "address": "栃木県宇都宮市大通り1-3-18",
+      "prefecture": "栃木県",
+      "municipality": "宇都宮市",
+      "nearest_stations": []
+    },
+    {
+      "name": "長坂キャンパス",
+      "postal_code": "321-0346",
+      "address": "栃木県宇都宮市下荒針町長坂3829",
+      "prefecture": "栃木県",
+      "municipality": "宇都宮市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "宇都宮共和大学 公式サイト",
+      "url": "http://www.kyowa-u.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

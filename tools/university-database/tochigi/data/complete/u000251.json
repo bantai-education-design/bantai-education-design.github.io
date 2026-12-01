@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000251",
+  "id": "u000251",
+  "name": "白鴎大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "栃木県",
+  "municipality": "小山市",
+  "operator": "学校法人白鴎大学",
+  "feature_summary": "小山市に本部を置き、経営学部・法学部・教育学部の3学部と大学院2研究科で学ぶ大学です。",
+  "official_url": "https://hakuoh.jp/",
+  "admissions_url": "https://hakuoh.jp/admission/",
+  "academic_field_tags": [
+    "経済・経営・商学",
+    "法学",
+    "教育"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f600009",
+      "name": "経営学部",
+      "academic_field_tags": [
+        "経済・経営・商学"
+      ],
+      "campus_municipality": "小山市",
+      "departments": [
+        {
+          "department_id": "d600015",
+          "name": "経営学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f600010",
+      "name": "法学部",
+      "academic_field_tags": [
+        "法学"
+      ],
+      "campus_municipality": "小山市",
+      "departments": [
+        {
+          "department_id": "d600016",
+          "name": "法律学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f600011",
+      "name": "教育学部",
+      "academic_field_tags": [
+        "教育"
+      ],
+      "campus_municipality": "小山市",
+      "departments": [
+        {
+          "department_id": "d600017",
+          "name": "発達科学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g600004",
+      "name": "経営学研究科",
+      "programs": [
+        "経営学専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g600005",
+      "name": "法学研究科",
+      "programs": [
+        "法律学専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "本キャンパス",
+      "postal_code": "323-8586",
+      "address": "栃木県小山市駅東通り2-2-2",
+      "prefecture": "栃木県",
+      "municipality": "小山市",
+      "nearest_stations": []
+    },
+    {
+      "name": "大行寺キャンパス",
+      "postal_code": "323-8585",
+      "address": "栃木県小山市大行寺1117",
+      "prefecture": "栃木県",
+      "municipality": "小山市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "白鴎大学 公式サイト",
+      "url": "https://hakuoh.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-admissions",
+      "title": "白鴎大学 公式入試情報",
+      "url": "https://hakuoh.jp/admission/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "admissions_url",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

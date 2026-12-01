@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000240",
+  "id": "u000240",
+  "name": "筑波技術大学",
+  "establishment_type": "national",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "茨城県",
+  "municipality": "つくば市",
+  "operator": "国立大学法人筑波技術大学",
+  "feature_summary": "つくば市に本部を置き、産業技術学部・保健科学部・共生社会創成学部の3学部と大学院1研究科で学ぶ大学です。",
+  "official_url": "https://www.tsukuba-tech.ac.jp/",
+  "admissions_url": "",
+  "academic_field_tags": [
+    "情報・AI",
+    "建築・デザイン",
+    "看護・医療",
+    "社会学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f500016",
+      "name": "産業技術学部",
+      "academic_field_tags": [
+        "情報・AI",
+        "建築・デザイン"
+      ],
+      "campus_municipality": "つくば市",
+      "departments": [
+        {
+          "department_id": "d500040",
+          "name": "産業情報学科",
+          "programs": []
+        },
+        {
+          "department_id": "d500041",
+          "name": "総合デザイン学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f500017",
+      "name": "保健科学部",
+      "academic_field_tags": [
+        "看護・医療",
+        "情報・AI"
+      ],
+      "campus_municipality": "つくば市",
+      "departments": [
+        {
+          "department_id": "d500042",
+          "name": "保健学科",
+          "programs": []
+        },
+        {
+          "department_id": "d500043",
+          "name": "情報システム学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f500018",
+      "name": "共生社会創成学部",
+      "academic_field_tags": [
+        "社会学"
+      ],
+      "campus_municipality": "つくば市",
+      "departments": [
+        {
+          "department_id": "d500044",
+          "name": "共生社会創成学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g500008",
+      "name": "技術科学研究科",
+      "programs": [
+        "産業技術学専攻",
+        "保健科学専攻",
+        "情報アクセシビリティ専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "天久保キャンパス",
+      "postal_code": "305-8520",
+      "address": "茨城県つくば市天久保4-3-15",
+      "prefecture": "茨城県",
+      "municipality": "つくば市",
+      "nearest_stations": []
+    },
+    {
+      "name": "春日キャンパス",
+      "postal_code": "305-8521",
+      "address": "茨城県つくば市春日4-12-7",
+      "prefecture": "茨城県",
+      "municipality": "つくば市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_01.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "筑波技術大学 公式サイト",
+      "url": "https://www.tsukuba-tech.ac.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000257",
+  "id": "u000257",
+  "name": "獨協医科大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "栃木県",
+  "municipality": "下都賀郡壬生町",
+  "operator": "学校法人獨協学園",
+  "feature_summary": "壬生町に本部を置き、医学部・看護学部の2学部と大学院2研究科で学ぶ大学です。",
+  "official_url": "https://www.dokkyomed.ac.jp/",
+  "admissions_url": "",
+  "academic_field_tags": [
+    "医学",
+    "看護・医療"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f600030",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医学"
+      ],
+      "campus_municipality": "壬生町",
+      "departments": [
+        {
+          "department_id": "d600054",
+          "name": "医学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f600031",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "看護・医療"
+      ],
+      "campus_municipality": "壬生町",
+      "departments": [
+        {
+          "department_id": "d600055",
+          "name": "看護学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g600015",
+      "name": "医学研究科",
+      "programs": [
+        "形態学系専攻",
+        "機能学系専攻",
+        "社会医学系専攻",
+        "内科学系専攻",
+        "外科学系専攻"
+      ]
+    },
+    {
+      "graduate_school_id": "g600016",
+      "name": "看護学研究科",
+      "programs": [
+        "看護学専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "-",
+      "postal_code": "321-0293",
+      "address": "栃木県下都賀郡壬生町大字北小林880",
+      "prefecture": "栃木県",
+      "municipality": "下都賀郡壬生町",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "獨協医科大学 公式サイト",
+      "url": "https://www.dokkyomed.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

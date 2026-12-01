@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000250",
+  "id": "u000250",
+  "name": "足利大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "栃木県",
+  "municipality": "足利市",
+  "operator": "学校法人足利大学",
+  "feature_summary": "足利市に本部を置き、工学部・看護学部の2学部と大学院1研究科で学ぶ大学です。",
+  "official_url": "https://ashikaga.ac.jp/",
+  "admissions_url": "https://ashikaga.ac.jp/examinee/",
+  "academic_field_tags": [
+    "工学",
+    "看護・医療"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f600007",
+      "name": "工学部",
+      "academic_field_tags": [
+        "工学"
+      ],
+      "campus_municipality": "足利市",
+      "departments": [
+        {
+          "department_id": "d600013",
+          "name": "創生工学科",
+          "programs": []
+        }
+      ]
+    },
+    {
+      "faculty_id": "f600008",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "看護・医療"
+      ],
+      "campus_municipality": "足利市",
+      "departments": [
+        {
+          "department_id": "d600014",
+          "name": "看護学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g600003",
+      "name": "工学研究科",
+      "programs": [
+        "情報・生産工学専攻",
+        "建設・環境工学専攻"
+      ]
+    }
+  ],
+  "campuses": [
+    {
+      "name": "大前キャンパス",
+      "postal_code": "326-8558",
+      "address": "栃木県足利市大前町268-1",
+      "prefecture": "栃木県",
+      "municipality": "足利市",
+      "nearest_stations": []
+    },
+    {
+      "name": "本城キャンパス",
+      "postal_code": "326-0808",
+      "address": "栃木県足利市本城3丁目2100-1",
+      "prefecture": "栃木県",
+      "municipality": "足利市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "足利大学 公式サイト",
+      "url": "https://ashikaga.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-admissions",
+      "title": "足利大学 公式入試情報",
+      "url": "https://ashikaga.ac.jp/examinee/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "admissions_url",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}

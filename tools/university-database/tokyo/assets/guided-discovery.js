@@ -58,6 +58,9 @@ function buildSection(){
               <option value="埼玉県">埼玉県</option>
               <option value="神奈川県">神奈川県</option>
               <option value="千葉県">千葉県</option>
+              <option value="茨城県">茨城県</option>
+              <option value="栃木県">栃木県</option>
+              <option value="群馬県">群馬県</option>
             </select>
             <label class="guided-check"><input type="checkbox" id="guided-campus" disabled><span>他県本部でも、その都県にキャンパスがある大学を含める</span></label>
           </div>

@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u000246",
+  "id": "u000246",
+  "name": "日本国際学園大学",
+  "establishment_type": "private",
+  "status": "active",
+  "admissions_status": "active",
+  "prefecture": "茨城県",
+  "municipality": "つくば市",
+  "operator": "学校法人日本国際学園",
+  "feature_summary": "つくば市に本部を置き、経営情報学部の1学部で学ぶ大学です。",
+  "official_url": "https://www.japan-iu.ac.jp/",
+  "admissions_url": "https://www.japan-iu.ac.jp/admission/",
+  "academic_field_tags": [
+    "情報・AI",
+    "経済・経営・商学",
+    "建築・デザイン"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f500033",
+      "name": "経営情報学部",
+      "academic_field_tags": [
+        "情報・AI",
+        "経済・経営・商学",
+        "建築・デザイン"
+      ],
+      "campus_municipality": "つくば市",
+      "departments": [
+        {
+          "department_id": "d500080",
+          "name": "ビジネスデザイン学科",
+          "programs": []
+        }
+      ]
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "name": "つくばキャンパス",
+      "postal_code": "305-0031",
+      "address": "茨城県つくば市吾妻3-1",
+      "prefecture": "茨城県",
+      "municipality": "つくば市",
+      "nearest_stations": []
+    },
+    {
+      "name": "仙台キャンパス",
+      "postal_code": "980-0022",
+      "address": "宮城県仙台市青葉区五橋2丁目1-13",
+      "prefecture": "宮城県",
+      "municipality": "仙台市",
+      "nearest_stations": []
+    }
+  ],
+  "qualifications": [],
+  "sources": [
+    {
+      "source_id": "src-mext",
+      "title": "文部科学省 令和7年度全国大学一覧",
+      "url": "https://www.mext.go.jp/content/20260620-mxt_daigakuc01-000050331_03-1.xlsx",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-official",
+      "title": "日本国際学園大学 公式サイト",
+      "url": "https://www.japan-iu.ac.jp/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-admissions",
+      "title": "日本国際学園大学 公式入試情報",
+      "url": "https://www.japan-iu.ac.jp/admission/",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "source_id": "src-portrait",
+      "title": "大学ポートレート（私学版）",
+      "url": "https://up-j.shigaku.go.jp/",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-01",
+    "verified_fields": [
+      "academics",
+      "admissions_url",
+      "basic_info",
+      "campuses",
+      "headquarters",
+      "official_url"
+    ]
+  }
+}
