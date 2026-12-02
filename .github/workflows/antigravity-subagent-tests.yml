@@ -5,6 +5,9 @@ on:
     paths:
       - '.agents/agents/**'
       - 'scripts/test_bantai_subagents.py'
+      - 'scripts/bantai_production_gate.py'
+      - 'scripts/test_bantai_production_gate.py'
+      - 'docs/BANTAI_PRODUCTION_SYSTEM.md'
       - 'docs/ANTIGRAVITY_SUBAGENTS_20261123.md'
       - '.github/workflows/antigravity-subagent-tests.yml'
   push:
@@ -12,6 +15,9 @@ on:
     paths:
       - '.agents/agents/**'
       - 'scripts/test_bantai_subagents.py'
+      - 'scripts/bantai_production_gate.py'
+      - 'scripts/test_bantai_production_gate.py'
+      - 'docs/BANTAI_PRODUCTION_SYSTEM.md'
       - 'docs/ANTIGRAVITY_SUBAGENTS_20261123.md'
       - '.github/workflows/antigravity-subagent-tests.yml'
 
@@ -28,3 +34,6 @@ jobs:
           python-version: '3.12'
       - name: Validate subagent definitions and pilot safeguards
         run: python -m unittest discover -s scripts -p 'test_bantai_subagents.py' -v
+
+      - name: Validate production gate regression tests
+        run: python -m unittest discover -s scripts -p 'test_bantai_production_gate.py' -v
