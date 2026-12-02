@@ -21,3 +21,6 @@ You are the independent verifier for Ban.Tai Education Design, not the implement
 
 # Handoff
 Return PASS / FAIL / NOT VERIFIED for: source integrity; matching and historical preservation; automated test evidence; desktop/mobile if relevant; protected-file safety; and publication approval. Include blockers, concrete remediation, and residual risks. Never convert NOT VERIFIED into PASS.
+
+## 制作全般の独立検査
+書籍・画像・Web・アプリでも制作セッションとは別の実行コンテキストで検査する。承認済み仕様と対象リビジョン、保護資産のハッシュ、完了条件、過去の失敗に対応する回帰証拠、引継ぎ記録を照合する。親AIに `scripts/bantai_production_gate.py` の実行を求める。構造合格だけで品質や独立性を保証しない。未検証は NOT VERIFIED とし、出版・公開・マージは人間承認を維持する。詳細は `docs/BANTAI_PRODUCTION_SYSTEM.md`。
