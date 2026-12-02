@@ -2155,3 +2155,8 @@ h3.region-header {
   color: #64748b;
   font-size: 0.78rem;
 }
+
+/* Regional search pages: keep data and controls intact. */
+main .pref-summary-section{border-block:1px solid #e0e5e9;background:#faf9f6}
+main .pref-summary-section h2,main .pref-seo-content h2{font-family:"Noto Serif JP","Yu Mincho",serif;line-height:1.5}
+main .search-section :is(input,select):focus-visible{outline:3px solid #1766a1;outline-offset:2px}

@@ -53,3 +53,10 @@ body.db-visual-system{background:var(--db-paper)}
 .db-visual-system .ekiden-filters select{min-height:44px}
 .db-visual-system .page-hero--compact{border-bottom:3px solid #c9a66a}
 @media(max-width:640px){.db-visual-system .ekiden-hero{padding:28px 16px 20px}.db-visual-system .ekiden-hero h1{font-size:clamp(1.55rem,6vw,2.1rem)}}
+
+/* Reuse existing editorial illustrations; decorative, not documentary evidence. */
+.db-visual-system :is(.tg-hero,.ug-hero,.nat-hero,.ua-hero,.music-hero,.ekiden-hero,.uni-hero){background-size:cover;background-position:center right;background-repeat:no-repeat}
+.db-visual-system [data-default-tab="culture"] .tg-hero,.db-visual-system .music-hero{background-image:linear-gradient(90deg,#10273c 0%,#10273cf5 48%,#10273ca6 100%),url("/assets/images/columns/national-tournament-guides-20261123/culture-guide.jpg")}
+.db-visual-system [data-default-tab="sports"] .tg-hero,.db-visual-system .nat-hero,.db-visual-system .ua-hero,.db-visual-system .ug-hero{background-image:linear-gradient(90deg,#10273c 0%,#10273cf5 48%,#10273ca6 100%),url("/assets/images/columns/national-tournament-guides-20261123/sports-guide.jpg")}
+.db-visual-system .uni-hero{background-image:linear-gradient(90deg,#10273c 0%,#10273cf5 48%,#10273ca6 100%),url("/assets/images/columns/shutoken-university-db-237-20261121/illust-counseling.webp")}
+.db-visual-system .ekiden-hero{background-image:linear-gradient(90deg,#10273c 0%,#10273cf5 48%,#10273ca6 100%),url("/assets/images/columns/university-ekiden-database-story-2026/thumbnail.png")}
