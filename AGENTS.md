@@ -1,6 +1,6 @@
 # Ban.Tai Education Design — Standard AGENTS.md
 
-Version: 1.1
+Version: 1.2
 
 This is the canonical common policy for AI coding agents working in this repository. Directory-level `AGENTS.md` files may add stricter, more specific rules. For other Ban.Tai repositories, copy/adapt this common core into the repository-local `AGENTS.md` so the agent can read it without depending on external context.
 
@@ -180,3 +180,12 @@ For substantial work, report what changed, why, main files, tests/checks and res
 ## Core rule
 
 Verify rather than guess. Prefer the smallest sound change. A code change is not completion; working, verified behavior is.
+
+## 指示書の鮮度と承認済み成果物の保護（2026-12-03）
+
+AGENTS.md 等の記述は古くなり得るため、現在のコード・テスト・承認済み仕様と照合し、矛盾する古い指示に合わせて正常な実装や合格済み成果物を変更しないこと。
+
+- 作業前に対象ブランチ、最新コミット、適用される指示書、承認済み仕様・正本、進捗記録を確認する。本人の最新の明示的指示と承認済み仕様を優先し、現行コードだけを無条件に正しいとみなさない。
+- 矛盾があれば根拠（ファイル、コミット、承認記録、テスト）を記録し、判断できる範囲を進める。重大な未解決の矛盾に関わる破壊的変更は保留する。安全規則・権限・承認手続きは維持する。
+- 完了済み工程を再実施せず、合格済み画像・原稿・正本を無断で差し替えない。修正時は同種の不具合の影響範囲を確認し、関連する回帰検査を行う。
+- 仕様変更時は関連指示書の更新要否を確認し、最終報告に照合結果、実施した検証、未確認事項を明記する。定期監査では指示書と実装・正本の不一致を検出対象とする。
