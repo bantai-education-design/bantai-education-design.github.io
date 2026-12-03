@@ -67,6 +67,10 @@
 .db-discover{min-height:44px}
 .db-note{border-top:1px solid #dedfd9;padding-top:18px}
 @media(max-width:640px){.db-shell{padding:16px 14px 34px}.db-intro{min-height:0}.db-group{margin:25px 0}.db-grid{gap:12px}.db-panel{padding:18px}}
+
+.db-intro{grid-template-columns:1fr 1fr;gap:28px}.db-intro-visual{width:100%;height:100%;min-height:220px;object-fit:cover;border-radius:10px}.db-editorial-photo{width:100%;aspect-ratio: 2.4/1;object-fit:cover;border-radius:8px;margin-bottom:15px;display:block}.db-panel{overflow:hidden}.db-intro-copy{min-width:0}@media(max-width:640px){.db-intro{grid-template-columns:1fr;gap:18px}.db-intro-visual{min-height:0;aspect-ratio:2/1}}
+
+.db-stat-feature>p{line-height:1.8;color:#475569}.db-stat-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;margin:15px 0;font-size:.9rem}.db-stat-row strong{font-variant-numeric:tabular-nums;color:#142840}.db-stat-track{grid-column:1/-1;height:12px;background:#e9edf0;border-radius:2px;overflow:hidden}.db-stat-track i{display:block;height:100%;background:#315c77}.db-stat-projection i{background:#94703d}.db-stat-source{font-size:.75rem!important;margin-top:20px!important}.db-stat-more{display:inline-block;margin-top:16px;padding:12px 0;color:#174e77;font-weight:700}
 </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
@@ -138,24 +142,24 @@
         <p class="db-intro-sub">学校・大学、部活動、全国大会、教育資料。<br>知りたいことから広がる、教育情報データベース。</p>
         <a class="db-discover" href="#db-find">教育情報を探す <span aria-hidden="true">↓</span></a>
       </div>
-      
+      <img class="db-intro-visual" src="/assets/images/databases-gateway-hero.jpg" alt="" fetchpriority="high" decoding="async">
     </section>
     <section class="db-group" aria-labelledby="db-find">
       <h2 id="db-find">学校・大学を探す</h2>
       <div class="db-grid">
-        <a class="db-panel db-primary" href="/tools/school-database/"><h3>全国学校DB</h3><p>小学校・中学校・高校などを全国47都道府県から探す。</p><strong>学校を探す →</strong></a>
-        <a class="db-panel db-primary" href="/tools/university-database/"><h3>全国大学DB</h3><p>大学・学部・学科を検索・比較する。基本検索は首都圏1都3県から公開中。</p><strong>大学を探す →</strong></a>
+        <a class="db-panel db-primary" href="/tools/school-database/"><img class="db-editorial-photo" src="/assets/images/school-db-illustration.jpg" alt="" loading="lazy" decoding="async"><h3>全国学校DB</h3><p>小学校・中学校・高校などを全国47都道府県から探す。</p><strong>学校を探す →</strong></a>
+        <a class="db-panel db-primary" href="/tools/university-database/"><img class="db-editorial-photo" src="/assets/images/columns/shutoken-university-db-237-20261121/illust-counseling.webp" alt="" loading="lazy" decoding="async"><h3>全国大学DB</h3><p>大学・学部・学科を検索・比較する。基本検索は首都圏1都3県から公開中。</p><strong>大学を探す →</strong></a>
       </div>
     </section>
     <section class="db-group" aria-labelledby="db-activities">
       <h2 id="db-activities">部活動・大会・演奏活動を調べる</h2>
       <div class="db-grid">
-        <article class="db-panel"><h3>学校の活動</h3><p>全国大会実績と参加方法を調べる。</p><ul class="db-links">
+        <article class="db-panel"><img class="db-editorial-photo" src="/assets/images/columns/national-tournament-guides-20261123/sports-guide.jpg" alt="" loading="lazy" decoding="async"><h3>学校の活動</h3><p>全国大会実績と参加方法を調べる。</p><ul class="db-links">
           <li><a href="/tools/school-database/awards/">全国大会実績校を検索 →</a></li>
           <li><a href="/tools/school-database/sports-guide/">運動・武道の大会ガイド →</a></li>
           <li><a href="/tools/school-database/culture-guide/">文化部・音楽の大会ガイド →</a></li>
         </ul></article>
-        <article class="db-panel"><h3>大学の活動</h3><p>全国の大学の競技・文化・音楽活動を調べる。</p><ul class="db-links">
+        <article class="db-panel"><img class="db-editorial-photo" src="/assets/images/columns/university-ekiden-database-story-2026/thumbnail.png" alt="" loading="lazy" decoding="async"><h3>大学の活動</h3><p>全国の大学の競技・文化・音楽活動を調べる。</p><ul class="db-links">
           <li><a href="/tools/university-database/awards/">全国大会実績を検索 →</a></li>
           <li><a href="/tools/university-database/guide/">大会出場ガイド →</a></li>
           <li><a href="/tools/university-database/ekiden/">大学駅伝DB →</a></li>
@@ -163,11 +167,21 @@
         </ul></article>
       </div>
     </section>
-    <section class="db-group" aria-labelledby="db-tradition"><h2 id="db-tradition">日本の伝統文化・国際交流</h2><div class="db-grid"><a class="db-panel db-primary" href="/tools/school-database/culture-guide/#wadaiko"><h3>和太鼓</h3><p>学校の全国大会・海外公演を調べる。</p><strong>和太鼓を見る →</strong></a><a class="db-panel db-primary" href="/tools/school-database/culture-guide/#traditional-koto"><h3>箏曲・邦楽</h3><p>学校の日本音楽・伝統文化活動を知る。</p><strong>箏曲・邦楽を見る →</strong></a><a class="db-panel db-primary" href="/tools/university-database/music/#traditional-music"><h3>大学の伝統文化・国際交流</h3><p>和太鼓・箏曲の活動団体や海外公演の紹介。</p><strong>大学の活動を見る →</strong></a></div></section>
+    <section class="db-group" aria-labelledby="db-tradition"><h2 id="db-tradition">日本の伝統文化・国際交流</h2><div class="db-grid"><a class="db-panel db-primary" href="/tools/school-database/culture-guide/#wadaiko"><img class="db-editorial-photo" src="/assets/images/columns/national-tournament-guides-20261123/culture-guide.jpg" alt="" loading="lazy" decoding="async"><h3>和太鼓</h3><p>学校の全国大会・海外公演を調べる。</p><strong>和太鼓を見る →</strong></a><a class="db-panel db-primary" href="/tools/school-database/culture-guide/#traditional-koto"><h3>箏曲・邦楽</h3><p>学校の日本音楽・伝統文化活動を知る。</p><strong>箏曲・邦楽を見る →</strong></a><a class="db-panel db-primary" href="/tools/university-database/music/#traditional-music"><h3>大学の伝統文化・国際交流</h3><p>和太鼓・箏曲の活動団体や海外公演の紹介。</p><strong>大学の活動を見る →</strong></a></div></section>
+    <section class="db-group db-stat-feature" aria-labelledby="db-stat-title">
+<h2 id="db-stat-title">数字から見える、日本の教育</h2>
+<p>全国の学校数と、これからの子どもの人口。地域ごとの違いは教育・地域統計で詳しく調べられます。</p>
+<div class="db-grid">
+<article class="db-panel"><h3>全国の学校数</h3><p>2025年5月1日現在・47都道府県の合計</p>
+<div class="db-stat-bars"><div class="db-stat-row"><span>小学校</span><strong>18,607 校</strong><div class="db-stat-track" aria-hidden="true"><i style="width:100.00%"></i></div></div><div class="db-stat-row"><span>中学校</span><strong>9,827 校</strong><div class="db-stat-track" aria-hidden="true"><i style="width:52.81%"></i></div></div><div class="db-stat-row"><span>特別支援学校</span><strong>1,195 校</strong><div class="db-stat-track" aria-hidden="true"><i style="width:6.42%"></i></div></div></div><p class="db-stat-source">出典：文部科学省 令和7年度学校基本調査 確定値（表41・67・199）。掲載DB件数とは異なります。</p></article>
+<article class="db-panel"><h3>これからの子どもの人口</h3><p>全国の0～14歳人口指数（2020年＝100）</p>
+<div class="db-stat-bars"><div class="db-stat-row"><span>2020年（基準）</span><strong>100.0</strong><div class="db-stat-track db-stat-projection" aria-hidden="true"><i style="width:100%"></i></div></div><div class="db-stat-row"><span>2035年（推計）</span><strong>77.8</strong><div class="db-stat-track db-stat-projection" aria-hidden="true"><i style="width:77.8%"></i></div></div><div class="db-stat-row"><span>2050年（推計）</span><strong>69.2</strong><div class="db-stat-track db-stat-projection" aria-hidden="true"><i style="width:69.2%"></i></div></div></div><p class="db-stat-source">出典：国立社会保障・人口問題研究所「日本の地域別将来推計人口」（2023年推計）。将来の値は予測であり実績ではありません。</p></article>
+</div><a class="db-stat-more" href="/tools/school-database/analytics/">47都道府県の教育統計を比較する →</a>
+</section>
     <section class="db-group" aria-labelledby="db-resources">
       <h2 id="db-resources">教育統計・指導資料を活用する</h2>
       <div class="db-grid">
-        <a class="db-panel db-primary" href="/tools/school-database/analytics/"><h3>教育・地域統計</h3><p>人口・学齢人口・学校数などを都道府県別に比較する。</p><strong>統計を見る →</strong></a>
+        <a class="db-panel db-primary" href="/tools/school-database/analytics/"><img class="db-editorial-photo" src="/assets/images/columns/column-education-weekly-trends-20261004.webp" alt="" loading="lazy" decoding="async"><h3>教育・地域統計</h3><p>人口・学齢人口・学校数などを都道府県別に比較する。</p><strong>統計を見る →</strong></a>
         <a class="db-panel db-primary" href="/resources/textbook-plans/"><h3>教科書・年間指導計画</h3><p>教科書会社ごとの年間指導計画を確認する。</p><strong>指導資料を見る →</strong></a>
       </div>
     </section>
