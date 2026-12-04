@@ -1,0 +1,48 @@
+name: Import approved column images
+on:
+  push:
+    branches: [feature/kanto-university-column-20261204]
+    paths: [.github/workflows/import-kanto-column-images.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  image-import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - name: Download, validate, and commit original images
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+            import os,urllib.request,io,subprocess
+            from PIL import Image
+            links=["https://media.canva.com/v2/image-resize/format:PNG/height:112/quality:100/uri:ifs%3A%2F%2FM%2Fe188e562-9797-4bcb-ba26-cbd68c01d109/watermark:F/width:200?csig=AAAAAAAAAAAAAAAAAAAAAHYRhWLwKVVWJyYs2Fb2j6r6xIdKsGcw0lU1_07nCJQ8&exp=1796410482&osig=AAAAAAAAAAAAAAAAAAAAALsaTZ-KcletqjsGpo2hNrv-I3JxhG1WzdyvnJxSzLhO&signer=media-rpc&token=AAIAAU0AJGUxODhlNTYyLTk3OTctNGJjYi1iYTI2LWNiZDY4YzAxZDEwOQAAAAABokJonVBCVLM2r7ksSPY6ccaVtHlUt4mj531KfVmogCBYLbxwyQ&x-canva-quality=thumbnail","https://media.canva.com/v2/image-resize/format:PNG/height:112/quality:100/uri:ifs%3A%2F%2FM%2Ff803eb2e-722f-44d8-94dc-da9337d7231d/watermark:F/width:200?csig=AAAAAAAAAAAAAAAAAAAAAJ1d2hibrDNCOLLPUbQktugtK2_TB1l5fgdY4sFIR8R7&exp=1796409300&osig=AAAAAAAAAAAAAAAAAAAAABUqoJA9Ap663G4k_fH5P-Y1-xSNI6eQq48md_0Vi4KK&signer=media-rpc&token=AAIAAU0AJGY4MDNlYjJlLTcyMmYtNDRkOC05NGRjLWRhOTMzN2Q3MjMxZAAAAAABokJWlCDiPShLHwAd3xTxIpkqXr0W7GB2Z3cRDRoZImQRcpb8Iw&x-canva-quality=thumbnail"]
+            paths=["assets/images/columns/kanto-university-search-20261204/thumbnail.webp","assets/images/columns/kanto-university-search-20261204/compare.webp"]
+            for src,path in zip(links,paths):
+                variants=[src.replace("height:112","height:941").replace("width:200","width:1672"),src.replace("height:112","height:720").replace("width:200","width:1280"),src]
+                selected=None
+                for i,url in enumerate(variants):
+                    try:
+                        req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
+                        with urllib.request.urlopen(req,timeout=25) as res: data=res.read()
+                        im=Image.open(io.BytesIO(data));print(path,"variant",i,"dimensions",im.size,"bytes",len(data))
+                        if im.width>=1200 and im.height>=650: selected=im.convert("RGB");break
+                    except Exception as e: print("Variant failed",i,str(e)[:150])
+                if selected is None: raise RuntimeError("No full-resolution image downloaded for "+path)
+                os.makedirs(os.path.dirname(path),exist_ok=True)
+                selected.save(path,format="WEBP",quality=83,method=6)
+            subprocess.run(["git","config","user.name","github-actions[bot]"],check=True)
+            subprocess.run(["git","config","user.email","41898282+github-actions[bot]@users.noreply.github.com"],check=True)
+            subprocess.run(["git","add"]+paths,check=True)
+            subprocess.run(["git","commit","-m","Add approved high-resolution column images"],check=True)
+            subprocess.run(["git","push","origin","HEAD:feature/kanto-university-column-20261204"],check=True)
+            
+          PY
