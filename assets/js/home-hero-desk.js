@@ -1,0 +1,38 @@
+// トップの最初の画面の動き。動きを減らす設定の人には、数え上げと自動切り替えをしない。
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // 1. 数字（40年・272大学・3冊）の数え上げ
+  if (!reduce) {
+    document.querySelectorAll('.hero-desk [data-count]').forEach(function(el){
+      var n = parseInt(el.getAttribute('data-count'), 10); if (!n) return;
+      var t0 = null;
+      function step(t){ if (t0 === null) t0 = t; var p = Math.min(1, (t - t0) / 1400);
+        el.textContent = Math.round(n * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); }
+      requestAnimationFrame(step);
+    });
+  }
+
+  // 2. パソコン画面の製品を順に切り替える（マウスを乗せている間は止める）
+  var box = document.querySelector('[data-desk-slides]'); if (!box) return;
+  var slides = box.querySelectorAll('.hero-desk__slide');
+  var dots = box.querySelectorAll('.hero-desk__dots button');
+  var tag = box.querySelector('.hero-desk__tag');
+  var cur = 0, timer = null, hold = false;
+  function show(i){
+    cur = (i + slides.length) % slides.length;
+    slides.forEach(function(s, k){ var on = k === cur; s.classList.toggle('is-active', on);
+      s.setAttribute('aria-hidden', on ? 'false' : 'true'); s.tabIndex = on ? 0 : -1; });
+    dots.forEach(function(d, k){ d.setAttribute('aria-pressed', k === cur ? 'true' : 'false'); });
+    if (tag) tag.textContent = slides[cur].getAttribute('data-tag') || '';
+  }
+  function start(){ if (reduce || hold) return; stop(); timer = setInterval(function(){ show(cur + 1); }, 4800); }
+  function stop(){ if (timer) clearInterval(timer); timer = null; }
+  dots.forEach(function(d, k){ d.addEventListener('click', function(){ show(k); start(); }); });
+  box.addEventListener('mouseenter', function(){ hold = true; stop(); });
+  box.addEventListener('mouseleave', function(){ hold = false; start(); });
+  box.addEventListener('focusin', function(){ hold = true; stop(); });
+  box.addEventListener('focusout', function(){ hold = false; start(); });
+  document.addEventListener('visibilitychange', function(){ document.hidden ? stop() : start(); });
+  start();
+})();

@@ -1,0 +1,50 @@
+/* トップの最初の画面（案A 机の上）。文字は明朝体 */
+.hero-desk{--desk-ink:#1b2430;--desk-accent:#c2410c;--desk-gold:#f2b632;position:relative;overflow:hidden;background-color:#fbf5e9;background-image:linear-gradient(#efe6d3 1px,transparent 1px),linear-gradient(90deg,#efe6d3 1px,transparent 1px);background-size:28px 28px;color:var(--desk-ink);font-family:"Noto Serif JP","Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho","YuMincho",serif}
+.hero-desk__inner{max-width:1180px;margin:0 auto;padding:56px 16px 44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center}
+.hero-desk__kicker{display:inline-block;background:#fff;border:2px solid var(--desk-ink);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;box-shadow:3px 3px 0 var(--desk-gold)}
+.hero-desk h1{font-family:inherit;font-size:clamp(34px,5vw,58px);line-height:1.25;margin:18px 0 14px;letter-spacing:.02em;font-weight:700;color:var(--desk-ink)}
+.hero-desk h1 em{font-style:normal;background:linear-gradient(#f9cf5a,#f9cf5a) no-repeat 0 88%/100% 38%;animation:heroDeskMarker 1s cubic-bezier(.6,.1,.3,1) .9s both}
+.hero-desk__line{display:inline-block;animation:heroDeskRise .8s ease-out both}
+.hero-desk__line:nth-of-type(2){animation-delay:.15s}.hero-desk__line:nth-of-type(3){animation-delay:.3s}
+.hero-desk__lead,.hero-desk__actions,.hero-desk__stats{animation:heroDeskRise .8s ease-out .45s both}
+.hero-desk__lead .nowrap{white-space:nowrap}.hero-desk__lead{font-size:17px;line-height:1.85;color:#46505c;margin:0 0 24px;max-width:30em}
+.hero-desk__actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-desk__btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px;transition:transform .2s,box-shadow .2s}
+.hero-desk__btn--main{background:var(--desk-ink);color:#fff;box-shadow:4px 4px 0 var(--desk-gold)}
+.hero-desk__btn--sub{background:#fff;color:var(--desk-ink);border:2px solid var(--desk-ink)}
+.hero-desk__btn:hover{transform:translate(-2px,-2px)}.hero-desk__btn--main:hover{box-shadow:6px 6px 0 var(--desk-gold)}
+.hero-desk__btn:focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+.hero-desk__stats{display:flex;gap:28px;margin:30px 0 0;padding:0;list-style:none;flex-wrap:wrap}
+.hero-desk__stats li{font-size:13px;color:#5b6470}
+.hero-desk__stats b{display:block;font-size:34px;color:var(--desk-accent);line-height:1.1;font-variant-numeric:tabular-nums}
+.hero-desk__scene{position:relative;height:500px}
+.hero-desk__laptop{position:absolute;right:0;top:10px;width:88%;display:block;background:#1b2430;border-radius:14px;padding:26px 12px 14px;box-shadow:0 30px 60px -20px rgba(40,30,10,.45);transform:rotate(1.5deg);animation:heroDeskFloat 7s ease-in-out infinite}
+.hero-desk__laptop:hover,.hero-desk__laptop:focus-within{animation-play-state:paused}
+.hero-desk__screen{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#fff}
+.hero-desk__slide{position:absolute;inset:0;opacity:0;transition:opacity .9s ease;display:block}
+.hero-desk__slide.is-active{opacity:1;z-index:1}
+.hero-desk__slide img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-desk__slide.is-active img{animation:heroDeskZoom 6s ease-out both}
+.hero-desk__dots{position:absolute;top:8px;right:16px;display:flex;gap:8px;z-index:2}
+.hero-desk__dots button{width:9px;height:9px;padding:0;border:0;border-radius:999px;background:rgba(255,255,255,.35);cursor:pointer;transition:width .3s,background .3s}
+.hero-desk__dots button[aria-pressed="true"]{width:24px;background:var(--desk-gold)}
+.hero-desk__dots button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hero-desk__tag{position:absolute;z-index:3;left:-14px;top:-16px;transition:opacity .4s;background:#16a34a;color:#fff;font-weight:700;font-size:13px;padding:6px 12px;border-radius:8px;transform:rotate(-4deg)}
+.hero-desk__book{position:absolute;width:150px;display:block;transition:transform .3s}
+.hero-desk__book img{width:100%;height:auto;display:block;border-radius:4px 10px 10px 4px;box-shadow:6px 12px 24px -6px rgba(40,30,10,.5)}
+.hero-desk__book:hover,.hero-desk__book:focus-visible{transform:translateY(-10px) rotate(0deg)!important;z-index:5}
+.hero-desk__book--1{left:6%;bottom:12px;transform:rotate(-9deg);animation:heroDeskFloat 6s ease-in-out infinite .4s}
+.hero-desk__book--2{left:24%;bottom:0;transform:rotate(-2deg);z-index:2;animation:heroDeskFloat 6.5s ease-in-out infinite .8s}
+.hero-desk__book--3{left:42%;bottom:20px;transform:rotate(6deg);animation:heroDeskFloat 7s ease-in-out infinite 1.2s}
+.hero-desk__note{position:absolute;right:4%;bottom:40px;width:170px;animation:heroDeskWiggle 7s ease-in-out 3s infinite;transform-origin:50% 0;background:#fff7b8;padding:16px 14px;font-weight:700;font-size:15px;line-height:1.5;color:var(--desk-ink);text-decoration:none;box-shadow:4px 8px 16px -4px rgba(0,0,0,.25);transform:rotate(4deg);z-index:3;transition:transform .25s}
+.hero-desk__note:hover{transform:rotate(1deg) scale(1.04)}
+.hero-desk__note small{display:block;font-weight:400;color:#6b5d10;font-size:12px;margin-top:4px}
+@keyframes heroDeskFloat{50%{translate:0 -8px}}
+@keyframes heroDeskZoom{from{transform:scale(1.06)}to{transform:scale(1)}}
+@keyframes heroDeskMarker{from{background-size:0 38%}}
+@keyframes heroDeskRise{from{opacity:0;translate:0 14px}}
+@keyframes heroDeskWiggle{0%,86%,100%{rotate:0deg}90%{rotate:-3deg}94%{rotate:2deg}}
+@media (max-width:860px){.hero-desk__inner{grid-template-columns:1fr;padding-top:32px}.hero-desk__scene{height:auto;aspect-ratio:1/1;max-width:620px;width:100%;margin:0 auto}.hero-desk__book{width:29%}.hero-desk__note{width:36%;font-size:clamp(13px,3.4vw,17px);bottom:4%}.hero-desk__stats{gap:20px}.hero-desk__stats b{font-size:28px}}
+@media (max-width:600px){.hero-desk__scene{aspect-ratio:auto;height:380px}.hero-desk__book{width:110px}.hero-desk__note{width:140px;font-size:13px;bottom:10px}}
+@media (max-width:400px){.hero-desk__lead .nowrap{white-space:normal}.hero-desk__kicker{font-size:12.5px;padding:5px 12px}.hero-desk__scene{height:350px}.hero-desk__book{width:100px}}
+@media (prefers-reduced-motion:reduce){.hero-desk *{animation:none!important;transition:none!important}}
