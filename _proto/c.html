@@ -1,0 +1,35 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>案C 動く本棚</title><link rel="stylesheet" href="common.css">
+<style>
+.hero{background:radial-gradient(1200px 500px at 80% -10%,#25407a 0,transparent 60%),radial-gradient(800px 400px at 0% 110%,#5b2a6e 0,transparent 55%),#0f1a33;color:#fff;overflow:hidden}
+.wrap{max-width:1180px;margin:0 auto;padding:64px 16px 28px;text-align:center}
+.kick{display:inline-block;border:1px solid rgba(255,214,102,.5);color:#ffd666;border-radius:999px;padding:6px 16px;font-size:14px;font-weight:700}
+h1{font-size:clamp(34px,5.4vw,64px);line-height:1.2;margin:18px 0 12px}
+h1 span{word-break:keep-all;background:linear-gradient(90deg,#ffd666,#ff8a5c,#ff6fb5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:#c9d3ea;font-size:17px;margin:0 0 26px}
+.acts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}.b1{background:linear-gradient(90deg,#ffb020,#ff7a45);color:#1a1205}.b2{border:1px solid rgba(255,255,255,.35);color:#fff}
+.stats{display:flex;justify-content:center;gap:16px;margin:30px 0 8px;flex-wrap:wrap}
+.stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 20px;min-width:140px;font-size:13px;color:#c9d3ea}
+.stats b{display:block;font-size:32px;color:#ffd666;font-variant-numeric:tabular-nums}
+.shelf{position:relative;padding:26px 0 54px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;gap:22px;width:max-content;animation:mq 38s linear infinite;align-items:flex-end}
+.shelf:hover .track{animation-play-state:paused}
+.track img{height:210px;border-radius:10px;box-shadow:0 18px 30px -12px rgba(0,0,0,.7);transition:transform .3s}
+.track img:hover{transform:translateY(-10px) scale(1.04)}
+.track img.book{height:250px;border-radius:3px 8px 8px 3px}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(max-width:860px){.wrap{padding-top:36px}.track img{height:140px}.track img.book{height:170px}.stats div{min-width:100px;padding:10px 12px}.stats b{font-size:26px}}
+</style></head><body>
+<div class="bar"><img src="/assets/images/brand-logo.png" alt="">Ban.Tai Education Design<nav><span>製品・教材</span><span>書籍</span><span>教育情報DB</span><span>コラム</span></nav></div>
+<section class="hero"><div class="wrap">
+<span class="kick">✨ 先生のための校務アプリと教育データベース</span>
+<h1>学校の仕事を軽く。<br><span>学びの時間を、<wbr>もっと豊かに。</span></h1>
+<p class="lead">教育経験40年の実務知から生まれた、校務アプリ・本・データベース。</p>
+<div class="acts"><a class="btn b1" href="#">製品を見る →</a><a class="btn b2" href="#">教育情報DBを探す</a></div>
+<div class="stats"><div><b data-n="40">40</b>年の現場経験</div><div><b data-n="272">272</b>大学を収録</div><div><b data-n="3">3</b>冊の実務書</div></div>
+</div>
+<div class="shelf"><div class="track" id="t"></div></div></section>
+<script>
+const items=[['/assets/images/education-hero.webp',''],['/assets/images/books/school-schedule-changes-cover.png','book'],['/assets/images/staff-paper-v13-main.jpg',''],['/assets/images/books/tannin-handbook-cover.webp','book'],['/assets/images/kanji-practice/card-thumbnail.png',''],['/assets/images/databases-gateway-hero.jpg',''],['/assets/images/books/hogosha-bunrei-cover.jpg','book'],['/assets/images/observation-card/card-thumbnail.png',''],['/assets/images/banner-studio-screenshot.jpg','']];
+const t=document.getElementById('t');for(const r of [0,1])for(const [s,c] of items){const i=document.createElement('img');i.src=s;i.className=c;i.alt='';t.appendChild(i)}
+document.querySelectorAll('[data-n]').forEach(e=>{const n=+e.dataset.n,t0=performance.now();const f=x=>{const p=Math.min(1,(x-t0)/1400);e.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})
+</script></body></html>

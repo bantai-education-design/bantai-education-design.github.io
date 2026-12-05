@@ -1,0 +1,6 @@
+*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;color:#1b2430}
+.bar{height:64px;display:flex;align-items:center;gap:12px;padding:0 max(16px,calc((100% - 1180px)/2));background:#fff;border-bottom:1px solid #e6e1d6;font-weight:700}
+.bar img{width:36px;height:36px;border-radius:8px}.bar nav{margin-left:auto;display:flex;gap:18px;font-size:14px;color:#3b4654}
+@media(max-width:860px){.bar nav{display:none}}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

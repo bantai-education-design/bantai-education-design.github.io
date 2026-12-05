@@ -1,0 +1,39 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>案A 机の上</title><link rel="stylesheet" href="common.css">
+<style>
+.hero{position:relative;overflow:hidden;background:#fbf5e9;background-image:linear-gradient(#efe6d3 1px,transparent 1px),linear-gradient(90deg,#efe6d3 1px,transparent 1px);background-size:28px 28px}
+.wrap{max-width:1180px;margin:0 auto;padding:56px 16px 40px;display:grid;grid-template-columns:1fr 1.05fr;gap:32px;align-items:center}
+.kick{display:inline-block;background:#fff;border:2px solid #1b2430;border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;box-shadow:3px 3px 0 #f2b632}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.2;margin:18px 0 14px;letter-spacing:.01em}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,#f9cf5a 62%);}
+.lead{font-size:17px;line-height:1.8;color:#46505c;margin:0 0 24px;max-width:30em}
+.acts{display:flex;flex-wrap:wrap;gap:12px}.b1{background:#1b2430;color:#fff;box-shadow:4px 4px 0 #f2b632}.b2{background:#fff;color:#1b2430;border:2px solid #1b2430}
+.stats{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap}.stats div{font-size:13px;color:#5b6470}.stats b{display:block;font-size:34px;color:#c2410c;line-height:1.1;font-variant-numeric:tabular-nums}
+.desk{position:relative;height:500px}
+.lap{position:absolute;right:0;top:10px;width:88%;background:#1b2430;border-radius:14px;padding:12px 12px 18px;box-shadow:0 30px 60px -20px rgba(40,30,10,.45);transform:rotate(1.5deg);animation:fl 7s ease-in-out infinite}
+.lap img{width:100%;display:block;border-radius:6px}
+.lap span{position:absolute;left:-14px;top:-16px;background:#16a34a;color:#fff;font-weight:700;font-size:13px;padding:6px 12px;border-radius:8px;transform:rotate(-4deg)}
+.bk{position:absolute;width:150px;border-radius:4px 10px 10px 4px;box-shadow:6px 12px 24px -6px rgba(40,30,10,.5);transition:transform .3s}
+.bk:hover{transform:translateY(-10px) rotate(0)!important}
+.k1{left:6%;bottom:12px;transform:rotate(-9deg);animation:fl 6s ease-in-out infinite .4s}.k2{left:24%;bottom:0;transform:rotate(-2deg);z-index:2;animation:fl 6.5s ease-in-out infinite .8s}.k3{left:42%;bottom:20px;transform:rotate(6deg);animation:fl 7s ease-in-out infinite 1.2s}
+.note{position:absolute;right:4%;bottom:40px;width:170px;background:#fff7b8;padding:16px 14px;font-weight:700;font-size:15px;line-height:1.5;box-shadow:4px 8px 16px -4px rgba(0,0,0,.25);transform:rotate(4deg);z-index:3}
+.note small{display:block;font-weight:400;color:#6b5d10;font-size:12px;margin-top:4px}
+@keyframes fl{50%{translate:0 -8px}}
+@media(max-width:860px){.wrap{grid-template-columns:1fr;padding-top:32px}.desk{height:380px}.bk{width:110px}.note{width:140px;font-size:13px;bottom:10px}.stats{gap:20px}.stats b{font-size:28px}}
+</style></head><body>
+<div class="bar"><img src="/assets/images/brand-logo.png" alt="">Ban.Tai Education Design<nav><span>製品・教材</span><span>書籍</span><span>教育情報DB</span><span>コラム</span></nav></div>
+<section class="hero"><div class="wrap">
+<div><span class="kick">✏️ 先生のための校務アプリと教育データベース</span>
+<h1>学校の仕事を軽く。<br><em>学びの時間</em>を、<br>もっと豊かに。</h1>
+<p class="lead">教育経験40年の実務知から生まれた、校務アプリ・本・データベース。</p>
+<div class="acts"><a class="btn b1" href="#">製品を見る →</a><a class="btn b2" href="#">無料で試す</a></div>
+<div class="stats"><div><b data-n="40">40</b>年の現場経験</div><div><b data-n="272">272</b>大学を収録</div><div><b data-n="3">3</b>冊の実務書</div></div>
+</div>
+<div class="desk">
+<div class="lap"><span>時数管理がひと目で</span><img src="/assets/images/education-hero.webp" alt="小学校教育計画作成・運営システム"></div>
+<img class="bk k1" src="/assets/images/books/school-schedule-changes-cover.png" alt="学校の時間割が変わる。">
+<img class="bk k2" src="/assets/images/books/tannin-handbook-cover.webp" alt="担任の実務ハンドブック">
+<img class="bk k3" src="/assets/images/books/hogosha-bunrei-cover.jpg" alt="その一言、保護者にどう届く？">
+<div class="note">無料モニター版<br>受付中！<small>2027年3月31日まで</small></div>
+</div></div></section>
+<script>document.querySelectorAll('[data-n]').forEach(e=>{const n=+e.dataset.n,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1400);e.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})</script>
+</body></html>
