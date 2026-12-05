@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="/assets/css/column-carousel.css?v=20261028-cards-3">
   <link rel="stylesheet" href="/assets/css/admin-entry.css?v=20261130-discovery">
   <link rel="stylesheet" href="/assets/css/editorial-featured.css?v=20261120">
+  <link rel="stylesheet" href="/assets/css/home-hero-desk.css?v=20261205">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
   <script>
@@ -135,86 +136,28 @@
     <!-- ==================================================
       2. ヒーローエリア（FV）のリデザイン
     =================================================== -->
-    <section class="hero-v2">
-      <div class="hero-bg-deco" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <div class="hero-text">
-          <div class="hero-kicker-pill">
-            <span class="pill-dot">✨</span>
-            <span>先生のための校務アプリと教育データベース</span>
+    <section class="hero-desk" aria-labelledby="hero-desk-title">
+      <div class="hero-desk__inner">
+        <div class="hero-desk__text">
+          <span class="hero-desk__kicker">✏️ 先生のための校務アプリと教育データベース</span>
+          <h1 id="hero-desk-title">学校の仕事を軽く。<br><em>学びの時間</em>を、<br>もっと豊かに。</h1>
+          <p class="hero-desk__lead">教育経験40年の実務知から生まれた、<wbr><span class="nowrap">校務アプリ・本・データベース。</span></p>
+          <div class="hero-desk__actions">
+            <a class="hero-desk__btn hero-desk__btn--main" href="#products">製品を見る <span aria-hidden="true">→</span></a>
+            <a class="hero-desk__btn hero-desk__btn--sub" href="/monitor/">無料で試す</a>
           </div>
-          <h1>
-            学校の仕事を軽く。<br>
-            <span class="text-gold-gradient">学びの時間を、もっと豊かに。</span>
-          </h1>
-          <p class="lead-v2">
-            教育経験40年と現在の学校現場での実務知から生まれた Ban.Tai Education Design。<br>
-            年間計画・週案・時数管理を支える学校業務システムと、用途に合わせて自由に設計できる五線紙・教材作成ツールを提供しています。
-          </p>
-          <div class="hero-actions-v2">
-            <a class="btn-hero-primary" href="#products">
-              <span>商品を見つける</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-            <a class="btn-hero-secondary" href="/databases/">教育情報DBを探す</a>
-            <a class="btn-hero-light" href="#school-address-db">学校・大学・統計の概要</a>
-            <a class="btn-hero-light" href="/products/">すべての製品を見る</a>
-          </div>
-          <div class="hero-trust-bar">
-            <div class="trust-item">
-              <strong>40年</strong>
-              <span>現場指導・実務知見</span>
-            </div>
-            <div class="trust-item">
-              <strong>全国対応</strong>
-              <span>全国・東京都校宛先収録</span>
-            </div>
-            <div class="trust-item">
-              <strong>無料</strong>
-              <span>Webツール・モニター版あり</span>
-            </div>
-          </div>
+          <ul class="hero-desk__stats">
+            <li><b data-count="40">40</b>年の現場経験</li>
+            <li><a href="/tools/university-database/" style="color:inherit;text-decoration:none"><b data-count="272">272</b>大学を収録</a></li>
+            <li><a href="#books" style="color:inherit;text-decoration:none"><b data-count="3">3</b>冊の実務書</a></li>
+          </ul>
         </div>
-
-        <!-- 右側：3Dデバイスショーケース（MacBook, iPad, HTML Floating Badges） -->
-        <div class="hero-showcase-3d" aria-label="主力製品の画面イメージ">
-          <div class="showcase-stage">
-            <!-- MacBook Frame (Primary) -->
-            <div class="mockup-macbook">
-              <div class="macbook-header">
-                <div class="macbook-dots">
-                  <span class="dot-red"></span>
-                  <span class="dot-yellow"></span>
-                  <span class="dot-green"></span>
-                </div>
-                <div class="macbook-title">Ban.Tai 教育計画・週案・時数管理システム</div>
-              </div>
-              <div class="macbook-screen">
-                <a href="/products/education-planning/" aria-label="小学校教育計画運営システムの詳細を見る">
-                  <img src="/assets/images/education-hero.webp" alt="小学校教育計画運営システムのリアル画面モックアップ">
-                </a>
-              </div>
-            </div>
-
-            <!-- iPad Frame (Secondary Overlap) -->
-            <div class="mockup-ipad">
-              <div class="ipad-screen">
-                <a href="/products/staff-paper/" aria-label="楽譜・五線紙 作成メーカーの詳細を見る">
-                  <img src="/assets/images/staff-paper-v13-main.jpg" alt="五線紙作成メーカーの画面モックアップ">
-                </a>
-              </div>
-            </div>
-
-            <!-- Floating HTML Badges (No image text clipping!) -->
-            <div class="floating-badge badge-top-left">
-              <span>🏫</span>
-              <span>年間計画・週案・時数管理</span>
-            </div>
-            <div class="floating-badge badge-bottom-right">
-              <span>🎼</span>
-              <span>五線紙・教材自由設計</span>
-            </div>
-          </div>
+        <div class="hero-desk__scene">
+          <a class="hero-desk__laptop" href="/products/education-planning/" aria-label="小学校教育計画作成・運営システムの詳細を見る"><span class="hero-desk__tag">時数管理がひと目で</span><img src="/assets/images/education-hero.webp" width="1672" height="941" alt="小学校教育計画作成・運営システムの画面" fetchpriority="high"></a>
+          <a class="hero-desk__book hero-desk__book--1" href="/books/school-schedule-changes/"><img src="/assets/images/books/school-schedule-changes-cover.png" width="282" height="413" alt="書籍『学校の時間割が変わる。』の表紙"></a>
+          <a class="hero-desk__book hero-desk__book--2" href="/books/tannin-handbook/"><img src="/assets/images/books/tannin-handbook-cover.webp" width="900" height="1272" alt="書籍『担任の実務ハンドブック』の表紙"></a>
+          <a class="hero-desk__book hero-desk__book--3" href="/books/hogosha-bunrei/"><img src="/assets/images/books/hogosha-bunrei-cover.jpg" width="800" height="1200" alt="書籍『その一言、保護者にどう届く？』の表紙"></a>
+          <a class="hero-desk__note" href="/monitor/">無料モニター版<br>公開中！<small>2027年3月31日まで</small></a>
         </div>
       </div>
     </section>
@@ -992,6 +935,7 @@
   <script src="/assets/site.js?v=homepage-products-final-1"></script>
   <script src="/assets/js/contact-form.js" defer></script>
   <script src="/assets/js/columns.js?v=20261130-links"></script>
-<script src="/assets/js/external-links.js?v=20261130" defer></script>
+<script src="/assets/js/home-hero-desk.js?v=20261205" defer></script>
+  <script src="/assets/js/external-links.js?v=20261130" defer></script>
 </body>
 </html>
