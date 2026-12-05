@@ -1,0 +1,37 @@
+name: Register approved university column artwork
+on:
+  push:
+    branches:
+      - fix/restore-correct-university-artwork-20261205
+    paths:
+      - .github/workflows/register-university-column-artwork.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fix/restore-correct-university-artwork-20261205
+          persist-credentials: true
+      - name: Download approved originals and verify identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p assets/images/columns/kanto-university-search-20261204
+          curl --fail --location --retry 2 --silent --show-error --output assets/images/columns/kanto-university-search-20261204/thumbnail.webp 'https://www.jotform.com/uploads/hactionsa/form_files/university_thumbnail_correct-6b13bf66a71937.11404924.webp'
+          curl --fail --location --retry 2 --silent --show-error --output assets/images/columns/kanto-university-search-20261204/activities.webp 'https://www.jotform.com/uploads/hactionsa/form_files/university_illustration_correct-6b13bf73a11729.98860056.webp'
+          echo '75f793295c948c360b9382745924157c3f4fd430162fa1c1fa012fa9259b627b  assets/images/columns/kanto-university-search-20261204/thumbnail.webp' | sha256sum -c -
+          echo '532231f128cc52da8d52450ffdc9178d3b48add28613f9d880bbcb12d4c08b9c  assets/images/columns/kanto-university-search-20261204/activities.webp' | sha256sum -c -
+          file assets/images/columns/kanto-university-search-20261204/*.webp
+      - name: Commit images to review branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/images/columns/kanto-university-search-20261204/{thumbnail.webp,activities.webp}
+          git commit -m 'fix: register correct approved university article images'
+          git push origin HEAD:fix/restore-correct-university-artwork-20261205
