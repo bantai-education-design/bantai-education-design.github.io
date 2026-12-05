@@ -54,3 +54,8 @@
   }
   .detail-hero.photo-preview-active .detail-photo-preview-thumb{width:72px;height:48px}
 }
+
+/* タブレット幅（761〜899px）：写真が細長い列に入って縦長に切り取られないよう、写真を上に横いっぱい（16:9）で置き、説明と数字はその下に並べる */
+@media(min-width:761px) and (max-width:899px){
+  .detail-hero.owner-photo-gallery-active>.detail-owner-photo-gallery{grid-column:1/-1;align-self:start;aspect-ratio:16/9;height:auto}
+}
