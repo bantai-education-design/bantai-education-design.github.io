@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="/assets/css/column-carousel.css?v=20261028-cards-3">
   <link rel="stylesheet" href="/assets/css/admin-entry.css?v=20261130-discovery">
   <link rel="stylesheet" href="/assets/css/editorial-featured.css?v=20261120">
-  <link rel="stylesheet" href="/assets/css/home-hero-desk.css?v=20261205">
+  <link rel="stylesheet" href="/assets/css/home-hero-desk.css?v=20261205b">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
   <script>
@@ -140,7 +140,7 @@
       <div class="hero-desk__inner">
         <div class="hero-desk__text">
           <span class="hero-desk__kicker">✏️ 先生のための校務アプリと教育データベース</span>
-          <h1 id="hero-desk-title">学校の仕事を軽く。<br><em>学びの時間</em>を、<br>もっと豊かに。</h1>
+          <h1 id="hero-desk-title"><span class="hero-desk__line">学校の仕事を軽く。</span><br><span class="hero-desk__line"><em>学びの時間</em>を、</span><br><span class="hero-desk__line">もっと豊かに。</span></h1>
           <p class="hero-desk__lead">教育経験40年の実務知から生まれた、<wbr><span class="nowrap">校務アプリ・本・データベース。</span></p>
           <div class="hero-desk__actions">
             <a class="hero-desk__btn hero-desk__btn--main" href="#products">製品を見る <span aria-hidden="true">→</span></a>
@@ -153,7 +153,21 @@
           </ul>
         </div>
         <div class="hero-desk__scene">
-          <a class="hero-desk__laptop" href="/products/education-planning/" aria-label="小学校教育計画作成・運営システムの詳細を見る"><span class="hero-desk__tag">時数管理がひと目で</span><img src="/assets/images/education-hero.webp" width="1672" height="941" alt="小学校教育計画作成・運営システムの画面" fetchpriority="high"></a>
+          <div class="hero-desk__laptop" data-desk-slides>
+            <span class="hero-desk__tag" aria-live="polite">時数管理がひと目で</span>
+            <div class="hero-desk__screen">
+              <a class="hero-desk__slide is-active" href="/products/education-planning/" data-tag="時数管理がひと目で"><img src="/assets/images/education-hero.webp" width="1672" height="941" alt="小学校教育計画作成・運営システムの画面" fetchpriority="high"></a>
+              <a class="hero-desk__slide" href="/products/education-planning/adjusted/" data-tag="調整授業時数の対照表" tabindex="-1" aria-hidden="true"><img src="/assets/images/education-planning-adjusted/adjusted-table.webp" width="1400" height="688" alt="調整授業時数対応版の授業時数対照表の画面" loading="lazy"></a>
+              <a class="hero-desk__slide" href="/products/staff-paper/" data-tag="五線紙を自由に設計" tabindex="-1" aria-hidden="true"><img src="/assets/images/staff-paper-v13-card.jpg" width="1279" height="720" alt="楽譜・五線紙 作成メーカーの紹介画像" loading="lazy"></a>
+              <a class="hero-desk__slide" href="/products/kanji-practice/" data-tag="その子に合うマス目で" tabindex="-1" aria-hidden="true"><img src="/assets/images/kanji-practice/card-thumbnail.png" width="1600" height="900" alt="漢字練習帳メーカーの紹介画像" loading="lazy"></a>
+            </div>
+            <div class="hero-desk__dots" role="group" aria-label="表示する製品を選ぶ">
+              <button type="button" aria-label="教育計画システム" aria-pressed="true"></button>
+              <button type="button" aria-label="調整授業時数対応版" aria-pressed="false"></button>
+              <button type="button" aria-label="楽譜・五線紙 作成メーカー" aria-pressed="false"></button>
+              <button type="button" aria-label="漢字練習帳メーカー" aria-pressed="false"></button>
+            </div>
+          </div>
           <a class="hero-desk__book hero-desk__book--1" href="/books/school-schedule-changes/"><img src="/assets/images/books/school-schedule-changes-cover.png" width="282" height="413" alt="書籍『学校の時間割が変わる。』の表紙"></a>
           <a class="hero-desk__book hero-desk__book--2" href="/books/tannin-handbook/"><img src="/assets/images/books/tannin-handbook-cover.webp" width="900" height="1272" alt="書籍『担任の実務ハンドブック』の表紙"></a>
           <a class="hero-desk__book hero-desk__book--3" href="/books/hogosha-bunrei/"><img src="/assets/images/books/hogosha-bunrei-cover.jpg" width="800" height="1200" alt="書籍『その一言、保護者にどう届く？』の表紙"></a>
@@ -935,7 +949,7 @@
   <script src="/assets/site.js?v=homepage-products-final-1"></script>
   <script src="/assets/js/contact-form.js" defer></script>
   <script src="/assets/js/columns.js?v=20261130-links"></script>
-<script src="/assets/js/home-hero-desk.js?v=20261205" defer></script>
+<script src="/assets/js/home-hero-desk.js?v=20261205b" defer></script>
   <script src="/assets/js/external-links.js?v=20261130" defer></script>
 </body>
 </html>
