@@ -36,3 +36,43 @@
   document.addEventListener('visibilitychange', function(){ document.hidden ? stop() : start(); });
   start();
 })();
+
+// 3. 下の段の「ふわっと現れる」動き
+// 隠すのは「読み込み時に画面より下にあるもの」だけ。動きを減らす設定・自動操作のブラウザ・古いブラウザでは何もしない
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || navigator.webdriver || !('IntersectionObserver' in window)) return;
+  var groups = [
+    '.ed-featured-section .container > *',
+    '.column-carousel-section .container > *',
+    '#school-address-db .container > *',
+    '.products-section-v2 .product-card-v2',
+    '#books .container',
+    '.about-us-section .container > *',
+    '.faq-section .faq-item'
+  ];
+  var els = [];
+  groups.forEach(function(sel){
+    document.querySelectorAll(sel).forEach(function(el, i){
+      el.style.setProperty('--reveal-delay', (i % 3) * 0.09 + 's');
+      els.push(el);
+    });
+  });
+  var vh = window.innerHeight || 800;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (!en.isIntersecting) return;
+      en.target.classList.remove('is-pending'); en.target.classList.add('is-shown');
+      io.unobserve(en.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  els.forEach(function(el){
+    if (el.getBoundingClientRect().top < vh) return; // 最初から見えているものは隠さない
+    el.classList.add('home-reveal', 'is-pending');
+    io.observe(el);
+  });
+  // 印刷やページ内検索のときに隠れたままにならないよう、全部を表示に戻す
+  function showAll(){ els.forEach(function(el){ el.classList.remove('is-pending'); }); io.disconnect(); }
+  window.addEventListener('beforeprint', showAll);
+  window.addEventListener('hashchange', showAll);
+})();
