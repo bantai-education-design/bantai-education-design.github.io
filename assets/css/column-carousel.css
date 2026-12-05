@@ -80,7 +80,7 @@
 .column-carousel-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 
 @media (max-width: 1180px) { .column-carousel { --cards: 3; } }
-@media (max-width: 860px)  { .column-carousel { --cards: 2; --gap: 16px; } }
+@media (max-width: 860px)  { .column-carousel { --cards: 2; --gap: 16px; } .column-carousel-btn.is-prev { left: -6px; } .column-carousel-btn.is-next { right: -6px; } }
 @media (max-width: 560px)  {
   .column-carousel { --cards: 1; }
   .column-carousel-section { padding: 36px 0 44px; }

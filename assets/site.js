@@ -192,7 +192,7 @@
   const breadcrumb = document.createElement("nav");
   breadcrumb.className = "inline-breadcrumb";
   breadcrumb.setAttribute("aria-label", "現在地");
-  breadcrumb.style.cssText = "width:min(1140px,90vw); margin:12px auto 0; padding:8px 0; font-size:0.8rem; color:#64748b; display:flex; align-items:center; gap:6px; flex-wrap:wrap;";
+  breadcrumb.style.cssText = "width:min(1140px,90vw,100%); box-sizing:border-box; margin:12px auto 0; padding:8px 0; font-size:0.8rem; color:#64748b; display:flex; align-items:center; gap:6px; flex-wrap:wrap;";
 
   const addCrumb = (text, href) => {
     if (breadcrumb.children.length) {
