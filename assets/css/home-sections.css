@@ -140,26 +140,13 @@
   overflow: visible;
   background: #fffdf8;
   border: 1px solid #cdbf9f;
+  border-top: 5px solid #f2b632;
   border-radius: 6px;
   box-shadow: 0 10px 22px rgba(0, 0, 0, .35);
 }
-/* マスキングテープ */
-.column-carousel-track > .column-card::before {
-  content: "";
-  position: absolute;
-  top: -10px;
-  left: 50%;
-  width: 72px;
-  height: 20px;
-  translate: -50% 0;
-  rotate: -3deg;
-  background: rgba(242, 226, 178, .92);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, .2);
-  z-index: 3;
-  pointer-events: none;
-}
-.column-carousel-track > .column-card:nth-child(even)::before { rotate: 3deg; background: rgba(214, 232, 220, .92); }
-.column-carousel-track > .column-card .column-card-media { border-radius: 6px 6px 0 0; overflow: hidden; border-bottom: 1px solid #e3d8c0; }
+.column-carousel-track > .column-card:nth-child(3n+2) { border-top-color: #7fc4a0; }
+.column-carousel-track > .column-card:nth-child(3n) { border-top-color: #e9a07a; }
+.column-carousel-track > .column-card .column-card-media { border-radius: 0; overflow: hidden; border-bottom: 1px solid #e3d8c0; }
 .column-carousel-btn { background: #fffdf8 !important; }
 
 /* 新着帯はコラムの上に載る見出し札として */
@@ -193,6 +180,55 @@
 
 /* ---------- モニター案内 ---------- */
 .home-monitor-section { background: #f1ece1; padding: 64px 0 !important; }
+
+/* ---------- 背景と枠の統一：段の背景は色つき、カードは紙色＋濃い枠 ---------- */
+/* 01 特集 */
+.ed-featured-section { background: #dbe6df !important; }
+.ed-featured-section .ed-hero-figure { border: 1px solid #a9bfb1; box-shadow: 0 12px 28px rgba(20, 50, 35, .14); }
+
+/* 03 データベース：段は濃紺、カードは一段明るい紺に */
+#school-address-db { background: #0a1729 !important; }
+#school-address-db .db-cards-grid > div {
+  background: #1b3150 !important;
+  border-width: 2px !important;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .45) !important;
+}
+#school-address-db .db-points { background: #10203a !important; }
+
+/* 04 アプリ：段はセージ色、カードは紙色＋枠 */
+.products-section-v2 { background: #c9d9ce !important; }
+.products-section-v2 .product-card-v2 {
+  background: #fffdf8 !important;
+  border: 1px solid #93ad9c !important;
+  box-shadow: 0 10px 24px rgba(20, 50, 35, .14) !important;
+}
+.products-section-v2 .product-card-v2 .card-image-box {
+  background: #eef3ef !important;
+  border-bottom: 1px solid #c3d3c8 !important;
+}
+
+/* 05 本：段はクラフト紙の色 */
+#books { background: #d9c59e !important; }
+#books > .container:not(.home-books-head) {
+  border-color: #b39762 !important;
+  border-left-color: #8a6420 !important;
+  box-shadow: 0 12px 26px rgba(70, 50, 15, .2) !important;
+}
+
+/* モニター案内 */
+.home-monitor-section { background: #e6dfcf !important; }
+
+/* 06 私たちについて：内側の枠を明るく */
+.about-us-section [class*="about-us-"] table,
+.about-us-section [class*="box"],
+.about-us-section [class*="card"] { border-color: rgba(255, 255, 255, .22) !important; }
+
+/* 07 よくある質問・お問い合わせ */
+.faq-section { background: #e5dfd1 !important; }
+.faq-section .faq-item { background: #fffdf8 !important; border: 1px solid #c2b48f !important; }
+.faq-section .faq-item[open] { border-color: #a07a2c !important; }
+.contact-section { background: #cfdcd3 !important; }
+.contact-section .contact-card { background: #fffdf8; border: 1px solid #93ad9c; box-shadow: 0 12px 28px rgba(20, 50, 35, .14); }
 
 /* ---------- スマホ ---------- */
 @media (max-width: 600px) {
