@@ -1,0 +1,36 @@
+name: Import AI trust essay artwork
+on:
+  push:
+    branches:
+      - feature/ai-document-trust-column-20261206
+    paths:
+      - .github/workflows/import-ai-document-trust-images.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/ai-document-trust-column-20261206
+          persist-credentials: true
+      - name: Download and validate approved article images
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p assets/images/columns/handwriting-pc-ai-trust-20261206
+          curl --fail --location --silent --show-error --retry 2 --output assets/images/columns/handwriting-pc-ai-trust-20261206/thumbnail.png 'https://www.jotform.com/uploads/hactionsa/form_files/a_highly_detailed_cinematic_editorial_thumbnail_c-6b14ecb9e186e2.32625022.png'
+          curl --fail --location --silent --show-error --retry 2 --output assets/images/columns/handwriting-pc-ai-trust-20261206/illustration.png 'https://www.jotform.com/uploads/hactionsa/form_files/a_warm_realistic_editorial_style_image_of_a_split-6b14ecbf569967.74152309.png'
+          echo '4f6cfab7a48be92f384f3f178c118e4f6ad0886143d2b756ddea5f347314bd05  assets/images/columns/handwriting-pc-ai-trust-20261206/thumbnail.png' | sha256sum -c -
+          echo '5546de2de4304a9800ab8195cd23b2a4ddd8ec45fb1a13c8decb8df0b6ec41be  assets/images/columns/handwriting-pc-ai-trust-20261206/illustration.png' | sha256sum -c -
+          file assets/images/columns/handwriting-pc-ai-trust-20261206/*.png
+      - name: Commit approved images to review branch
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/images/columns/handwriting-pc-ai-trust-20261206/thumbnail.png assets/images/columns/handwriting-pc-ai-trust-20261206/illustration.png
+          git commit -m "feat(columns): add approved essay thumbnail and illustration"
+          git push origin HEAD:feature/ai-document-trust-column-20261206
