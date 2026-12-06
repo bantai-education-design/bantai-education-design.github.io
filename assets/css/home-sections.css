@@ -1,0 +1,213 @@
+/* トップページ：ヒーローより下の段（章の目次タブ・章番号・コラム黒板・本のカード） */
+
+/* ---------- 目次タブ ---------- */
+.home-index {
+  position: sticky;
+  top: var(--home-header-h, 72px);
+  z-index: 40;
+  background: #f7f3ea;
+  border-bottom: 1px solid #d8ccb2;
+  box-shadow: 0 6px 14px rgba(20, 40, 30, .08);
+}
+.home-index__inner {
+  display: flex;
+  align-items: stretch;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-top: 8px;
+}
+.home-index__inner::-webkit-scrollbar { display: none; }
+.home-index__label {
+  flex: 0 0 auto;
+  align-self: center;
+  margin-right: 8px;
+  font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-weight: 700;
+  color: #6b5a3a;
+  font-size: .9rem;
+}
+.home-index a {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 9px 14px 10px;
+  border: 1px solid #d8ccb2;
+  border-bottom: none;
+  border-radius: 10px 10px 0 0;
+  background: #ece3cf;
+  color: #3a3324;
+  font-weight: 700;
+  font-size: .92rem;
+  text-decoration: none;
+  transition: background .25s ease, color .25s ease, transform .25s ease;
+}
+.home-index a b {
+  font-family: "Noto Serif JP", serif;
+  font-size: .78rem;
+  color: #a07a2c;
+}
+.home-index a:hover { background: #fff; transform: translateY(-2px); }
+.home-index a.is-current {
+  background: #1f3d30;
+  border-color: #1f3d30;
+  color: #fff;
+}
+.home-index a.is-current b { color: #ffd36b; }
+.home-index a:focus-visible { outline: 3px solid #c5953c; outline-offset: -3px; }
+
+/* 目次タブで飛んだとき、見出しがヘッダーと目次に隠れないように */
+#featured-education-planning, #columns, #school-address-db, #products, #books, #about, #faq {
+  scroll-margin-top: calc(var(--home-header-h, 72px) + 52px);
+}
+
+/* ---------- 章番号（各段の先頭） ---------- */
+.home-chapter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 28px;
+  font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  color: #1b2f25;
+}
+.home-chapter::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: currentColor;
+  opacity: .25;
+}
+.home-chapter__no {
+  display: inline-grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid #c5953c;
+  color: #a07a2c;
+  font-size: 1.05rem;
+  font-weight: 700;
+  background: rgba(255, 255, 255, .6);
+}
+.home-chapter__name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+/* 暗い背景の段 */
+#columns .home-chapter, #school-address-db .home-chapter, #about .home-chapter { color: #f7f4ea; }
+#columns .home-chapter__no, #school-address-db .home-chapter__no, #about .home-chapter__no {
+  background: rgba(255, 255, 255, .06);
+  color: #ffd36b;
+  border-color: #f2b632;
+}
+#about .home-chapter { grid-column: 1 / -1; }
+
+/* 見出しを明朝体にそろえる */
+.ed-featured-section h2,
+.faq-section .section-title-column,
+.about-us-section h2 {
+  font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+
+/* ---------- 01 特集：下の余白を詰める ---------- */
+.ed-featured-section { padding: 56px 0 64px !important; }
+.ed-featured-section .ed-intro-grid { padding-bottom: 0; border-bottom: none; }
+
+/* ---------- 02 コラム：黒板にカードを貼る ---------- */
+.column-carousel-section {
+  background-color: #1f3d30 !important;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .05) 1px, transparent 1px) !important;
+  background-size: 28px 28px !important;
+  border-top: 6px solid #6b4a2b;
+  border-bottom: 6px solid #6b4a2b !important;
+  padding: 56px 0 64px !important;
+}
+.column-carousel-head h2 { color: #f7f4ea !important; }
+.column-carousel-all { color: #ffd36b !important; border-bottom-color: #ffd36b !important; }
+.column-carousel-all:hover { color: #fff !important; }
+
+.column-carousel { --gap: 22px; }
+.column-carousel-head .section-kicker-gold { display: none; }
+.column-carousel-track .column-excerpt { flex-grow: 0 !important; max-height: calc(1.65em * 2); }
+.column-carousel-track .column-card-body > :last-child { margin-top: auto; }
+.column-carousel-viewport { padding: 18px 4px 18px !important; }
+.column-carousel-track > .column-card {
+  position: relative;
+  overflow: visible;
+  background: #fffdf8;
+  border: 1px solid #cdbf9f;
+  border-radius: 6px;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, .35);
+}
+/* マスキングテープ */
+.column-carousel-track > .column-card::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  width: 72px;
+  height: 20px;
+  translate: -50% 0;
+  rotate: -3deg;
+  background: rgba(242, 226, 178, .92);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .2);
+  z-index: 3;
+  pointer-events: none;
+}
+.column-carousel-track > .column-card:nth-child(even)::before { rotate: 3deg; background: rgba(214, 232, 220, .92); }
+.column-carousel-track > .column-card .column-card-media { border-radius: 6px 6px 0 0; overflow: hidden; border-bottom: 1px solid #e3d8c0; }
+.column-carousel-btn { background: #fffdf8 !important; }
+
+/* 新着帯はコラムの上に載る見出し札として */
+.top-news-bar-section { border-bottom: none !important; }
+
+/* ---------- 04 アプリ ---------- */
+.products-section-v2 .section-heading { margin-top: 0; }
+.products-section-v2 .product-card-v2 { border: 1px solid #c9d8ce; }
+
+/* ---------- 05 本：1冊ずつカードに ---------- */
+#books { padding: 64px 0 72px !important; }
+.home-books-head { display: block !important; max-width: 1000px; margin: 0 auto 28px !important; }
+.home-books-head h2 {
+  font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin: 0 0 6px;
+  color: #1b2430;
+}
+.home-books-head > p:last-child { margin: 0; color: #4a4232; }
+#books > .container:not(.home-books-head) {
+  max-width: 1000px;
+  margin: 0 auto 28px !important;
+  padding: 36px 32px !important;
+  border: 1px solid #d8c9a8 !important;
+  border-left: 8px solid #c5953c !important;
+  border-radius: 14px;
+  background: #fffdf8;
+  box-shadow: 0 10px 24px rgba(60, 45, 20, .1);
+}
+#books > .container:last-child { margin-bottom: 0 !important; }
+
+/* ---------- モニター案内 ---------- */
+.home-monitor-section { background: #f1ece1; padding: 64px 0 !important; }
+
+/* ---------- スマホ ---------- */
+@media (max-width: 600px) {
+  .home-index a { padding: 8px 11px 9px; font-size: .86rem; }
+  .home-index__label { display: none; }
+  .home-chapter { margin-bottom: 20px; }
+  .home-chapter__no { width: 38px; height: 38px; font-size: .92rem; }
+  .home-chapter__name { font-size: 1rem; }
+  #books > .container:not(.home-books-head) { box-sizing: border-box; width: calc(100% - 32px); padding: 24px 18px !important; border-left-width: 5px !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-index a { transition: none; }
+  .home-index a:hover { transform: none; }
+}
+@media print {
+  .home-index { display: none; }
+}

@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="/assets/css/admin-entry.css?v=20261130-discovery">
   <link rel="stylesheet" href="/assets/css/editorial-featured.css?v=20261120">
   <link rel="stylesheet" href="/assets/css/home-hero-desk.css?v=20261205-green">
+  <link rel="stylesheet" href="/assets/css/home-sections.css?v=20261206a">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
   <script>
@@ -176,6 +177,21 @@
       </div>
     </section>
 
+    <!-- このページの目次（章タブ） -->
+    <nav class="home-index" aria-label="このページの目次">
+      <div class="container home-index__inner">
+        <span class="home-index__label">目次</span>
+        <a href="#featured-education-planning"><b>01</b>特集</a>
+        <a href="#columns"><b>02</b>コラム</a>
+        <a href="#school-address-db"><b>03</b>データベース</a>
+        <a href="#products"><b>04</b>アプリ</a>
+        <a href="#books"><b>05</b>本</a>
+        <a href="#about"><b>06</b>私たちについて</a>
+        <a href="#faq"><b>07</b>よくある質問</a>
+      </div>
+    </nav>
+
+
     <!-- ==================================================
       関東（1都6県）全272大学収録 告知バナー
     =================================================== -->
@@ -238,6 +254,7 @@
     =================================================== -->
     <section id="featured-education-planning" class="ed-featured-section" aria-labelledby="ed-featured-heading">
       <div class="container">
+        <p class="home-chapter"><span class="home-chapter__no">01</span><span class="home-chapter__name">特集</span></p>
         <div class="ed-intro-grid">
           <div class="ed-intro-copy">
             <p class="ed-kicker">FEATURED SYSTEM — 小学校 教務・担任向け</p>
@@ -298,8 +315,9 @@
     <!-- ==================================================
       コラム紹介 自動スライド（全コラム・4秒ごとに1枚ずつ横へ送る）
     =================================================== -->
-    <section class="column-carousel-section" aria-labelledby="column-carousel-heading">
+    <section id="columns" class="column-carousel-section" aria-labelledby="column-carousel-heading">
       <div class="container">
+        <p class="home-chapter"><span class="home-chapter__no">02</span><span class="home-chapter__name">コラム</span></p>
         <div class="column-carousel-head">
           <div>
             <span class="section-kicker-gold">COLUMNS</span>
@@ -318,6 +336,7 @@
     =================================================== -->
     <section id="school-address-db" style="background:linear-gradient(135deg,#051326 0%,#0a192f 50%,#112240 100%); padding:72px 0; border-bottom:3px solid var(--warm-gold-500);">
       <div class="container">
+        <p class="home-chapter"><span class="home-chapter__no">03</span><span class="home-chapter__name">データベース</span></p>
 
         <!-- Header -->
         <div style="text-align:center; max-width:860px; margin:0 auto 44px;">
@@ -487,6 +506,7 @@
     =================================================== -->
     <section id="products" class="products-section-v2">
       <div class="container">
+        <p class="home-chapter"><span class="home-chapter__no">04</span><span class="home-chapter__name">アプリ</span></p>
         <div class="section-heading">
           <div class="sub" style="margin-bottom:8px;">PRODUCTS</div>
           <h2 style="font-family:'Noto Serif JP',serif; font-size:clamp(1.8rem,3vw,2.4rem);">公開中・準備中の教育支援アプリ</h2>
@@ -704,6 +724,11 @@
       BOOKS (書籍)
     =================================================== -->
     <section id="books" class="section" style="background:#f7f3ea; padding:72px 0;">
+      <div class="container home-books-head">
+        <p class="home-chapter"><span class="home-chapter__no">05</span><span class="home-chapter__name">本</span></p>
+        <h2>磐田井の本</h2>
+        <p>教育現場40年の実務を、すぐ使える形にまとめた本です。</p>
+      </div>
       <div class="container" style="display:flex; flex-wrap:wrap; gap:40px; align-items:center; justify-content:center; margin-bottom:56px; padding-bottom:48px; border-bottom:1px solid rgba(8,33,54,0.12);">
         <a href="/books/tannin-handbook/" style="flex:0 0 auto;">
           <img src="/assets/images/books/tannin-handbook-cover.webp" alt="書籍 小学校学級経営『担任の実務ハンドブック』の表紙" loading="lazy" style="width:230px; max-width:60vw; height:auto; border-radius:6px; box-shadow:0 12px 32px rgba(8,33,54,.22);">
@@ -761,7 +786,7 @@
     
 
     <!-- 教育計画システム 無料モニター・製品版案内 -->
-    <section class="section">
+    <section class="section home-monitor-section">
       <div class="container monitor-panel" style="max-width:800px; margin:0 auto; padding:48px 36px; text-align:center; background:linear-gradient(135deg,#071326 0%,#0f172a 100%); border-radius:24px; border:1px solid rgba(245,158,11,0.3);">
         <div class="hero-kicker-pill" style="margin-bottom:16px;">MONITOR & PRODUCT</div>
         <h2 style="color:#fff; margin-bottom:20px; font-family:'Noto Serif JP',serif;">無料モニター版をVectorで公開中</h2>
@@ -782,6 +807,7 @@
     =================================================== -->
     <section id="about" class="about-us-section">
       <div class="container">
+        <p class="home-chapter"><span class="home-chapter__no">06</span><span class="home-chapter__name">私たちについて</span></p>
         <div class="about-us-grid">
           <div class="about-us-copy">
             <span class="section-kicker-gold" style="color:var(--gold2); border-color:rgba(237,217,150,0.3); background:rgba(237,217,150,0.1);">ABOUT US</span>
@@ -837,6 +863,7 @@
     =================================================== -->
     <section id="faq" class="faq-section">
       <div class="container">
+        <p class="home-chapter"><span class="home-chapter__no">07</span><span class="home-chapter__name">よくある質問</span></p>
         <div class="section-header-column">
           <span class="section-kicker-gold">FAQ</span>
           <h2 class="section-title-column">よくある質問</h2>
@@ -949,7 +976,7 @@
   <script src="/assets/site.js?v=homepage-products-final-1"></script>
   <script src="/assets/js/contact-form.js" defer></script>
   <script src="/assets/js/columns.js?v=20261130-links"></script>
-<script src="/assets/js/home-hero-desk.js?v=20261205c" defer></script>
+<script src="/assets/js/home-hero-desk.js?v=20261206a" defer></script>
   <script src="/assets/js/external-links.js?v=20261130" defer></script>
 </body>
 </html>
