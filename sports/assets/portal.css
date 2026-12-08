@@ -35,7 +35,7 @@ h1 span { display: block; color: var(--accent); }
 .sports { display: grid; grid-template-columns: repeat(12,minmax(0,1fr)); gap: 12px; }
 .sport { grid-column: span 4; border-top: 4px solid var(--sport-accent,var(--accent)); background: #202530; padding: clamp(1.1rem,2.5vw,1.8rem); min-height: 230px; display: flex; flex-direction: column; align-items: flex-start; }
 .sport:nth-child(1),.sport:nth-child(2) { grid-column: span 6; min-height: 270px; background: linear-gradient(125deg,#27384a,#191d25); }
-.sport:last-child { grid-column: span 8; }
+.sport:last-child { grid-column: span 4; }
 .sport h3 { font-size: clamp(1.45rem,3vw,2.3rem); margin: .3rem 0; line-height: 1.25; }
 .sport p { margin: .5rem 0; color: var(--muted); }
 .num { font-size: .75rem; font-weight: 850; color: var(--sport-accent,var(--accent)); letter-spacing: .09em; }
@@ -84,7 +84,7 @@ footer { border-top: 1px solid var(--line); padding: 2rem 0; color: var(--muted)
 .sport-rail { background:#141c28; border-bottom:1px solid #39424e; padding:1.4rem 0 1.8rem; }
 .sport-rail h2 { font-size:1.1rem; margin:0 0 .9rem; }
 .sport-rail h2 span { color:var(--muted); font-size:.7rem; letter-spacing:.14em; margin-left:.65rem; }
-.rail-grid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:8px; }
+.rail-grid { display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:8px; }
 .rail-grid a { position:relative; min-width:0; display:flex; flex-direction:column; align-items:flex-start; justify-content:flex-end; min-height:132px; padding:1rem .7rem; border:1px solid #414d5d; border-bottom:4px solid var(--rail-accent); background:linear-gradient(160deg,#27384a,#151b25); }
 .rail-grid a:hover { background:#344356; border-color:var(--rail-accent); }
 .rail-grid strong { line-height:1.35; font-size:clamp(.9rem,1.35vw,1.15rem); margin:.5rem 0 .15rem; }
