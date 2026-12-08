@@ -21,3 +21,9 @@ root.querySelector('[data-rotate]').addEventListener('click',()=>{const next=val
 root.querySelector('[data-reset]').addEventListener('click',()=>{values=initial.slice();count=0;render();});
 });
 document.querySelectorAll('[data-score]').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const n=Number(d.get('one'))+2*Number(d.get('two'))+3*Number(d.get('three'));form.querySelector('[data-score-result]').textContent='合計'+n+'点';}));
+
+document.querySelectorAll('[data-sumo-log]').forEach(form=>{
+ const days=form.querySelector('[data-sumo-days]');
+ for(let i=1;i<=15;i++){const label=document.createElement('label');label.textContent=i+'日目：取組・決まり手・感想';const input=document.createElement('input');input.type='text';input.name='day'+i;input.maxLength=300;input.style.width='100%';input.style.padding='.65rem';label.appendChild(input);days.appendChild(label);}
+ form.addEventListener('submit',event=>{event.preventDefault();const data=new FormData(form);const quote=value=>'"'+String(value).replace(/^[\s\uFEFF]*[=+\-@]/,"'$&").replaceAll('"','""')+'"';const rows=['日目,観戦メモ',...Array.from({length:15},(_,i)=>(i+1)+','+quote(data.get('day'+(i+1))||''))];const url=URL.createObjectURL(new Blob(['\uFEFF'+rows.join('\r\n')],{type:'text/csv;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='bantai-sumo-watch-log.csv';document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);form.querySelector('[data-log-status]').textContent='CSV保存処理を開始しました。';});
+});
