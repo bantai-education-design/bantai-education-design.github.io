@@ -78,3 +78,26 @@ footer { border-top: 1px solid var(--line); padding: 2rem 0; color: var(--muted)
   .feature { grid-template-columns: 1fr; }
   .feature article { min-height: 0; }
 }
+
+/* Editorial navigation, adapted from the approved direction mockup.
+   Images will be added only after asset review; this layer is usable without them. */
+.sport-rail { background:#141c28; border-bottom:1px solid #39424e; padding:1.4rem 0 1.8rem; }
+.sport-rail h2 { font-size:1.1rem; margin:0 0 .9rem; }
+.sport-rail h2 span { color:var(--muted); font-size:.7rem; letter-spacing:.14em; margin-left:.65rem; }
+.rail-grid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:8px; }
+.rail-grid a { position:relative; min-width:0; display:flex; flex-direction:column; align-items:flex-start; justify-content:flex-end; min-height:132px; padding:1rem .7rem; border:1px solid #414d5d; border-bottom:4px solid var(--rail-accent); background:linear-gradient(160deg,#27384a,#151b25); }
+.rail-grid a:hover { background:#344356; border-color:var(--rail-accent); }
+.rail-grid strong { line-height:1.35; font-size:clamp(.9rem,1.35vw,1.15rem); margin:.5rem 0 .15rem; }
+.rail-grid small { font-size:.59rem; letter-spacing:.06em; color:var(--rail-accent); }
+.rail-number { font-size:.72rem; color:var(--rail-accent); font-weight:800; }
+.rail-arrow { position:absolute; right:.65rem; top:.55rem; color:var(--rail-accent); }
+.discovery-nav { background:#f3f4f6; color:#101218; padding:1.5rem 0; }
+.discovery-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:1px; background:#c7ced7; border:1px solid #c7ced7; }
+.discovery-grid a { display:grid; grid-template-columns:1fr auto; gap:.2rem .6rem; align-content:center; padding:1.3rem 1rem; background:#fff; min-width:0; }
+.discovery-grid a:hover { background:#e9edf3; }
+.discovery-grid strong,.discovery-grid small,.discovery-number { grid-column:1/-1; }
+.discovery-grid small { color:#495260; font-size:.8rem; }
+.discovery-grid a>span:last-child { grid-column:2; color:#9f2c12; }
+.discovery-number { font-size:.75rem; font-weight:900; color:#9f2c12; letter-spacing:.1em; }
+@media(max-width:1000px){.rail-grid{grid-template-columns:repeat(4,minmax(0,1fr));}.discovery-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:600px){.rail-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.rail-grid a{min-height:105px}.rail-grid strong{font-size:1rem}.discovery-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.discovery-grid a{padding:1rem .7rem}.sport-rail h2 span{display:block;margin-left:0}}
