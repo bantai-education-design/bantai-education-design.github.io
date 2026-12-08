@@ -1,0 +1,1 @@
+document.getElementById('sports-quiz').addEventListener('submit',function(e){e.preventDefault();const answer=new FormData(this).get('answer');document.getElementById('quiz-result').textContent=answer==='a'?'正解！ 三種目の違いを知ると観戦がさらに面白くなります。':'もう一度挑戦してみましょう。答えと解説も開けます。';});
