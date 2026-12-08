@@ -13,3 +13,11 @@ if (menu) {
     if (menu.open && !menu.contains(event.target)) menu.open = false;
   });
 }
+
+document.querySelectorAll('[data-rotation]').forEach(root=>{
+const cells=[...root.querySelectorAll('.rotation-court span')]; const initial=[4,3,2,5,6,1];const cycle=[0,1,2,5,4,3];let values=initial.slice(),count=0;
+function render(){cells.forEach((cell,i)=>cell.textContent=values[i]);root.querySelector('[data-rotation-status]').textContent='移動回数：'+count;}
+root.querySelector('[data-rotate]').addEventListener('click',()=>{const next=values.slice();cycle.forEach((idx,i)=>next[cycle[(i+1)%6]]=values[idx]);values=next;count++;render();});
+root.querySelector('[data-reset]').addEventListener('click',()=>{values=initial.slice();count=0;render();});
+});
+document.querySelectorAll('[data-score]').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const n=Number(d.get('one'))+2*Number(d.get('two'))+3*Number(d.get('three'));form.querySelector('[data-score-result]').textContent='合計'+n+'点';}));
