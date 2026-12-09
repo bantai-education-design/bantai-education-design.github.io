@@ -16,7 +16,7 @@ if (menu) {
 
 document.querySelectorAll('[data-rotation]').forEach(root=>{
 const cells=[...root.querySelectorAll('.rotation-court span')]; const initial=[4,3,2,5,6,1];const cycle=[0,1,2,5,4,3];let values=initial.slice(),count=0;
-function render(){cells.forEach((cell,i)=>cell.textContent=values[i]);root.querySelector('[data-rotation-status]').textContent='移動回数：'+count;}
+function render(){cells.forEach((cell,i)=>cell.textContent=values[i]);root.querySelector('[data-rotation-status]').textContent='移動回数：'+count+'／次のサーバー：選手'+values[5];}
 root.querySelector('[data-rotate]').addEventListener('click',()=>{const next=values.slice();cycle.forEach((idx,i)=>next[cycle[(i+1)%6]]=values[idx]);values=next;count++;render();});
 root.querySelector('[data-reset]').addEventListener('click',()=>{values=initial.slice();count=0;render();});
 });
@@ -33,3 +33,5 @@ event.preventDefault();if(!form.reportValidity())return;const d=new FormData(for
 }));
 
 document.querySelectorAll('[data-skate-score]').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const cents=n=>Math.round(Number(d.get(n))*100);const total=cents('tes')+cents('pcs')-cents('deduction');form.querySelector('[data-skate-result]').textContent='合計：'+(total/100).toFixed(2)+'点';}));
+
+document.querySelectorAll('[data-rally-case]').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const answer=new FormData(form).get('choice');form.querySelector('[data-rally-result]').textContent=answer===form.dataset.correct?'正解。観戦のポイントも確認しましょう。':'別の選択肢も考え、観戦のポイントを確認しましょう。';form.querySelector('details').open=true;}));
