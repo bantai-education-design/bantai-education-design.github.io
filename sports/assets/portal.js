@@ -35,3 +35,13 @@ event.preventDefault();if(!form.reportValidity())return;const d=new FormData(for
 document.querySelectorAll('[data-skate-score]').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const cents=n=>Math.round(Number(d.get(n))*100);const total=cents('tes')+cents('pcs')-cents('deduction');form.querySelector('[data-skate-result]').textContent='合計：'+(total/100).toFixed(2)+'点';}));
 
 document.querySelectorAll('[data-rally-case]').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const answer=new FormData(form).get('choice');form.querySelector('[data-rally-result]').textContent=answer===form.dataset.correct?'正解。観戦のポイントも確認しましょう。':'別の選択肢も考え、観戦のポイントを確認しましょう。';form.querySelector('details').open=true;}));
+
+const sportSearch=document.getElementById('sport-search');
+if(sportSearch){
+ const input=document.getElementById('sport-query'),status=document.getElementById('sport-count');
+ const cards=[...document.querySelectorAll('#sports .sport')];
+ const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,ch=>String.fromCharCode(ch.charCodeAt(0)-0x60));
+ const index=cards.map(card=>normalize(card.textContent+' '+card.dataset.searchTerms));
+ function filter(){const words=normalize(input.value).trim().split(/\s+/).filter(Boolean);let count=0;cards.forEach((card,i)=>{const match=words.every(w=>index[i].includes(w));card.hidden=!match;if(match)count++;});status.textContent=count?count+'競技を表示':'該当する競技がありません。別のキーワードをお試しください。';}
+ input.addEventListener('input',filter);document.getElementById('sport-clear').addEventListener('click',()=>{input.value='';filter();input.focus();});sportSearch.hidden=false;filter();
+}
