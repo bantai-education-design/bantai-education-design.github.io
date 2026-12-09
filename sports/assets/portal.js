@@ -31,3 +31,5 @@ document.querySelectorAll('[data-sumo-log]').forEach(form=>{
 document.querySelectorAll('[data-gap-lab]').forEach(form=>form.addEventListener('submit',event=>{
 event.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const gap=Number(d.get('gap')),distance=Number(d.get('distance')),front=Number(d.get('front')),chase=Number(d.get('chase'));const delta=distance*(chase-front),end=gap+delta;const fmt=n=>String(Math.round(Math.abs(n)*10)/10);const change=delta<0?fmt(delta)+'秒短縮':delta>0?fmt(delta)+'秒拡大':'差の変化なし';form.querySelector('[data-gap-result]').textContent=(end<0?'追うチームが'+fmt(end)+'秒先行':end===0?'同着相当':'区間終了時：'+fmt(end)+'秒差')+'（'+change+'）';
 }));
+
+document.querySelectorAll('[data-skate-score]').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const cents=n=>Math.round(Number(d.get(n))*100);const total=cents('tes')+cents('pcs')-cents('deduction');form.querySelector('[data-skate-result]').textContent='合計：'+(total/100).toFixed(2)+'点';}));
