@@ -4,7 +4,7 @@
   "menuToggle": true,
   "outputPath": "books/index.html",
   "pageTitle": "書籍 | Ban.Tai Education Design",
-  "metaDescription": "Ban.Tai Education Designの書籍。『言葉からわかるAI入門』、小学校学級経営『担任の実務ハンドブック』などをご紹介します。",
+  "metaDescription": "Ban.Tai Education Designの書籍。Kindle版『体操大全&観戦ガイド』、小学校学級経営『担任の実務ハンドブック』、『言葉からわかるAI入門』などをご紹介します。",
   "navLinks": [
     {
       "href": "/",
@@ -44,6 +44,71 @@
       "kicker": "Books",
       "heading": "書籍",
       "lead": "教育と技術を、わかりやすい言葉で。AIの入門書から学校の実務書まで、読み手が一歩を踏み出せる書籍を届けます。"
+    },
+    {
+      "type": "imageText",
+      "id": "gymnastics-guide",
+      "imagePosition": "left",
+      "background": "linear-gradient(145deg,#edf3f9 0%,#fff9ee 100%)",
+      "containerStyle": "align-items:center; gap:clamp(18px,4vw,48px);",
+      "image": {
+        "src": "/assets/images/books/gymnastics-guide-cover.webp",
+        "alt": "Kindle版『体操大全&観戦ガイド』の表紙"
+      },
+      "badge": "Kindle版 発売中",
+      "headingLines": [
+        "体操大全&観戦ガイド"
+      ],
+      "paragraphs": [
+        {
+          "text": "2025-2028新採点規則対応・観戦決定版",
+          "style": "color:#475569;font-size:.95em;"
+        },
+        {
+          "text": "同じ14.800点。どうして順位が違った？",
+          "style": "font-size:1.18em;font-weight:700;"
+        },
+        "着地がきれいに決まったのに、なぜ点が伸びなかったのか。鉄棒の離れ技は、どこが難しいのか。公式採点表と技の図解を手がかりに、次の演技で見るところがわかる観戦ガイドです。",
+        "男子6種目・女子4種目の見どころから、五輪・世界選手権・日本の主要大会の記録まで。学校の鉄棒や跳び箱で見覚えのある動きからも読み始められ、親子で中継を見るときには巻末の用語辞典が役立ちます。",
+        {
+          "text": "著者　磐田井 ｜ Ban.Tai SPORTS SERIES 08 ｜ Kindle版 1,480円（税込）",
+          "style": "color:#475569;font-size:.95em;"
+        }
+      ],
+      "actions": [
+        {
+          "class": "btn btn-primary",
+          "href": "https://www.amazon.co.jp/dp/B0HVBWG8FM",
+          "label": "AmazonでKindle版を見る",
+          "attrs": {
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        },
+        {
+          "class": "btn btn-secondary",
+          "href": "#gymnastics-guide-samples",
+          "label": "本文の図解を見る"
+        }
+      ],
+      "actionsStyle": "flex-wrap:wrap;"
+    },
+    {
+      "type": "imageGallery",
+      "id": "gymnastics-guide-samples",
+      "heading": "本文から見る、体操観戦のポイント",
+      "images": [
+        {
+          "src": "/assets/images/books/gymnastics-guide-score.webp",
+          "alt": "本文掲載図。公式採点表の読み方と得点欄の見方",
+          "wrapClass": "visual"
+        },
+        {
+          "src": "/assets/images/books/gymnastics-guide-womens-events.webp",
+          "alt": "本文掲載図。女子4種目の器械規格と見どころ",
+          "wrapClass": "visual"
+        }
+      ]
     },
     {
       "type": "imageText",
