@@ -42,6 +42,6 @@ if(sportSearch){
  const cards=[...document.querySelectorAll('#sports .sport')];
  const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,ch=>String.fromCharCode(ch.charCodeAt(0)-0x60));
  const index=cards.map(card=>normalize(card.textContent+' '+card.dataset.searchTerms));
- function filter(){const words=normalize(input.value).trim().split(/\s+/).filter(Boolean);let count=0;cards.forEach((card,i)=>{const match=words.every(w=>index[i].includes(w));card.hidden=!match;if(match)count++;});status.textContent=count?count+'競技を表示':'該当する競技がありません。別のキーワードをお試しください。';}
+ function filter(){const words=normalize(input.value).trim().split(/\s+/).filter(Boolean);let count=0;cards.forEach((card,i)=>{const match=words.every(w=>w==='さーぶ'?normalize(card.dataset.searchTerms).split(/\s+/).includes(w):index[i].includes(w));card.hidden=!match;if(match)count++;});status.textContent=count?count+'競技を表示':'該当する競技がありません。別のキーワードをお試しください。';}
  input.addEventListener('input',filter);document.getElementById('sport-clear').addEventListener('click',()=>{input.value='';filter();input.focus();});sportSearch.hidden=false;filter();
 }
