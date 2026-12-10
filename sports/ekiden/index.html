@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>駅伝｜Ban.Tai SPORTS</title>
+  <meta name="description" content="区間適性や時間差の見方、大学駅伝データベース連携、ペース差シミュレーターを備えた駅伝観戦ガイド。">
+  <link rel="canonical" href="https://bantai-education-design.github.io/sports/ekiden/">
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ban.Tai Education Design">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="駅伝｜Ban.Tai SPORTS">
+  <meta property="og:description" content="区間適性や時間差の見方、大学駅伝データベース連携、ペース差シミュレーターを備えた駅伝観戦ガイド。">
+  <meta property="og:url" content="https://bantai-education-design.github.io/sports/ekiden/">
+  <meta property="og:image" content="https://bantai-education-design.github.io/assets/images/books/sports-preview/vol-03.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="駅伝｜Ban.Tai SPORTS">
+  <meta name="twitter:description" content="区間適性や時間差の見方、大学駅伝データベース連携、ペース差シミュレーターを備えた駅伝観戦ガイド。">
+  <meta name="twitter:image" content="https://bantai-education-design.github.io/assets/images/books/sports-preview/vol-03.webp">
+  <link rel="stylesheet" href="/sports/assets/portal.css">
+  <link rel="stylesheet" href="/sports/assets/guide.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
+  <script>
+    (function() {
+      try {
+        var url = new URL(window.location.href);
+        var adminParam = url.searchParams.get('bantai_admin');
+        if (adminParam === 'true') {
+          localStorage.setItem('bantai_admin', 'true');
+        } else if (adminParam === 'clear') {
+          localStorage.removeItem('bantai_admin');
+        }
+        if (adminParam !== null) {
+          url.searchParams.delete('bantai_admin');
+          var cleanSearch = url.searchParams.toString();
+          var newUrl = url.pathname + (cleanSearch ? '?' + cleanSearch : '') + url.hash;
+          window.history.replaceState(null, '', newUrl);
+        }
+      } catch (e) {}
+      var isLocal = window.location.hostname === 'localhost' ||
+                    window.location.hostname === '127.0.0.1' ||
+                    window.location.protocol === 'file:';
+      var isExcluded = false;
+      try {
+        isExcluded = localStorage.getItem('bantai_admin') === 'true';
+      } catch (e) {}
+      if (isLocal || isExcluded) {
+        window['ga-disable-G-KPGJ0R2KXR'] = true;
+      }
+    })();
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KPGJ0R2KXR');
+  </script>
+  <script src="/assets/js/analytics-events.js" defer></script>
+</head>
+<body style="--guide-accent:#ffc06b">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="sports-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/sports/">Ban.Tai <b>SPORTS</b></a>
+      <nav class="quick-nav" aria-label="主要メニュー">
+        <a href="/sports/#sports">競技一覧</a>
+        <a href="/sports/#calendar">大会日程</a>
+        <a href="/sports/#records">大会・記録</a>
+        <a href="/sports/#books">書籍</a>
+        <a href="/books/">書籍一覧</a>
+      </nav>
+      <details class="site-menu">
+        <summary>メニュー <span aria-hidden="true">☰</span></summary>
+        <div class="menu-panel">
+          <nav aria-label="全メニュー">
+            <div class="menu-home">
+              <a href="/sports/">スポーツHOME <span aria-hidden="true">›</span></a>
+            </div>
+            <div class="menu-groups">
+              <section aria-label="競技から探す">
+                <h2>競技から探す</h2>
+                <div class="menu-links">
+                <a href="/sports/fencing/"><span class="menu-no">01</span>フェンシング<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/sumo/"><span class="menu-no">02</span>大相撲<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/ekiden/" aria-current="page"><span class="menu-no">03</span>駅伝<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/figure-skating/"><span class="menu-no">04</span>フィギュアスケート<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/volleyball/"><span class="menu-no">05</span>バレーボール<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/basketball/"><span class="menu-no">06</span>バスケットボール<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/badminton/"><span class="menu-no">07</span>バドミントン<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/gymnastics/"><span class="menu-no">08</span>体操<span aria-hidden="true" class="menu-arrow">›</span></a>
+                </div>
+              </section>
+              <section aria-label="目的から探す">
+                <h2>目的から探す</h2>
+                <div class="menu-links">
+                  <a href="/sports/#features">特集・読みもの<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/#calendar">大会日程<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/#records">大会・記録<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/databases/">学校・大学DB<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/#quiz">クイズ<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/#books">スポーツ書籍<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/books/">書籍一覧<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/reader-resources/">読者特典の準備状況<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/">公式HP<span aria-hidden="true" class="menu-arrow">›</span></a>
+                </div>
+              </section>
+            </div>
+          </nav>
+        </div>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    <nav class="wrap breadcrumb" aria-label="現在の位置">
+      <a href="/sports/">スポーツHOME</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">駅伝</span>
+    </nav>
+    <nav class="wrap guide-local" aria-label="競技ページ内">
+      <a href="#watch">観戦ガイド</a>
+      <a href="#db">大学駅伝DB</a>
+      <a href="#challenge">クイズ・沿道観戦</a>
+      <a href="#gap-lab">時間差体験</a>
+      <a href="#official-records">公式記録</a>
+      <a href="#books">関連書籍</a>
+    </nav>
+    <section class="guide-intro">
+      <div class="wrap guide-intro-grid">
+        <div>
+          <p class="eyebrow">EKIDEN / WATCH SMARTER</p>
+          <h1>駅伝</h1>
+          <p class="lead">ひとりの走りが、チーム全体の物語をつくる。</p>
+          <a class="button" href="#watch">観戦のポイントへ ↓</a>
+        </div>
+        <aside class="guide-intro-visual" aria-label="駅伝 関連ビジュアル">
+          <img src="/assets/images/books/sports-preview/vol-03.webp" alt="駅伝完全ガイドの刊行予告表紙" width="640" height="960" decoding="async">
+          <p class="guide-intro-caption">VOL.03 刊行予定デザイン（変更となる場合があります）</p>
+          <a class="guide-intro-visual-link" href="#books">関連書籍を見る ↓</a>
+        </aside>
+      </div>
+    </section>
+    <section class="section light" id="watch">
+      <div class="wrap">
+        <p class="eyebrow">01 / WATCH</p>
+        <h2>順位だけでは見えない駅伝。</h2>
+        <div class="guide-grid">
+          <article><h3>区間の適性</h3><p>距離、坂、曲がり角、気象条件など、区間の特徴と選手の走りを見比べる。</p></article>
+          <article><h3>時間差</h3><p>順位が同じでも、前後のチームとの差が広がったか縮まったかでレースの展開は異なる。</p></article>
+          <article><h3>たすきの受け渡し</h3><p>中継所ではチームの総合経過と区間の走りを分けて見る。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="db">
+      <div class="wrap">
+        <p class="eyebrow">02 / RECORDS</p>
+        <h2>記録からチームを知る。</h2>
+        <p>過去大会の結果や大学の記録を、既存の大学駅伝DBで調べることができます。</p>
+        <div class="links">
+          <a href="/tools/university-database/ekiden/">大学駅伝DB →<small>大会・大学の記録を調べる</small></a>
+          <a href="/tools/university-database/">全国大学DB →<small>大学情報を調べる</small></a>
+          <a href="/tools/school-database/awards/">全国大会実績校 →<small>高校・中学校の大会実績を検索</small></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light" id="challenge">
+      <div class="wrap">
+        <p class="eyebrow">03 / CHALLENGE</p>
+        <h2>時間差を読む。</h2>
+        <div class="guide-question">
+          <p>架空の例：あるチームは区間開始時に先頭から60秒差、区間終了時には40秒差でした。何秒縮めたでしょう？</p>
+          <details>
+            <summary>答えを開く</summary>
+            <p>20秒。60−40＝20秒です。順位の変化がなくても、先頭との差が縮まれば追い上げが進んだことが分かります。</p>
+          </details>
+        </div>
+        <h3>沿道観戦の基本</h3>
+        <p>大会主催者、警察、公共交通機関が発表する最新案内を確認し、指定された観戦場所と交通規制を守ってください。車や自転車による追走は推奨しません。</p>
+        <p class="note">具体的な区間地図・大会日程・交通規制の最新情報は、各大会主催者の公式発表をご確認ください。</p>
+      </div>
+    </section>
+
+    <section class="section" id="gap-lab">
+      <div class="wrap">
+        <p class="eyebrow">04 / RACE LAB</p>
+        <h2>順位の裏側を、時間差から読む。</h2>
+        <p>架空の区間を設定し、前を走るチームとの差がどう変化するか試します。実際の大会予測ではありません。</p>
+        <form class="guide-question" data-gap-lab>
+          <label>区間開始時の差（秒）<input name="gap" type="number" min="0" max="3600" value="60" required></label>
+          <label>区間距離（km）<input name="distance" type="number" min="0.1" max="50" step="0.1" value="20" required></label>
+          <label>前のチームのペース（秒/km）<input name="front" type="number" min="120" max="600" value="180" required></label>
+          <label>追うチームのペース（秒/km）<input name="chase" type="number" min="120" max="600" value="178" required></label>
+          <button type="submit" class="button">時間差を計算する</button>
+          <p role="status" data-gap-result>区間終了時：20秒差（40秒短縮）</p>
+          <p class="note">一定ペースを仮定した学習用計算です。坂、風、疲労などは反映しません。</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section light" id="official-records">
+      <div class="wrap">
+        <p class="eyebrow">05 / RESEARCH</p>
+        <h2>公式記録から、大学の物語へ。</h2>
+        <div class="links">
+          <a href="https://www.hakone-ekiden.jp/course/" target="_blank" rel="noopener noreferrer">箱根駅伝公式コース紹介 ↗</a>
+          <a href="https://www.hakone-ekiden.jp/record/sections.php" target="_blank" rel="noopener noreferrer">箱根駅伝公式区間記録 ↗</a>
+          <a href="/tools/university-database/ekiden/">Ban.Tai 大学駅伝DB →</a>
+          <a href="/tools/university-database/">全国大学DB →</a>
+        </div>
+        <p class="note">公式リンク確認日：2026年12月9日。記録は大会のコース変更や年度の違いに注意して比較してください。</p>
+      </div>
+    </section>
+
+    <section class="section" id="books">
+      <div class="wrap">
+        <p class="eyebrow">BOOKS &amp; LEARNING</p>
+        <h2>さらに深く知る。</h2>
+        <article class="guide-book-card">
+          <div class="guide-book-cover">
+            <img src="/assets/images/books/sports-preview/vol-03.webp" alt="駅伝完全ガイドの刊行予告表紙" width="640" height="960" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <span class="guide-book-badge">Ban.Tai SPORTS SERIES 03 ｜ 刊行予定</span>
+            <h3>駅伝完全ガイド</h3>
+            <p>たすきがつなぐチーム戦略</p>
+            <p>区間配置、時間差、大学駅伝の記録からレース全体の流れを読み解く観戦ガイドを準備しています。</p>
+            <p class="note">※掲載している表紙は刊行予定のデザインです。正式刊行時には、表紙・書名・副題・内容等が変更になる場合があります。発売日は確定次第お知らせします。</p>
+            <div class="guide-book-actions">
+              <a class="button" href="/books/#sports-preview">書籍一覧で詳細を見る →</a>
+              <a class="record-link" href="/sports/reader-resources/#ekiden">読者特典の準備状況 →</a>
+            </div>
+          </div>
+        </article>
+        <div class="guide-siblings">
+          <h3>ほかの競技を見る</h3>
+          <div class="guide-siblings-grid">
+          <a href="/sports/fencing/" style="--sib-accent:#c6ccff"><span class="guide-siblings-no">01</span><span>フェンシング</span></a>
+          <a href="/sports/sumo/" style="--sib-accent:#ff927a"><span class="guide-siblings-no">02</span><span>大相撲</span></a>
+          <a href="/sports/ekiden/" style="--sib-accent:#ffc06b" aria-current="page"><span class="guide-siblings-no">03</span><span>駅伝</span></a>
+          <a href="/sports/figure-skating/" style="--sib-accent:#9eddf8"><span class="guide-siblings-no">04</span><span>フィギュアスケート</span></a>
+          <a href="/sports/volleyball/" style="--sib-accent:#f8cf65"><span class="guide-siblings-no">05</span><span>バレーボール</span></a>
+          <a href="/sports/basketball/" style="--sib-accent:#ff9c61"><span class="guide-siblings-no">06</span><span>バスケットボール</span></a>
+          <a href="/sports/badminton/" style="--sib-accent:#a7e7b0"><span class="guide-siblings-no">07</span><span>バドミントン</span></a>
+          <a href="/sports/gymnastics/" style="--sib-accent:#e6b1ff"><span class="guide-siblings-no">08</span><span>体操</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="sports-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Ban.Tai <b>SPORTS</b></p>
+          <p class="footer-note">競技のルール・技・採点・歴史と学校・大学データベースをつなぎ、スポーツ観戦の入口を広げる Ban.Tai Education Design の公式スポーツポータルです。</p>
+        </div>
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="/sports/">スポーツHOME</a>
+          <a href="/books/">書籍一覧</a>
+          <a href="/sports/reader-resources/">読者特典準備</a>
+          <a href="/databases/">データベース</a>
+          <a href="/">Ban.Tai 公式HP</a>
+          <a href="/contact/">お問い合わせ</a>
+          <a href="/legal/">利用規約・免責事項</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© Ban.Tai Education Design.</span>
+        <a class="back-top" href="#main">ページ上部へ ↑</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/sports/assets/portal.js" defer></script>
+</body>
+</html>
