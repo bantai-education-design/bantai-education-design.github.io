@@ -4,7 +4,7 @@
   "menuToggle": true,
   "outputPath": "books/index.html",
   "pageTitle": "書籍 | Ban.Tai Education Design",
-  "metaDescription": "Ban.Tai Education Designの書籍。『言葉からわかるAI入門』、小学校学級経営『担任の実務ハンドブック』などをご紹介します。",
+  "metaDescription": "Ban.Tai Education Designの書籍。Kindle版『体操大全&観戦ガイド』、小学校学級経営『担任の実務ハンドブック』、『言葉からわかるAI入門』などをご紹介します。",
   "navLinks": [
     {
       "href": "/",
@@ -43,7 +43,125 @@
       "class": "page-hero",
       "kicker": "Books",
       "heading": "書籍",
-      "lead": "教育と技術を、わかりやすい言葉で。AIの入門書から学校の実務書まで、読み手が一歩を踏み出せる書籍を届けます。"
+      "lead": "学校の実務、AI、スポーツ観戦。気になる一冊をお選びください。"
+    },
+    {
+      "type": "narrowTextBox",
+      "class": "sports-series-intro",
+      "containerClass": "container",
+      "headingTag": "h2",
+      "heading": "Ban.Tai SPORTS SERIES",
+      "paragraphs": [
+        {
+          "html": "<img class=\"sports-catalog-logo\" src=\"/assets/images/books/sports-preview/series-logo.png\" alt=\"Ban.Tai SPORTS SERIES 正式ロゴ\" width=\"1270\" height=\"424\">"
+        },
+        {
+          "html": "<strong>好きな競技の中継を、もう一歩深く楽しむ。</strong>"
+        },
+        "Ban.Tai SPORTS SERIESは、技のどこが難しいのか、勝敗を分けたのは何かを、図解と実際の記録から読み解く観戦シリーズです。競技が歩んできた歴史もたどりながら、初めて見る人には観戦の入口を、ファンには次の大会で確かめたい見どころを届けます。",
+        {
+          "html": "<a class=\"btn btn-primary\" href=\"/sports/\">Ban.Tai SPORTS 観戦ガイドを見る</a>",
+          "class": "sports-series-cta"
+        }
+      ]
+    },
+    {
+      "type": "imageText",
+      "id": "gymnastics-guide",
+      "imagePosition": "left",
+      "background": "linear-gradient(145deg,#edf3f9 0%,#fff9ee 100%)",
+      "containerStyle": "align-items:center; gap:clamp(18px,4vw,48px);",
+      "image": {
+        "src": "/assets/images/books/gymnastics-guide-cover.webp",
+        "alt": "Kindle版『体操大全&観戦ガイド』の表紙"
+      },
+      "badge": "Kindle版 発売中",
+      "headingLines": [
+        "体操大全&観戦ガイド"
+      ],
+      "paragraphs": [
+        {
+          "text": "2025-2028新採点規則対応・観戦決定版",
+          "style": "color:#475569;font-size:.95em;"
+        },
+        {
+          "text": "同じ14.800点。公式採点表を読むと、順位が分かれた理由が見えてきます。",
+          "style": "font-weight:700;"
+        },
+        "2025–2028年版採点規則を軸に、難度と出来栄えの違い、着地の加点、男女10種目の代表技を図解。学校の鉄棒や跳び箱で見覚えのある動きを入口に、親子でも中継を楽しめます。五輪・世界選手権などの記録と、観戦中に引ける用語辞典も収録。",
+        {
+          "text": "著者　磐田井 ｜ Ban.Tai SPORTS SERIES 08 ｜ Kindle版 1,480円（税込）",
+          "style": "color:#475569;font-size:.95em;"
+        }
+      ],
+      "actions": [
+        {
+          "class": "btn btn-primary",
+          "href": "https://www.amazon.co.jp/dp/B0HVBWG8FM",
+          "label": "AmazonでKindle版を見る",
+          "attrs": {
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        },
+        {
+          "class": "btn btn-secondary",
+          "href": "/sports/gymnastics/",
+          "label": "無料の体操観戦ガイドを見る"
+        }
+      ],
+      "actionsStyle": "flex-wrap:wrap;"
+    },
+    {
+      "type": "imageGallery",
+      "id": "gymnastics-guide-samples",
+      "heading": "本文から見る、体操観戦のポイント",
+      "images": [
+        {
+          "src": "/assets/images/books/gymnastics-guide-score.webp",
+          "alt": "本文掲載図。公式採点表の読み方と得点欄の見方",
+          "wrapClass": "visual"
+        },
+        {
+          "src": "/assets/images/books/gymnastics-guide-womens-events.webp",
+          "alt": "本文掲載図。女子4種目の器械規格と見どころ",
+          "wrapClass": "visual"
+        }
+      ]
+    },
+    {
+      "type": "imageGallery",
+      "id": "gymnastics-guide-characters",
+      "heading": "『体操大全&観戦ガイド』の案内キャラクター（全10体）",
+      "images": [
+        {
+          "src": "/assets/images/books/sports-preview/gymnastics-characters-01.jpg",
+          "alt": "Ban.Tai SPORTS SERIES 08 体操競技版 共通キャラクター設定 前半5体（基本競技者A・頭脳派競技者B・スピード派競技者C・ベテラン審判員・観戦初心者）",
+          "wrapClass": "visual"
+        },
+        {
+          "src": "/assets/images/books/sports-preview/gymnastics-characters-02.jpg",
+          "alt": "Ban.Tai SPORTS SERIES 08 体操競技版 共通キャラクター設定 後半5体（歴史案内人・記録係・用具職人・指導者・応援サポーター）",
+          "wrapClass": "visual"
+        }
+      ]
+    },
+    {
+      "type": "narrowTextBox",
+      "id": "sports-preview",
+      "class": "sports-preview-section",
+      "containerClass": "container",
+      "headingTag": "h2",
+      "heading": "今後の刊行・改訂ラインアップ",
+      "paragraphs": [
+        {
+          "html": "<span class=\"sports-preview-grid\"><span class=\"sports-preview-card\"><img src=\"/assets/images/books/sports-preview/vol-01.webp\" alt=\"フェンシング大全の刊行予告表紙\" width=\"640\" height=\"960\" loading=\"lazy\" decoding=\"async\"><span class=\"sports-preview-meta\">VOL. 01 ｜ 刊行予定</span><strong class=\"sports-preview-title\">フェンシング大全</strong><strong class=\"sports-preview-hook\">一瞬の攻防を読み解く</strong><span class=\"sports-preview-description\">フルーレ・エペ・サーブルの違い、技術、判定の理由を知る。</span><a class=\"sports-preview-link\" href=\"/sports/fencing/\">観戦ガイドを見る →</a></span><span class=\"sports-preview-card\"><img src=\"/assets/images/books/sports-preview/vol-02.webp\" alt=\"大相撲大全の刊行予告表紙\" width=\"640\" height=\"960\" loading=\"lazy\" decoding=\"async\"><span class=\"sports-preview-meta\">VOL. 02 ｜ 刊行予定</span><strong class=\"sports-preview-title\">大相撲大全</strong><strong class=\"sports-preview-hook\">土俵の一瞬に注目する</strong><span class=\"sports-preview-description\">決まり手、番付、力士の技と大相撲の歴史をたどる。</span><a class=\"sports-preview-link\" href=\"/sports/sumo/\">観戦ガイドを見る →</a></span><span class=\"sports-preview-card\"><img src=\"/assets/images/books/sports-preview/vol-03.webp\" alt=\"駅伝完全ガイドの刊行予告表紙\" width=\"640\" height=\"960\" loading=\"lazy\" decoding=\"async\"><span class=\"sports-preview-meta\">VOL. 03 ｜ 刊行予定</span><strong class=\"sports-preview-title\">駅伝完全ガイド</strong><strong class=\"sports-preview-hook\">たすきがつなぐチーム戦略</strong><span class=\"sports-preview-description\">区間配置、時間差、大学駅伝の記録からレースの流れを読む。</span><a class=\"sports-preview-link\" href=\"/sports/ekiden/\">観戦ガイドを見る →</a></span><span class=\"sports-preview-card\"><img src=\"/assets/images/books/sports-preview/vol-04.webp\" alt=\"バレーボール完全ガイドの刊行予告表紙\" width=\"640\" height=\"960\" loading=\"lazy\" decoding=\"async\"><span class=\"sports-preview-meta\">VOL. 04 ｜ 刊行予定</span><strong class=\"sports-preview-title\">バレーボール完全ガイド</strong><strong class=\"sports-preview-hook\">ボールの先にある戦術を見る</strong><span class=\"sports-preview-description\">サーブ、レシーブ、攻撃の連携とローテーションを理解する。</span><a class=\"sports-preview-link\" href=\"/sports/volleyball/\">観戦ガイドを見る →</a></span><span class=\"sports-preview-card\"><img src=\"/assets/images/books/sports-preview/vol-05.webp\" alt=\"バスケットボール完全ガイドの刊行予告表紙\" width=\"640\" height=\"960\" loading=\"lazy\" decoding=\"async\"><span class=\"sports-preview-meta\">VOL. 05 ｜ 刊行予定</span><strong class=\"sports-preview-title\">バスケットボール完全ガイド</strong><strong class=\"sports-preview-hook\">得点につながる動きを読む</strong><span class=\"sports-preview-description\">選手の位置取り、スクリーン、守備と攻撃の駆け引きを知る。</span><a class=\"sports-preview-link\" href=\"/sports/basketball/\">観戦ガイドを見る →</a></span><span class=\"sports-preview-card\"><img src=\"/assets/images/books/sports-preview/vol-06.webp\" alt=\"フィギュアスケート完全ガイドの刊行予告表紙\" width=\"640\" height=\"960\" loading=\"lazy\" decoding=\"async\"><span class=\"sports-preview-meta\">VOL. 06 ｜ 改訂版刊行予定</span><strong class=\"sports-preview-title\">フィギュアスケート完全ガイド</strong><strong class=\"sports-preview-hook\">美しい演技の得点を読み解く</strong><span class=\"sports-preview-description\">ジャンプ、スピン、採点表と演技構成から観戦を深める。</span><a class=\"sports-preview-link\" href=\"/sports/figure-skating/\">観戦ガイドを見る →</a></span></span>"
+        },
+        "※掲載している表紙は刊行予定のデザインです。正式刊行時には、表紙・書名・副題・内容等が変更になる場合があります。発売日は確定次第お知らせします。",
+        {
+          "html": "<a href=\"/sports/\">Ban.Tai SPORTS 観戦ガイド</a>と連動する<a href=\"/sports/reader-resources/\">読者特典</a>も準備しています。提供内容・公開時期は確定次第ご案内します。"
+        }
+      ]
     },
     {
       "type": "imageText",
@@ -62,18 +180,13 @@
       ],
       "paragraphs": [
         {
-          "text": "AIの難しい言葉が、使う前の壁になっていませんか。",
-          "style": "font-weight:700;margin-bottom:10px;"
+          "text": "AIの画面で知らない言葉に出会ったとき、その場で開ける入門書。",
+          "style": "font-weight:700;"
         },
-        "「プロンプト」「トークン」「LLM」「エージェント」。英語やカタカナの名前に迷ったとき、身近な例から言葉を読み解くための入門書です。",
-        "全18章で、人間の言葉と文化、AIの成り立ち、言語モデルの仕組み、画面で出会う機能や言葉、答えを確かめる方法までを扱います。「小さく試す」例、製品別案内、カナ・英数字の索引、語句事典も備えています。",
+        "「トークン」や「LLM」を身近な例でひもとき、AIが何を手がかりに答えるのかを全18章で解説。短い実習では、頼み方を変えて出力を比べ、答えを元の資料と照らし合わせます。カナ・英数字の索引で、気になった一語から読めます。",
         {
           "text": "著者　磐田井　｜　ペーパーバック 1,500円（税込）／Kindle版 980円（設定中・未発売）",
           "style": "color:#475569;font-size:.95em;"
-        },
-        {
-          "text": "※書影はKDP管理画面の表紙部分からの抜粋です。正式な高解像度表紙に後日差し替えます。",
-          "style": "font-size:.85em;color:#687587;"
         }
       ],
       "actions": [
@@ -116,10 +229,10 @@
       ],
       "paragraphs": [
         {
-          "text": "日々の声かけ・記録・家庭連携を忘れないための実務備忘録",
-          "style": "font-weight:700; margin-bottom:10px;"
+          "text": "朝の教室から放課後まで。明日使う一言と、忘れたくない手順が見つかる。",
+          "style": "font-weight:700;"
         },
-        "「細かいことだからこそ、ベテランでも忘れる。」――傘・落とし物・集金袋・和語の声かけ・放課後5分の3行記録・1〜6年生の発達段階別指導・コピーできる巻末書式まで全302頁に凝縮しました。",
+        "雨傘や水筒の管理、集金袋を開けるときの手順、放課後5分の3行記録など、毎日繰り返す仕事を具体的に扱います。学年ごとの声かけや家庭連携、コピーして使える巻末書式も掲載。初めて担任を持つ先生にも、日々のやり方を見直したい先生にも。",
         {
           "text": "著者　磐田井（教育現場40年・教務主幹）",
           "style": "color:#666; font-size:0.95em;"
@@ -177,8 +290,11 @@
           "text": "121場面の文例集",
           "style": "font-weight:700;"
         },
-        "「見ました。」のあとに、何を書けばいいのか。書くか、電話にするか。面談で、心配なことをどう伝えるか。",
-        "本文76場面と付録45場面、計121場面の文例を収録。連絡帳・電話・面談で迷いやすい言葉だけでなく、けが、いじめ、虐待が疑われる場合など、安全と組織対応を優先すべき場面も取り上げています。",
+        {
+          "text": "連絡帳の「見ました。」のあとに、何を書けばいい？",
+          "style": "font-weight:700;"
+        },
+        "連絡帳で返すか、電話にするか。面談で心配なことをどう切り出すか。学校で迷いやすい121場面を取り上げ、相手に伝わる表現を文例で示します。けがやいじめなど、言葉選びに加えて安全確保や校内での連携が必要な場面も扱います。",
         {
           "text": "著者　磐田井（ばんたい）",
           "style": "color:#666; font-size:0.95em;"
@@ -242,11 +358,10 @@
           "style": "font-weight:700; color:#c5a059; margin-bottom:8px;"
         },
         {
-          "text": "学びが変わる 子どもたちの未来が広がる",
-          "style": "font-weight:700; margin-bottom:12px;"
+          "text": "「うちの学校では何から準備する？」に答える、教務の実務ガイド。",
+          "style": "font-weight:700;"
         },
-        "調整授業時数制度を理解するだけでなく、子どもの学びをどう保障し、学校で何を準備するか。教育現場40年の経験をもとに、制度の背景、年間計画、時間割、週案、実績の考え方を学校の実務に引き寄せて解説します。",
-        "標準授業時数→学校の計画→削減・充当→年間指導計画→時間割→週案→実績→提出資料までを一本の流れとして解説。制度未確定の数値を固定せず、今から準備できることと確定後に決めることを分けて考えます。",
+        "標準授業時数から学校の年間計画を組み、時間割・週案をつくり、実績を確かめ、提出資料へつなぐ。その流れのどこで何を判断するかを、教育現場40年の経験に沿って解説します。今から確認できることと、制度が確定してから決めることが見えてきます。",
         {
           "text": "著者　磐田井（ばんたい）",
           "style": "color:#666; font-size:0.95em;"

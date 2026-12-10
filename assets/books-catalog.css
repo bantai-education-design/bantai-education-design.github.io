@@ -1,0 +1,70 @@
+.books-catalog .page-hero { padding-block: 26px; min-height: 0; }
+.books-catalog .page-hero h1 { margin-block: 0 4px; }
+.books-catalog .page-hero .lead { margin: 0; }
+.books-catalog .sports-series-intro { padding-block: 20px 10px; }
+.books-catalog .sports-series-intro h2,
+.books-catalog .sports-series-intro p { margin-block: 0 6px; }
+.books-catalog #gymnastics-guide { padding-block: 15px; }
+.books-catalog #gymnastics-guide > .grid,
+.books-catalog .book-grid > section > .grid {
+  grid-template-columns: clamp(76px, 24%, 132px) minmax(0, 1fr);
+  gap: 14px !important;
+  align-items: start !important;
+}
+.books-catalog .visual { min-width: 0; padding: 0; }
+.books-catalog .visual img { display: block; width: 100%; height: auto; }
+.books-catalog #gymnastics-guide .card,
+.books-catalog .book-grid .card {
+  border: 0 !important;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+  min-width: 0;
+}
+.books-catalog .card h2 { margin: 0 0 6px; font-size: clamp(1.05rem, 2vw, 1.42rem); line-height: 1.35; }
+.books-catalog .card p { margin-block: 0 7px !important; }
+.books-catalog .card .badge { margin-bottom: 6px !important; }
+.books-catalog .actions { gap: 6px; margin-top: 5px; }
+.books-catalog .actions .btn { padding: 6px 10px; min-height: 36px; font-size: .82rem; }
+.books-catalog .book-samples { width: min(100% - 32px, 1080px); margin: 10px auto 22px; }
+.books-catalog .book-samples summary { cursor: pointer; padding: 8px 0; color: #194f83; font-weight: 700; }
+.books-catalog .book-samples > .container { width: 100%; padding: 0; }
+.books-catalog .book-samples .character-caption { margin: 8px 0 0; font-size: .85rem; line-height: 1.6; color: #34465a; }
+.books-catalog .book-samples .character-note { margin: 10px 0 0; font-size: .88rem; }
+.books-catalog .book-samples .character-note a { color: #154a7e; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.books-catalog .book-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.books-catalog .book-grid > h2 { grid-column: 1 / -1; margin: 0; }
+.books-catalog .book-grid > section {
+  padding: 14px;
+  border: 1px solid #dfe6ec;
+  border-radius: 12px;
+  background: #fff !important;
+}
+.books-catalog .book-grid > section > .container { width: 100%; max-width: none; padding: 0; }
+.books-catalog .book-grid > section .visual { grid-column: 1; grid-row: 1; }
+.books-catalog .book-grid > section .card { grid-column: 2; grid-row: 1; }
+.books-catalog #notice { padding-block: 16px; }
+@media (max-width: 760px) {
+  .books-catalog .book-grid { grid-template-columns: minmax(0, 1fr); }
+  .books-catalog .book-grid > section > .grid,
+  .books-catalog #gymnastics-guide > .grid { grid-template-columns: clamp(68px, 22%, 100px) minmax(0, 1fr); }
+}
+
+/* SPORTS CATALOG PREVIEWS */
+.books-catalog .sports-catalog-logo{display:block;width:min(100%,380px);height:auto;margin:0 0 12px;clip-path:inset(2px 0 0 0);border-radius:6px}
+.books-catalog .sports-series-cta{margin-top:12px}
+.books-catalog .sports-series-cta .btn{min-height:42px;display:inline-flex;align-items:center}
+.books-catalog .sports-preview-section{padding:24px 0;background:#f4f7fa}
+.books-catalog .sports-preview-section h2{margin:0 0 12px;color:#122b45}
+.books-catalog .sports-preview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.books-catalog .sports-preview-card{display:flex;flex-direction:column;gap:6px;padding:14px;border:1px solid #dbe3eb;border-radius:10px;background:white;min-width:0;overflow-wrap:anywhere}
+.books-catalog .sports-preview-card img{width:min(100%,160px);height:auto;aspect-ratio:2/3;object-fit:contain;align-self:center;box-shadow:0 5px 12px #10253b22;margin-bottom:6px}
+.books-catalog .sports-preview-meta{font-size:.76rem;font-weight:700;color:#475569}
+.books-catalog .sports-preview-title{font-size:1.03rem;color:#10253b;line-height:1.45}
+.books-catalog .sports-preview-hook{font-size:.87rem;color:#234c6d}
+.books-catalog .sports-preview-description{font-size:.84rem;line-height:1.65;color:#34465a}
+.books-catalog .sports-preview-link{margin-top:auto;padding-top:8px;font-size:.84rem;font-weight:700;color:#154a7e;text-decoration:underline;text-underline-offset:3px;min-height:36px;display:inline-flex;align-items:center}
+.books-catalog .sports-preview-link:hover,.books-catalog .sports-preview-link:focus-visible{color:#0b2f52}
+.books-catalog .sports-preview-section p{font-size:.88rem;line-height:1.7}
+.books-catalog .sports-preview-section p a:not(.sports-preview-link){color:#154a7e;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.books-catalog .sports-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.books-catalog .sports-preview-card{padding:10px}.books-catalog .sports-preview-title{font-size:.94rem}}

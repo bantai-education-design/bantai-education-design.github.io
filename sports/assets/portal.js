@@ -34,6 +34,8 @@ event.preventDefault();if(!form.reportValidity())return;const d=new FormData(for
 
 document.querySelectorAll('[data-skate-score]').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const cents=n=>Math.round(Number(d.get(n))*100);const total=cents('tes')+cents('pcs')-cents('deduction');form.querySelector('[data-skate-result]').textContent='合計：'+(total/100).toFixed(2)+'点';}));
 
+document.querySelectorAll('[data-gym-score]').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const millis=n=>Math.round(Number(d.get(n))*1000);const dScore=millis('dscore'),eScore=millis('escore'),penalty=millis('penalty');const total=dScore+eScore-penalty;form.querySelector('[data-gym-result]').textContent='合計：'+(total/1000).toFixed(3)+'点（D '+(dScore/1000).toFixed(3)+' + E '+(eScore/1000).toFixed(3)+' − 減点 '+(penalty/1000).toFixed(3)+'）';}));
+
 document.querySelectorAll('[data-rally-case]').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const answer=new FormData(form).get('choice');form.querySelector('[data-rally-result]').textContent=answer===form.dataset.correct?'正解。観戦のポイントも確認しましょう。':'別の選択肢も考え、観戦のポイントを確認しましょう。';form.querySelector('details').open=true;}));
 
 const sportSearch=document.getElementById('sport-search');

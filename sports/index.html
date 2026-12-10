@@ -1,33 +1,505 @@
 <!doctype html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Ban.Tai SPORTS｜勝負の、その先へ。</title>
-<meta name="description" content="競技の見方を深めるスポーツ情報ポータル。">
-<link rel="icon" href="/assets/images/favicon.png">
-<link rel="stylesheet" href="/sports/assets/portal.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ban.Tai SPORTS｜勝負の、その先へ。</title>
+  <meta name="description" content="ルールを知る。技を読む。記録をたどる。フェンシング・大相撲・駅伝・フィギュアスケート・バレーボール・バスケットボール・バドミントン・体操の観戦ガイドと Ban.Tai SPORTS SERIES。">
+  <link rel="canonical" href="https://bantai-education-design.github.io/sports/">
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ban.Tai Education Design">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Ban.Tai SPORTS｜勝負の、その先へ。">
+  <meta property="og:description" content="ルールを知る。技を読む。記録をたどる。フェンシング・大相撲・駅伝・フィギュアスケート・バレーボール・バスケットボール・バドミントン・体操の観戦ガイドと Ban.Tai SPORTS SERIES。">
+  <meta property="og:url" content="https://bantai-education-design.github.io/sports/">
+  <meta property="og:image" content="https://bantai-education-design.github.io/assets/images/books/gymnastics-guide-cover.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ban.Tai SPORTS｜勝負の、その先へ。">
+  <meta name="twitter:description" content="ルールを知る。技を読む。記録をたどる。フェンシング・大相撲・駅伝・フィギュアスケート・バレーボール・バスケットボール・バドミントン・体操の観戦ガイドと Ban.Tai SPORTS SERIES。">
+  <meta name="twitter:image" content="https://bantai-education-design.github.io/assets/images/books/gymnastics-guide-cover.webp">
+  <link rel="stylesheet" href="/sports/assets/portal.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
+  <script>
+    (function() {
+      try {
+        var url = new URL(window.location.href);
+        var adminParam = url.searchParams.get('bantai_admin');
+        if (adminParam === 'true') {
+          localStorage.setItem('bantai_admin', 'true');
+        } else if (adminParam === 'clear') {
+          localStorage.removeItem('bantai_admin');
+        }
+        if (adminParam !== null) {
+          url.searchParams.delete('bantai_admin');
+          var cleanSearch = url.searchParams.toString();
+          var newUrl = url.pathname + (cleanSearch ? '?' + cleanSearch : '') + url.hash;
+          window.history.replaceState(null, '', newUrl);
+        }
+      } catch (e) {}
+      var isLocal = window.location.hostname === 'localhost' ||
+                    window.location.hostname === '127.0.0.1' ||
+                    window.location.protocol === 'file:';
+      var isExcluded = false;
+      try {
+        isExcluded = localStorage.getItem('bantai_admin') === 'true';
+      } catch (e) {}
+      if (isLocal || isExcluded) {
+        window['ga-disable-G-KPGJ0R2KXR'] = true;
+      }
+    })();
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KPGJ0R2KXR');
+  </script>
+  <script src="/assets/js/analytics-events.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">本文へ移動</a>
-<header class="sports-header"><div class="wrap header-row"><a class="brand" href="/sports/">Ban.Tai <b>SPORTS</b></a><nav class="quick-nav" aria-label="主要メニュー"><a href="/sports/#sports">競技一覧</a><a href="/sports/#records">大会・記録</a><a href="/sports/#books">書籍</a></nav><details class="site-menu"><summary>メニュー <span aria-hidden="true">☰</span></summary><div class="menu-panel"><nav aria-label="全メニュー"><div class="menu-home"><a href="/sports/">スポーツHOME <span aria-hidden="true">›</span></a></div><div class="menu-groups"><section aria-label="競技から探す"><h2>競技から探す</h2><div class="menu-links"><a href="/sports/fencing/"><span class="menu-no">01</span>フェンシング<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/sports/sumo/"><span class="menu-no">02</span>大相撲<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/sports/ekiden/"><span class="menu-no">03</span>駅伝<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/sports/figure-skating/"><span class="menu-no">04</span>フィギュアスケート<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/sports/volleyball/"><span class="menu-no">05</span>バレーボール<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/sports/basketball/"><span class="menu-no">06</span>バスケットボール<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/sports/badminton/"><span class="menu-no">07</span>バドミントン<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/sports/gymnastics/"><span class="menu-no">08</span>体操<span aria-hidden="true" class="menu-arrow">›</span></a></div></section><section aria-label="目的から探す"><h2>目的から探す</h2><div class="menu-links"><a href="/sports/#features">特集・読みもの<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/sports/#calendar">大会日程<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/sports/#records">大会・記録<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/databases/">学校・大学DB<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/sports/#quiz">クイズ<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/sports/#books">スポーツ書籍<span aria-hidden="true" class="menu-arrow">›</span></a><a href="/">公式HP<span aria-hidden="true" class="menu-arrow">›</span></a></div></section></div></nav></div></details></div></header>
-<main id="main">
-<section class="hero kinetic-hero"><div class="wrap hero-content"><p class="eyebrow">BEYOND THE GAME</p><h1>勝負の、<span>その先へ。</span></h1><p class="lead">ルールを知る。技を読む。記録をたどる。<br>スポーツの見方が変わる。</p><div class="hero-actions"><a class="button" href="#sports">競技を知る ↓</a><a class="hero-secondary" href="#features">特集を読む →</a></div></div></section>
-<section class="sport-rail" aria-labelledby="sport-rail-title"><div class="wrap"><h2 id="sport-rail-title">競技から探す <span>EXPLORE SPORTS</span></h2><div class="rail-grid"><a href="/sports/fencing/" style="--rail-accent:#c6ccff"><span class="rail-number">01</span><strong>フェンシング</strong><small>FENCING</small><span class="rail-arrow" aria-hidden="true">↗</span></a><a href="/sports/sumo/" style="--rail-accent:#ff927a"><span class="rail-number">02</span><strong>大相撲</strong><small>SUMO</small><span class="rail-arrow" aria-hidden="true">↗</span></a><a href="/sports/ekiden/" style="--rail-accent:#ffc06b"><span class="rail-number">03</span><strong>駅伝</strong><small>EKIDEN</small><span class="rail-arrow" aria-hidden="true">↗</span></a><a href="/sports/figure-skating/" style="--rail-accent:#9eddf8"><span class="rail-number">04</span><strong>フィギュアスケート</strong><small>FIGURE SKATING</small><span class="rail-arrow" aria-hidden="true">↗</span></a><a href="/sports/volleyball/" style="--rail-accent:#f8cf65"><span class="rail-number">05</span><strong>バレーボール</strong><small>VOLLEYBALL</small><span class="rail-arrow" aria-hidden="true">↗</span></a><a href="/sports/basketball/" style="--rail-accent:#ff9c61"><span class="rail-number">06</span><strong>バスケットボール</strong><small>BASKETBALL</small><span class="rail-arrow" aria-hidden="true">↗</span></a><a href="/sports/badminton/" style="--rail-accent:#a7e7b0"><span class="rail-number">07</span><strong>バドミントン</strong><small>BADMINTON</small><span class="rail-arrow" aria-hidden="true">↗</span></a><a href="/sports/gymnastics/" style="--rail-accent:#e6b1ff"><span class="rail-number">08</span><strong>体操</strong><small>GYMNASTICS</small><span class="rail-arrow" aria-hidden="true">↗</span></a></div></div></section>
-<section class="section" id="features"><div class="wrap"><p class="eyebrow">EDITOR'S PICKS</p><h2>次の観戦が楽しみになる。</h2><div class="feature editorial-feature"><article><p class="eyebrow">01 / ON ICE</p><h3>氷上の演技を、技から見る。</h3><p>美しい演技の中にある技術と構成。ジャンプだけでなく、滑りや音楽との調和にも目を向けよう。</p><a href="/sports/figure-skating/">フィギュアスケートの見どころへ →</a></article><article><p class="eyebrow">02 / ON THE ROAD</p><h3>一本のたすき、その先の物語。</h3><p>個人の走力だけでは決まらない駅伝。区間の適性とチーム全体の戦略を、大学駅伝DBから読み解こう。</p><a href="/sports/ekiden/">駅伝の見どころへ →</a></article></div></div></section>
-<nav class="discovery-nav" aria-label="目的から探す"><div class="wrap discovery-grid"><a href="#sports"><span class="discovery-number">01</span><strong>競技ガイド</strong><small>ルール・技・戦術</small><span aria-hidden="true">→</span></a><a href="#calendar"><span class="discovery-number">06</span><strong>大会日程</strong><small>公式発表・観戦予定</small><span aria-hidden="true">→</span></a><a href="#records"><span class="discovery-number">02</span><strong>大会・記録</strong><small>結果・競技実績</small><span aria-hidden="true">→</span></a><a href="/databases/"><span class="discovery-number">03</span><strong>学校・大学</strong><small>学校と大学の情報</small><span aria-hidden="true">→</span></a><a href="#quiz"><span class="discovery-number">04</span><strong>スポーツクイズ</strong><small>知識を試す</small><span aria-hidden="true">→</span></a><a href="#books"><span class="discovery-number">05</span><strong>書籍・連動</strong><small>関連書籍を知る</small><span aria-hidden="true">→</span></a></div></nav>
-<section class="section" id="sports"><div class="wrap"><p class="eyebrow">EXPLORE SPORTS</p><h2>競技を知る。</h2><p class="note">気になる疑問を開いて、次の観戦で試してみよう。</p><div id="sport-search" class="sport-search" hidden><label for="sport-query">競技名・観戦キーワードで検索</label><input id="sport-query" type="search" placeholder="例：採点、バスケ、駅伝" autocomplete="off"><button type="button" id="sport-clear">クリア</button><p id="sport-count" role="status" aria-live="polite">8競技を表示</p></div><div class="sports"><article class="sport" id="fencing" data-search-terms="剣 フルーレ エペ サーブル 判定 ルール" style="--sport-accent:#c6ccff"><span class="num">01 / FENCING</span><h3>フェンシング</h3><details><summary>同時にランプが点いたら？</summary><p>フルーレ、エペ、サーブルでは有効面や判定の考え方が異なります。</p><p class="watch">距離と攻撃の始まりに注目。</p></details><a class="record-link" href="/sports/fencing/">観戦ガイドへ →</a></article>
-<article class="sport" id="sumo" data-search-terms="相撲 力士 決まり手 立合い 観戦メモ" style="--sport-accent:#ff927a"><span class="num">02 / SUMO</span><h3>大相撲</h3><details><summary>一瞬の勝負に何が起きている？</summary><p>立合いの姿勢、まわしの取り方、足の運びから攻防を読み解けます。</p><p class="watch">相手の重心と足の位置に注目。</p></details><a class="record-link" href="/sports/sumo/">観戦ガイドへ →</a></article>
-<article class="sport" id="ekiden" data-search-terms="マラソン 陸上 たすき タスキ 箱根 大学 区間 タイム 時間差" style="--sport-accent:#ffc06b"><span class="num">03 / EKIDEN</span><h3>駅伝</h3><details><summary>なぜ区間によって選手を使い分ける？</summary><p>距離や高低差、走者の特性に応じた区間配置がチーム戦の魅力です。</p><p class="watch">前後のチームとの時間差に注目。</p></details><a class="record-link" href="/sports/ekiden/">観戦ガイドへ →</a><a class="record-link" href="/tools/university-database/ekiden/">大学駅伝の記録を見る →</a></article>
-<article class="sport" id="figure" data-search-terms="スケート フィギュア ジャンプ 採点 得点" style="--sport-accent:#9eddf8"><span class="num">04 / FIGURE SKATING</span><h3>フィギュアスケート</h3><details><summary>ジャンプは回転数だけで決まる？</summary><p>ジャンプの種類や回転、着氷、演技全体の構成に注目すると、同じ演技でも見え方が変わります。</p><p class="watch">ジャンプの踏切と着氷に注目。</p></details><a class="record-link" href="/sports/figure-skating/">観戦ガイドへ →</a></article>
-<article class="sport" id="volleyball" data-search-terms="バレー ローテーション サーブ ブロック" style="--sport-accent:#f8cf65"><span class="num">05 / VOLLEYBALL</span><h3>バレーボール</h3><details><summary>ボールのない場所で何が起きる？</summary><p>レシーブからセット、攻撃への連携と、守備側のブロックの動きが見どころです。</p><p class="watch">セッターと攻撃手の動きに注目。</p></details><a class="record-link" href="/sports/volleyball/">観戦ガイドへ →</a></article>
-<article class="sport" id="basketball" data-search-terms="バスケ 戦術 スクリーン 得点 シュート" style="--sport-accent:#ff9c61"><span class="num">06 / BASKETBALL</span><h3>バスケットボール</h3><details><summary>シュートの前に勝負は始まっている？</summary><p>スクリーンやパス、選手間の距離が守備の隙を生みます。</p><p class="watch">ボールを持たない選手に注目。</p></details><a class="record-link" href="/sports/basketball/">観戦ガイドへ →</a></article>
-<article class="sport" id="badminton" data-search-terms="バド ラリー シャトル 配球" style="--sport-accent:#a7e7b0"><span class="num">07 / BADMINTON</span><h3>バドミントン</h3><details><summary>速さだけでラリーは決まる？</summary><p>ショットの高さ、奥行き、緩急を使って相手を動かす駆け引きがあります。</p><p class="watch">相手を動かす配球に注目。</p></details><a class="record-link" href="/sports/badminton/">観戦ガイドへ →</a></article>
-<article class="sport" id="gymnastics" data-search-terms="体操 採点 着地 演技 技" style="--sport-accent:#e6b1ff"><span class="num">08 / GYMNASTICS</span><h3>体操</h3><details><summary>難しい技だけが演技の魅力？</summary><p>技の難しさだけでなく、姿勢、動きのつながり、着地の安定にも注目すると演技の見方が広がります。</p><p class="watch">技から技へのつながりと着地に注目。</p></details><a class="record-link" href="/sports/gymnastics/">観戦ガイドへ →</a></article></div></div></section>
-<section class="section" id="quiz"><div class="wrap"><p class="eyebrow">SPORTS CHALLENGE</p><h2>観戦力を試す。</h2><form class="quiz" id="sports-quiz"><fieldset><legend>フェンシングの競技種目はどれ？</legend><label><input type="radio" name="answer" value="a" required> フルーレ・エペ・サーブル</label><label><input type="radio" name="answer" value="b"> シングルス・ダブルス・リレー</label><label><input type="radio" name="answer" value="c"> フリー・ショート・ペア</label></fieldset><button class="button" type="submit">答え合わせ</button><p class="quiz-output" id="quiz-result" role="status" aria-live="polite"></p><details><summary>答えと解説を読む</summary><p>正解はフルーレ・エペ・サーブル。各種目で有効面や攻撃・判定のルールが異なります。</p></details></form></div></section>
-<section class="section light" id="calendar"><div class="wrap"><p class="eyebrow">EVENT CALENDAR</p><h2>次の大会を見つける。</h2><p>公式発表で確認した大会を開催日順に掲載しています。全大会を網羅するものではありません。</p><p class="note">日程確認：2026年12月9日。変更・観戦券・配信情報は主催者の最新発表をご確認ください。</p><div class="event-list"><article class="event-row" data-event-end="2026-12-13"><div><time datetime="2026-12-13">2026/12/13</time></div><div><small>駅伝</small><h3>全国中学駅伝大会</h3></div><a href="https://www.jaaf.or.jp/competition/list/?month=12&amp;year=2026" target="_blank" rel="noopener noreferrer">公式日程 ↗</a></article><article class="event-row" data-event-end="2026-12-20"><div><time datetime="2026-12-20">2026/12/20</time></div><div><small>駅伝</small><h3>全国高等学校駅伝競走大会</h3></div><a href="https://www.jaaf.or.jp/competition/detail/2079/" target="_blank" rel="noopener noreferrer">公式日程 ↗</a></article><article class="event-row" data-event-end="2026-12-27"><div><time datetime="2026-12-24">2026/12/24</time> ～ <time datetime="2026-12-27">2026/12/27</time></div><div><small>フィギュアスケート</small><h3>全日本フィギュアスケート選手権</h3></div><a href="https://www.skatingjapan.or.jp/figure/event/" target="_blank" rel="noopener noreferrer">公式日程 ↗</a></article><article class="event-row" data-event-end="2027-01-01"><div><time datetime="2027-01-01">2027/01/01</time></div><div><small>駅伝</small><h3>ニューイヤー駅伝</h3></div><a href="https://www.jaaf.or.jp/competition/list/?month=1&amp;year=2027" target="_blank" rel="noopener noreferrer">公式日程 ↗</a></article><article class="event-row" data-event-end="2027-01-24"><div><time datetime="2027-01-10">2027/01/10</time> ～ <time datetime="2027-01-24">2027/01/24</time></div><div><small>大相撲</small><h3>大相撲一月場所</h3></div><a href="https://www.sumo.or.jp/Admission/schedule/" target="_blank" rel="noopener noreferrer">公式日程 ↗</a></article></div><h3>競技別の公式大会情報</h3><div class="links"><a href="https://www.fencing.jp/games/requirements" target="_blank" rel="noopener noreferrer">フェンシング ↗<small>全国高体連フェンシング専門部（高校大会）</small></a><a href="https://www.sumo.or.jp/Admission/schedule/" target="_blank" rel="noopener noreferrer">大相撲 ↗<small>日本相撲協会</small></a><a href="https://www.jaaf.or.jp/competition/" target="_blank" rel="noopener noreferrer">駅伝 ↗<small>日本陸上競技連盟</small></a><a href="https://www.skatingjapan.or.jp/figure/event/" target="_blank" rel="noopener noreferrer">フィギュアスケート ↗<small>日本スケート連盟</small></a><a href="https://www.jva.or.jp/domestic/2026/" target="_blank" rel="noopener noreferrer">バレーボール ↗<small>日本バレーボール協会（2026年）</small></a><a href="https://www.japanbasketball.jp/tournament/schedule/2026" target="_blank" rel="noopener noreferrer">バスケットボール ↗<small>日本バスケットボール協会（2026年度）</small></a><a href="https://www.badminton.or.jp/corporate/concerned/tournament?openDialog=1&amp;year=2026" target="_blank" rel="noopener noreferrer">バドミントン ↗<small>日本バドミントン協会（2026年）</small></a><a href="https://jpn-gym.or.jp/event/" target="_blank" rel="noopener noreferrer">体操 ↗<small>日本体操協会</small></a></div></div></section><section class="section light" id="records"><div class="wrap"><p class="eyebrow">RECORDS &amp; DATABASES</p><h2>記録から、競技を読み解く。</h2><div class="links"><a href="/tools/university-database/ekiden/">大学駅伝DB →<small>既存の大学駅伝データベースへ</small></a><a href="/tools/school-database/awards/">全国大会実績校 →<small>学校の大会実績を検索</small></a><a href="/tools/university-database/awards/">大学の大会実績 →<small>大学の全国大会実績を検索</small></a><a href="/tools/school-database/sports-guide/">運動・武道大会ガイド →<small>大会への参加方法を調べる</small></a></div></div></section>
-<section class="section" id="books"><div class="wrap"><p class="eyebrow">BOOKS &amp; LEARNING</p><h2>観戦が変わる、一冊を。</h2><p>Ban.Tai SPORTS SERIESは、競技の技術・採点・歴史・記録を結びつけ、勝負の理由を読み解く観戦シリーズです。</p><article class="sports-book"><div class="sports-book-cover"><a href="/books/#gymnastics-guide"><img src="https://bantai-education-design.github.io/assets/images/books/gymnastics-guide-cover.webp" alt="体操大全&amp;観戦ガイドの表紙" loading="lazy" decoding="async"></a></div><div><p class="eyebrow">SPORTS SERIES 08 / KINDLE</p><h3>体操大全&amp;観戦ガイド</h3><p>2025-2028新採点規則対応・観戦決定版</p><p><strong>同じ得点でも、なぜ順位が違うのか。</strong></p><p>難度と出来栄えの違い、男女10種目の見どころ、技から技へのつながりを図解で学べます。採点表や競技記録を手がかりに、演技を見る目を深めたい方へ。</p><p>著者：磐田井</p><div class="hero-actions"><a class="button" href="https://www.amazon.co.jp/dp/B0HVBWG8FM" target="_blank" rel="noopener noreferrer">AmazonでKindle版を見る ↗</a><a class="record-link" href="/sports/gymnastics/">無料の体操観戦ガイド →</a></div></div></article><details class="sports-book-samples"><summary>実際の本文図解を見てみる</summary><div class="sports-sample-grid"><figure><img src="https://bantai-education-design.github.io/assets/images/books/gymnastics-guide-score.webp" alt="公式採点表と得点欄の見方" loading="lazy" decoding="async"><figcaption>採点表を読み解く</figcaption></figure><figure><img src="https://bantai-education-design.github.io/assets/images/books/gymnastics-guide-womens-events.webp" alt="女子4種目の器械規格と見どころ" loading="lazy" decoding="async"><figcaption>種目ごとの見どころ</figcaption></figure></div></details><a class="record-link" href="/sports/reader-resources/">読者特典の準備状況 →</a>　<a class="record-link" href="/books/">Ban.Taiの書籍一覧へ →</a></div></section>
-</main><footer><div class="wrap"><a href="/">Ban.Tai Education Design</a> ｜ <a href="/contact/">お問い合わせ</a><p>スポーツポータルの開発試作版・公開前</p></div><div class="wrap"><a class="back-top" href="#main">ページ上部へ ↑</a></div></footer>
-<script src="/sports/assets/portal.js" defer></script>
-</body></html>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="sports-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/sports/">Ban.Tai <b>SPORTS</b></a>
+      <nav class="quick-nav" aria-label="主要メニュー">
+        <a href="/sports/#sports">競技一覧</a>
+        <a href="/sports/#calendar">大会日程</a>
+        <a href="/sports/#records">大会・記録</a>
+        <a href="/sports/#books">書籍</a>
+        <a href="/books/">書籍一覧</a>
+      </nav>
+      <details class="site-menu">
+        <summary>メニュー <span aria-hidden="true">☰</span></summary>
+        <div class="menu-panel">
+          <nav aria-label="全メニュー">
+            <div class="menu-home">
+              <a href="/sports/">スポーツHOME <span aria-hidden="true">›</span></a>
+            </div>
+            <div class="menu-groups">
+              <section aria-label="競技から探す">
+                <h2>競技から探す</h2>
+                <div class="menu-links">
+                <a href="/sports/fencing/"><span class="menu-no">01</span>フェンシング<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/sumo/"><span class="menu-no">02</span>大相撲<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/ekiden/"><span class="menu-no">03</span>駅伝<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/figure-skating/"><span class="menu-no">04</span>フィギュアスケート<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/volleyball/"><span class="menu-no">05</span>バレーボール<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/basketball/"><span class="menu-no">06</span>バスケットボール<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/badminton/"><span class="menu-no">07</span>バドミントン<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/gymnastics/"><span class="menu-no">08</span>体操<span aria-hidden="true" class="menu-arrow">›</span></a>
+                </div>
+              </section>
+              <section aria-label="目的から探す">
+                <h2>目的から探す</h2>
+                <div class="menu-links">
+                  <a href="/sports/#features">特集・読みもの<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/#calendar">大会日程<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/#records">大会・記録<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/databases/">学校・大学DB<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/#quiz">クイズ<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/#books">スポーツ書籍<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/books/">書籍一覧<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/reader-resources/">読者特典の準備状況<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/">公式HP<span aria-hidden="true" class="menu-arrow">›</span></a>
+                </div>
+              </section>
+            </div>
+          </nav>
+        </div>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero kinetic-hero">
+      <div class="wrap hero-grid">
+        <div class="hero-content">
+          <div class="series-logo-badge">
+            <img src="/assets/images/books/sports-preview/series-logo.png" alt="Ban.Tai SPORTS SERIES 公式ロゴ" width="1270" height="424">
+          </div>
+          <p class="eyebrow">BEYOND THE GAME</p>
+          <h1>勝負の、<span>その先へ。</span></h1>
+          <p class="lead">ルールを知る。技を読む。記録をたどる。<br>スポーツの見方が変わる。</p>
+          <div class="hero-actions">
+            <a class="button" href="#sports">競技を知る ↓</a>
+            <a class="hero-secondary" href="#books">書籍シリーズを見る →</a>
+          </div>
+        </div>
+        <aside class="hero-showcase" aria-label="Ban.Tai SPORTS SERIES 書籍ラインアップ">
+          <a class="hero-showcase-featured" href="/sports/gymnastics/">
+            <img src="/assets/images/books/gymnastics-guide-cover.webp" alt="Kindle版『体操大全&amp;観戦ガイド』の表紙" decoding="async">
+            <div class="hero-showcase-featured-meta">
+              <span class="hero-showcase-tag">VOL.08 発売中</span>
+              <strong>体操大全&amp;観戦ガイド</strong>
+            </div>
+          </a>
+          <div class="hero-showcase-upcoming">
+            <a class="hero-showcase-thumb" href="/sports/fencing/"><img src="/assets/images/books/sports-preview/vol-01.webp" alt="VOL.01 フェンシング大全 表紙" width="640" height="960" decoding="async"><span>VOL.01</span></a>
+            <a class="hero-showcase-thumb" href="/sports/sumo/"><img src="/assets/images/books/sports-preview/vol-02.webp" alt="VOL.02 大相撲大全 表紙" width="640" height="960" decoding="async"><span>VOL.02</span></a>
+            <a class="hero-showcase-thumb" href="/sports/ekiden/"><img src="/assets/images/books/sports-preview/vol-03.webp" alt="VOL.03 駅伝完全ガイド 表紙" width="640" height="960" decoding="async"><span>VOL.03</span></a>
+            <a class="hero-showcase-thumb" href="/sports/volleyball/"><img src="/assets/images/books/sports-preview/vol-04.webp" alt="VOL.04 バレーボール完全ガイド 表紙" width="640" height="960" decoding="async"><span>VOL.04</span></a>
+            <a class="hero-showcase-thumb" href="/sports/basketball/"><img src="/assets/images/books/sports-preview/vol-05.webp" alt="VOL.05 バスケットボール完全ガイド 表紙" width="640" height="960" decoding="async"><span>VOL.05</span></a>
+            <a class="hero-showcase-thumb" href="/sports/figure-skating/"><img src="/assets/images/books/sports-preview/vol-06.webp" alt="VOL.06 フィギュアスケート完全ガイド 表紙" width="640" height="960" decoding="async"><span>VOL.06</span></a>
+          </div>
+          <p class="hero-showcase-caption">刊行予定の表紙は制作中デザインです。正式刊行時に変更となる場合があります。</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="sport-rail" aria-labelledby="sport-rail-title">
+      <div class="wrap">
+        <h2 id="sport-rail-title">競技から探す <span>EXPLORE SPORTS</span></h2>
+        <div class="rail-grid">
+        <a href="/sports/fencing/" style="--rail-accent:#c6ccff"><span class="rail-number">01</span><strong>フェンシング</strong><small>FENCING</small><span class="rail-arrow" aria-hidden="true">↗</span></a>
+        <a href="/sports/sumo/" style="--rail-accent:#ff927a"><span class="rail-number">02</span><strong>大相撲</strong><small>SUMO</small><span class="rail-arrow" aria-hidden="true">↗</span></a>
+        <a href="/sports/ekiden/" style="--rail-accent:#ffc06b"><span class="rail-number">03</span><strong>駅伝</strong><small>EKIDEN</small><span class="rail-arrow" aria-hidden="true">↗</span></a>
+        <a href="/sports/figure-skating/" style="--rail-accent:#9eddf8"><span class="rail-number">04</span><strong>フィギュアスケート</strong><small>FIGURE SKATING</small><span class="rail-arrow" aria-hidden="true">↗</span></a>
+        <a href="/sports/volleyball/" style="--rail-accent:#f8cf65"><span class="rail-number">05</span><strong>バレーボール</strong><small>VOLLEYBALL</small><span class="rail-arrow" aria-hidden="true">↗</span></a>
+        <a href="/sports/basketball/" style="--rail-accent:#ff9c61"><span class="rail-number">06</span><strong>バスケットボール</strong><small>BASKETBALL</small><span class="rail-arrow" aria-hidden="true">↗</span></a>
+        <a href="/sports/badminton/" style="--rail-accent:#a7e7b0"><span class="rail-number">07</span><strong>バドミントン</strong><small>BADMINTON</small><span class="rail-arrow" aria-hidden="true">↗</span></a>
+        <a href="/sports/gymnastics/" style="--rail-accent:#e6b1ff"><span class="rail-number">08</span><strong>体操</strong><small>GYMNASTICS</small><span class="rail-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <p class="eyebrow">EDITOR'S PICKS</p>
+        <h2>次の観戦が楽しみになる。</h2>
+        <div class="feature editorial-feature">
+          <article>
+            <p class="eyebrow">01 / ON ICE</p>
+            <h3>氷上の演技を、技から見る。</h3>
+            <p>美しい演技の中にある技術と構成。ジャンプだけでなく、滑りや音楽との調和にも目を向けよう。</p>
+            <a href="/sports/figure-skating/">フィギュアスケートの見どころへ →</a>
+          </article>
+          <article>
+            <p class="eyebrow">02 / ON THE ROAD</p>
+            <h3>一本のたすき、その先の物語。</h3>
+            <p>個人の走力だけでは決まらない駅伝。区間の適性とチーム全体の戦略を、大学駅伝DBから読み解こう。</p>
+            <a href="/sports/ekiden/">駅伝の見どころへ →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <nav class="discovery-nav" aria-label="目的から探す">
+      <div class="wrap discovery-grid">
+        <a href="#sports"><span class="discovery-number">01</span><strong>競技ガイド</strong><small>ルール・技・戦術</small><span aria-hidden="true">→</span></a>
+        <a href="#calendar"><span class="discovery-number">02</span><strong>大会日程</strong><small>公式発表・観戦予定</small><span aria-hidden="true">→</span></a>
+        <a href="#records"><span class="discovery-number">03</span><strong>大会・記録</strong><small>結果・競技実績</small><span aria-hidden="true">→</span></a>
+        <a href="/databases/"><span class="discovery-number">04</span><strong>学校・大学</strong><small>学校と大学の情報</small><span aria-hidden="true">→</span></a>
+        <a href="#quiz"><span class="discovery-number">05</span><strong>スポーツクイズ</strong><small>知識を試す</small><span aria-hidden="true">→</span></a>
+        <a href="#books"><span class="discovery-number">06</span><strong>書籍・連動</strong><small>関連書籍を知る</small><span aria-hidden="true">→</span></a>
+      </div>
+    </nav>
+
+    <section class="section" id="sports">
+      <div class="wrap">
+        <p class="eyebrow">EXPLORE SPORTS</p>
+        <h2>競技を知る。</h2>
+        <p class="note">気になる疑問を開いて、次の観戦で試してみよう。</p>
+        <div id="sport-search" class="sport-search" hidden>
+          <label for="sport-query">競技名・観戦キーワードで検索</label>
+          <input id="sport-query" type="search" placeholder="例：採点、バスケ、駅伝" autocomplete="off">
+          <button type="button" id="sport-clear">クリア</button>
+          <p id="sport-count" role="status" aria-live="polite">8競技を表示</p>
+        </div>
+        <div class="sports">
+          <article class="sport" id="fencing" data-search-terms="剣 フルーレ エペ サーブル 判定 ルール" style="--sport-accent:#c6ccff">
+            <div class="sport-card-head">
+              <div class="sport-card-meta">
+                <span class="num">01 / FENCING</span>
+                <h3>フェンシング</h3>
+              </div>
+              <div class="sport-card-thumb"><img src="/assets/images/books/sports-preview/vol-01.webp" alt="フェンシング大全の刊行予告表紙" width="640" height="960" loading="lazy" decoding="async"></div>
+            </div>
+            <details><summary>同時にランプが点いたら？</summary><p>フルーレ、エペ、サーブルでは有効面や判定の考え方が異なります。</p><p class="watch">距離と攻撃の始まりに注目。</p></details>
+            <div class="sport-card-links"><a class="record-link" href="/sports/fencing/">観戦ガイドへ →</a></div>
+          </article>
+          <article class="sport" id="sumo" data-search-terms="相撲 力士 決まり手 立合い 観戦メモ" style="--sport-accent:#ff927a">
+            <div class="sport-card-head">
+              <div class="sport-card-meta">
+                <span class="num">02 / SUMO</span>
+                <h3>大相撲</h3>
+              </div>
+              <div class="sport-card-thumb"><img src="/assets/images/books/sports-preview/vol-02.webp" alt="大相撲大全の刊行予告表紙" width="640" height="960" loading="lazy" decoding="async"></div>
+            </div>
+            <details><summary>一瞬の勝負に何が起きている？</summary><p>立合いの姿勢、まわしの取り方、足の運びから攻防を読み解けます。</p><p class="watch">相手の重心と足の位置に注目。</p></details>
+            <div class="sport-card-links"><a class="record-link" href="/sports/sumo/">観戦ガイドへ →</a></div>
+          </article>
+          <article class="sport" id="ekiden" data-search-terms="マラソン 陸上 たすき タスキ 箱根 大学 区間 タイム 時間差" style="--sport-accent:#ffc06b">
+            <div class="sport-card-head">
+              <div class="sport-card-meta">
+                <span class="num">03 / EKIDEN</span>
+                <h3>駅伝</h3>
+              </div>
+              <div class="sport-card-thumb"><img src="/assets/images/books/sports-preview/vol-03.webp" alt="駅伝完全ガイドの刊行予告表紙" width="640" height="960" loading="lazy" decoding="async"></div>
+            </div>
+            <details><summary>なぜ区間によって選手を使い分ける？</summary><p>距離や高低差、走者の特性に応じた区間配置がチーム戦の魅力です。</p><p class="watch">前後のチームとの時間差に注目。</p></details>
+            <div class="sport-card-links"><a class="record-link" href="/sports/ekiden/">観戦ガイドへ →</a><a class="record-link" href="/tools/university-database/ekiden/">大学駅伝の記録を見る →</a></div>
+          </article>
+          <article class="sport" id="figure" data-search-terms="スケート フィギュア ジャンプ 採点 得点" style="--sport-accent:#9eddf8">
+            <div class="sport-card-head">
+              <div class="sport-card-meta">
+                <span class="num">04 / FIGURE SKATING</span>
+                <h3>フィギュアスケート</h3>
+              </div>
+              <div class="sport-card-thumb"><img src="/assets/images/books/sports-preview/vol-06.webp" alt="フィギュアスケート完全ガイドの刊行予告表紙" width="640" height="960" loading="lazy" decoding="async"></div>
+            </div>
+            <details><summary>ジャンプは回転数だけで決まる？</summary><p>ジャンプの種類や回転、着氷、演技全体の構成に注目すると、同じ演技でも見え方が変わります。</p><p class="watch">ジャンプの踏切と着氷に注目。</p></details>
+            <div class="sport-card-links"><a class="record-link" href="/sports/figure-skating/">観戦ガイドへ →</a></div>
+          </article>
+          <article class="sport" id="volleyball" data-search-terms="バレー ローテーション サーブ ブロック" style="--sport-accent:#f8cf65">
+            <div class="sport-card-head">
+              <div class="sport-card-meta">
+                <span class="num">05 / VOLLEYBALL</span>
+                <h3>バレーボール</h3>
+              </div>
+              <div class="sport-card-thumb"><img src="/assets/images/books/sports-preview/vol-04.webp" alt="バレーボール完全ガイドの刊行予告表紙" width="640" height="960" loading="lazy" decoding="async"></div>
+            </div>
+            <details><summary>ボールのない場所で何が起きる？</summary><p>レシーブからセット、攻撃への連携と、守備側のブロックの動きが見どころです。</p><p class="watch">セッターと攻撃手の動きに注目。</p></details>
+            <div class="sport-card-links"><a class="record-link" href="/sports/volleyball/">観戦ガイドへ →</a></div>
+          </article>
+          <article class="sport" id="basketball" data-search-terms="バスケ 戦術 スクリーン 得点 シュート" style="--sport-accent:#ff9c61">
+            <div class="sport-card-head">
+              <div class="sport-card-meta">
+                <span class="num">06 / BASKETBALL</span>
+                <h3>バスケットボール</h3>
+              </div>
+              <div class="sport-card-thumb"><img src="/assets/images/books/sports-preview/vol-05.webp" alt="バスケットボール完全ガイドの刊行予告表紙" width="640" height="960" loading="lazy" decoding="async"></div>
+            </div>
+            <details><summary>シュートの前に勝負は始まっている？</summary><p>スクリーンやパス、選手間の距離が守備の隙を生みます。</p><p class="watch">ボールを持たない選手に注目。</p></details>
+            <div class="sport-card-links"><a class="record-link" href="/sports/basketball/">観戦ガイドへ →</a></div>
+          </article>
+          <article class="sport" id="badminton" data-search-terms="バド ラリー シャトル 配球" style="--sport-accent:#a7e7b0">
+            <div class="sport-card-head">
+              <div class="sport-card-meta">
+                <span class="num">07 / BADMINTON</span>
+                <h3>バドミントン</h3>
+              </div>
+              <div class="sport-card-thumb sport-card-thumb--logo"><img src="/assets/images/books/sports-preview/series-logo.png" alt="Ban.Tai SPORTS SERIES 公式ロゴ" width="1270" height="424" loading="lazy" decoding="async"></div>
+            </div>
+            <details><summary>速さだけでラリーは決まる？</summary><p>ショットの高さ、奥行き、緩急を使って相手を動かす駆け引きがあります。</p><p class="watch">相手を動かす配球に注目。</p></details>
+            <div class="sport-card-links"><a class="record-link" href="/sports/badminton/">観戦ガイドへ →</a></div>
+          </article>
+          <article class="sport" id="gymnastics" data-search-terms="体操 採点 着地 演技 技" style="--sport-accent:#e6b1ff">
+            <div class="sport-card-head">
+              <div class="sport-card-meta">
+                <span class="num">08 / GYMNASTICS</span>
+                <h3>体操</h3>
+              </div>
+              <div class="sport-card-thumb"><img src="/assets/images/books/gymnastics-guide-cover.webp" alt="Kindle版『体操大全&amp;観戦ガイド』の表紙" loading="lazy" decoding="async"></div>
+            </div>
+            <details><summary>難しい技だけが演技の魅力？</summary><p>技の難しさだけでなく、姿勢、動きのつながり、着地の安定にも注目すると演技の見方が広がります。</p><p class="watch">技から技へのつながりと着地に注目。</p></details>
+            <div class="sport-card-links"><a class="record-link" href="/sports/gymnastics/">観戦ガイドへ →</a><a class="record-link" href="/sports/gymnastics/#characters">案内キャラクター →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="quiz">
+      <div class="wrap">
+        <p class="eyebrow">SPORTS CHALLENGE</p>
+        <h2>観戦力を試す。</h2>
+        <form class="quiz" id="sports-quiz">
+          <fieldset>
+            <legend>フェンシングの競技種目はどれ？</legend>
+            <label><input type="radio" name="answer" value="a" required> フルーレ・エペ・サーブル</label>
+            <label><input type="radio" name="answer" value="b"> シングルス・ダブルス・リレー</label>
+            <label><input type="radio" name="answer" value="c"> フリー・ショート・ペア</label>
+          </fieldset>
+          <button class="button" type="submit">答え合わせ</button>
+          <p class="quiz-output" id="quiz-result" role="status" aria-live="polite"></p>
+          <details>
+            <summary>答えと解説を読む</summary>
+            <p>正解はフルーレ・エペ・サーブル。各種目で有効面や攻撃・判定のルールが異なります。</p>
+          </details>
+        </form>
+      </div>
+    </section>
+
+    <section class="section light" id="calendar">
+      <div class="wrap">
+        <p class="eyebrow">EVENT CALENDAR</p>
+        <h2>次の大会を見つける。</h2>
+        <p>公式発表で確認した大会を開催日順に掲載しています。全大会を網羅するものではありません。</p>
+        <p class="note">日程確認：2026年12月9日。変更・観戦券・配信情報は主催者の最新発表をご確認ください。</p>
+        <div class="event-list">
+          <article class="event-row" data-event-end="2026-12-13"><div><time datetime="2026-12-13">2026/12/13</time></div><div><small>駅伝</small><h3>全国中学駅伝大会</h3></div><a href="https://www.jaaf.or.jp/competition/list/?month=12&amp;year=2026" target="_blank" rel="noopener noreferrer">公式日程 ↗</a></article>
+          <article class="event-row" data-event-end="2026-12-20"><div><time datetime="2026-12-20">2026/12/20</time></div><div><small>駅伝</small><h3>全国高等学校駅伝競走大会</h3></div><a href="https://www.jaaf.or.jp/competition/detail/2079/" target="_blank" rel="noopener noreferrer">公式日程 ↗</a></article>
+          <article class="event-row" data-event-end="2026-12-27"><div><time datetime="2026-12-24">2026/12/24</time> ～ <time datetime="2026-12-27">2026/12/27</time></div><div><small>フィギュアスケート</small><h3>全日本フィギュアスケート選手権</h3></div><a href="https://www.skatingjapan.or.jp/figure/event/" target="_blank" rel="noopener noreferrer">公式日程 ↗</a></article>
+          <article class="event-row" data-event-end="2027-01-01"><div><time datetime="2027-01-01">2027/01/01</time></div><div><small>駅伝</small><h3>ニューイヤー駅伝</h3></div><a href="https://www.jaaf.or.jp/competition/list/?month=1&amp;year=2027" target="_blank" rel="noopener noreferrer">公式日程 ↗</a></article>
+          <article class="event-row" data-event-end="2027-01-24"><div><time datetime="2027-01-10">2027/01/10</time> ～ <time datetime="2027-01-24">2027/01/24</time></div><div><small>大相撲</small><h3>大相撲一月場所</h3></div><a href="https://www.sumo.or.jp/Admission/schedule/" target="_blank" rel="noopener noreferrer">公式日程 ↗</a></article>
+        </div>
+        <h3>競技別の公式大会情報</h3>
+        <div class="links">
+          <a href="https://www.fencing.jp/games/requirements" target="_blank" rel="noopener noreferrer">フェンシング ↗<small>全国高体連フェンシング専門部（高校大会）</small></a>
+          <a href="https://www.sumo.or.jp/Admission/schedule/" target="_blank" rel="noopener noreferrer">大相撲 ↗<small>日本相撲協会</small></a>
+          <a href="https://www.jaaf.or.jp/competition/" target="_blank" rel="noopener noreferrer">駅伝 ↗<small>日本陸上競技連盟</small></a>
+          <a href="https://www.skatingjapan.or.jp/figure/event/" target="_blank" rel="noopener noreferrer">フィギュアスケート ↗<small>日本スケート連盟</small></a>
+          <a href="https://www.jva.or.jp/domestic/2026/" target="_blank" rel="noopener noreferrer">バレーボール ↗<small>日本バレーボール協会（2026年）</small></a>
+          <a href="https://www.japanbasketball.jp/tournament/schedule/2026" target="_blank" rel="noopener noreferrer">バスケットボール ↗<small>日本バスケットボール協会（2026年度）</small></a>
+          <a href="https://www.badminton.or.jp/corporate/concerned/tournament?openDialog=1&amp;year=2026" target="_blank" rel="noopener noreferrer">バドミントン ↗<small>日本バドミントン協会（2026年）</small></a>
+          <a href="https://jpn-gym.or.jp/event/" target="_blank" rel="noopener noreferrer">体操 ↗<small>日本体操協会</small></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light" id="records">
+      <div class="wrap">
+        <p class="eyebrow">RECORDS &amp; DATABASES</p>
+        <h2>記録から、競技を読み解く。</h2>
+        <div class="links">
+          <a href="/tools/university-database/ekiden/">大学駅伝DB →<small>既存の大学駅伝データベースへ</small></a>
+          <a href="/tools/school-database/awards/">全国大会実績校 →<small>学校の大会実績を検索</small></a>
+          <a href="/tools/university-database/awards/">大学の大会実績 →<small>大学の全国大会実績を検索</small></a>
+          <a href="/tools/school-database/sports-guide/">運動・武道大会ガイド →<small>大会への参加方法を調べる</small></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="books">
+      <div class="wrap">
+        <p class="eyebrow">BOOKS &amp; LEARNING</p>
+        <div class="series-logo-badge series-logo-badge--lg">
+          <img src="/assets/images/books/sports-preview/series-logo.png" alt="Ban.Tai SPORTS SERIES 公式ロゴ" width="1270" height="424" loading="lazy" decoding="async">
+        </div>
+        <h2>観戦が変わる、一冊を。</h2>
+        <p>Ban.Tai SPORTS SERIESは、競技の技術・採点・歴史・記録を結びつけ、勝負の理由を読み解く観戦シリーズです。</p>
+
+        <article class="sports-book">
+          <div class="sports-book-cover">
+            <a href="/books/#gymnastics-guide"><img src="/assets/images/books/gymnastics-guide-cover.webp" alt="体操大全&amp;観戦ガイドの表紙" loading="lazy" decoding="async"></a>
+          </div>
+          <div>
+            <p class="eyebrow">SPORTS SERIES 08 / KINDLE 発売中</p>
+            <h3>体操大全&amp;観戦ガイド</h3>
+            <p>2025-2028新採点規則対応・観戦決定版</p>
+            <p><strong>同じ得点でも、なぜ順位が違うのか。</strong></p>
+            <p>難度と出来栄えの違い、男女10種目の見どころ、技から技へのつながりを図解で学べます。採点表や競技記録を手がかりに、演技を見る目を深めたい方へ。</p>
+            <p class="note">著者：磐田井 ｜ Kindle版 1,480円（税込）</p>
+            <div class="hero-actions">
+              <a class="button" href="https://www.amazon.co.jp/dp/B0HVBWG8FM" target="_blank" rel="noopener noreferrer">AmazonでKindle版を見る ↗</a>
+              <a class="record-link" href="/sports/gymnastics/">無料の体操観戦ガイド →</a>
+              <a class="record-link" href="/books/#gymnastics-guide">書籍詳細ページ →</a>
+            </div>
+          </div>
+        </article>
+
+        <details class="sports-book-samples">
+          <summary>実際の本文図解を見てみる</summary>
+          <div class="sports-sample-grid">
+            <figure>
+              <img src="/assets/images/books/gymnastics-guide-score.webp" alt="公式採点表と得点欄の見方" loading="lazy" decoding="async">
+              <figcaption>採点表を読み解く</figcaption>
+            </figure>
+            <figure>
+              <img src="/assets/images/books/gymnastics-guide-womens-events.webp" alt="女子4種目の器械規格と見どころ" loading="lazy" decoding="async">
+              <figcaption>種目ごとの見どころ</figcaption>
+            </figure>
+          </div>
+        </details>
+
+        <div class="sports-characters-block">
+          <h3>シリーズ案内キャラクター（体操競技版・全10体）</h3>
+          <p class="note">選手・審判・観戦初心者・歴史案内人・記録係・用具職人・指導者・応援サポーターまで、それぞれの視点から競技を読み解くシリーズ共通キャラクターです。</p>
+          <div class="character-sheet-grid">
+            <figure class="character-sheet-card">
+              <img src="/assets/images/books/sports-preview/gymnastics-characters-01.jpg" alt="Ban.Tai SPORTS SERIES 08 体操競技版 共通キャラクター設定 前半5体（基本競技者A・頭脳派競技者B・スピード派競技者C・ベテラン審判員・観戦初心者）" width="2336" height="1752" loading="lazy" decoding="async">
+              <figcaption>前半5体：選手3名（基本ルール・演技構成・技の見どころ）・ベテラン審判員・観戦初心者</figcaption>
+            </figure>
+            <figure class="character-sheet-card">
+              <img src="/assets/images/books/sports-preview/gymnastics-characters-02.jpg" alt="Ban.Tai SPORTS SERIES 08 体操競技版 共通キャラクター設定 後半5体（歴史案内人・記録係・用具職人・指導者・応援サポーター）" width="2336" height="1752" loading="lazy" decoding="async">
+              <figcaption>後半5体：歴史案内人・記録係・用具職人・指導者・応援サポーター</figcaption>
+            </figure>
+          </div>
+          <a class="record-link" href="/sports/gymnastics/#characters">体操ガイドでキャラクター設定を大きく見る →</a>
+        </div>
+
+        <div class="sports-upcoming-wrap">
+          <h3>今後の刊行・改訂ラインアップ（VOL.01〜06）</h3>
+          <div class="sports-upcoming-grid">
+          <article class="sports-upcoming-card" style="--card-accent:#c6ccff">
+            <img src="/assets/images/books/sports-preview/vol-01.webp" alt="フェンシング大全の刊行予告表紙" width="640" height="960" loading="lazy" decoding="async">
+            <span class="sports-upcoming-meta">VOL. 01 ｜ 刊行予定</span>
+            <h4>フェンシング大全</h4>
+            <p class="sports-upcoming-hook">一瞬の攻防を読み解く</p>
+            <p class="sports-upcoming-desc">フルーレ・エペ・サーブルの違い、技術、判定の理由を知る。</p>
+            <a class="record-link" href="/sports/fencing/">競技ガイドを見る →</a>
+          </article>
+          <article class="sports-upcoming-card" style="--card-accent:#ff927a">
+            <img src="/assets/images/books/sports-preview/vol-02.webp" alt="大相撲大全の刊行予告表紙" width="640" height="960" loading="lazy" decoding="async">
+            <span class="sports-upcoming-meta">VOL. 02 ｜ 刊行予定</span>
+            <h4>大相撲大全</h4>
+            <p class="sports-upcoming-hook">土俵の一瞬に注目する</p>
+            <p class="sports-upcoming-desc">決まり手、番付、力士の技と大相撲の歴史をたどる。</p>
+            <a class="record-link" href="/sports/sumo/">競技ガイドを見る →</a>
+          </article>
+          <article class="sports-upcoming-card" style="--card-accent:#ffc06b">
+            <img src="/assets/images/books/sports-preview/vol-03.webp" alt="駅伝完全ガイドの刊行予告表紙" width="640" height="960" loading="lazy" decoding="async">
+            <span class="sports-upcoming-meta">VOL. 03 ｜ 刊行予定</span>
+            <h4>駅伝完全ガイド</h4>
+            <p class="sports-upcoming-hook">たすきがつなぐチーム戦略</p>
+            <p class="sports-upcoming-desc">区間配置、時間差、大学駅伝の記録からレースの流れを読む。</p>
+            <a class="record-link" href="/sports/ekiden/">競技ガイドを見る →</a>
+          </article>
+          <article class="sports-upcoming-card" style="--card-accent:#f8cf65">
+            <img src="/assets/images/books/sports-preview/vol-04.webp" alt="バレーボール完全ガイドの刊行予告表紙" width="640" height="960" loading="lazy" decoding="async">
+            <span class="sports-upcoming-meta">VOL. 04 ｜ 刊行予定</span>
+            <h4>バレーボール完全ガイド</h4>
+            <p class="sports-upcoming-hook">ボールの先にある戦術を見る</p>
+            <p class="sports-upcoming-desc">サーブ、レシーブ、攻撃の連携とローテーションを理解する。</p>
+            <a class="record-link" href="/sports/volleyball/">競技ガイドを見る →</a>
+          </article>
+          <article class="sports-upcoming-card" style="--card-accent:#ff9c61">
+            <img src="/assets/images/books/sports-preview/vol-05.webp" alt="バスケットボール完全ガイドの刊行予告表紙" width="640" height="960" loading="lazy" decoding="async">
+            <span class="sports-upcoming-meta">VOL. 05 ｜ 刊行予定</span>
+            <h4>バスケットボール完全ガイド</h4>
+            <p class="sports-upcoming-hook">得点につながる動きを読む</p>
+            <p class="sports-upcoming-desc">選手の位置取り、スクリーン、守備と攻撃の駆け引きを知る。</p>
+            <a class="record-link" href="/sports/basketball/">競技ガイドを見る →</a>
+          </article>
+          <article class="sports-upcoming-card" style="--card-accent:#9eddf8">
+            <img src="/assets/images/books/sports-preview/vol-06.webp" alt="フィギュアスケート完全ガイドの刊行予告表紙" width="640" height="960" loading="lazy" decoding="async">
+            <span class="sports-upcoming-meta">VOL. 06 ｜ 改訂版刊行予定</span>
+            <h4>フィギュアスケート完全ガイド</h4>
+            <p class="sports-upcoming-hook">美しい演技の得点を読み解く</p>
+            <p class="sports-upcoming-desc">ジャンプ、スピン、採点表と演技構成から観戦を深める。</p>
+            <a class="record-link" href="/sports/figure-skating/">競技ガイドを見る →</a>
+          </article>
+          </div>
+          <p class="note">※掲載している表紙は刊行予定のデザインです。正式刊行時には、表紙・書名・副題・内容等が変更になる場合があります。発売日は確定次第お知らせします。</p>
+          <div class="hero-actions">
+            <a class="button" href="/books/#sports-preview">書籍一覧でシリーズを見る →</a>
+            <a class="button-secondary" href="/sports/reader-resources/">読者特典の準備状況 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="sports-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Ban.Tai <b>SPORTS</b></p>
+          <p class="footer-note">競技のルール・技・採点・歴史と学校・大学データベースをつなぎ、スポーツ観戦の入口を広げる Ban.Tai Education Design の公式スポーツポータルです。</p>
+        </div>
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="/sports/">スポーツHOME</a>
+          <a href="/books/">書籍一覧</a>
+          <a href="/sports/reader-resources/">読者特典準備</a>
+          <a href="/databases/">データベース</a>
+          <a href="/">Ban.Tai 公式HP</a>
+          <a href="/contact/">お問い合わせ</a>
+          <a href="/legal/">利用規約・免責事項</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© Ban.Tai Education Design.</span>
+        <a class="back-top" href="#main">ページ上部へ ↑</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/sports/assets/portal.js" defer></script>
+</body>
+</html>
