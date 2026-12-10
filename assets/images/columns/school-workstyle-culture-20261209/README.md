@@ -1,0 +1,1 @@
+この記事専用画像。thumbnail.svg は一覧・OGP用、meeting.svg と checklist.svg は本文挿絵。
