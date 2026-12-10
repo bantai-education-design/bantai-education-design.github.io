@@ -46,3 +46,17 @@
   .books-catalog .book-grid > section > .grid,
   .books-catalog #gymnastics-guide > .grid { grid-template-columns: clamp(68px, 22%, 100px) minmax(0, 1fr); }
 }
+
+/* SPORTS CATALOG PREVIEWS */
+.books-catalog .sports-catalog-logo{display:block;width:min(100%,380px);height:auto;margin:0 0 12px}
+.books-catalog .sports-preview-section{padding:24px 0;background:#f4f7fa}
+.books-catalog .sports-preview-section h2{margin:0 0 12px;color:#122b45}
+.books-catalog .sports-preview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.books-catalog .sports-preview-card{display:flex;flex-direction:column;gap:6px;padding:14px;border:1px solid #dbe3eb;border-radius:10px;background:white;min-width:0;overflow-wrap:anywhere}
+.books-catalog .sports-preview-card img{width:min(100%,160px);height:auto;aspect-ratio:2/3;object-fit:contain;align-self:center;box-shadow:0 5px 12px #10253b22;margin-bottom:6px}
+.books-catalog .sports-preview-meta{font-size:.76rem;font-weight:700;color:#475569}
+.books-catalog .sports-preview-title{font-size:1.03rem;color:#10253b;line-height:1.45}
+.books-catalog .sports-preview-hook{font-size:.87rem;color:#234c6d}
+.books-catalog .sports-preview-description{font-size:.84rem;line-height:1.65;color:#34465a}
+.books-catalog .sports-preview-section p{font-size:.88rem;line-height:1.7}
+@media(max-width:760px){.books-catalog .sports-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.books-catalog .sports-preview-card{padding:10px}.books-catalog .sports-preview-title{font-size:.94rem}}
