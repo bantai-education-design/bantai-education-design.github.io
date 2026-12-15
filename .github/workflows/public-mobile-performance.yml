@@ -1,0 +1,43 @@
+name: Public mobile performance audit
+on:
+  pull_request:
+    paths:
+      - .github/workflows/public-mobile-performance.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mobile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify public assets and app entry
+        run: |
+          set -euo pipefail
+          mkdir -p audit
+          base=https://bantai-education-design.github.io
+          curl --fail --location --retry 2 --max-time 60 "$base/columns/national-assessment-cbt-2027/" -o audit/cbt.html
+          curl --fail --location --retry 2 --max-time 60 "$base/columns/teacher-salary-shortage-20261018/" -o audit/teacher.html
+          grep -F 'national-assessment-cbt-2027-thumbnail-optimized.webp' audit/cbt.html
+          grep -F 'thumbnail-optimized.webp' audit/teacher.html
+          curl --fail --location --max-time 60 "$base/assets/images/columns/national-assessment-cbt-2027-thumbnail-optimized.webp" -o audit/cbt.webp
+          curl --fail --location --max-time 60 "$base/assets/images/columns/teacher-salary-shortage-20261018/thumbnail-optimized.webp" -o audit/teacher.webp
+          test "$(wc -c < audit/cbt.webp)" -eq 249020
+          test "$(wc -c < audit/teacher.webp)" -eq 109306
+          curl --fail --location --max-time 60 "$base/classroom-seat-designer/" -o audit/seat.html
+      - name: Lighthouse mobile lab measurements
+        run: |
+          set -euo pipefail
+          for page in national-assessment-cbt-2027 teacher-salary-shortage-20261018; do
+            npx --yes lighthouse@12.8.2 "https://bantai-education-design.github.io/columns/$page/" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="audit/$page.json" --quiet
+            node -e 'const r=require("./audit/"+process.argv[1]+".json"); console.log(JSON.stringify({page:process.argv[1],scores:Object.fromEntries(Object.entries(r.categories).map(([k,v])=>[k,v.score])),metrics:Object.fromEntries(["largest-contentful-paint","cumulative-layout-shift","total-blocking-time","first-contentful-paint","speed-index"].map(k=>[k,r.audits[k]?.numericValue]))},null,2))' "$page"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-mobile-performance
+          path: audit/
+          retention-days: 7
