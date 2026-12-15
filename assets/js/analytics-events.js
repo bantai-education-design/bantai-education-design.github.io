@@ -141,7 +141,7 @@
       }
 
       // --- 2c. コラムから書籍紹介ページへ進んだクリック ---
-      else if (element.hasAttribute('data-book-detail-link') && href.startsWith('/books/')) {
+      else if (element.hasAttribute('data-book-detail-link') && (href.startsWith('/books/') || href === '/sports/ekiden/#books')) {
         const bookId = element.getAttribute('data-book-detail-link');
         element.addEventListener('click', () => {
           sendGA4Event('book_detail_click', {
@@ -301,6 +301,10 @@
    * @returns {string} 推測されたアプリ名
    */
   function getBookNameFromAmazonUrl(url) {
+    if (/B0HT3VVJY3|B0H95MJHBM/i.test(url)) return '担任の実務ハンドブック';
+    if (/B0HT5QPSXY|B0HSC8S4XD/i.test(url)) return '言葉からわかるAI入門';
+    if (/B0HVWVLB7R/i.test(url)) return 'フィギュアスケート完全ガイド';
+    if (/B0HVBWG8FM/i.test(url)) return '体操大全&観戦ガイド';
     if (url.includes('B0HLSZPLPQ')) {
       return '学校の時間割が変わる。';
     }
