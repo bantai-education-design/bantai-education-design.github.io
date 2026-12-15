@@ -21,6 +21,10 @@ def run_step(label: str, cmd: list[str]) -> tuple[str, bool, str]:
     proc = subprocess.run(cmd, cwd=ROOT, text=True, capture_output=True)
     ok = proc.returncode == 0
     tail = (proc.stdout + "\n" + proc.stderr).strip().splitlines()
+    if not ok:
+        print(f"Failed check: {label}", file=sys.stderr)
+        print(proc.stdout, file=sys.stderr)
+        print(proc.stderr, file=sys.stderr)
     summary = tail[-1] if tail else ("OK" if ok else f"exit {proc.returncode}")
     return label, ok, summary
 
