@@ -20,7 +20,7 @@ def main():
         with Image.open(path) as opened:
             source = ImageOps.exif_transpose(opened).convert("RGB")
         source_size = source.size
-        # Keep at least 1200px width when available; compare at equal dimensions.
+        # Preserve aspect ratio; compare encoding loss at equal dimensions.
         resized = source.copy()
         resized.thumbnail((1600, 1600), Image.Resampling.LANCZOS)
         candidates = []
@@ -29,7 +29,7 @@ def main():
             resized.save(dest, "WEBP", quality=q, method=6)
             with Image.open(dest) as decoded:
                 diff = ImageChops.difference(resized, decoded.convert("RGB"))
-                mse = sum(ImageStat.Stat(diff).mean2) / 3
+                mse = sum(value ** 2 for value in ImageStat.Stat(diff).rms) / 3
             psnr = round(10 * math.log10(255**2 / mse), 2) if mse else None
             candidates.append({"file":dest.name,"quality":q,"bytes":dest.stat().st_size,
                                "psnr_db":psnr,"within_budget":dest.stat().st_size <= budget})
