@@ -2,7 +2,6 @@
 from pathlib import Path
 from PIL import Image, ImageOps, ImageChops, ImageStat
 import hashlib
-import base64
 import json
 import math
 
@@ -42,13 +41,6 @@ def main():
     result = json.dumps(report, ensure_ascii=False, indent=2)
     (OUT / "report.json").write_text(result, encoding="utf-8")
     print(result)
-    # Temporary transport of public image candidates via read-only CI logs.
-    for name in ('1-q90.webp', '2-q90.webp'):
-        data = (OUT / name).read_bytes()
-        encoded = base64.b64encode(data).decode('ascii')
-        print(f'IMAGE_SHA256 {name} {hashlib.sha256(data).hexdigest()}')
-        for offset in range(0, len(encoded), 4096):
-            print(f'IMAGE_CHUNK {name} {offset:08d} {encoded[offset:offset+4096]}')
 
 if __name__ == "__main__":
     main()
