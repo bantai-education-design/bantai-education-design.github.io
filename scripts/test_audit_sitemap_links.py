@@ -21,5 +21,19 @@ class LinkAuditTests(unittest.TestCase):
             self.assertEqual(issues, [(BASE + "/", "/missing/"),
                                       (BASE + "/absent/", "missing sitemap target")])
 
+    def test_separate_project_exact_entry_only(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "index.html").write_text(
+                '<a href="/classroom-seat-designer/">project</a>'
+                '<a href="/classroom-seat-designer/missing/">bad</a>', encoding="utf-8")
+            (root / "sitemap.xml").write_text(
+                f"<urlset><url><loc>{BASE}/</loc></url></urlset>", encoding="utf-8")
+            projects = set()
+            checked, issues = audit(root, projects)
+            self.assertEqual(checked, 1)
+            self.assertEqual(issues, [(BASE + "/", "/classroom-seat-designer/missing/")])
+            self.assertEqual(projects, {(BASE + "/", BASE + "/classroom-seat-designer/")})
+
 if __name__ == "__main__":
     unittest.main()
