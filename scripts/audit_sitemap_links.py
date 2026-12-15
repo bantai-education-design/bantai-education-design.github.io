@@ -7,6 +7,9 @@ import sys
 
 BASE = "https://bantai-education-design.github.io"
 ROOT = Path(__file__).resolve().parent.parent
+# Separate GitHub Pages project, verified against its repository README.
+# Only the exact entry URL is exempt from local file resolution; live HTTP is not verified here.
+PROJECT_ENTRY_POINTS = {"/classroom-seat-designer/"}
 
 class Links(HTMLParser):
     def __init__(self):
@@ -28,7 +31,7 @@ def local_target(root, url):
         return path / "index.html"
     return None
 
-def audit(root):
+def audit(root, project_links=None):
     locs = [e.text.strip() for e in ET.parse(root / "sitemap.xml").iter()
             if e.tag.split("}")[-1] == "loc" and e.text]
     issues = set()
@@ -51,14 +54,21 @@ def audit(root):
             if target.scheme not in ("http", "https") or target.netloc != urlsplit(BASE).netloc:
                 continue
             if local_target(root, target.geturl()) is None:
+                if target.scheme == "https" and target.path in PROJECT_ENTRY_POINTS:
+                    if project_links is not None:
+                        project_links.add((url, target.geturl()))
+                    continue
                 issues.add((url, href))
     return checked, sorted(issues)
 
 def main():
-    checked, issues = audit(ROOT)
+    project_links = set()
+    checked, issues = audit(ROOT, project_links)
+    for source, target in sorted(project_links):
+        print(f"Separate project (HTTP unverified): {source} -> {target}")
     for source, target in issues:
         print(f"{source} -> {target}")
-    print(f"Checked {checked} HTML pages; {len(issues)} unresolved static internal links")
+    print(f"Checked {checked} HTML pages; {len(issues)} unresolved static internal links; {len(project_links)} separate-project references (HTTP unverified)")
     return bool(issues)
 
 if __name__ == "__main__":
