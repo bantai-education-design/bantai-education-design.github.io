@@ -6,6 +6,8 @@ on:
       - 'scripts/test_verify_public_sitemap.py'
       - 'scripts/plan_safe_recovery.py'
       - 'scripts/test_plan_safe_recovery.py'
+      - 'scripts/triage_public_recovery.py'
+      - 'scripts/test_triage_public_recovery.py'
       - '.github/workflows/public-sitemap-verification.yml'
   schedule:
     - cron: '30 18 * * 0'
@@ -26,6 +28,7 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest discover -s scripts -p test_verify_public_sitemap.py -v
       - run: python -m unittest discover -s scripts -p test_plan_safe_recovery.py -v
+      - run: python -m unittest discover -s scripts -p test_triage_public_recovery.py -v
       - name: Verify public content twice before reporting failure
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
@@ -38,6 +41,7 @@ jobs:
           sleep 60
           python scripts/verify_public_sitemap.py > "$RUNNER_TEMP/public-verification/second.json"
           result=$?
+          python scripts/triage_public_recovery.py "$RUNNER_TEMP/public-verification/first.json" "$RUNNER_TEMP/public-verification/second.json" > "$RUNNER_TEMP/public-verification/recovery-triage.json" || result=1
           cat "$RUNNER_TEMP/public-verification/"*.json >> "$GITHUB_STEP_SUMMARY"
           exit "$result"
       - uses: actions/upload-artifact@v4
