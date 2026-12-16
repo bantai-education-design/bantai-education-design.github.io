@@ -4,6 +4,8 @@ on:
     paths:
       - .github/workflows/public-mobile-performance.yml
   workflow_dispatch:
+  schedule:
+    - cron: '0 18 * * 0' # Monday 03:00 JST, before the existing weekly report
   push:
     branches: [main]
     paths:
@@ -53,6 +55,15 @@ jobs:
             npx --yes lighthouse@12.8.2 "https://bantai-education-design.github.io/${route:+$route/}" --chrome-flags="--headless --no-sandbox" --blocked-url-patterns="*google-analytics.com/*collect*" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="audit/$page.json" --quiet
             node -e 'const r=require("./audit/"+process.argv[1]+".json"); console.log(JSON.stringify({page:process.argv[1],scores:Object.fromEntries(Object.entries(r.categories).map(([k,v])=>[k,v.score])),metrics:Object.fromEntries(["largest-contentful-paint","cumulative-layout-shift","total-blocking-time","first-contentful-paint","speed-index"].map(k=>[k,r.audits[k]?.numericValue]))},null,2))' "$page"
           done
+      - name: Generate compact weekly measurement summary
+        run: |
+          node - <<'NODE'
+          const fs=require('fs');
+          const routes=['/columns/national-assessment-cbt-2027/','/columns/teacher-salary-shortage-20261018/',...Array.from({length:6},(_,i)=>`/resources/textbook-plans/grade-${i+1}/`),'/tools/university-database/ekiden/','/books/','/'];
+          const pages=routes.map(path=>{const key=path==='/'?'home':path.slice(1,-1).replaceAll('/','-');const r=JSON.parse(fs.readFileSync(`audit/${key}.json`));return {path,performance:Math.round(r.categories.performance.score*100),lcpMs:r.audits['largest-contentful-paint'].numericValue,cls:r.audits['cumulative-layout-shift'].numericValue,tbtMs:r.audits['total-blocking-time'].numericValue,seo:Math.round(r.categories.seo.score*100)};});
+          if(pages.some(p=>!['performance','lcpMs','cls','tbtMs','seo'].every(k=>Number.isFinite(p[k]))))throw Error('Incomplete metrics');
+          fs.writeFileSync('audit/seo-performance-summary.json',JSON.stringify({measuredAt:new Date().toISOString(),runId:process.env.GITHUB_RUN_ID,method:'Lighthouse 12.8.2 mobile lab',pages},null,2));
+          NODE
       - uses: actions/upload-artifact@v4
         if: always()
         with:
