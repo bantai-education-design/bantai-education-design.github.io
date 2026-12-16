@@ -70,3 +70,63 @@ jobs:
           name: public-mobile-performance
           path: audit/
           retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: seo-performance-summary
+          path: audit/seo-performance-summary.json
+          retention-days: 14
+
+  publish-summary:
+    needs: mobile
+    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: seo-performance-feed
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: seo-performance-summary
+          path: ${{ runner.temp }}/seo-feed
+      - name: Publish strictly validated metrics to dedicated data branch
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os, math
+          from pathlib import Path
+          src=Path(os.environ['RUNNER_TEMP'])/'seo-feed'/'seo-performance-summary.json'
+          d=json.loads(src.read_text())
+          assert set(d)=={'measuredAt','runId','method','pages'}
+          assert d['runId']==os.environ['GITHUB_RUN_ID']
+          assert len(d['pages'])==11
+          expected={'/','/books/','/tools/university-database/ekiden/','/columns/national-assessment-cbt-2027/','/columns/teacher-salary-shortage-20261018/'}|{f'/resources/textbook-plans/grade-{i}/' for i in range(1,7)}
+          assert {p['path'] for p in d['pages']}==expected
+          for p in d['pages']:
+              assert set(p)=={'path','performance','lcpMs','cls','tbtMs','seo'}
+              for k in ('performance','lcpMs','cls','tbtMs','seo'):
+                  assert isinstance(p[k],(int,float)) and math.isfinite(p[k]) and p[k]>=0
+              assert p['performance']<=100 and p['seo']<=100
+          assert isinstance(d['measuredAt'],str) and d['method']=='Lighthouse 12.8.2 mobile lab'
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          branch=automation/seo-metrics-feed
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
+            git fetch --depth=1 origin "refs/heads/$branch"
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan seo-metrics-feed
+          fi
+          cp "$RUNNER_TEMP/seo-feed/seo-performance-summary.json" seo-performance-summary.json
+          git add -- seo-performance-summary.json
+          if git diff --cached --quiet; then exit 0; fi
+          test "$(git diff --cached --name-only)" = seo-performance-summary.json
+          git commit -m "Weekly public performance measurement"
+          git push origin "HEAD:refs/heads/$branch"
