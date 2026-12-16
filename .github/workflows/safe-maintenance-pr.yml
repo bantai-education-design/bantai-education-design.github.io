@@ -1,0 +1,58 @@
+name: Safe maintenance diagnosis (PR)
+on:
+  pull_request:
+    paths:
+      - 'scripts/plan_safe_repairs.py'
+      - 'scripts/test_plan_safe_repairs.py'
+      - 'scripts/execute_safe_repair.py'
+      - 'scripts/test_execute_safe_repair.py'
+      - 'sitemap.xml'
+      - 'scripts/check_maintenance_interlock.py'
+      - 'scripts/test_maintenance_interlock.py'
+      - '.github/workflows/safe-maintenance.yml'
+      - '.github/workflows/safe-maintenance-pr.yml'
+      - '.github/workflows/safe-merge-recheck.yml'
+      - 'scripts/recheck_safe_merge.sh'
+permissions:
+  contents: read
+concurrency:
+  group: safe-maintenance-pr-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  diagnosis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s scripts -p test_plan_safe_repairs.py -v
+      - run: python -m unittest discover -s scripts -p test_execute_safe_repair.py -v
+      - run: python -m unittest discover -s scripts -p test_maintenance_interlock.py -v
+      - run: python scripts/plan_safe_repairs.py > safe-repair-plan.json
+      - name: Generate and validate isolated repair
+        run: |
+          set -euo pipefail
+          python scripts/execute_safe_repair.py --output-dir "$RUNNER_TEMP/repair"
+          if test -f "$RUNNER_TEMP/repair/repair.patch"; then
+            git apply --check "$RUNNER_TEMP/repair/repair.patch"
+            git apply "$RUNNER_TEMP/repair/repair.patch"
+            test "$(git diff --name-only)" = sitemap.xml
+            python scripts/weekly_health_audit.py
+            git restore -- sitemap.xml
+          fi
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: safe-repair-result
+          path: ${{ runner.temp }}/repair/
+          retention-days: 14
+      - run: cat safe-repair-plan.json >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: safe-repair-plan
+          path: safe-repair-plan.json
+          retention-days: 14

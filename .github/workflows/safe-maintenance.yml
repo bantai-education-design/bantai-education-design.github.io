@@ -1,15 +1,5 @@
 name: Safe maintenance diagnosis
 on:
-  pull_request:
-    paths:
-      - 'scripts/plan_safe_repairs.py'
-      - 'scripts/test_plan_safe_repairs.py'
-      - 'scripts/execute_safe_repair.py'
-      - 'scripts/test_execute_safe_repair.py'
-      - 'sitemap.xml'
-      - 'scripts/check_maintenance_interlock.py'
-      - 'scripts/test_maintenance_interlock.py'
-      - '.github/workflows/safe-maintenance.yml'
   schedule:
     - cron: '0 17 * * 0'
   workflow_dispatch:
@@ -145,6 +135,6 @@ jobs:
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
           # The native command may merge immediately if all requirements are met.
           # Require actual successful check runs and approval before calling it.
-          jq -e '.reviewDecision == "APPROVED" and (.statusCheckRollup | length > 0) and all(.statusCheckRollup[]; (.status == "COMPLETED" and .conclusion == "SUCCESS") or .state == "SUCCESS")' <<<"$pr" >/dev/null
+          jq -e '.reviewDecision == "APPROVED" and ([.statusCheckRollup[] | select(.status == "COMPLETED" and .conclusion == "SUCCESS") | .name] | (index("diagnosis") != null and index("owner-overlap") != null)) and all(.statusCheckRollup[]; (.status == "COMPLETED" and .conclusion == "SUCCESS") or .state == "SUCCESS")' <<<"$pr" >/dev/null
           # No --admin, force, direct push, or fallback. The expected head is mandatory.
           gh pr merge "$PR_URL" --repo "$GITHUB_REPOSITORY" --auto --squash --match-head-commit "$EXPECTED_HEAD"
