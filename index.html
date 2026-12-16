@@ -9,7 +9,9 @@
   <link rel="icon" type="image/png" href="/assets/images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="/assets/images/education-hero.webp" fetchpriority="high">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="/assets/style.css?v=20261121-thumb-contain">
   <link rel="stylesheet" href="/assets/css/audience-hubs.css?v=20260815-visual1">
   <link rel="stylesheet" href="/assets/css/visual-depth.css?v=20260815-1">
@@ -125,7 +127,7 @@
   <header class="site-header">
     <div class="container nav">
       <a class="brand" href="/">
-        <img src="/assets/images/brand-logo.png" alt="Ban.Tai Education Design">
+        <img src="/assets/images/brand-logo.png" width="46" height="46" decoding="async" alt="Ban.Tai Education Design">
         <span>Ban.Tai Education Design</span>
       </a>
       <button
@@ -183,9 +185,9 @@
             <span class="hero-desk__tag" aria-live="polite">時数管理がひと目で</span>
             <div class="hero-desk__screen">
               <a class="hero-desk__slide is-active" href="/products/education-planning/" data-tag="時数管理がひと目で"><img src="/assets/images/education-hero.webp" width="1672" height="941" alt="小学校教育計画作成・運営システムの画面" fetchpriority="high"></a>
-              <a class="hero-desk__slide hero-desk__slide--whole" href="/products/education-planning/adjusted/" data-tag="調整授業時数の対照表" tabindex="-1" aria-hidden="true"><img src="/assets/images/education-planning-adjusted/adjusted-table.webp" width="1400" height="688" alt="調整授業時数対応版の授業時数対照表の画面" loading="lazy" decoding="async"></a>
-              <a class="hero-desk__slide" href="/products/staff-paper/" data-tag="五線紙を自由に設計" tabindex="-1" aria-hidden="true"><img src="/assets/images/staff-paper-v13-card.jpg" width="1279" height="720" alt="楽譜・五線紙 作成メーカーの紹介画像" loading="lazy" decoding="async"></a>
-              <a class="hero-desk__slide" href="/products/kanji-practice/" data-tag="その子に合うマス目で" tabindex="-1" aria-hidden="true"><img src="/assets/images/kanji-practice/card-thumbnail.png" width="1600" height="900" alt="漢字練習帳メーカーの紹介画像" loading="lazy" decoding="async"></a>
+              <a class="hero-desk__slide hero-desk__slide--whole" href="/products/education-planning/adjusted/" data-tag="調整授業時数の対照表" tabindex="-1" aria-hidden="true"><img src="/assets/images/education-planning-adjusted/adjusted-table.webp" width="1400" height="688" alt="調整授業時数対応版の授業時数対照表の画面" loading="lazy" decoding="async" fetchpriority="low"></a>
+              <a class="hero-desk__slide" href="/products/staff-paper/" data-tag="五線紙を自由に設計" tabindex="-1" aria-hidden="true"><img src="/assets/images/staff-paper-v13-card.jpg" width="1279" height="720" alt="楽譜・五線紙 作成メーカーの紹介画像" loading="lazy" decoding="async" fetchpriority="low"></a>
+              <a class="hero-desk__slide" href="/products/kanji-practice/" data-tag="その子に合うマス目で" tabindex="-1" aria-hidden="true"><img src="/assets/images/kanji-practice/card-thumbnail.png" width="1600" height="900" alt="漢字練習帳メーカーの紹介画像" loading="lazy" decoding="async" fetchpriority="low"></a>
             </div>
             <div class="hero-desk__dots" role="group" aria-label="表示する製品を選ぶ">
               <button type="button" aria-label="教育計画システム" aria-pressed="true"></button>
@@ -194,9 +196,9 @@
               <button type="button" aria-label="漢字練習帳メーカー" aria-pressed="false"></button>
             </div>
           </div>
-          <a class="hero-desk__book hero-desk__book--1" href="/books/school-schedule-changes/"><img src="/assets/images/books/school-schedule-changes-cover.png" width="282" height="413" alt="書籍『学校の時間割が変わる。』の表紙"></a>
-          <a class="hero-desk__book hero-desk__book--2" href="/books/tannin-handbook/"><img src="/assets/images/books/tannin-handbook-cover.webp" width="900" height="1272" alt="書籍『担任の実務ハンドブック』の表紙"></a>
-          <a class="hero-desk__book hero-desk__book--3" href="/books/hogosha-bunrei/"><img src="/assets/images/books/hogosha-bunrei-cover.jpg" width="800" height="1200" alt="書籍『その一言、保護者にどう届く？』の表紙"></a>
+          <a class="hero-desk__book hero-desk__book--1" href="/books/school-schedule-changes/"><img decoding="async" fetchpriority="low" src="/assets/images/books/school-schedule-changes-cover.png" width="282" height="413" alt="書籍『学校の時間割が変わる。』の表紙"></a>
+          <a class="hero-desk__book hero-desk__book--2" href="/books/tannin-handbook/"><img decoding="async" fetchpriority="low" src="/assets/images/books/tannin-handbook-cover.webp" width="900" height="1272" alt="書籍『担任の実務ハンドブック』の表紙"></a>
+          <a class="hero-desk__book hero-desk__book--3" href="/books/hogosha-bunrei/"><img decoding="async" fetchpriority="low" src="/assets/images/books/hogosha-bunrei-cover.jpg" width="800" height="1200" alt="書籍『その一言、保護者にどう届く？』の表紙"></a>
           <a class="hero-desk__note" href="/monitor/">無料モニター版<br>公開中！<small>2027年3月31日まで</small></a>
         </div>
       </div>
@@ -1026,7 +1028,7 @@
   </footer>
   <script src="/assets/site.js?v=homepage-products-final-1"></script>
   <script src="/assets/js/contact-form.js" defer></script>
-  <script src="/assets/js/columns.js?v=20261216-firedoor-evacuation"></script>
+  <script defer src="/assets/js/columns.js?v=20261216-firedoor-evacuation"></script>
 <script src="/assets/js/home-hero-desk.js?v=20261206a" defer></script>
   <script src="/assets/js/external-links.js?v=20261130" defer></script>
 </body>
