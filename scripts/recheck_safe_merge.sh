@@ -38,4 +38,5 @@ if ! jq -e --arg head "$head" '.headRefOid == $head and .reviewDecision == "APPR
   echo 'Awaiting required checks or approval; no merge'; exit 0
 fi
 test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+bash scripts/check_repair_owner.sh "$number" "$head"
 gh pr merge "$number" --repo "$GITHUB_REPOSITORY" --auto --squash --match-head-commit "$head"

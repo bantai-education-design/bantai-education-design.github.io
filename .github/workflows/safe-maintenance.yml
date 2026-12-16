@@ -137,4 +137,5 @@ jobs:
           # Require actual successful check runs and approval before calling it.
           jq -e '.reviewDecision == "APPROVED" and ([.statusCheckRollup[] | select(.status == "COMPLETED" and .conclusion == "SUCCESS") | .name] | (index("diagnosis") != null and index("owner-overlap") != null)) and all(.statusCheckRollup[]; (.status == "COMPLETED" and .conclusion == "SUCCESS") or .state == "SUCCESS")' <<<"$pr" >/dev/null
           # No --admin, force, direct push, or fallback. The expected head is mandatory.
+          bash scripts/check_repair_owner.sh "$(jq -r .number <<<"$pr")" "$EXPECTED_HEAD"
           gh pr merge "$PR_URL" --repo "$GITHUB_REPOSITORY" --auto --squash --match-head-commit "$EXPECTED_HEAD"
