@@ -76,7 +76,7 @@ jobs:
 
   publish-summary:
     needs: mobile
-    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'push')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -97,6 +97,7 @@ jobs:
           set -euo pipefail
           python - <<'PY'
           import json, os, math
+          from datetime import datetime, timezone
           from pathlib import Path
           src=Path(os.environ['RUNNER_TEMP'])/'seo-feed'/'seo-performance-summary.json'
           d=json.loads(src.read_text())
@@ -111,6 +112,8 @@ jobs:
                   assert isinstance(p[k],(int,float)) and math.isfinite(p[k]) and p[k]>=0
               assert p['performance']<=100 and p['seo']<=100
           assert isinstance(d['measuredAt'],str) and d['method']=='Lighthouse 12.8.2 mobile lab'
+          age=(datetime.now(timezone.utc)-datetime.fromisoformat(d['measuredAt'].replace('Z','+00:00'))).total_seconds()
+          assert 0<=age<=3600
           PY
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -120,6 +123,16 @@ jobs:
             git switch --detach FETCH_HEAD
           else
             git switch --orphan seo-metrics-feed
+          fi
+          if test -f seo-performance-summary.json; then
+            python - "$RUNNER_TEMP/seo-feed/seo-performance-summary.json" <<'PY'
+          import json,sys
+          from datetime import datetime
+          def stamp(path):
+              with open(path) as f:
+                  return datetime.fromisoformat(json.load(f)['measuredAt'].replace('Z','+00:00'))
+          assert stamp(sys.argv[1])>=stamp('seo-performance-summary.json'), 'Refusing to replace newer measurement'
+          PY
           fi
           cp "$RUNNER_TEMP/seo-feed/seo-performance-summary.json" seo-performance-summary.json
           git add -- seo-performance-summary.json
