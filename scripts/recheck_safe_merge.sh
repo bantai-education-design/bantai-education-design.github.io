@@ -34,7 +34,7 @@ protection=$(gh api "repos/$GITHUB_REPOSITORY/branches/main/protection")
 jq -e '.required_status_checks.strict == true and (.required_status_checks.contexts | length > 0) and .enforce_admins.enabled == true and .required_pull_request_reviews.required_approving_review_count >= 1 and .required_pull_request_reviews.dismiss_stale_reviews == true and .allow_force_pushes.enabled == false' <<<"$protection" >/dev/null
 gh api "repos/$GITHUB_REPOSITORY" --jq '.allow_auto_merge' | grep -Fx true
 pr=$(gh pr view "$number" --repo "$GITHUB_REPOSITORY" --json headRefOid,reviewDecision,statusCheckRollup,mergeStateStatus)
-if ! jq -e --arg head "$head" '.headRefOid == $head and .reviewDecision == "APPROVED" and .mergeStateStatus == "CLEAN" and (.statusCheckRollup | length > 0) and all(.statusCheckRollup[]; (.status == "COMPLETED" and .conclusion == "SUCCESS") or .state == "SUCCESS")' <<<"$pr" >/dev/null; then
+if ! jq -e --arg head "$head" '.headRefOid == $head and .reviewDecision == "APPROVED" and .mergeStateStatus == "CLEAN" and ([.statusCheckRollup[] | select(.status == "COMPLETED" and .conclusion == "SUCCESS") | .name] | (index("diagnosis") != null and index("owner-overlap") != null)) and all(.statusCheckRollup[]; (.status == "COMPLETED" and .conclusion == "SUCCESS") or .state == "SUCCESS")' <<<"$pr" >/dev/null; then
   echo 'Awaiting required checks or approval; no merge'; exit 0
 fi
 test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
