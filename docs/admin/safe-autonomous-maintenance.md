@@ -42,3 +42,30 @@
 
 ## v9 復旧候補の健康検査
 既知の完全重複除去に対する逆差分は、重複を復活させるので復旧候補の健康検査で拒否する。原因確認済みでも例外を設けない。正常な現行sitemap.xmlを保持し、公開不一致・配信障害の原因を確認する。現行CLIは証跡のみ。将来の修復種類でも候補の局所検査に加えて隔離環境の全健康検査と必須承認が必要。自動復旧の書き込みは未実装・未有効。
+
+## v12 正式運用仕様・稼働境界・本番再配信手順・継続改善基準（2026-12-16確定）
+
+### 1. 本番正式運用の稼働範囲（読み取り診断・測定配信・監視・週報統合）
+- 月曜02:00 JST（日曜17:00 UTC）：`safe-maintenance.yml` が `sitemap.xml` の読み取り専用診断と隔離修復検証を実行する。
+- 月曜03:00 JST（日曜18:00 UTC）：`public-mobile-performance.yml` が主要11ページのLighthouse 12.8.2モバイル測定を実行し、検証済み要約JSONのみを専用ブランチ `automation/seo-metrics-feed` へ配信する（`main` は変更しない）。
+- 月曜03:30 JST（日曜18:30 UTC）：`public-sitemap-verification.yml` が公開中 `sitemap.xml` と `main` 正本のSHA-256照合を最大2回観測し、不一致時は `triage_public_recovery.py` で原因切り分け証跡を残す（自動巻き戻しは行わない）。
+- 毎日06:00台 JST：Google Apps Script（`bantai-site-analytics`）の `dailyCollect` がGA4・Search Console・GitHub更新履歴・note動向を収集する。
+- 毎週月曜07:00台 JST：既存の `weeklyReport` 1本に、SEO・主要ページ検索流入・書籍導線・表示速度フィード（8日以内鮮度検査つき）・自動保守履歴を統合してDrive保存および `REPORT_EMAIL` 送信を行う（週報メールやトリガーを重複作成しない）。
+- 毎時（1時間ごと）：GASの `monitorSiteIncidents`（`INCIDENT_MONITOR_ENABLED=true`）が公式HP主要3ページ（`/`、`/books/`、`/tools/university-database/ekiden/`）と定期保守3ワークフローの完了結果を監視する。2回連続異常で要確認通知を1回送信し、同一異常の反復通知を抑止し、2回連続正常（保守は次回定期成功）で復旧通知を1回送信する。
+
+### 2. 自動書き込みゲートのフェイルクローズ保持条件
+- リポジトリは Ruleset `Protect main branch`（ID: `22425118`）により削除禁止・強制push禁止・PR必須・`owner-overlap` 必須検査・バイパス不可が有効である。
+- 一人運営体制において所有者の通常制作PRが自己承認不可で停止することを防ぐため、`main` 全体への一律必須承認数追加は行わず、`SAFE_REPAIR_PR_ENABLED=false` および `SAFE_REPAIR_AUTO_MERGE_ENABLED=false` をフェイルクローズで保持する。
+- Actions既定権限は `read`（PR作成・承認権限は非拡張）を維持する。独立承認体制、従来の `branches/main/protection` 応答互換、および自動作成PR上での必須検査起動がすべて実証されるまで両変数を `true` に変更しない。管理者権限による強制マージは禁止する。
+
+### 3. 本番再配信および障害時の標準復旧手順
+1. 異常検知時は `SAFE_REPAIR_PR_ENABLED=false` と `SAFE_REPAIR_AUTO_MERGE_ENABLED=false` を確認し、予約済み自動マージがあれば解除する。
+2. `main` 正本の `sitemap.xml` と主要ページの健全性を `python scripts/plan_safe_repairs.py` および `python scripts/weekly_health_audit.py` で確認する。正本に異常がある場合は再配信せず、原因を特定して通常PRで修正・審査する。
+3. 正本が正常で公開配信のみ不一致・遅延している場合は、`gh api -X POST repos/bantai-education-design/bantai-education-design.github.io/pages/builds`（またはActionsの `pages-build-deployment` 再実行）により、正本を変更せず同一コミットを再配信する。
+4. ビルド完了（`status: built`）後、`gh workflow run public-sitemap-verification.yml --ref main` を実行し、成果物 `first.json` が `status: verified`（`expected_sha256 == public_sha256`）であることを確認する。
+5. 注意事項：Windows環境で `core.autocrlf=true` の作業ツリーからローカル実行すると改行変換（CRLF）によりハッシュ値が異なるため、ローカル照合時は `git show HEAD:sitemap.xml` のLFバイト列を基準とするか、GitHub Actions（Ubuntu）上で照合する。
+
+### 4. 緊急停止と継続改善・効果測定の原則
+- 緊急停止：GitHub Actions変数は `SAFE_REPAIR_PR_ENABLED=false`・`SAFE_REPAIR_AUTO_MERGE_ENABLED=false` を維持し、通知停止が必要な場合のみGASスクリプトプロパティ `INCIDENT_MONITOR_ENABLED=false` に変更する。既存の `dailyCollect` と `weeklyReport` は停止しない。
+- 継続改善：トップ（`/`）、書籍一覧（`/books/`）、大学駅伝DB（`/tools/university-database/ekiden/`）の表示速度、内部リンク、検索CTR、書籍販売導線を継続改善する。ただしサイトの情報量、デザイン品質、原画・画像品質を犠牲にしない。
+- 効果測定：7日・28日・90日単位で直前の同一日数期間と比較する。書籍導線は流入元パスだけでなくリンク先ASIN（例：駅伝 `B0HVXLYC37`、フィギュアスケート `B0HVWVLB7R` 等）を区別し、`click` と `amazon_click` を合算せず、Amazon移動回数と実販売数を混同しない。
