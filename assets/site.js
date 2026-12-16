@@ -41,6 +41,7 @@
 })();
 
 (function () {
+  if (document.currentScript?.hasAttribute("data-menu-only")) return;
   const excludeSelector = "button, input, select, textarea, label, summary, [role='button'], a.image-source-link, a[download], a[target='_blank']";
 
   const getTargetHref = (container) => {
@@ -180,6 +181,7 @@
 
 /* Global navigation: breadcrumbs on subpages */
 (function () {
+  if (document.currentScript?.hasAttribute("data-menu-only")) return;
   const path = window.location.pathname.replace(/\/+/g, "/");
   if (path === "/" || path === "/index.html" || path === "/index-new.html") return;
 
@@ -244,4 +246,124 @@
   }
 
   main.insertBefore(breadcrumb, main.firstChild);
+})();
+
+// Enhance only the shared Ban.Tai header. Keep every local destination in the overflow menu.
+(function () {
+  const menu = document.querySelector('.site-header .nav #global-menu.menu');
+  if (!menu) return;
+  const bar = menu.parentElement;
+  const toggle = bar.querySelector('.menu-toggle');
+  const brand = bar.querySelector('.brand span');
+  if (!toggle || !brand || !bar.querySelector('.brand[href="/"]') || menu.querySelector(':scope > :not(a)')) return;
+  const items = [
+  [
+    "/",
+    "ホーム",
+    "M3 11 12 3l9 8M5 10v10h5v-6h4v6h5V10",
+    "M10 10h4"
+  ],
+  [
+    "/products/",
+    "校務アプリ・教材",
+    "M3 17V5h18v12H3ZM1.5 20h21",
+    "M7 13V9m5 4V8m5 5v-2"
+  ],
+  [
+    "/books/",
+    "書籍",
+    "M12 7Q8 4 2 5v14q6-1 10 2 4-3 10-2V5q-6-1-10 2v14",
+    "M6 10l3 1m-3 3 3 1m6-4 3-1m-3 5 3-1"
+  ],
+  [
+    "/databases/",
+    "教育データベース",
+    "M2 9 12 3l10 6H2ZM3 19h18M1 22h22",
+    "M5 12v4m4.7-4v4m4.6-4v4m4.7-4v4"
+  ],
+  [
+    "/sports/",
+    "スポーツ",
+    "M7 4h10v4q0 7-5 7T7 8ZM7 6H2q0 6 6 6m9-6h5q0 6-6 6M12 15v4m-5 2h10",
+    "M12 7v4m-2-2h4"
+  ],
+  [
+    "/columns/",
+    "コラム",
+    "M3 21Q8 14 14 9M6 17Q4 5 21 3L18 10l-5 2h4q-2 6-11 5Z",
+    "M11 21h10"
+  ],
+  [
+    "/about/",
+    "Ban.Taiについて",
+    "M12 2Q13 11 22 12Q13 13 12 22Q11 13 2 12Q11 11 12 2Z",
+    "M19 2v5m-2.5-2.5h5M4 16v4m-2-2h4"
+  ]
+];
+  const path = location.pathname.replace(/index\.html$/, '');
+  const section = /^\/(tools|resources)\//.test(path) ? '/databases/' :
+    items.find(([url]) => url !== '/' && path.startsWith(url))?.[0] || path;
+  function mount() {
+    if (bar.classList.contains('bt-bar')) return;
+    const existing = Array.from(menu.children);
+    const more = document.createElement('details');
+    more.className = 'bt-more';
+    more.innerHTML = '<summary>その他</summary><div></div>';
+    const panel = more.lastElementChild;
+    for (const [href, label, outer, inner] of items) {
+      const match = existing.find(a => a.getAttribute('href') === href && !a.classList.contains('mini'));
+      const a = match || document.createElement('a');
+      if (match) existing.splice(existing.indexOf(match), 1);
+      a.href = href;
+      a.className = 'bt-link';
+      if (section === href) a.setAttribute('aria-current', path === href ? 'page' : 'location');
+      else a.removeAttribute('aria-current');
+      a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + outer +
+        '"/><path d="' + inner + '" stroke="var(--bt-accent,#ac7828)"/></svg>';
+      a.append(label);
+      menu.append(a);
+    }
+    for (const a of existing) panel.append(a);
+    if (!panel.querySelector('a[href="/contact/"]')) {
+      const link = document.createElement('a');
+      link.href = '/contact/';
+      link.textContent = 'サポート';
+      panel.append(link);
+    }
+    menu.append(more);
+    if (brand.textContent.trim() === 'Ban.Tai Education Design') {
+      brand.innerHTML = 'Ban.Tai<small>Education Design</small>';
+    }
+    bar.classList.add('bt-bar');
+    bar.parentElement.classList.add('bt-header');
+    function close() {
+      more.open = false;
+      if (toggle.getAttribute('aria-expanded') === 'true') toggle.click();
+    }
+    document.addEventListener('click', e => {
+      if (!more.contains(e.target) || e.target.closest('a')) more.open = false;
+    });
+    document.addEventListener('focusin', e => {
+      if (!bar.contains(e.target)) close();
+      else if (!more.contains(e.target)) more.open = false;
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'Escape') return;
+      if (getComputedStyle(toggle).display !== 'none' && menu.contains(document.activeElement)) toggle.focus();
+      else if (more.open) more.firstElementChild.focus();
+      more.open = false;
+    });
+    matchMedia('(max-width: 1179px)').addEventListener('change', close);
+  }
+  const url = '/assets/css/astra-nav.css?v=1';
+  const css = document.querySelector('link[href="' + url + '"]');
+  if (css && css.sheet) mount();
+  else if (css) css.addEventListener('load', mount, {once:true});
+  else {
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = url;
+    link.onload = mount;
+    document.head.append(link);
+  }
 })();

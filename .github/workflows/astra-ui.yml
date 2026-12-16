@@ -1,0 +1,43 @@
+name: Ban.Tai homepage and navigation
+on:
+  pull_request:
+    paths:
+      - index.html
+      - books/index.html
+      - assets/site.js
+      - assets/css/astra-*.css
+      - assets/js/astra-flight.js
+      - assets/images/astra-classroom.webp
+      - scripts/check-astra.cjs
+      - .github/workflows/astra-ui.yml
+permissions:
+  contents: read
+jobs:
+  responsive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare Chrome and Japanese fonts
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund --prefix "$RUNNER_TEMP/astra" playwright-core@1.55.0 @fontsource/noto-sans-jp@5 @fontsource/noto-serif-jp@5
+          mkdir -p ~/.local/share/fonts
+          find "$RUNNER_TEMP/astra/node_modules/@fontsource/" -name '*-japanese-*.woff' -exec cp {} ~/.local/share/fonts/ \;
+          fc-cache ~/.local/share/fonts
+      - name: Render and test shared pages
+        run: |
+          python3 -m http.server 8800 --bind 127.0.0.1 > "$RUNNER_TEMP/astra.log" 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          NODE_PATH="$RUNNER_TEMP/astra/node_modules" node scripts/check-astra.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: astra-screens
+          path: astra-screens/
+          retention-days: 7

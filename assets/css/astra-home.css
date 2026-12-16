@@ -1,0 +1,127 @@
+#bt-home{--ink:#102b43;--gold:#aa7c36;color:var(--ink);font:15px/1.7 "Yu Gothic Medium","Noto Sans JP",sans-serif;background:#fbfaf6}
+#bt-home a{color:inherit;text-decoration:none}
+#bt-home a:hover{color:#a2691b}
+#bt-home .astra-wrap{width:min(86%,1260px);margin:auto}
+#bt-home .btns,#bt-home .astra-row,#bt-home .short a{display:flex;align-items:center}
+#bt-home .astra-row{justify-content:space-between}
+#bt-home .astra-hero p,#bt-home .astra-hero h1{color:#fff}
+#bt-home .astra-hero>img{border-radius:0;max-width:none}
+#bt-home .astra-hero .btns a:not(:hover):last-child{color:white}
+#bt-home .astra-hero .btns a:hover{color:#102b43}
+#bt-home .astra-cover img{width:auto}
+#bt-selection{scroll-margin-top:100px}
+#products .hero-desk{border-radius:18px;margin:0 auto 36px}
+#products .hero-desk h3{color:white;font-size:clamp(24px,3vw,38px);line-height:1.5;margin:16px 0}
+#products .hero-desk .hero-desk__stats{padding:0}
+#bt-home .astra-hero{position:relative;isolation:isolate;background:#031a36;color:white;overflow:hidden}
+#bt-home .astra-hero>img,#bt-home .astra-hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 52%;z-index:-2}
+#bt-home .astra-hero:after{content:'';z-index:-1;background:linear-gradient(90deg,#02193966 0%,#04193444 29%,transparent 57%)}
+#bt-home .astra-hero .astra-wrap{padding:clamp(45px,4vw,100px) 0 clamp(91px,7vw,154px)}
+#bt-home .astra-eyebrow{font:13px/1.2 Georgia,serif;letter-spacing:.21em;color:#f6d99f;display:flex;align-items:center;gap:13px}
+#bt-home .astra-eyebrow:before{content:'';height:1px;background:currentColor;width:36px}
+#bt-home h1,#bt-home h2,#bt-home .short strong,#bt-home h3{font-family:'Yu Mincho','Noto Serif JP',serif}
+#bt-home h1{font-size:clamp(38px,3.5vw,68px);line-height:1.46;letter-spacing:.042em;font-weight:700;margin:23px 0 16px;text-shadow:0 2px 15px #02173270}
+#bt-home h1 span{color:#ffdf99}
+#bt-home .astra-hero p{font-size:clamp(15px,1.13vw,20px);margin:0;letter-spacing:.06em;line-height:1.95}
+#bt-home .btns{gap:15px;margin-top:30px}
+#bt-home .btns a{border:1px solid #ffffffa6;font-weight:700;font-size:15px;padding:13px 24px;display:flex;justify-content:space-between;align-items:center;gap:25px;border-radius:6px;background:#021b37a8}
+#bt-home .btns a:first-child{background:#f7d58d;color:#122941;border-color:#f7d58d}
+#bt-home .btns a:hover{background:white;color:var(--ink)}
+#bt-home .arr{font:21px Georgia}
+#bt-home .short{position:relative;display:grid;grid-template-columns:repeat(4,1fr);margin-top:-47px;background:white;box-shadow:0 10px 28px #162d4610,0 1px 2px #0001;border-radius:10px;padding:25px 0}
+#bt-home .short a{padding:5px 9%;gap:1.2vw;position:relative}
+#bt-home .short a+a{border-left:1px solid #e4e2dc}
+#bt-home .short svg{width:clamp(36px,3.25vw,56px);flex:none}
+#bt-home .short strong{display:block;font-size:clamp(16px,1.32vw,23px);white-space:nowrap}
+#bt-home .short small{font-size:clamp(11px,.9vw,14px);color:#546577}
+#bt-home .short i{font:21px Georgia;color:#ad864b;margin-left:auto}
+#bt-home .library{padding:56px 0 45px}
+#bt-home .library .astra-eyebrow{color:#997035;font-size:12px}
+#bt-home h2{font-size:32px;margin:6px 0 0;letter-spacing:.04em}
+#bt-home .astra-row>a{font-size:14px;border-bottom:1px solid #bd9a62;padding:5px 0}
+#bt-home .shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:24px}
+#bt-home .astra-book .astra-cover{height:276px;display:grid;place-items:center;border-radius:6px;background:linear-gradient(140deg,#f4eee2,#ece3d0)}
+#bt-home .astra-book:nth-child(2) .astra-cover{background:linear-gradient(140deg,#e6eeea,#d1e2df)}
+#bt-home .astra-book:nth-child(3) .astra-cover{background:linear-gradient(140deg,#f2e8df,#ead7c9)}
+#bt-home .astra-book:nth-child(4) .astra-cover{background:linear-gradient(140deg,#e3eff6,#cedfec)}
+#bt-home .astra-cover img{height:222px;max-width:92%;object-fit:contain;box-shadow:3px 7px 13px #1c2e4736;transition:transform .2s}
+#bt-home .astra-cover:hover img{transform:translateY(-4px)}
+#bt-home h3{font-size:18px;line-height:1.5;margin:18px 0 5px}
+#bt-home .astra-book p{margin:0 0 8px;color:#48586b;font-size:14px}
+#bt-home .buy{color:#805c28;font-size:13px;font-weight:600}
+@media(max-width:1100px){#bt-home .astra-wrap{width:91%}
+#bt-home .short a{padding:4px 6%}
+#bt-home .short i{display:none}
+#bt-home .astra-hero>img{object-position:48% 50%}
+#bt-home .astra-hero:after{background:linear-gradient(90deg,#041831a8 0%,#04183166 40%,transparent 63%)}
+}
+@media(max-width:925px){#bt-home .short{grid-template-columns:1fr 1fr;row-gap:16px}
+#bt-home .short a:nth-child(3){border:none}
+#bt-home .short a{gap:16px}
+#bt-home .short i{display:block}
+#bt-home .short small{font-size:12px}
+#bt-home .shelf{grid-template-columns:1fr 1fr}
+#bt-home .astra-hero>img{object-position:42% 50%}
+#bt-home .astra-hero:after{background:linear-gradient(90deg,#021835e6,#02183577 49%,transparent 80%)}
+}
+@media(max-width:680px){#bt-home .astra-hero>img{top:auto;height:clamp(245px,65vw,345px);object-position:88% center}
+#bt-home .astra-hero{background:radial-gradient(ellipse at 70% 45%,#123858,#031b36 68%)}
+#bt-home .astra-hero:after{background:linear-gradient(to top,transparent 0,transparent clamp(166px,44vw,248px),#031b36 clamp(246px,65.2vw,346px),transparent 85%)}
+#bt-home .astra-hero .astra-wrap{padding:38px 0 clamp(221px,57vw,315px);width:88%}
+#bt-home h1{font-size:clamp(25px,8.1vw,40px);margin:17px 0 13px;line-height:1.52}
+#bt-home .astra-eyebrow{font-size:10px}
+#bt-home .astra-hero p{font-size:clamp(12px,3.43vw,16px);letter-spacing:0}
+#bt-home .btns{gap:10px;margin-top:19px}
+#bt-home .btns a{padding:10px 12px;font-size:clamp(12px,3.35vw,15px);gap:5px;flex:1 1 auto}
+#bt-home .short{margin-top:-24px;padding:13px 0;row-gap:10px}
+#bt-home .short a{gap:7px;padding:5px 7%}
+#bt-home .short strong{font-size:clamp(13px,3.65vw,18px)}
+#bt-home .short svg{width:28px}
+#bt-home .short small{font-size:10px;white-space:nowrap}
+#bt-home .short i{display:none}
+#bt-home .library{padding:36px 0 26px}
+#bt-home .library .astra-eyebrow{font-size:10px}
+#bt-home h2{font-size:23px}
+#bt-home .astra-row>a{font-size:12px}
+#bt-home .shelf{gap:20px 12px;margin-top:16px}
+#bt-home .astra-book .astra-cover{height:54vw}
+#bt-home .astra-cover img{height:45vw}
+#bt-home h3{font-size:15px;margin-top:12px}
+#bt-home .astra-book p{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){#bt-home .astra-cover:hover img{transform:none}
+}
+#bt-home .astra-hero canvas{display:block;position:absolute;z-index:-1;pointer-events:none;inset:0;width:100%;height:100%}
+#bt-home .astra-hero .astra-wrap{position:relative;z-index:1}
+#bt-home button.flight{position:absolute;right:3%;top:20px;z-index:2;background:#04182dce;border:1px solid #ffffffbb;border-radius:28px;display:flex;gap:10px;align-items:center;justify-content:center;height:44px;min-width:126px;color:white;font:600 14px 'Yu Gothic',sans-serif;cursor:pointer;box-shadow:0 2px 7px #0a27442b}
+#bt-home button.flight[hidden]{display:none}
+#bt-home .flight:focus-visible{outline:3px solid #f7cf71;outline-offset:3px}
+#bt-home .flight:hover{background:#102b43}
+#bt-home .flight i{display:block;width:10px;height:14px;border-left:3px solid;border-right:3px solid}
+#bt-home .flight[data-mode="paused"] i{border:7px solid transparent;border-left:11px solid white;border-right:0;width:0;height:0}
+@media(max-width:680px){#bt-home button.flight{top:auto;bottom:34px;right:4%;height:40px;min-width:112px;font-size:12px}
+#bt-home .astra-hero canvas{top:auto;height:clamp(245px,65vw,345px)}
+#bt-home .astra-hero .astra-wrap{padding-bottom:clamp(238px,62vw,330px)}
+#bt-home .astra-hero h1{font-size:clamp(26px,8.1vw,40px)}
+
+}
+@media(max-width:370px){#bt-home .btns a{padding:10px 8px}
+#bt-home .short a{padding:5px 4%}
+#bt-home .short strong{font-size:12px}
+#bt-home .short small{font-size:9px}
+}
+@keyframes shelfIn{from{opacity:.25;transform:translateY(16px)}
+to{opacity:1;transform:none}
+}
+html.moving #bt-home .shelf.arrived .astra-book{animation:shelfIn .64s cubic-bezier(.18,.68,.18,1) backwards}
+html.moving #bt-home .shelf.arrived .astra-book:nth-child(2){animation-delay:.09s}
+html.moving #bt-home .shelf.arrived .astra-book:nth-child(3){animation-delay:.18s}
+html.moving #bt-home .shelf.arrived .astra-book:nth-child(4){animation-delay:.27s}
+html.moving #bt-home .short svg,html.moving #bt-home .arr,html.moving #bt-home .short i{transition:transform .24s ease}
+html.moving #bt-home .short a:is(:hover,:focus-visible) svg{transform:translateY(-4px)}
+html.moving #bt-home .btns a:is(:hover,:focus-visible) .arr,html.moving #bt-home .short a:is(:hover,:focus-visible) i{transform:translateX(4px)}
+html:not(.moving) #bt-home .astra-cover:hover img{transform:none}
+@media print{#bt-home .astra-hero canvas,#bt-home button.flight{display:none!important}
+}
+
+
