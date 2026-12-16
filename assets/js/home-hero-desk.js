@@ -2,8 +2,9 @@
 (function(){
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // 1. 数字（40年・272大学・3冊）の数え上げ
-  if (!reduce) {
+  // 1. 数字（40年・272大学・3冊）の数え上げ（初回描画・主要画像の読込完了後に開始）
+  function startCountUp() {
+    if (reduce) return;
     document.querySelectorAll('.hero-desk [data-count]').forEach(function(el){
       var n = parseInt(el.getAttribute('data-count'), 10); if (!n) return;
       var t0 = null;
@@ -12,6 +13,8 @@
       requestAnimationFrame(step);
     });
   }
+  if (document.readyState === 'complete') startCountUp();
+  else window.addEventListener('load', startCountUp, { once: true });
 
   // 2. パソコン画面の製品を順に切り替える（マウスを乗せている間は止める）
   var box = document.querySelector('[data-desk-slides]'); if (!box) return;
@@ -34,7 +37,8 @@
   box.addEventListener('focusin', function(){ hold = true; stop(); });
   box.addEventListener('focusout', function(){ hold = false; start(); });
   document.addEventListener('visibilitychange', function(){ document.hidden ? stop() : start(); });
-  start();
+  if (document.readyState === 'complete') start();
+  else window.addEventListener('load', start, { once: true });
 })();
 
 // 3. 下の段の「ふわっと現れる」動き
@@ -86,7 +90,7 @@
     var h = header ? header.getBoundingClientRect().height : 0;
     document.documentElement.style.setProperty('--home-header-h', Math.round(h) + 'px');
   }
-  setHeaderH();
+  requestAnimationFrame(function () { setHeaderH(); update(); });
   window.addEventListener('resize', setHeaderH);
 
   var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
@@ -117,5 +121,4 @@
     ticking = true;
     requestAnimationFrame(function () { ticking = false; update(); });
   }, { passive: true });
-  update();
 })();
