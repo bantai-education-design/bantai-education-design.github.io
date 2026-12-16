@@ -52,3 +52,64 @@ jobs:
           name: safe-repair-plan
           path: safe-repair-plan.json
           retention-days: 14
+
+  propose:
+    needs: diagnosis
+    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main' && vars.SAFE_REPAIR_PR_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Independently regenerate and validate repair
+        id: repair
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s scripts -p 'test_*safe_repair*.py' -v
+          python scripts/execute_safe_repair.py --output-dir "$RUNNER_TEMP/proposal"
+          if ! test -f "$RUNNER_TEMP/proposal/repair.patch"; then
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git apply --check "$RUNNER_TEMP/proposal/repair.patch"
+          git apply "$RUNNER_TEMP/proposal/repair.patch"
+          test "$(git diff --name-only)" = sitemap.xml
+          test "$(git diff --numstat | wc -l)" -eq 1
+          python scripts/weekly_health_audit.py
+          test "$(git diff --name-only)" = sitemap.xml
+          test "$(sha256sum sitemap.xml | cut -d' ' -f1)" = "$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["after_sha256"])' "$RUNNER_TEMP/proposal/repair-result.json")"
+          echo 'ready=true' >> "$GITHUB_OUTPUT"
+      - name: Create repair pull request without merging
+        if: steps.repair.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          branch="automation/safe-sitemap-${GITHUB_SHA:0:12}"
+          # Never overwrite a previous proposal; any orphan branch requires inspection.
+          if test -n "$(git ls-remote origin "refs/heads/$branch")"; then
+            echo 'Existing proposal branch; no write.'
+            exit 0
+          fi
+          # At most one open automated sitemap repair, even across base revisions.
+          existing="$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 100 --json headRefName --jq '[.[] | select(.headRefName | startswith("automation/safe-sitemap-"))] | length')"
+          test "$existing" -eq 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$branch"
+          git add -- sitemap.xml
+          test "$(git diff --cached --name-only)" = sitemap.xml
+          git commit -m 'Repair identical duplicate sitemap entries'
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          git push origin "HEAD:refs/heads/$branch"
+          gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" --title '安全な自動修復: サイトマップ完全重複' --body-file "$RUNNER_TEMP/proposal/repair-result.json"
+          echo 'Proposal created; required checks and approval remain mandatory.' >> "$GITHUB_STEP_SUMMARY"
