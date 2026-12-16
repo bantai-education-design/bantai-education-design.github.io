@@ -4,6 +4,10 @@ on:
     paths:
       - .github/workflows/public-mobile-performance.yml
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/public-mobile-performance.yml
 permissions:
   contents: read
 jobs:
@@ -28,6 +32,18 @@ jobs:
           test "$(wc -c < audit/cbt.webp)" -eq 249020
           test "$(wc -c < audit/teacher.webp)" -eq 109306
           curl --fail --location --max-time 60 "$base/classroom-seat-designer/" -o audit/seat.html
+      - name: Verify grade and ekiden deployment
+        run: |
+          set -euo pipefail
+          for grade in {1..6}; do
+            curl -fsSL --max-time 60 "https://bantai-education-design.github.io/resources/textbook-plans/grade-$grade/" -o "audit/grade-$grade.html"
+            grep -q 'Stable local Japanese fonts' "audit/grade-$grade.html"
+          done
+          curl -fsSL --max-time 60 'https://bantai-education-design.github.io/tools/university-database/ekiden/' -o audit/ekiden.html
+          grep -q 'ekiden.js?v=20261216-1' audit/ekiden.html
+          curl -fsSL --max-time 60 'https://bantai-education-design.github.io/tools/university-database/ekiden/assets/ekiden.js?v=20261216-1' -o audit/ekiden.js
+          node --check audit/ekiden.js
+          grep -q 'function scheduleBasics' audit/ekiden.js
       - name: Lighthouse mobile lab measurements
         run: |
           set -euo pipefail
