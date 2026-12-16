@@ -10,6 +10,15 @@ on:
     branches: [main]
     paths:
       - .github/workflows/public-mobile-performance.yml
+      - index.html
+      - books/index.html
+      - assets/css/astra-*.css
+      - assets/js/astra-flight.js
+      - assets/js/home-hero-desk.js
+      - assets/site.js
+      - assets/images/astra-classroom.webp
+      - tools/university-database/ekiden/index.html
+      - tools/university-database/ekiden/assets/**
 permissions:
   contents: read
 jobs:
@@ -43,6 +52,20 @@ jobs:
           NODE
           curl --fail --location --max-time 60 "$(cat audit/ekiden-script-url.txt)" -o audit/ekiden.js
           node --check audit/ekiden.js
+      - name: Confirm redesigned homepage is published before measuring
+        if: github.event_name != 'pull_request'
+        run: |
+          set -euo pipefail
+          for attempt in {1..12}; do
+            curl -fsSL --max-time 30 -H 'Cache-Control: no-cache' https://bantai-education-design.github.io/ -o audit/home.html
+            if grep -Fq 'assets/images/astra-classroom.webp' audit/home.html && grep -Fq 'assets/css/astra-nav.css' audit/home.html; then
+              echo 'Redesigned homepage is published.'
+              exit 0
+            fi
+            sleep 15
+          done
+          echo 'Published homepage not yet on expected design; refusing stale measurement.'
+          exit 1
       - name: Lighthouse mobile lab measurements
         run: |
           set -euo pipefail
