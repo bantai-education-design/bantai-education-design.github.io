@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" href="/assets/images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="/assets/images/education-hero.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/astra-classroom.webp" fetchpriority="high">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="/assets/style.css?v=20261121-thumb-contain">
@@ -122,6 +122,9 @@
   ]
 }
   </script>
+<link rel="stylesheet" href="/assets/css/astra-nav.css?v=1">
+  <link rel="stylesheet" href="/assets/css/astra-home.css?v=1">
+  <script defer src="/assets/js/astra-flight.js?v=1"></script>
 </head>
 <body>
   <header class="site-header">
@@ -161,48 +164,51 @@
   </header>
 
   <main>
-    <!-- ==================================================
-      2. ヒーローエリア（FV）のリデザイン
-    =================================================== -->
-    <section class="hero-desk" aria-labelledby="hero-desk-title">
-      <div class="hero-desk__inner">
-        <div class="hero-desk__text">
-          <span class="hero-desk__kicker">✏️ 先生のための校務アプリと教育データベース</span>
-          <h1 id="hero-desk-title"><span class="hero-desk__line">学校の仕事を軽く。</span><br><span class="hero-desk__line"><em>学びの時間</em>を、</span><br><span class="hero-desk__line">もっと豊かに。</span></h1>
-          <p class="hero-desk__lead">教育経験40年の実務知から生まれた、<wbr><span class="nowrap">校務アプリ・本・データベース。</span></p>
-          <div class="hero-desk__actions">
-            <a class="hero-desk__btn hero-desk__btn--main" href="#products">製品を見る <span aria-hidden="true">→</span></a>
-            <a class="hero-desk__btn hero-desk__btn--sub" href="/monitor/">無料で試す</a>
-          </div>
-          <ul class="hero-desk__stats">
-            <li><b data-count="40">40</b>年の現場経験</li>
-            <li><a href="/tools/university-database/" style="color:inherit;text-decoration:none"><b data-count="272">272</b>大学を収録</a></li>
-            <li><a href="#books" style="color:inherit;text-decoration:none"><b data-count="3">3</b>冊の実務書</a></li>
-          </ul>
-        </div>
-        <div class="hero-desk__scene">
-          <div class="hero-desk__laptop" data-desk-slides>
-            <span class="hero-desk__tag" aria-live="polite">時数管理がひと目で</span>
-            <div class="hero-desk__screen">
-              <a class="hero-desk__slide is-active" href="/products/education-planning/" data-tag="時数管理がひと目で"><img src="/assets/images/education-hero.webp" width="1672" height="941" alt="小学校教育計画作成・運営システムの画面" fetchpriority="high"></a>
-              <a class="hero-desk__slide hero-desk__slide--whole" href="/products/education-planning/adjusted/" data-tag="調整授業時数の対照表" tabindex="-1" aria-hidden="true"><img src="/assets/images/education-planning-adjusted/adjusted-table.webp" width="1400" height="688" alt="調整授業時数対応版の授業時数対照表の画面" loading="lazy" decoding="async" fetchpriority="low"></a>
-              <a class="hero-desk__slide" href="/products/staff-paper/" data-tag="五線紙を自由に設計" tabindex="-1" aria-hidden="true"><img src="/assets/images/staff-paper-v13-card.jpg" width="1279" height="720" alt="楽譜・五線紙 作成メーカーの紹介画像" loading="lazy" decoding="async" fetchpriority="low"></a>
-              <a class="hero-desk__slide" href="/products/kanji-practice/" data-tag="その子に合うマス目で" tabindex="-1" aria-hidden="true"><img src="/assets/images/kanji-practice/card-thumbnail.png" width="1600" height="900" alt="漢字練習帳メーカーの紹介画像" loading="lazy" decoding="async" fetchpriority="low"></a>
-            </div>
-            <div class="hero-desk__dots" role="group" aria-label="表示する製品を選ぶ">
-              <button type="button" aria-label="教育計画システム" aria-pressed="true"></button>
-              <button type="button" aria-label="調整授業時数対応版" aria-pressed="false"></button>
-              <button type="button" aria-label="楽譜・五線紙 作成メーカー" aria-pressed="false"></button>
-              <button type="button" aria-label="漢字練習帳メーカー" aria-pressed="false"></button>
-            </div>
-          </div>
-          <a class="hero-desk__book hero-desk__book--1" href="/books/school-schedule-changes/"><img decoding="async" fetchpriority="low" src="/assets/images/books/school-schedule-changes-cover.png" width="282" height="413" alt="書籍『学校の時間割が変わる。』の表紙"></a>
-          <a class="hero-desk__book hero-desk__book--2" href="/books/tannin-handbook/"><img decoding="async" fetchpriority="low" src="/assets/images/books/tannin-handbook-cover.webp" width="900" height="1272" alt="書籍『担任の実務ハンドブック』の表紙"></a>
-          <a class="hero-desk__book hero-desk__book--3" href="/books/hogosha-bunrei/"><img decoding="async" fetchpriority="low" src="/assets/images/books/hogosha-bunrei-cover.jpg" width="800" height="1200" alt="書籍『その一言、保護者にどう届く？』の表紙"></a>
-          <a class="hero-desk__note" href="/monitor/">無料モニター版<br>公開中！<small>2027年3月31日まで</small></a>
-        </div>
-      </div>
-    </section>
+    <div id="bt-home">
+      <section class="astra-hero" aria-labelledby="hero-desk-title"><img alt="" width="2061" height="763" fetchpriority="high" src="/assets/images/astra-classroom.webp">
+      <canvas aria-hidden="true"></canvas>
+      <button class="flight" type="button" hidden><i aria-hidden="true"></i><span>動きを再生</span></button>
+      <div class="astra-wrap">
+      <div class="astra-eyebrow">BAN.TAI EDUCATION DESIGN</div>
+
+      <h1 id="hero-desk-title">学校の仕事を軽く。<br><span>学びの時間</span>を、<br>もっと豊かに。</h1>
+<p>学校現場での40年の経験をもとに、<br>先生の毎日に役立つアプリと本を届けます。</p>
+
+      <div class="btns">
+      <a href="#products">校務アプリを探す <span class="arr">→</span></a>
+      <a href="#bt-selection">書籍を見る <span class="arr">→</span></a></div></div></section>
+      <div class="astra-wrap short">
+      <a href="/products/"><svg viewBox="0 0 48 48" fill="none" stroke="#9B7135" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 7h36v26H6z M2 39h44 M13 14h8v11h-8z M26 15h9m-9 5h9m-9 5h6"/></svg><span><strong>校務アプリ</strong><small>年間計画・週案・時数</small></span><i>›</i></a>
+      <a href="/books/"><svg viewBox="0 0 48 48" fill="none" stroke="#9B7135" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M24 13Q15 6 3 9v28q11-3 21 3 10-6 21-3V9q-12-3-21 4v27 M9 17l9 2m-9 5 9 2m12-7 9-2m-9 9 9-2"/></svg><span><strong>書籍・読者特典</strong><small>実務書・観戦ガイド</small></span><i>›</i></a>
+      <a href="/databases/"><svg viewBox="0 0 48 48" fill="none" stroke="#9B7135" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 17L24 5l21 12H3z M8 22v13m11-13v13m10-13v13m11-13v13M5 36h38M2 42h44"/></svg><span><strong>教育データベース</strong><small>学校・大学・教育統計</small></span><i>›</i></a>
+      <a href="/columns/"><svg viewBox="0 0 48 48" fill="none" stroke="#9B7135" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 42l5-12L36 5l7 7-25 25-12 5zM11 30l7 7m12-26 7 7M24 42h20"/></svg><span><strong>教育コラム</strong><small>教室からの便り</small></span><i>›</i></a></div>
+      <section class="astra-wrap library" id="bt-selection">
+      <div class="astra-eyebrow">BOOK SELECTION</div>
+      <div class="astra-row">
+      <h2>今、読みたい一冊</h2>
+      <a href="/books/">書籍一覧へ　→</a></div>
+      <div class="shelf">
+      <div class="astra-book">
+      <a href="/books/tannin-handbook/">
+      <div class="astra-cover"><img loading="lazy" decoding="async" src="/assets/images/books/tannin-handbook-cover.webp" alt=""></div>
+      <h3>担任の実務ハンドブック</h3></a><p>学級担任の日々の仕事を見直す。</p>
+      <a class="buy" href="https://www.amazon.co.jp/dp/B0H95MJHBM" aria-label="担任の実務ハンドブックをAmazonで見る">Amazonで見る　↗</a></div>
+      <div class="astra-book">
+      <a href="/books/hogosha-bunrei/">
+      <div class="astra-cover"><img loading="lazy" decoding="async" src="/assets/images/books/hogosha-bunrei-cover.jpg" alt=""></div>
+      <h3>その一言、保護者にどう届く？</h3></a><p>保護者への伝え方に迷ったときに。</p>
+      <a class="buy" href="https://www.amazon.co.jp/dp/B0HLQCX3GJ" aria-label="その一言、保護者にどう届く？をAmazonで見る">Amazonで見る　↗</a></div>
+      <div class="astra-book">
+      <a href="/books/#ekiden-guide">
+      <div class="astra-cover"><img loading="lazy" decoding="async" src="/assets/images/books/ekiden-202612/cover.webp" alt=""></div>
+      <h3>駅伝完全ガイド</h3></a><p>箱根駅伝をもっと楽しむために。</p>
+      <a class="buy" href="https://www.amazon.co.jp/dp/B0HVXLYC37" aria-label="駅伝完全ガイドをAmazonで見る">Amazonで見る　↗</a></div>
+      <div class="astra-book">
+      <a href="/books/#figure-skating-guide">
+      <div class="astra-cover"><img loading="lazy" decoding="async" src="/assets/images/books/figure-skating-cover.webp" alt=""></div>
+      <h3>フィギュアスケート完全ガイド</h3></a><p>技と点数の関係を知って観戦する。</p>
+      <a class="buy" href="https://www.amazon.co.jp/dp/B0HVWVLB7R" aria-label="フィギュアスケート完全ガイドをAmazonで見る">Amazonで見る　↗</a></div></div></section>
+    </div>
 
     <!-- このページの目次（章タブ） -->
     <nav class="home-index" aria-label="このページの目次">
@@ -540,6 +546,46 @@
           <h2 style="font-family:'Noto Serif JP',serif; font-size:clamp(1.8rem,3vw,2.4rem);">公開中・準備中の教育支援アプリ</h2>
           <p class="section-lead">現場の「困った」から生まれた、Windowsアプリとブラウザで使えるツールです。</p>
         </div>
+
+    <section class="hero-desk" aria-label="校務アプリの画面とモニター案内">
+      <div class="hero-desk__inner">
+        <div class="hero-desk__text">
+          <span class="hero-desk__kicker">✏️ 先生のための校務アプリと教育データベース</span>
+          <h3>校務アプリを、画面で見る。</h3>
+          <p class="hero-desk__lead">教育経験40年の実務知から生まれた、<wbr><span class="nowrap">校務アプリ・本・データベース。</span></p>
+          <div class="hero-desk__actions">
+            <a class="hero-desk__btn hero-desk__btn--main" href="/products/">製品一覧を見る <span aria-hidden="true">→</span></a>
+            <a class="hero-desk__btn hero-desk__btn--sub" href="/monitor/">無料で試す</a>
+          </div>
+          <ul class="hero-desk__stats">
+            <li><b data-count="40">40</b>年の現場経験</li>
+            <li><a href="/tools/university-database/" style="color:inherit;text-decoration:none"><b data-count="272">272</b>大学を収録</a></li>
+            <li><a href="#books" style="color:inherit;text-decoration:none"><b data-count="3">3</b>冊の実務書</a></li>
+          </ul>
+        </div>
+        <div class="hero-desk__scene">
+          <div class="hero-desk__laptop" data-desk-slides>
+            <span class="hero-desk__tag" aria-live="polite">時数管理がひと目で</span>
+            <div class="hero-desk__screen">
+              <a class="hero-desk__slide is-active" href="/products/education-planning/" data-tag="時数管理がひと目で"><img src="/assets/images/education-hero.webp" width="1672" height="941" alt="小学校教育計画作成・運営システムの画面" loading="lazy" decoding="async"></a>
+              <a class="hero-desk__slide hero-desk__slide--whole" href="/products/education-planning/adjusted/" data-tag="調整授業時数の対照表" tabindex="-1" aria-hidden="true"><img src="/assets/images/education-planning-adjusted/adjusted-table.webp" width="1400" height="688" alt="調整授業時数対応版の授業時数対照表の画面" loading="lazy" decoding="async" fetchpriority="low"></a>
+              <a class="hero-desk__slide" href="/products/staff-paper/" data-tag="五線紙を自由に設計" tabindex="-1" aria-hidden="true"><img src="/assets/images/staff-paper-v13-card.jpg" width="1279" height="720" alt="楽譜・五線紙 作成メーカーの紹介画像" loading="lazy" decoding="async" fetchpriority="low"></a>
+              <a class="hero-desk__slide" href="/products/kanji-practice/" data-tag="その子に合うマス目で" tabindex="-1" aria-hidden="true"><img src="/assets/images/kanji-practice/card-thumbnail.png" width="1600" height="900" alt="漢字練習帳メーカーの紹介画像" loading="lazy" decoding="async" fetchpriority="low"></a>
+            </div>
+            <div class="hero-desk__dots" role="group" aria-label="表示する製品を選ぶ">
+              <button type="button" aria-label="教育計画システム" aria-pressed="true"></button>
+              <button type="button" aria-label="調整授業時数対応版" aria-pressed="false"></button>
+              <button type="button" aria-label="楽譜・五線紙 作成メーカー" aria-pressed="false"></button>
+              <button type="button" aria-label="漢字練習帳メーカー" aria-pressed="false"></button>
+            </div>
+          </div>
+          <a class="hero-desk__book hero-desk__book--1" href="/books/school-schedule-changes/"><img loading="lazy" decoding="async" fetchpriority="low" src="/assets/images/books/school-schedule-changes-cover.png" width="282" height="413" alt="書籍『学校の時間割が変わる。』の表紙"></a>
+          <a class="hero-desk__book hero-desk__book--2" href="/books/tannin-handbook/"><img loading="lazy" decoding="async" fetchpriority="low" src="/assets/images/books/tannin-handbook-cover.webp" width="900" height="1272" alt="書籍『担任の実務ハンドブック』の表紙"></a>
+          <a class="hero-desk__book hero-desk__book--3" href="/books/hogosha-bunrei/"><img loading="lazy" decoding="async" fetchpriority="low" src="/assets/images/books/hogosha-bunrei-cover.jpg" width="800" height="1200" alt="書籍『その一言、保護者にどう届く？』の表紙"></a>
+          <a class="hero-desk__note" href="/monitor/">無料モニター版<br>公開中！<small>2027年3月31日まで</small></a>
+        </div>
+      </div>
+    </section>
 
         <div class="products-grid-v2">
           <!-- Product 1 -->
@@ -1026,7 +1072,7 @@
     </div>
     <div class="container copyright">© Ban.Tai Education Design. All Rights Reserved.</div>
   </footer>
-  <script src="/assets/site.js?v=homepage-products-final-1"></script>
+  <script src="/assets/site.js?v=astra1"></script>
   <script src="/assets/js/contact-form.js" defer></script>
   <script defer src="/assets/js/columns.js?v=20261216-firedoor-evacuation"></script>
 <script src="/assets/js/home-hero-desk.js?v=20261206a" defer></script>

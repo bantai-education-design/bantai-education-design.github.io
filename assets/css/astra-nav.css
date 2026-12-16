@@ -1,0 +1,67 @@
+.site-header.bt-header{background:#fffefa;border-bottom:1px solid #dbc79d;z-index:1100;overflow:visible}
+.bt-header .nav.bt-bar{display:flex;align-items:center;justify-content:space-between;position:relative;width:min(96%,1480px);max-width:none;min-height:84px;gap:10px;padding:0;margin:auto;flex-wrap:nowrap;overflow:visible}
+.bt-bar .brand{display:flex;align-items:center;flex:none;gap:10px;color:#102b43;text-decoration:none}
+.bt-header .bt-bar .brand span{font:bold 28px/1 Georgia,serif;letter-spacing:0;white-space:nowrap;max-width:none;color:#102b43}
+.bt-bar .brand small{display:block;font:10px/1.65 Georgia,serif;letter-spacing:.165em;text-transform:uppercase}
+.bt-bar .brand img{width:46px;height:46px;border-radius:10px;padding:0}
+.bt-header .bt-bar #global-menu{position:static;display:flex;gap:clamp(5px,.55vw,10px);align-items:center;flex:0 1 auto;flex-wrap:nowrap;justify-content:flex-end;overflow:visible;width:auto;margin:0;padding:0;border:none;box-shadow:none;background:none;max-height:none}
+.bt-bar #global-menu .bt-link,.bt-bar .bt-more summary,.bt-header .bt-bar .menu-toggle{
+  display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid #e2d7c3;
+  background:linear-gradient(#fff,#fbf8f0);border-radius:13px;color:#15314a;
+  font:600 clamp(13px,1vw,15px)/1.4 "Yu Gothic",sans-serif;min-height:48px;padding:8px clamp(9px,.92vw,16px);
+  box-shadow:0 2px 4px #49341209;white-space:nowrap;text-decoration:none;cursor:pointer;letter-spacing:0;box-sizing:border-box
+}
+.bt-bar .bt-link svg{width:22px;height:22px;flex:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.bt-bar #global-menu .bt-link[aria-current],.bt-bar #global-menu .bt-link:is(:hover,:focus-visible),.bt-bar .bt-more summary:hover,.bt-header .bt-bar .menu-toggle{
+  background:linear-gradient(125deg,#183c5b,#071e38);border-color:#143550;box-shadow:inset 0 0 0 1px #e4bd7640,0 3px 7px #122b4317;color:white!important;--bt-accent:#ffda8b
+}
+.bt-bar .bt-link[aria-current] svg{color:#ffda8b}
+.bt-bar .bt-more{position:relative}
+.bt-bar .bt-more summary{list-style:none}
+.bt-bar .bt-more summary::-webkit-details-marker{display:none}
+.bt-bar .bt-more summary:after{content:"";width:6px;height:6px;border:solid #ad853e;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.bt-bar .bt-more[open] summary:after{transform:rotate(225deg)}
+.bt-bar .bt-more>div{position:absolute;right:0;top:calc(100% + 6px);background:white;border:1px solid #e6ddcb;border-radius:14px;box-shadow:0 9px 26px #081d3926;padding:9px;min-width:210px;max-height:65vh;overflow:auto}
+.bt-bar #global-menu .bt-more a{display:block;background:white;color:#102b43!important;border:0;border-radius:7px;padding:12px;text-align:left;font:600 14px/1.5 sans-serif;text-decoration:none}
+.bt-bar #global-menu .bt-more a:hover{background:#fbf4e5}
+.bt-header .bt-bar .menu-toggle{display:none}
+.bt-header .bt-bar :focus-visible{outline:3px solid #be8946;outline-offset:2px}
+@media(prefers-reduced-motion:no-preference) and (hover:hover){
+ .bt-bar .bt-link,.bt-bar .bt-link svg{transition:transform .18s}
+ .bt-bar .bt-link:hover{transform:translateY(-2px)}
+ .bt-bar .bt-link:hover svg{transform:scale(1.08)}
+}
+@media(max-width:1319px){
+ .bt-bar #global-menu .bt-link,.bt-bar .bt-more summary{font-size:13px;padding:7px 8px;gap:5px}
+ .bt-bar .bt-link svg{width:19px;height:19px}
+}
+@media(max-width:1179px){
+ .bt-header .nav.bt-bar{width:94%;min-height:70px;gap:8px}
+ .bt-header .bt-bar .menu-toggle{display:flex;width:auto;margin-left:auto;min-height:44px;padding:0 13px;flex:none}
+ .bt-header .bt-bar .menu-toggle span{display:none}
+ .bt-bar .menu-toggle:after{content:'メニュー'}
+ .bt-bar .menu-toggle:before{content:'☰';font-size:18px;color:#ffda8b}
+ .bt-bar .menu-toggle[aria-expanded=true]:before{content:'×'}
+ .bt-header .bt-bar #global-menu{display:none}
+ body.menu-open .bt-header .bt-bar #global-menu{
+   display:grid;position:absolute;grid-template-columns:repeat(2,minmax(0,1fr));top:100%;left:auto;right:0;gap:8px;
+   background:#fffefa;border:1px solid #e6ddcb;padding:11px;width:min(94vw,450px);max-height:calc(100dvh - 82px);overflow:auto;
+   border-radius:16px;box-shadow:0 9px 26px #081d3940;box-sizing:border-box;visibility:visible;opacity:1;transform:none
+ }
+ .bt-bar #global-menu .bt-link{justify-content:flex-start}
+ .bt-bar #global-menu .bt-link:first-child,.bt-bar .bt-more{grid-column:1/-1;justify-content:center}
+ .bt-bar .bt-more>div{position:static;max-height:none;box-shadow:none}
+}
+@media(max-width:540px){
+ .bt-header .bt-bar .brand span{font-size:23px}
+ .bt-header .bt-bar .brand small{font-size:9px;letter-spacing:.115em}
+ .bt-bar .brand img{width:39px;height:39px}
+ .bt-bar .brand{gap:7px}
+ .bt-header .bt-bar .menu-toggle{padding:0 9px}
+}
+@media(max-width:385px){
+ .bt-bar #global-menu .bt-link{font-size:12px;gap:4px;padding:7px 4px}
+ .bt-header .bt-bar .brand small{font-size:8px;letter-spacing:.06em}
+ .bt-header .bt-bar .admin-entry{padding:6px}
+}
+@media(max-width:345px){.bt-bar #global-menu .bt-link{font-size:11px}.bt-header .bt-bar .brand small{display:none}}
