@@ -9,7 +9,7 @@ permissions:
 jobs:
   mobile:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/setup-node@v4
         with:
@@ -31,8 +31,10 @@ jobs:
       - name: Lighthouse mobile lab measurements
         run: |
           set -euo pipefail
-          for page in national-assessment-cbt-2027 teacher-salary-shortage-20261018; do
-            npx --yes lighthouse@12.8.2 "https://bantai-education-design.github.io/columns/$page/" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="audit/$page.json" --quiet
+          for route in columns/national-assessment-cbt-2027 columns/teacher-salary-shortage-20261018 resources/textbook-plans/grade-{1..6} tools/university-database/ekiden books .; do
+            page="${route//\//-}"
+            if [ "$route" = "." ]; then page=home; route=""; fi
+            npx --yes lighthouse@12.8.2 "https://bantai-education-design.github.io/${route:+$route/}" --chrome-flags="--headless --no-sandbox" --blocked-url-patterns="*google-analytics.com/*collect*" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="audit/$page.json" --quiet
             node -e 'const r=require("./audit/"+process.argv[1]+".json"); console.log(JSON.stringify({page:process.argv[1],scores:Object.fromEntries(Object.entries(r.categories).map(([k,v])=>[k,v.score])),metrics:Object.fromEntries(["largest-contentful-paint","cumulative-layout-shift","total-blocking-time","first-contentful-paint","speed-index"].map(k=>[k,r.audits[k]?.numericValue]))},null,2))' "$page"
           done
       - uses: actions/upload-artifact@v4
