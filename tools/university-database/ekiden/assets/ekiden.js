@@ -345,7 +345,7 @@
     if (p.get('team') && S.teamById.has(p.get('team'))) showTeam(p.get('team'), false);
     const requestedTab = p.get('tab');
     selectTab(['univ', 'race', 'record'].includes(requestedTab) ? requestedTab : 'univ', false);
-    loadBasics();
+    scheduleBasics(requestedTab);
     if (requestedTab === 'basics' && !location.hash) {
       requestAnimationFrame(() => $('#basics-guide').scrollIntoView({ block: 'start' }));
     }
@@ -726,6 +726,32 @@
   const COLOR = { izumo: 'var(--izumo)', zennihon: 'var(--zennihon)', hakone: 'var(--hakone)', wzennihon: 'var(--wzennihon)', wfujisan: 'var(--wfujisan)' };
   const MAP_COLOR = { izumo: '#c2410c', zennihon: '#1d4ed8', hakone: '#0f766e', wzennihon: '#be185d', wfujisan: '#6d28d9' };
   let ELEV_DATA = null;
+  // Do not fetch the large course/elevation data until the guide is approached.
+  function scheduleBasics(requestedTab) {
+    const guide = $('#basics-guide');
+    let observer;
+    let started = false;
+    const start = () => {
+      if (started) return;
+      started = true;
+      if (observer) observer.disconnect();
+      guide.removeEventListener('focusin', start);
+      loadBasics();
+    };
+    guide.addEventListener('focusin', start);
+    document.querySelectorAll('a[href="#basics-guide"]').forEach(a => a.addEventListener('click', start, { once: true }));
+    if (requestedTab === 'basics' || location.hash === '#basics-guide' || guide.contains(document.getElementById(location.hash.slice(1)))) {
+      start();
+    } else if ('IntersectionObserver' in window) {
+      observer = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) start();
+      }, { rootMargin: '600px 0px' });
+      observer.observe(guide);
+    } else {
+      start();
+    }
+  }
+
   function loadBasics() {
     Promise.all([
       getJson('basics.json?v=20261108-3'),
