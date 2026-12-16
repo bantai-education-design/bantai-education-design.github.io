@@ -6,6 +6,7 @@ on:
       - 'scripts/test_plan_safe_repairs.py'
       - 'scripts/execute_safe_repair.py'
       - 'scripts/test_execute_safe_repair.py'
+      - 'sitemap.xml'
       - '.github/workflows/safe-maintenance.yml'
   schedule:
     - cron: '0 17 * * 0'
@@ -86,7 +87,8 @@ jobs:
           test "$(git diff --name-only)" = sitemap.xml
           test "$(sha256sum sitemap.xml | cut -d' ' -f1)" = "$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["after_sha256"])' "$RUNNER_TEMP/proposal/repair-result.json")"
           echo 'ready=true' >> "$GITHUB_OUTPUT"
-      - name: Create repair pull request without merging
+      - name: Create repair pull request
+        id: proposal
         if: steps.repair.outputs.ready == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
@@ -111,5 +113,31 @@ jobs:
           git commit -m 'Repair identical duplicate sitemap entries'
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
           git push origin "HEAD:refs/heads/$branch"
-          gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" --title '安全な自動修復: サイトマップ完全重複' --body-file "$RUNNER_TEMP/proposal/repair-result.json"
+          url=$(gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" --title '安全な自動修復: サイトマップ完全重複' --body-file "$RUNNER_TEMP/proposal/repair-result.json")
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "head=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           echo 'Proposal created; required checks and approval remain mandatory.' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Request native auto-merge only after independent policy verification
+        if: steps.proposal.outputs.url != '' && vars.SAFE_REPAIR_AUTO_MERGE_ENABLED == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_URL: ${{ steps.proposal.outputs.url }}
+          EXPECTED_HEAD: ${{ steps.proposal.outputs.head }}
+        run: |
+          set -euo pipefail
+          # Fail closed: this gate deliberately requires a protected main branch
+          # with classic mandatory checks, strict up-to-date checks, and enforced
+          # administrator protection. Do not fall back to direct merging.
+          protection=$(gh api "repos/$GITHUB_REPOSITORY/branches/main/protection")
+          jq -e '.required_status_checks.strict == true and (.required_status_checks.contexts | length > 0) and .enforce_admins.enabled == true' <<<"$protection" >/dev/null
+          jq -e '.required_pull_request_reviews.required_approving_review_count >= 1 and .required_pull_request_reviews.dismiss_stale_reviews == true and .allow_force_pushes.enabled == false' <<<"$protection" >/dev/null
+          gh api "repos/$GITHUB_REPOSITORY" --jq '.allow_auto_merge' | grep -Fx true
+          pr=$(gh pr view "$PR_URL" --repo "$GITHUB_REPOSITORY" --json number,headRefOid,headRefName,baseRefName,state,isCrossRepository,files,reviewDecision,statusCheckRollup)
+          jq -e --arg head "$EXPECTED_HEAD" --arg branch "automation/safe-sitemap-${GITHUB_SHA:0:12}" '.headRefOid == $head and .headRefName == $branch and .baseRefName == "main" and .state == "OPEN" and .isCrossRepository == false and (.files | map(.path)) == ["sitemap.xml"]' <<<"$pr" >/dev/null
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          # The native command may merge immediately if all requirements are met.
+          # Require actual successful check runs and approval before calling it.
+          jq -e '.reviewDecision == "APPROVED" and (.statusCheckRollup | length > 0) and all(.statusCheckRollup[]; (.status == "COMPLETED" and .conclusion == "SUCCESS") or .state == "SUCCESS")' <<<"$pr" >/dev/null
+          # No --admin, force, direct push, or fallback. The expected head is mandatory.
+          gh pr merge "$PR_URL" --repo "$GITHUB_REPOSITORY" --auto --squash --match-head-commit "$EXPECTED_HEAD"
