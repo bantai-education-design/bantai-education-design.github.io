@@ -1,0 +1,45 @@
+name: Public sitemap verification
+on:
+  pull_request:
+    paths:
+      - 'scripts/verify_public_sitemap.py'
+      - 'scripts/test_verify_public_sitemap.py'
+      - '.github/workflows/public-sitemap-verification.yml'
+  schedule:
+    - cron: '30 18 * * 0'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: public-sitemap-verification-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s scripts -p test_verify_public_sitemap.py -v
+      - name: Verify public content twice before reporting failure
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          set -uo pipefail
+          mkdir -p "$RUNNER_TEMP/public-verification"
+          if python scripts/verify_public_sitemap.py > "$RUNNER_TEMP/public-verification/first.json"; then
+            cat "$RUNNER_TEMP/public-verification/first.json" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          sleep 60
+          python scripts/verify_public_sitemap.py > "$RUNNER_TEMP/public-verification/second.json"
+          result=$?
+          cat "$RUNNER_TEMP/public-verification/"*.json >> "$GITHUB_STEP_SUMMARY"
+          exit "$result"
+      - uses: actions/upload-artifact@v4
+        if: always() && github.ref == 'refs/heads/main'
+        with:
+          name: public-sitemap-verification
+          path: ${{ runner.temp }}/public-verification/
+          retention-days: 14
