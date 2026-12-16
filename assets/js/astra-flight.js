@@ -108,6 +108,7 @@ function createFlight(paper,makeCanvas) {
 const hero=document.querySelector('#bt-home .astra-hero'),art=hero.querySelector('img'),layer=hero.querySelector('canvas'),control=hero.querySelector('button.flight'),shelf=document.querySelector('#bt-home .shelf');
 const preference=matchMedia('(prefers-reduced-motion: reduce)');
 let paused=preference.matches, visible=true, started=false, frame=null, last=null, elapsed=0, paint;
+let initialized=false, readyToAnimate=false;
 const context=layer.getContext('2d'),key='bantai.motion.v1';
 if(!context)return;
 try{if(localStorage.getItem(key)==='paused')paused=true}catch(e){}
@@ -138,14 +139,18 @@ function refresh(){
   control.dataset.mode=paused?'paused':'playing';
   control.querySelector('span').textContent=paused?'動きを再生':'動きを止める';
   document.documentElement.classList.toggle('moving',!paused);
-  if(paused||document.hidden||!visible||!paint)return;
+  if(paused||document.hidden||!visible||!readyToAnimate)return;
+  if(!paint){
+    paint=createFlight(art,(w,h)=>{const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;return canvas});
+    fit();
+  }
   if(!started){started=true;draw()}
   frame=requestAnimationFrame(tick)
 }
 function setup(){
-  if(!art.naturalWidth||paint)return;
-  paint=createFlight(art,(w,h)=>{const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;return canvas});
-  fit();control.hidden=false;
+  if(!art.naturalWidth||initialized)return;
+  initialized=true;
+  control.hidden=false;
   control.addEventListener('click',()=>{paused=!paused;try{localStorage.setItem(key,paused?'paused':'play')}catch(e){}refresh()});
   if(preference.addEventListener)preference.addEventListener('change',event=>{if(event.matches){paused=true;refresh()}});
   window.addEventListener('resize',fit,{passive:true});
@@ -157,6 +162,15 @@ function setup(){
     const bookObserver=new IntersectionObserver(([entry])=>{if(entry.isIntersecting){if(!paused)shelf.classList.add('arrived');bookObserver.disconnect()}});
     bookObserver.observe(shelf)
   }
+  // Prioritize static artwork and initial content. Prepare the moving layer only
+  // after the page has loaded and the browser has had a rendering opportunity.
+  const schedule=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    const begin=()=>{readyToAnimate=true;refresh()};
+    if('requestIdleCallback' in window)window.requestIdleCallback(begin,{timeout:1200});
+    else setTimeout(begin,200);
+  }));
+  if(document.readyState==='complete')schedule();
+  else window.addEventListener('load',schedule,{once:true});
   refresh()
 }
 if(art.complete)setup();else art.addEventListener('load',setup,{once:true});
