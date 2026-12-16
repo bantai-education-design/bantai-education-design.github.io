@@ -13,7 +13,13 @@
       requestAnimationFrame(step);
     });
   }
-  if (document.readyState === 'complete') startCountUp();
+  var desk = document.querySelector('.hero-desk');
+  if (desk && 'IntersectionObserver' in window) {
+    var countObserver = new IntersectionObserver(function(entries){
+      if (entries[0].isIntersecting && !document.hidden) { countObserver.disconnect(); startCountUp(); }
+    });
+    countObserver.observe(desk);
+  } else if (document.readyState === 'complete') startCountUp();
   else window.addEventListener('load', startCountUp, { once: true });
 
   // 2. パソコン画面の製品を順に切り替える（マウスを乗せている間は止める）
@@ -21,7 +27,7 @@
   var slides = box.querySelectorAll('.hero-desk__slide');
   var dots = box.querySelectorAll('.hero-desk__dots button');
   var tag = box.querySelector('.hero-desk__tag');
-  var cur = 0, timer = null, hold = false;
+  var cur = 0, timer = null, hold = false, visible = !('IntersectionObserver' in window);
   function show(i){
     cur = (i + slides.length) % slides.length;
     slides.forEach(function(s, k){ var on = k === cur; s.classList.toggle('is-active', on);
@@ -29,7 +35,7 @@
     dots.forEach(function(d, k){ d.setAttribute('aria-pressed', k === cur ? 'true' : 'false'); });
     if (tag) tag.textContent = slides[cur].getAttribute('data-tag') || '';
   }
-  function start(){ if (reduce || hold) return; stop(); timer = setInterval(function(){ show(cur + 1); }, 4800); }
+  function start(){ if (reduce || hold || !visible || document.hidden) return; stop(); timer = setInterval(function(){ show(cur + 1); }, 4800); }
   function stop(){ if (timer) clearInterval(timer); timer = null; }
   dots.forEach(function(d, k){ d.addEventListener('click', function(){ show(k); start(); }); });
   box.addEventListener('mouseenter', function(){ hold = true; stop(); });
@@ -37,6 +43,10 @@
   box.addEventListener('focusin', function(){ hold = true; stop(); });
   box.addEventListener('focusout', function(){ hold = false; start(); });
   document.addEventListener('visibilitychange', function(){ document.hidden ? stop() : start(); });
+  if ('IntersectionObserver' in window) {
+    var slideObserver = new IntersectionObserver(function(entries){ visible = entries[0].isIntersecting; visible ? start() : stop(); });
+    slideObserver.observe(box);
+  }
   if (document.readyState === 'complete') start();
   else window.addEventListener('load', start, { once: true });
 })();
