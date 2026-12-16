@@ -8,8 +8,9 @@ import math
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "image-optimization-preview"
 TARGETS = (
-    ("assets/images/columns/national-assessment-cbt-2027-thumbnail-approved.webp", 300000),
-    ("assets/images/columns/teacher-salary-shortage-20261018/thumbnail.jpg", 200000),
+    ("assets/images/columns/university-ekiden-database-story-2026/thumbnail.png", 250000),
+    ("assets/images/books/sports-preview/series-logo.png", 150000),
+    ("assets/images/columns/adjusted-hours-teacher-school-20261211/thumbnail.png", 250000),
 )
 def main():
     OUT.mkdir(exist_ok=True)
