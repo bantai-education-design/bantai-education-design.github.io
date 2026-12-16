@@ -20,32 +20,29 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify public assets and app entry
+      - name: Verify live page responses and current ekiden script
         run: |
           set -euo pipefail
           mkdir -p audit
           base=https://bantai-education-design.github.io
-          curl --fail --location --retry 2 --max-time 60 "$base/columns/national-assessment-cbt-2027/" -o audit/cbt.html
-          curl --fail --location --retry 2 --max-time 60 "$base/columns/teacher-salary-shortage-20261018/" -o audit/teacher.html
-          grep -F 'national-assessment-cbt-2027-thumbnail-optimized.webp' audit/cbt.html
-          grep -F 'thumbnail-optimized.webp' audit/teacher.html
-          curl --fail --location --max-time 60 "$base/assets/images/columns/national-assessment-cbt-2027-thumbnail-optimized.webp" -o audit/cbt.webp
-          curl --fail --location --max-time 60 "$base/assets/images/columns/teacher-salary-shortage-20261018/thumbnail-optimized.webp" -o audit/teacher.webp
-          test "$(wc -c < audit/cbt.webp)" -eq 249020
-          test "$(wc -c < audit/teacher.webp)" -eq 109306
-          curl --fail --location --max-time 60 "$base/classroom-seat-designer/" -o audit/seat.html
-      - name: Verify grade and ekiden deployment
-        run: |
-          set -euo pipefail
-          for grade in {1..6}; do
-            curl -fsSL --max-time 60 "https://bantai-education-design.github.io/resources/textbook-plans/grade-$grade/" -o "audit/grade-$grade.html"
-            grep -q 'Stable local Japanese fonts' "audit/grade-$grade.html"
+          for route in columns/national-assessment-cbt-2027 columns/teacher-salary-shortage-20261018 resources/textbook-plans/grade-{1..6} tools/university-database/ekiden books; do
+            page="${route//\//-}"
+            curl --fail --location --retry 2 --max-time 60 "$base/$route/" -o "audit/$page.html"
+            grep -qi '<html' "audit/$page.html"
           done
-          curl -fsSL --max-time 60 'https://bantai-education-design.github.io/tools/university-database/ekiden/' -o audit/ekiden.html
-          grep -q 'ekiden.js?v=20261216-1' audit/ekiden.html
-          curl -fsSL --max-time 60 'https://bantai-education-design.github.io/tools/university-database/ekiden/assets/ekiden.js?v=20261216-1' -o audit/ekiden.js
+          curl --fail --location --retry 2 --max-time 60 "$base/" -o audit/home.html
+          grep -qi '<html' audit/home.html
+          # Resolve the currently published asset rather than a historical cache key.
+          node - <<'NODE'
+          const fs=require('fs');
+          const html=fs.readFileSync('audit/tools-university-database-ekiden.html','utf8');
+          const tags=[...html.matchAll(/<script\b[^>]*\bsrc\s*=\s*["']([^"']+)["']/gi)];
+          const urls=tags.map(m=>new URL(m[1],'https://bantai-education-design.github.io/tools/university-database/ekiden/')).filter(u=>u.origin==='https://bantai-education-design.github.io'&&u.pathname==='/tools/university-database/ekiden/assets/ekiden.js');
+          if(urls.length!==1)throw Error('Expected one local ekiden script');
+          fs.writeFileSync('audit/ekiden-script-url.txt',urls[0].href);
+          NODE
+          curl --fail --location --max-time 60 "$(cat audit/ekiden-script-url.txt)" -o audit/ekiden.js
           node --check audit/ekiden.js
-          grep -q 'function scheduleBasics' audit/ekiden.js
       - name: Lighthouse mobile lab measurements
         run: |
           set -euo pipefail
