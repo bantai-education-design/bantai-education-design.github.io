@@ -19,7 +19,8 @@ def main():
         path = ROOT / rel
         original = path.read_bytes()
         with Image.open(path) as opened:
-            source = ImageOps.exif_transpose(opened).convert("RGB")
+            source = ImageOps.exif_transpose(opened).convert("RGBA")
+        print("SOURCE_ALPHA", index, source.getchannel("A").getextrema())
         source_size = source.size
         # Preserve aspect ratio; compare encoding loss at equal dimensions.
         resized = source.copy()
@@ -29,7 +30,8 @@ def main():
             dest = OUT / f"{index}-q{q}.webp"
             resized.save(dest, "WEBP", quality=q, method=6)
             with Image.open(dest) as decoded:
-                diff = ImageChops.difference(resized, decoded.convert("RGB"))
+                assert decoded.convert("RGBA").getchannel("A").tobytes() == resized.getchannel("A").tobytes()
+                diff = ImageChops.difference(resized.convert("RGB"), decoded.convert("RGB"))
                 mse = sum(value ** 2 for value in ImageStat.Stat(diff).rms) / 3
             psnr = round(10 * math.log10(255**2 / mse), 2) if mse else None
             candidates.append({"file":dest.name,"quality":q,"bytes":dest.stat().st_size,
@@ -42,6 +44,13 @@ def main():
     result = json.dumps(report, ensure_ascii=False, indent=2)
     (OUT / "report.json").write_text(result, encoding="utf-8")
     print(result)
+    import base64
+    for index in (1, 2, 3):
+        dest = OUT / f"{index}-q90.webp"
+        encoded = base64.b64encode(dest.read_bytes()).decode("ascii")
+        print("CANDIDATE_SHA", dest.name, hashlib.sha256(dest.read_bytes()).hexdigest())
+        for offset in range(0, len(encoded), 12000):
+            print(f"IMAGE_CHUNK {dest.name} {offset:08d} {encoded[offset:offset+12000]}")
 
 if __name__ == "__main__":
     main()
