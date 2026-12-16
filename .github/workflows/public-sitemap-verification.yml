@@ -8,6 +8,10 @@ on:
       - 'scripts/test_plan_safe_recovery.py'
       - 'scripts/triage_public_recovery.py'
       - 'scripts/test_triage_public_recovery.py'
+      - 'scripts/test_stage1_recovery_integration.py'
+      - 'scripts/check_maintenance_interlock.py'
+      - 'scripts/execute_safe_repair.py'
+      - 'scripts/plan_safe_repairs.py'
       - '.github/workflows/public-sitemap-verification.yml'
   schedule:
     - cron: '30 18 * * 0'
@@ -29,6 +33,7 @@ jobs:
       - run: python -m unittest discover -s scripts -p test_verify_public_sitemap.py -v
       - run: python -m unittest discover -s scripts -p test_plan_safe_recovery.py -v
       - run: python -m unittest discover -s scripts -p test_triage_public_recovery.py -v
+      - run: python -m unittest discover -s scripts -p test_stage1_recovery_integration.py -v
       - name: Verify public content twice before reporting failure
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
