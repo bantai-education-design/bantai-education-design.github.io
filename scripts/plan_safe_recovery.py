@@ -17,6 +17,27 @@ def candidate(before, after, current, observation):
         return None, "blocked_unrecognized_repair"
     return before, "candidate_ready"
 
+def validate_candidate(raw):
+    """A rollback must itself satisfy the unchanged sitemap policy."""
+    from plan_safe_repairs import plan
+    import xml.etree.ElementTree as ET
+    try:
+        diagnosis = plan(raw.decode("utf-8"))
+        if not diagnosis["urls"] or diagnosis["candidates"]:
+            return "blocked_recovery_health"
+    except (ValueError, UnicodeError, ET.ParseError):
+        return "blocked_recovery_health"
+    return "candidate_requires_full_health_audit"
+
+def evaluate_recovery(before, after, current, observation):
+    proposed, status = candidate(before, after, current, observation)
+    if proposed is None:
+        return None, status
+    status = validate_candidate(proposed)
+    if status != "candidate_requires_full_health_audit":
+        return None, status
+    return proposed, status
+
 def git(*args):
     return subprocess.check_output(["git", *args])
 
@@ -45,7 +66,7 @@ def main():
         status="blocked_later_change"
     else:
         # A separate approved diagnosis is required; never fabricate it from HTTP failures.
-        _,status=candidate(before,after,current,"unconfirmed")
+        _,status=evaluate_recovery(before,after,current,"unconfirmed")
     result={"status":status,"repair_commit":sha,"before_sha256":hashlib.sha256(before).hexdigest(),"after_sha256":hashlib.sha256(after).hexdigest(),"current_sha256":hashlib.sha256(current).hexdigest(),"production_write":False}
     (out/"recovery-evidence.json").write_text(json.dumps(result,indent=2),encoding="utf-8")
     print(json.dumps(result))
