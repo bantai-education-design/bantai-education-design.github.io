@@ -7,6 +7,8 @@ on:
       - 'scripts/execute_safe_repair.py'
       - 'scripts/test_execute_safe_repair.py'
       - 'sitemap.xml'
+      - 'scripts/check_maintenance_interlock.py'
+      - 'scripts/test_maintenance_interlock.py'
       - '.github/workflows/safe-maintenance.yml'
   schedule:
     - cron: '0 17 * * 0'
@@ -27,6 +29,7 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest discover -s scripts -p test_plan_safe_repairs.py -v
       - run: python -m unittest discover -s scripts -p test_execute_safe_repair.py -v
+      - run: python -m unittest discover -s scripts -p test_maintenance_interlock.py -v
       - run: python scripts/plan_safe_repairs.py > safe-repair-plan.json
       - name: Generate and validate isolated repair
         run: |
@@ -62,6 +65,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      actions: read
     steps:
       - uses: actions/checkout@v4
         with:
@@ -69,6 +73,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python scripts/check_maintenance_interlock.py
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Independently regenerate and validate repair
         id: repair
         run: |
