@@ -5,12 +5,16 @@ on:
     paths:
       - '**.html'
       - 'scripts/check_ga_tracking.py'
+      - 'scripts/check_ga_browser.cjs'
+      - 'assets/js/analytics-events.js'
       - '.github/workflows/ga-tracking-guard.yml'
   push:
     branches: [main]
     paths:
       - '**.html'
       - 'scripts/check_ga_tracking.py'
+      - 'scripts/check_ga_browser.cjs'
+      - 'assets/js/analytics-events.js'
       - '.github/workflows/ga-tracking-guard.yml'
 
 permissions:
@@ -23,3 +27,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check GA4 tag and bantai_admin exclusion on public pages
         run: python3 scripts/check_ga_tracking.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install isolated browser test dependencies
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ga-browser" --no-save playwright@1.56.1
+          "$RUNNER_TEMP/ga-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verify normal and excluded browser traffic without sending real analytics
+        env:
+          NODE_PATH: ${{ runner.temp }}/ga-browser/node_modules
+        run: node scripts/check_ga_browser.cjs
