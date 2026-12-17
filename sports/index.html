@@ -13,12 +13,13 @@
   <meta property="og:title" content="スポーツ観戦ガイド・競技ルール・大会記録 | Ban.Tai SPORTS">
   <meta property="og:description" content="ルールを知る。技を読む。記録をたどる。フェンシング・大相撲・駅伝・フィギュアスケート・バレーボール・バスケットボール・バドミントン・体操の観戦ガイドと Ban.Tai SPORTS SERIES。">
   <meta property="og:url" content="https://bantai-education-design.github.io/sports/">
-  <meta property="og:image" content="https://bantai-education-design.github.io/assets/images/books/gymnastics-guide-cover.webp">
+  <meta property="og:image" content="https://bantai-education-design.github.io/sports/assets/images/sports-hero-trio.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="スポーツ観戦ガイド・競技ルール・大会記録 | Ban.Tai SPORTS">
   <meta name="twitter:description" content="ルールを知る。技を読む。記録をたどる。フェンシング・大相撲・駅伝・フィギュアスケート・バレーボール・バスケットボール・バドミントン・体操の観戦ガイドと Ban.Tai SPORTS SERIES。">
-  <meta name="twitter:image" content="https://bantai-education-design.github.io/assets/images/books/gymnastics-guide-cover.webp">
-  <link rel="stylesheet" href="/sports/assets/portal.css?v=20261212-home">
+  <meta name="twitter:image" content="https://bantai-education-design.github.io/sports/assets/images/sports-hero-trio.webp">
+  <link rel="preload" as="image" href="/sports/assets/images/sports-hero-trio.webp" imagesrcset="/sports/assets/images/sports-hero-trio-mobile.webp 960w, /sports/assets/images/sports-hero-trio.webp 1344w" imagesizes="(max-width: 680px) 620px, 1344px" fetchpriority="high">
+  <link rel="stylesheet" href="/sports/assets/portal.css?v=20261217-trio">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
   <script>
@@ -111,40 +112,64 @@
     </div>
   </header>
   <main id="main">
-    <section class="hero kinetic-hero">
-      <div class="wrap hero-grid">
-        <div class="hero-content">
+    <section class="hero kinetic-hero sports-stage-hero" aria-labelledby="sports-hero-title">
+      <div class="wrap sports-stage-wrap">
+        <div class="hero-content sports-stage-copy">
           <div class="series-logo-badge">
-            <img src="/assets/images/books/sports-preview/series-logo.png" alt="Ban.Tai SPORTS SERIES 公式ロゴ" width="1270" height="424">
+            <img src="/assets/images/books/sports-preview/series-logo-optimized.webp" alt="Ban.Tai SPORTS SERIES 公式ロゴ" width="1270" height="424" decoding="async">
           </div>
           <p class="eyebrow">BEYOND THE GAME</p>
-          <h1>勝負の、<span>その先へ。</span></h1>
+          <h1 id="sports-hero-title">勝負の、<span>その先へ。</span></h1>
           <p class="lead">ルールを知る。技を読む。記録をたどる。<br>スポーツの見方が変わる。</p>
           <div class="hero-actions">
             <a class="button" href="#sports">競技を知る ↓</a>
             <a class="hero-secondary" href="#books">書籍シリーズを見る →</a>
           </div>
+          <div class="sports-trio-pills" aria-label="注目競技ガイドへの直接リンク">
+            <a class="sports-trio-pill" href="/sports/figure-skating/" data-hero-sport="figure" style="--pill-color:#7dd3fc">
+              <strong>フィギュアスケート</strong>
+              <small>氷上の回転と採点 →</small>
+            </a>
+            <a class="sports-trio-pill" href="/sports/ekiden/" data-hero-sport="ekiden" style="--pill-color:#ffc06b">
+              <strong>駅伝</strong>
+              <small>たすきと区間戦略 →</small>
+            </a>
+            <a class="sports-trio-pill" href="/sports/sumo/" data-hero-sport="sumo" style="--pill-color:#ff927a">
+              <strong>大相撲</strong>
+              <small>立合いと決まり手 →</small>
+            </a>
+          </div>
         </div>
+      </div>
+      <div class="sports-stage-visual">
+        <img class="sports-stage-art" src="/sports/assets/images/sports-hero-trio.webp" srcset="/sports/assets/images/sports-hero-trio-mobile.webp 960w, /sports/assets/images/sports-hero-trio.webp 1344w" sizes="(max-width: 680px) 620px, 1344px" width="1344" height="756" fetchpriority="high" decoding="async" alt="">
+        <canvas class="sports-stage-canvas" aria-hidden="true"></canvas>
+        <button class="sports-motion-toggle" type="button" hidden><i aria-hidden="true"></i><span>動きを止める</span></button>
+      </div>
+    </section>
+
+    <div class="sports-showcase-dock">
+      <div class="wrap">
         <aside class="hero-showcase" aria-label="Ban.Tai SPORTS SERIES 書籍ラインアップ">
           <a class="hero-showcase-featured" href="/sports/gymnastics/">
-            <img src="/assets/images/books/gymnastics-guide-cover.webp" alt="Kindle版『体操大全&amp;観戦ガイド』の表紙" decoding="async">
+            <img src="/assets/images/books/gymnastics-guide-cover.webp" alt="Kindle版『体操大全&amp;観戦ガイド』の表紙" width="800" height="1200" loading="lazy" decoding="async">
             <div class="hero-showcase-featured-meta">
               <span class="hero-showcase-tag">VOL.08 発売中</span>
               <strong>体操大全&amp;観戦ガイド</strong>
             </div>
           </a>
           <div class="hero-showcase-upcoming">
-            <a class="hero-showcase-thumb" href="/sports/fencing/"><img src="/assets/images/books/sports-preview/vol-01.webp" alt="VOL.01 フェンシング大全 表紙" width="640" height="960" decoding="async"><span>VOL.01</span></a>
-            <a class="hero-showcase-thumb" href="/sports/sumo/"><img src="/assets/images/books/sports-preview/vol-02.webp" alt="VOL.02 大相撲大全 表紙" width="640" height="960" decoding="async"><span>VOL.02</span></a>
-            <a class="hero-showcase-thumb" href="/sports/ekiden/"><img src="/assets/images/books/ekiden-202612/cover.webp" alt="VOL.03 駅伝完全ガイド 表紙" width="640" height="960" decoding="async"><span>VOL.03</span></a>
-            <a class="hero-showcase-thumb" href="/sports/volleyball/"><img src="/assets/images/books/sports-preview/vol-04.webp" alt="VOL.04 バレーボール完全ガイド 表紙" width="640" height="960" decoding="async"><span>VOL.04</span></a>
-            <a class="hero-showcase-thumb" href="/sports/basketball/"><img src="/assets/images/books/sports-preview/vol-05.webp" alt="VOL.05 バスケットボール完全ガイド 表紙" width="640" height="960" decoding="async"><span>VOL.05</span></a>
-            <a class="hero-showcase-thumb" href="/sports/figure-skating/"><img src="/assets/images/books/figure-skating-cover.webp" alt="VOL.06 フィギュアスケート完全ガイド 表紙" width="800" height="1280" decoding="async"><span>VOL.06</span></a>
+            <a class="hero-showcase-thumb" href="/sports/fencing/"><img src="/assets/images/books/sports-preview/vol-01.webp" alt="VOL.01 フェンシング大全 表紙" width="640" height="960" loading="lazy" decoding="async"><span>VOL.01</span></a>
+            <a class="hero-showcase-thumb" href="/sports/sumo/"><img src="/assets/images/books/sports-preview/vol-02.webp" alt="VOL.02 大相撲大全 表紙" width="640" height="960" loading="lazy" decoding="async"><span>VOL.02</span></a>
+            <a class="hero-showcase-thumb" href="/sports/ekiden/"><img src="/assets/images/books/ekiden-202612/cover.webp" alt="VOL.03 駅伝完全ガイド 表紙" width="1024" height="1536" loading="lazy" decoding="async"><span>VOL.03</span></a>
+            <a class="hero-showcase-thumb" href="/sports/volleyball/"><img src="/assets/images/books/sports-preview/vol-04.webp" alt="VOL.04 バレーボール完全ガイド 表紙" width="640" height="960" loading="lazy" decoding="async"><span>VOL.04</span></a>
+            <a class="hero-showcase-thumb" href="/sports/basketball/"><img src="/assets/images/books/sports-preview/vol-05.webp" alt="VOL.05 バスケットボール完全ガイド 表紙" width="640" height="960" loading="lazy" decoding="async"><span>VOL.05</span></a>
+            <a class="hero-showcase-thumb" href="/sports/figure-skating/"><img src="/assets/images/books/figure-skating-cover.webp" alt="VOL.06 フィギュアスケート完全ガイド 表紙" width="800" height="1280" loading="lazy" decoding="async"><span>VOL.06</span></a>
           </div>
           <p class="hero-showcase-caption">刊行予定の表紙は制作中デザインです。正式刊行時に変更となる場合があります。</p>
         </aside>
       </div>
-    </section>
+    </div>
 
     <section class="sport-rail" aria-labelledby="sport-rail-title">
       <div class="wrap">
@@ -278,7 +303,7 @@
                 <span class="num">07 / BADMINTON</span>
                 <h3>バドミントン</h3>
               </div>
-              <div class="sport-card-thumb sport-card-thumb--logo"><img src="/assets/images/books/sports-preview/series-logo.png" alt="Ban.Tai SPORTS SERIES 公式ロゴ" width="1270" height="424" loading="lazy" decoding="async"></div>
+              <div class="sport-card-thumb sport-card-thumb--logo"><img src="/assets/images/books/sports-preview/series-logo-optimized.webp" alt="Ban.Tai SPORTS SERIES 公式ロゴ" width="1270" height="424" loading="lazy" decoding="async"></div>
             </div>
             <details><summary>速さだけでラリーは決まる？</summary><p>ショットの高さ、奥行き、緩急を使って相手を動かす駆け引きがあります。</p><p class="watch">相手を動かす配球に注目。</p></details>
             <div class="sport-card-links"><a class="record-link" href="/sports/badminton/">観戦ガイドへ →</a></div>
@@ -289,7 +314,7 @@
                 <span class="num">08 / GYMNASTICS</span>
                 <h3>体操</h3>
               </div>
-              <div class="sport-card-thumb"><img src="/assets/images/books/gymnastics-guide-cover.webp" alt="Kindle版『体操大全&amp;観戦ガイド』の表紙" loading="lazy" decoding="async"></div>
+              <div class="sport-card-thumb"><img src="/assets/images/books/gymnastics-guide-cover.webp" alt="Kindle版『体操大全&amp;観戦ガイド』の表紙" width="800" height="1200" loading="lazy" decoding="async"></div>
             </div>
             <details><summary>難しい技だけが演技の魅力？</summary><p>技の難しさだけでなく、姿勢、動きのつながり、着地の安定にも注目すると演技の見方が広がります。</p><p class="watch">技から技へのつながりと着地に注目。</p></details>
             <div class="sport-card-links"><a class="record-link" href="/sports/gymnastics/">観戦ガイドへ →</a><a class="record-link" href="/sports/gymnastics/#characters">案内キャラクター →</a></div>
@@ -363,7 +388,7 @@
       <div class="wrap">
         <p class="eyebrow">BOOKS &amp; LEARNING</p>
         <div class="series-logo-badge series-logo-badge--lg">
-          <img src="/assets/images/books/sports-preview/series-logo.png" alt="Ban.Tai SPORTS SERIES 公式ロゴ" width="1270" height="424" loading="lazy" decoding="async">
+          <img src="/assets/images/books/sports-preview/series-logo-optimized.webp" alt="Ban.Tai SPORTS SERIES 公式ロゴ" width="1270" height="424" loading="lazy" decoding="async">
         </div>
         <h2>観戦が変わる、一冊を。</h2>
         <p>Ban.Tai SPORTS SERIESは、競技の技術・採点・歴史・記録を結びつけ、勝負の理由を読み解く観戦シリーズです。</p>
@@ -371,7 +396,7 @@
 <span id="ekiden-guide" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(18px,4vw,46px);max-width:1060px;margin:28px auto;padding:clamp(18px,4vw,46px);background:linear-gradient(125deg,#081932,#123964);border-radius:18px;box-sizing:border-box;text-align:left;color:white;line-height:1.8;scroll-margin-top:95px"><img src="/assets/images/books/ekiden-202612/cover.webp" alt="赤いたすきを次の走者へ渡す『駅伝完全ガイド』正式表紙" width="1024" height="1536" loading="lazy" style="width:min(225px,80%);height:auto;margin:0;box-shadow:0 12px 26px #0006"><span style="flex:1 1 400px;min-width:0;color:white;font-size:16px"><strong style="display:block;color:#ffda79;font-size:17px">書籍紹介</strong><span style="color:#c7e1ff;font-size:13px">Ban.Tai SPORTS SERIES　VOL.03</span><strong style="display:block;color:white;font-size:clamp(26px,4vw,40px);line-height:1.4;margin:6px 0">駅伝完全ガイド</strong><span style="color:#e1edff">磐 田井 著　｜　Kindle版</span><strong style="display:block;color:white;font-size:20px;margin:16px 0 6px">正月の箱根、どこで仕掛ける？</strong>2027年1月2日・3日、第103回箱根駅伝。山を登る5区と、駆け下りる6区。監督はなぜ、この選手にこの区間を託したのか。往復217.1km、全10区間の起伏と作戦を図解でたどります。<a href="/sports/ekiden/#books" style="display:block;width:fit-content;margin-top:18px;padding:10px 18px;border-radius:7px;color:#091e3b;background:#ffda79;font-weight:bold;text-decoration:none">本文図版と見どころを見る →</a></span></span>
         <article class="sports-book">
           <div class="sports-book-cover">
-            <a href="/books/#gymnastics-guide"><img src="/assets/images/books/gymnastics-guide-cover.webp" alt="体操大全&amp;観戦ガイドの表紙" loading="lazy" decoding="async"></a>
+            <a href="/books/#gymnastics-guide"><img src="/assets/images/books/gymnastics-guide-cover.webp" alt="体操大全&amp;観戦ガイドの表紙" width="800" height="1200" loading="lazy" decoding="async"></a>
           </div>
           <div>
             <p class="eyebrow">SPORTS SERIES 08 / KINDLE 発売中</p>
@@ -503,6 +528,7 @@
       </div>
     </div>
   </footer>
+  <script src="/sports/assets/hero-motion.js?v=20261217-trio" defer></script>
   <script src="/sports/assets/portal.js" defer></script>
 </body>
 </html>
