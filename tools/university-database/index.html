@@ -102,6 +102,9 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
 @media(max-width:640px){
   .door-grid,.uni-features{grid-template-columns:1fr}
   .uni-mini-stats{grid-template-columns:1fr}
+  .uni-total-row{flex-direction:column;gap:6px}
+  .uni-total-meta{text-align:left}
+  .uni-cta-row a{width:100%;justify-content:center;padding-inline:8px}
 }
 </style>
   <!-- Google tag (gtag.js) -->
@@ -169,14 +172,14 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
       <span class="uni-kicker">UNIVERSITY DATABASE</span>
       <h1>全国大学データベース</h1>
       <p class="uni-lead">関東272校と大阪府の国公立3校、計275校を掲載。地域ごとに学部・学科や所在地を比較できます。全国の大学の運動・武道、文化・演劇・音楽の大会実績と出場ガイドも調べられます。</p>
-      <div class="uni-cta-row"><a class="uni-cta-primary" href="/tools/university-database/tokyo/">関東の272校を検索・比較する →</a><a class="uni-cta-ghost" href="/tools/university-database/osaka/">大阪府の国公立3校を比較する →</a></div>
+      <div class="uni-cta-row"><a class="uni-cta-primary" href="/tools/university-database/tokyo/">関東272校を検索・比較 →</a><a class="uni-cta-ghost" href="/tools/university-database/osaka/">大阪府の国公立3校を比較 →</a></div>
       
     </div>
 
     <div class="uni-stats-panel" aria-label="関東の公開大学数">
       <div class="uni-total-row" data-total-stat>
         <div class="uni-total-num"><strong>272</strong><em>大学（関東）</em></div>
-        <span class="uni-total-meta">関東1都6県（国立20・公立12・私立240）</span>
+        <span class="uni-total-meta">関東1都6県の収録大学の合計（国立20・公立12・私立240）</span>
       </div>
       <div class="uni-mini-stats">
         <a class="uni-mini-stat" href="/tools/university-database/tokyo/?pref=tokyo" data-pref-stat="東京都">
@@ -314,7 +317,7 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
     var tot=document.querySelector('[data-total-stat]');
     if(tot){
       tot.querySelector('strong').textContent=String(rows.length);
-      tot.querySelector('span').textContent='関東1都6県（国立'+count(rows,'national')+'・公立'+count(rows,'public')+'・私立'+count(rows,'private')+'）';
+      tot.querySelector('span').textContent='関東1都6県の収録大学の合計（国立'+count(rows,'national')+'・公立'+count(rows,'public')+'・私立'+count(rows,'private')+'）';
     }
   });
 })();
