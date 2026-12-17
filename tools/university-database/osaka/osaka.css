@@ -1,0 +1,78 @@
+body.db-visual-system{background:#f3f6f8}
+.osaka{max-width:1180px;margin:0 auto;padding:22px 20px 52px;color:#142e40;font-size:16px;line-height:1.7;--os-border:#d6e2e7;--os-link:#075d76}
+.osaka *{box-sizing:border-box}
+.osaka [hidden]{display:none!important}
+.osaka :is(h1,h2,h3,h4,p,dl,dd){margin:0}
+.osaka a{color:var(--os-link);text-underline-offset:.2em}
+.osaka :focus-visible{outline:3px solid #d58816;outline-offset:2px}
+.os-hero{isolation:isolate;overflow:hidden;position:relative;color:white;background:linear-gradient(105deg,#10273c,#215065);border-radius:20px;border-bottom:4px solid #c9a66a;padding:32px 35% 32px 34px}
+.os-hero svg{position:absolute;right:0;bottom:0;width:40%;z-index:-1}
+.osaka .os-hero h1{font:700 clamp(26px,3vw,39px)/1.45 "Noto Serif JP",serif;letter-spacing:.04em;color:white;margin:5px 0 9px}
+.os-hero p{font-size:.94rem;color:#eef6fa}
+.os-hero .os-label{font-size:.82rem;font-weight:700;letter-spacing:.09em;color:#f9d58e}
+.os-filter,.os-school,.osaka aside{background:white;border:1px solid var(--os-border);border-radius:16px;box-shadow:0 4px 12px #17384a06}
+.os-filter{display:grid;grid-template-columns:1fr 23% auto;align-items:end;gap:16px;margin:16px 0 24px;padding:16px 22px}
+.os-filter div{min-width:0}
+.os-filter label{display:block;font-size:.85rem;font-weight:700;margin-bottom:5px}
+.os-filter :is(input,select,button){height:46px;width:100%;padding:0 14px;color:#132d3c;background:#fff;border:1px solid #9cb4c0;border-radius:9px;font:inherit;font-size:1rem}
+.os-filter button{cursor:pointer;background:#e6f1f3;color:#144d5b;border-color:#c1d7dc;font-size:.9rem;font-weight:700}
+.os-filter button:hover{background:#d2e8eb}
+.os-title,.os-back{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin:0 2px 12px}
+.osaka h2{font-size:1.23rem;color:#123549}
+.os-title p{font-size:.86rem;color:#446475}
+.osaka #schools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.os-school{padding:20px 21px 8px;overflow-wrap:anywhere;border-top:4px solid #247880;scroll-margin-top:104px}
+.os-school:last-child{border-top-color:#366395}
+.os-meta{display:flex;align-items:center;gap:12px;color:#496170;font-size:.82rem}
+.os-meta span{color:#11575c;background:#dff2ef;border-radius:5px;padding:2px 10px;font-weight:700}
+.os-school:last-child .os-meta span{background:#e3edf9;color:#204f80}
+.osaka .os-school h3{color:#102f44;font:700 1.52rem/1.5 "Noto Serif JP",serif;margin:7px 0 15px}
+.os-links{display:flex;gap:8px}
+.os-links a{flex:1;padding:10px 0;border:1px solid #175466;font-size:.87rem;text-align:center;text-decoration:none;font-weight:700;border-radius:8px}
+.os-links a:last-child{background:#175466;color:white}
+.os-links a:hover{text-decoration:underline}
+.osaka .os-counts{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;margin:18px 0 10px;background:#f2f6f8;padding:12px 0;border-radius:10px}
+.os-counts div+div{border-left:1px solid var(--os-border)}
+.os-counts dt{font-size:.8rem;color:#435f6e}
+.os-counts dd{font-size:1.44rem;font-weight:700;line-height:1.4}
+.osaka .os-students{font-size:.86rem;color:#3c5969;margin:10px 4px 15px;font-variant-numeric:tabular-nums}
+.os-students div{display:flex;justify-content:space-between}
+.os-students div:first-child{font-weight:700;font-size:1rem;color:#102f44}
+.os-school details{border-top:1px solid var(--os-border);font-size:.9rem;padding-bottom:10px}
+.os-school details:not([open]){padding-bottom:0}
+.os-school summary{display:flex;justify-content:space-between;cursor:pointer;list-style:none;font-weight:700;color:#134b61;padding:12px 0}
+.os-school summary::-webkit-details-marker{display:none}
+.os-school summary:after{content:"＋";color:#167480}
+.os-school details[open] summary:after{content:"−"}
+.os-school summary:hover{text-decoration:underline}
+.os-school h4{color:#102f44;font-size:.95rem}
+.os-school details p{margin-bottom:9px}
+.os-school ol{padding-left:22px;margin-bottom:4px}
+.os-school li{margin-bottom:9px}
+.os-school small{display:block;color:#526978}
+.osaka .os-hits,.osaka #empty{font-size:.89rem;background:#fff3d4;padding:10px 12px;border-radius:8px;margin-bottom:12px}
+.osaka aside{margin:22px 0;padding:18px 22px}
+.osaka aside h2{font-size:1rem}
+.osaka aside p{font-size:.86rem;color:#425d6d;margin-top:6px}
+.os-back{font-size:.9rem;font-weight:700}
+@media(max-width:960px){
+  .osaka{padding:16px 12px 35px}
+  .osaka #schools{gap:9px}
+  .os-school{padding:14px 12px 6px}
+  .os-links a{font-size:.78rem}
+  .os-hero{padding:24px 39% 24px 22px}
+}
+@media(max-width:739px){
+  .osaka #schools{grid-template-columns:1fr;gap:16px}
+  .os-school{padding:17px 18px 6px}
+  .os-links a{font-size:.89rem}
+  .os-filter{grid-template-columns:1fr 1fr;padding:13px;gap:9px;margin:12px 0 18px}
+  .os-filter div:first-child{grid-column:1/-1}
+  .os-filter :is(input,select,button){padding:0 8px}
+  .os-hero{padding:20px 16px 64px}
+  .os-hero svg{width:215px;bottom:-9px}
+  .os-hero p{font-size:.84rem;text-wrap:pretty}
+  .osaka .os-hero h1{font-size:clamp(22px,6.6vw,28px)}
+  .osaka aside{padding:15px}
+  .osaka h2{font-size:1.09rem}
+}

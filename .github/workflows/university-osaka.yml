@@ -1,0 +1,38 @@
+name: Osaka university publication
+on:
+  pull_request:
+    paths:
+      - 'tools/university-database/osaka/**'
+      - 'tools/university-database/index.html'
+      - 'scripts/test_university_osaka.py'
+      - '.github/workflows/university-osaka.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser and Japanese fonts
+        run: |
+          python -m pip install playwright==1.55.0
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y fonts-noto-cjk
+      - name: Check data, error handling and browser layouts
+        run: |
+          python -m http.server 8055 --bind 127.0.0.1 >/tmp/osaka-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          python scripts/test_university_osaka.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: osaka-previews
+          path: osaka-previews/
+          retention-days: 5

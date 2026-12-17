@@ -1,0 +1,47 @@
+{
+  "schema": "university-regional-source-sync-v1",
+  "source_repository": "bantai-education-design/daigaku_DB",
+  "source_ref": "main",
+  "source_commit": "94663b6be05eea2c138c271ffd23bea9a084e11c",
+  "source_root": "data/prefectures/osaka",
+  "public_repository": "bantai-education-design/bantai-education-design.github.io",
+  "public_root": "tools/university-database/osaka/data",
+  "generated_at": "2026-12-18T07:30:11+09:00",
+  "prefecture": "大阪府",
+  "expected_university_count": 3,
+  "expected_establishment_counts": {
+    "national": 2,
+    "public": 1,
+    "private": 0
+  },
+  "files": [
+    {
+      "file": "departments_osaka_all.generated.json",
+      "git_blob_sha": "5ffc87cd76e0fbd729af8801b781c00ace69b29a"
+    },
+    {
+      "file": "faculties_osaka_all.generated.json",
+      "git_blob_sha": "46575cccd1621f2be1d9061ba8898e146e04cd46"
+    },
+    {
+      "file": "graduate_schools_osaka_all.generated.json",
+      "git_blob_sha": "a364efa0f517986affdd842ae4326bf7998d05f4"
+    },
+    {
+      "file": "manifest.json",
+      "git_blob_sha": "a10bf6a141dbed58501c0c5b34490252b5a7a53f"
+    },
+    {
+      "file": "osaka_campuses_01.json",
+      "git_blob_sha": "c196cddc3b78bb8d10c544e9fbc82ec1e847b15c"
+    },
+    {
+      "file": "osaka_core_01.json",
+      "git_blob_sha": "3554221c797a62bb6e12c34fb477c49ea698c206"
+    },
+    {
+      "file": "universities_osaka_all.generated.json",
+      "git_blob_sha": "dcc8476a37df28c2d30490662cd60deee4902536"
+    }
+  ]
+}

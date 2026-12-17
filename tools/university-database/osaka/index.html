@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大阪府の国公立大学を比較する | Ban.Tai 全国大学データベース</title>
+<meta name="description" content="大阪大学・大阪教育大学・大阪公立大学の学部、学科、大学院、学生数やキャンパスを比較。公式サイトと入試情報へ移動できます。">
+<link rel="icon" type="image/png" href="/assets/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=product-image-links-20260722-1">
+<link rel="stylesheet" href="osaka.css">
+<script defer src="osaka.js"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
+  <script>
+    (function() {
+      try {
+        var url = new URL(window.location.href);
+        var adminParam = url.searchParams.get('bantai_admin');
+        if (adminParam === 'true') {
+          localStorage.setItem('bantai_admin', 'true');
+        } else if (adminParam === 'clear') {
+          localStorage.removeItem('bantai_admin');
+        }
+
+        if (adminParam !== null) {
+          url.searchParams.delete('bantai_admin');
+          var cleanSearch = url.searchParams.toString();
+          var newUrl = url.pathname + (cleanSearch ? '?' + cleanSearch : '') + url.hash;
+          window.history.replaceState(null, '', newUrl);
+        }
+      } catch (e) {}
+
+      var isLocal = window.location.hostname === 'localhost' ||
+                    window.location.hostname === '127.0.0.1' ||
+                    window.location.protocol === 'file:';
+      var isExcluded = false;
+      try {
+        isExcluded = localStorage.getItem('bantai_admin') === 'true';
+      } catch (e) {}
+
+      if (isLocal || isExcluded) {
+        window['ga-disable-G-KPGJ0R2KXR'] = true;
+      }
+    })();
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KPGJ0R2KXR');
+  </script>
+  <script src="/assets/js/analytics-events.js" defer></script>
+<link rel="stylesheet" href="/assets/css/database-entry.css">
+</head>
+<body class="db-visual-system">
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="/"><img src="/assets/images/brand-logo.png" alt=""><span>Ban.Tai Education Design</span></a>
+    <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-menu"><span></span><span></span><span></span></button>
+    <nav id="global-menu" class="menu" aria-label="サイトメニュー">
+      <a href="/">ホーム</a>
+      <a href="/tools/university-database/">大学DBトップ</a>
+      <a href="/tools/university-database/tokyo/">関東の大学を探す</a>
+      <a href="/tools/university-database/awards/">全国大会実績</a>
+      <a href="/tools/university-database/guide/">大会出場ガイド</a>
+      <a href="/tools/university-database/ekiden/">大学駅伝</a>
+      <a href="/tools/school-database/">全国学校DB</a>
+    </nav>
+  </div>
+</header>
+
+<main class="osaka">
+  <section class="os-hero">
+    <p class="os-label">近畿　／　大阪府　　2026年度</p>
+    <h1>大阪府の国公立大学</h1>
+    <p>大阪大学・大阪教育大学・大阪公立大学の学びと通学先を比べられます。</p>
+    <svg viewBox="0 0 460 205" fill="none" aria-hidden="true" focusable="false">
+      <circle cx="327" cy="91" r="67" fill="#f5cb7a"/>
+      <g fill="#46727b">
+        <path d="M0 161h55v-41h22V94h21v67h17v-53h48V84h17V49h6V33h2v16h7v35h14v77h65v-57h17v-9h24v66h29v-36h9V94h32V68h37v93h38v26H0z"/>
+      </g>
+      <path fill="#16394e" d="M40 174h86v-41h15v-25h28v36h15v-30h36V80h16V65h23v68h8v-28h39v43h28v-29h14v-9h8v34h24v-33h20v-5h20v68h40v31H40z"/>
+      <path d="M3 170h457M89 170q67-58 134 0m0 0q67-58 134 0m0 0q67-58 134 0M70 138h390M150 126v12m8-12v12m126-12v12m8-12v12M104 185h68m30 0h119m-33 9h154m-278 0h50" stroke="#f6d798" stroke-width="2"/>
+    </svg>
+  </section>
+  <section class="os-filter" aria-label="大学の絞り込み">
+    <div><label for="query">大学名・学部・学科・所在地</label>
+      <input type="search" id="query" placeholder="例　情報工学科、森之宮" disabled></div>
+    <div><label for="kind">設置区分</label>
+      <select id="kind" disabled><option value="">すべて</option><option value="national">国立</option><option value="public">公立</option></select></div>
+    <button type="button" id="reset" disabled>条件をクリア</button>
+  </section>
+  <div class="os-title"><h2>大学を比較する</h2><p id="result" role="status">読み込み中です</p></div>
+  <noscript>検索と詳細の表示にはJavaScriptを有効にしてください。</noscript>
+  <div id="schools"></div>
+  <p id="empty" hidden>条件に合う大学がありません。検索語を短くするか、設置区分を変更してください。</p>
+  <aside>
+    <h2>データの見方</h2>
+    <p>学生数は2026年5月1日現在の学部生と大学院生の合計です。非正規学生と特別専攻科は含みません。同じ基準で確認できなかった項目は「未確認」と表示します。</p>
+    <p>学部等には学域、学科等には課程・学類を含みます。大阪公立大学の都市経営研究科は2025年度入学生で募集を停止し、2026年度から経営学研究科都市経営専攻に移行しました。</p>
+    <p>本部と通学先が異なる場合があります。出願前に、各大学の入試情報やキャンパス案内で最新情報をご確認ください。</p>
+  </aside>
+  <nav class="os-back" aria-label="ほかの地域"><a href="../">← 大学DBトップ</a><a href="../tokyo/">関東の大学を探す →</a></nav>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><h2>Ban.Tai Education Design</h2><p>教育に関わる道具と情報を、探しやすい形へ。</p></div>
+  </div>
+</footer>
+<script src="/assets/site.js" data-menu-only></script>
+<script src="/assets/js/external-links.js?v=20261130" defer></script>
+</body>
+</html>
