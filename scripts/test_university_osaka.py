@@ -47,7 +47,9 @@ with sync_playwright() as pw:
             assert card.locator('.os-links a').evaluate_all('a=>a.map(x=>x.href)')==[u['official_url'],u['admissions_url']]
             for s in card.locator('summary').all():s.click()
             assert u['headquarters']['address'] in card.inner_text()
-            assert len(u['sources'])==card.locator('ol a').count()
+            expected=list(dict.fromkeys(s['source_url'] for s in u['sources']))
+            links=card.locator('ol a').evaluate_all("a=>a.map(x=>x.getAttribute('href'))")
+            assert links==expected,(u['id'],links,expected)
         p.screenshot(path=f'osaka-previews/details{w}.png')
         assert p.locator('.os-group').count()==24
         assert p.locator('.os-school details:nth-of-type(2) p').count()==33
