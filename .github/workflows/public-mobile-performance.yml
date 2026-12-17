@@ -72,7 +72,9 @@ jobs:
           for route in columns/national-assessment-cbt-2027 columns/teacher-salary-shortage-20261018 resources/textbook-plans/grade-{1..6} tools/university-database/ekiden books .; do
             page="${route//\//-}"
             if [ "$route" = "." ]; then page=home; route=""; fi
-            npx --yes lighthouse@12.8.2 "https://bantai-education-design.github.io/${route:+$route/}" --chrome-flags="--headless --no-sandbox" --blocked-url-patterns="*google-analytics.com/*collect*" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="audit/$page.json" --quiet
+            npx --yes lighthouse@12.8.2 "https://bantai-education-design.github.io/${route:+$route/}?bantai_admin=true" --chrome-flags="--headless --no-sandbox" --blocked-url-patterns="*google-analytics.com/*collect*" "*analytics.google.com/*collect*" "*stats.g.doubleclick.net/*collect*" --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="audit/$page.json" --quiet
+            # Fail closed if the collection-blocking configuration was lost.
+            node -e 'const r=require("./audit/"+process.argv[1]+".json"); const p=r.configSettings?.blockedUrlPatterns||[]; for(const s of ["*google-analytics.com/*collect*","*analytics.google.com/*collect*","*stats.g.doubleclick.net/*collect*"])if(!p.includes(s))throw Error("Missing analytics exclusion: "+s); if(!new URL(r.requestedUrl).searchParams.has("bantai_admin"))throw Error("Missing admin audit flag")' "$page"
             node -e 'const r=require("./audit/"+process.argv[1]+".json"); console.log(JSON.stringify({page:process.argv[1],scores:Object.fromEntries(Object.entries(r.categories).map(([k,v])=>[k,v.score])),metrics:Object.fromEntries(["largest-contentful-paint","cumulative-layout-shift","total-blocking-time","first-contentful-paint","speed-index"].map(k=>[k,r.audits[k]?.numericValue]))},null,2))' "$page"
           done
       - name: Generate compact weekly measurement summary
