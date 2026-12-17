@@ -22,7 +22,7 @@ permissions:
 
 jobs:
   check-ga:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: Check GA4 tag and bantai_admin exclusion on public pages
