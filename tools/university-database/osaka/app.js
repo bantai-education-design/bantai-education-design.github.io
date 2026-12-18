@@ -102,6 +102,7 @@ const state = {
   departments: new Map(),
   graduateSchools: new Map(),
   campusIdx: new Map(),
+  images: new Map(),
   compare: new Set(initialCompare),
   compareDiffOnly: params.get('diff') === '1'
 };
@@ -390,8 +391,13 @@ function finishedTheme(row) {
 }
 
 function finishedVisual(row, theme, extraHtml = '') {
-  const label = esc(TYPE_LABEL[row.establishment_type] || '');
-  return `<div class="card-visual finished-campus-visual" aria-label="${esc(row.name)}の案内ビジュアル"><div class="campus-scene" aria-hidden="true"><span class="campus-sun"></span><span class="campus-building"><i></i><i></i><i></i></span><span class="campus-tree tree-a"></span><span class="campus-tree tree-b"></span><span class="campus-student student-a"></span><span class="campus-student student-b"></span></div><span class="visual-label">${label}</span><span class="visual-theme">${esc(THEME_NAMES[theme] || THEME_NAMES.classic)}</span>${extraHtml}</div>`;
+  const label = TYPE_LABEL[row.establishment_type] || '';
+  const themeName = THEME_NAMES[theme] || THEME_NAMES.classic;
+  const imgRec = state.images.get(row.id) || null;
+  if (window.BanTaiUniPhotos?.renderCardVisual) {
+    return window.BanTaiUniPhotos.renderCardVisual(row, theme, extraHtml, label, themeName, imgRec, '../tokyo/');
+  }
+  return `<div class="card-visual finished-campus-visual" aria-label="${esc(row.name)}の案内ビジュアル"><div class="campus-scene" aria-hidden="true"><span class="campus-sun"></span><span class="campus-building"><i></i><i></i><i></i></span><span class="campus-tree tree-a"></span><span class="campus-tree tree-b"></span><span class="campus-student student-a"></span><span class="campus-student student-b"></span></div><span class="visual-label">${esc(label)}</span><span class="visual-theme">${esc(themeName)}</span>${extraHtml}</div>`;
 }
 
 function shortSummary(text = '') {
@@ -1096,14 +1102,18 @@ async function readJson(file) {
 }
 
 Promise.all([
-  'osaka_core_01',
-  'faculties_osaka_all.generated',
-  'departments_osaka_all.generated',
-  'graduate_schools_osaka_all.generated',
-  'osaka_campuses_01',
-  'manifest'
-].map(readJson))
-  .then(([core, faculties, departments, graduateSchools, campusesData, manifest]) => {
+  ...[
+    'osaka_core_01',
+    'faculties_osaka_all.generated',
+    'departments_osaka_all.generated',
+    'graduate_schools_osaka_all.generated',
+    'osaka_campuses_01',
+    'manifest'
+  ].map(readJson),
+  window.BanTaiUniPhotos ? window.BanTaiUniPhotos.loadRegistry('../tokyo/') : Promise.resolve(new Map())
+])
+  .then(([core, faculties, departments, graduateSchools, campusesData, manifest, photoMap]) => {
+    state.images = photoMap || new Map();
     if (core.records.length !== manifest.universities ||
         faculties.length !== manifest.faculties ||
         departments.length !== manifest.departments ||

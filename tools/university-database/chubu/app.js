@@ -151,6 +151,7 @@ const state = {
   campusIdx: new Map(),
   qualIdx: new Map(),
   accessIdx: new Map(),
+  images: new Map(),
   compare: new Set(initialCompare),
   compareDiffOnly: params.get('diff') === '1'
 };
@@ -494,9 +495,14 @@ function finishedTheme(row) {
   return 'classic';
 }
 
-function finishedVisual(row, theme) {
-  const label = esc(TYPE_LABEL[row.establishment_type] || '');
-  return `<div class="card-visual finished-campus-visual" aria-label="${esc(row.name)}の案内ビジュアル"><div class="campus-scene" aria-hidden="true"><span class="campus-sun"></span><span class="campus-building"><i></i><i></i><i></i></span><span class="campus-tree tree-a"></span><span class="campus-tree tree-b"></span><span class="campus-student student-a"></span><span class="campus-student student-b"></span></div><span class="visual-label">${label}</span><span class="visual-theme">${esc(THEME_NAMES[theme] || THEME_NAMES.classic)}</span></div>`;
+function finishedVisual(row, theme, extraHtml = '') {
+  const label = TYPE_LABEL[row.establishment_type] || '';
+  const themeName = THEME_NAMES[theme] || THEME_NAMES.classic;
+  const imgRec = state.images.get(row.id) || null;
+  if (window.BanTaiUniPhotos?.renderCardVisual) {
+    return window.BanTaiUniPhotos.renderCardVisual(row, theme, extraHtml, label, themeName, imgRec, '../tokyo/');
+  }
+  return `<div class="card-visual finished-campus-visual" aria-label="${esc(row.name)}の案内ビジュアル"><div class="campus-scene" aria-hidden="true"><span class="campus-sun"></span><span class="campus-building"><i></i><i></i><i></i></span><span class="campus-tree tree-a"></span><span class="campus-tree tree-b"></span><span class="campus-student student-a"></span><span class="campus-student student-b"></span></div><span class="visual-label">${esc(label)}</span><span class="visual-theme">${esc(themeName)}</span>${extraHtml}</div>`;
 }
 
 function finishedPlace(row) {
@@ -630,7 +636,7 @@ function renderCard(row) {
     return `<article class="university-card tokyo-card finished-university-card finished-card-mounted is-compact-card theme-${theme}${isFav ? ' is-favorite' : ''}" data-type="${esc(row.establishment_type)}" data-id="${esc(row.id)}" data-detail-url="${esc(detailUrl(row))}" data-card-ready="true" tabindex="0" role="link" aria-label="${esc(row.name)}の詳細を見る"><div class="card-body compact-card-body"><div class="compact-card-main"><div class="finished-card-top compact-card-top"><span class="compact-type-pill type-${esc(row.establishment_type)}">${typeText}</span><span class="status-pill tag ${stopped ? 'stopped' : 'active'}">${stopped ? '募集停止' : '募集継続'}</span><span class="place-pill">${esc(finishedPlace(row))}</span><span class="compact-meta-fact">${studentCompact}</span>${tuitionCompact ? `<span class="compact-meta-fact">${esc(tuitionCompact)}</span>` : ''}<span class="compact-meta-fact">${esc(organizationText)}</span><span class="compact-meta-fact">最終確認 ${esc(vDate)}</span>${favBtn}</div><h3>${esc(row.name)}</h3>${campusBadgeHtml(row)}${reasonHtml}<div class="compact-tags-row">${fieldHtml}${academicHtml}</div>${expandHtml}${memoHtml}</div><div class="compact-card-side"><a class="btn card-detail-open" href="${esc(detailUrl(row))}">大学の詳細を見る →</a>${cardActionLinks(row)}<button class="compare-toggle ${compared ? 'active' : ''}" type="button" data-compare="${esc(row.id)}">${compared ? '✓ 比較候補に追加済み' : '＋ 比較候補に追加'}</button></div></div></article>`;
   }
 
-  return `<article class="university-card tokyo-card finished-university-card finished-card-mounted theme-${theme}${isFav ? ' is-favorite' : ''}" data-type="${esc(row.establishment_type)}" data-id="${esc(row.id)}" data-detail-url="${esc(detailUrl(row))}" data-card-ready="true" tabindex="0" role="link" aria-label="${esc(row.name)}の詳細を見る">${finishedVisual(row, theme).replace('</div>', `${favBtn}</div>`)}<div class="card-body"><div class="finished-card-top"><span class="status-pill tag ${stopped ? 'stopped' : 'active'}">${stopped ? '募集停止' : '募集継続'}</span><span class="place-pill">${esc(finishedPlace(row))}</span></div><h3>${esc(row.name)}</h3>${campusBadgeHtml(row)}${reasonHtml}<p class="finished-summary">${esc(summary)}</p>${fieldHtml}${qualChipsHtml(row)}${accessLineHtml(row)}${academicHtml}${expandHtml}<div class="finished-facts has-tuition"><div><small>学生数</small>${studentCardHtml(row)}</div><div><small>教育組織</small><strong>${esc(organizationText)}</strong><span class="card-fact-sub">最終確認 ${esc(vDate)}</span></div>${tuitionCardHtml(row)}</div>${cardDecisionLinks(row)}<div class="finished-card-footer"><a class="btn card-detail-open" href="${esc(detailUrl(row))}">大学の詳細を見る →</a>${cardActionLinks(row)}<button class="compare-toggle ${compared ? 'active' : ''}" type="button" data-compare="${esc(row.id)}">${compared ? '✓ 比較候補に追加済み' : '＋ 比較候補に追加'}</button>${memoHtml}</div></div></article>`;
+  return `<article class="university-card tokyo-card finished-university-card finished-card-mounted theme-${theme}${isFav ? ' is-favorite' : ''}" data-type="${esc(row.establishment_type)}" data-id="${esc(row.id)}" data-detail-url="${esc(detailUrl(row))}" data-card-ready="true" tabindex="0" role="link" aria-label="${esc(row.name)}の詳細を見る">${finishedVisual(row, theme, favBtn)}<div class="card-body"><div class="finished-card-top"><span class="status-pill tag ${stopped ? 'stopped' : 'active'}">${stopped ? '募集停止' : '募集継続'}</span><span class="place-pill">${esc(finishedPlace(row))}</span></div><h3>${esc(row.name)}</h3>${campusBadgeHtml(row)}${reasonHtml}<p class="finished-summary">${esc(summary)}</p>${fieldHtml}${qualChipsHtml(row)}${accessLineHtml(row)}${academicHtml}${expandHtml}<div class="finished-facts has-tuition"><div><small>学生数</small>${studentCardHtml(row)}</div><div><small>教育組織</small><strong>${esc(organizationText)}</strong><span class="card-fact-sub">最終確認 ${esc(vDate)}</span></div>${tuitionCardHtml(row)}</div>${cardDecisionLinks(row)}<div class="finished-card-footer"><a class="btn card-detail-open" href="${esc(detailUrl(row))}">大学の詳細を見る →</a>${cardActionLinks(row)}<button class="compare-toggle ${compared ? 'active' : ''}" type="button" data-compare="${esc(row.id)}">${compared ? '✓ 比較候補に追加済み' : '＋ 比較候補に追加'}</button>${memoHtml}</div></div></article>`;
 }
 
 function renderActiveFilters() {
@@ -1334,10 +1340,13 @@ setupGuidedDiscovery();
 setupTopButton();
 setupDialogFocusReturn();
 
-// Load profiles.json
-fetch('profiles.json')
-  .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
-  .then(raw => {
+// Load profiles.json + verified campus photo registry
+Promise.all([
+  fetch('profiles.json').then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }),
+  window.BanTaiUniPhotos ? window.BanTaiUniPhotos.loadRegistry('../tokyo/') : Promise.resolve(new Map())
+])
+  .then(([raw, photoMap]) => {
+    state.images = photoMap || new Map();
     state.rows = normalizeProfiles(raw);
     const validIds = new Set(state.rows.map(r => r.id));
     for (const cid of [...state.compare]) if (!validIds.has(cid)) state.compare.delete(cid);

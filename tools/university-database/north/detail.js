@@ -255,6 +255,7 @@ loadProfile().then(p => {
   const sourceSec = section('08', '出典・最終確認日・項目別データ状態', '項目ごとの収録状態（確認済み・未確認・公式掲載なし・該当なし）と対象年度、最終確認日、一次資料URLを明示します。', `<div class="complete-verification ${verified ? 'is-verified' : 'is-partial'}"><strong>${verified ? 'Schema v1.0 全項目確認済み' : 'Schema v1.0 主要基盤確認済み・詳細項目順次拡充'}</strong><span>大学全体の最終確認日：${esc(baseDate)}</span><p>${esc(verification.notes || '')}</p></div>${dqLegend()}${statusTable}<details class="complete-details" open><summary>登録済み一次資料 ${(p.sources || []).length}件を表示</summary><ul class="complete-source-list">${sourceRows}</ul></details>`);
 
   root.innerHTML = hero + basic + academicSec + campusSec + tuitionSec + admissionSec + careerSec + activitySec + sourceSec;
+  window.BanTaiUniPhotos?.installDetailHero(id, '../tokyo/');
 }).catch(err => {
   console.error(err);
   root.innerHTML = '<div class="detail-error"><strong>大学プロフィールを読み込めませんでした。</strong><p><a href="./">北海道・東北の大学一覧へ戻る</a></p></div>';

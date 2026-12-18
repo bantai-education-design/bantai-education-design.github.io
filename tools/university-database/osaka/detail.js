@@ -138,6 +138,7 @@ Promise.all([
   const sourceSec = section('08', '出典・最終確認日・項目別データ状態', '項目ごとの収録状態と最終確認日、一次資料URLを明示します。', `<div class="complete-verification is-verified"><strong>大阪府版 一次資料基盤確認済み（詳細項目は順次拡充）</strong><span>最終確認日：${esc(baseDate)}</span></div>${dqLegend()}${statusTable}<details class="complete-details" open><summary>登録済み一次資料 ${uniqueSources.length}件を表示</summary><ul class="complete-source-list">${sourceRows}</ul></details>`);
 
   root.innerHTML = hero + basic + academicSec + campusSec + tuitionSec + admissionSec + careerSec + activitySec + sourceSec;
+  window.BanTaiUniPhotos?.installDetailHero(id, '../tokyo/');
 }).catch(err => {
   console.error(err);
   root.innerHTML = '<div class="detail-error"><strong>大学プロフィールを読み込めませんでした。</strong><p><a href="./">大阪府の大学一覧へ戻る</a></p></div>';
