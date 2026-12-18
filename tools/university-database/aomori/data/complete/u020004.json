@@ -1,0 +1,454 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u020004",
+  "id": "u020004",
+  "name": "青森大学",
+  "name_kana": "あおもりだいがく",
+  "name_en": "AOMORI UNIVERSITY",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "青森県",
+  "municipality": "青森市",
+  "operator": "学校法人青森山田学園",
+  "founded_year": 1918,
+  "opened_year": 1968,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "青森市幸畑の本部に加え東京・むつにキャンパスを展開する私立大学。総合経営・ソフトウェア情報・薬の3学部（社会学部は2026年度より募集停止）を擁し、ICT・地域経営・薬学の実践的教育を行う。",
+  "official_url": "https://www.aomori-u.ac.jp/",
+  "admissions_url": "https://www.aomori-u.ac.jp/nyushi2026_50/",
+  "application_guidelines_url": "https://www.aomori-u.ac.jp/nyushi2026_50/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.aomori-u.ac.jp/nyushi2026_50/",
+  "student_counts": {
+    "undergraduate": 1171,
+    "graduate": 0,
+    "other": 0,
+    "total": 1171,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "情報・AI・工学",
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f020401",
+      "name": "総合経営学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c020401",
+        "c020402",
+        "c020403"
+      ],
+      "departments": [
+        {
+          "department_id": "d020401",
+          "name": "経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f020402",
+      "name": "社会学部（2026年度より募集停止）",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c020401"
+      ],
+      "departments": [
+        {
+          "department_id": "d020402",
+          "name": "社会学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f020403",
+      "name": "ソフトウェア情報学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c020401",
+        "c020402"
+      ],
+      "departments": [
+        {
+          "department_id": "d020403",
+          "name": "ソフトウェア情報学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f020404",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c020401"
+      ],
+      "departments": [
+        {
+          "department_id": "d020404",
+          "name": "薬学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c020401",
+      "name": "青森キャンパス（本部）",
+      "postal_code": "030-0943",
+      "prefecture": "青森県",
+      "municipality": "青森市",
+      "address": "青森県青森市幸畑2-3-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "青森駅",
+          "line": "JR奥羽本線・青い森鉄道",
+          "access": "青森市営バス横内環状線約30分「青森大学前」下車",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f020401",
+        "f020402",
+        "f020403",
+        "f020404"
+      ],
+      "official_url": "https://www.aomori-u.ac.jp/access/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c020402",
+      "name": "東京キャンパス",
+      "postal_code": null,
+      "prefecture": "東京都",
+      "municipality": "江戸川区",
+      "address": "東京都江戸川区清新町2-10-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f020401",
+        "f020403"
+      ],
+      "official_url": "https://www.aomori-u.ac.jp/access/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c020403",
+      "name": "むつキャンパス",
+      "postal_code": null,
+      "prefecture": "青森県",
+      "municipality": "むつ市",
+      "address": "青森県むつ市金谷1-10-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f020401"
+      ],
+      "official_url": "https://aomori-u.ac.jp/mutsu/opencampus/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f020401",
+      "department_id": "d020401",
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1290000,
+      "currency": "JPY",
+      "as_of": "2026-03-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f020403",
+      "department_id": "d020403",
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1510000,
+      "currency": "JPY",
+      "as_of": "2026-03-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f020404",
+      "department_id": "d020404",
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 2070000,
+      "currency": "JPY",
+      "as_of": "2026-03-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.aomori-u.ac.jp/nyushi2026_50/",
+    "admissions_url": "https://www.aomori-u.ac.jp/nyushi2026_50/",
+    "methods": [
+      {
+        "method_id": "a020401",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.aomori-u.ac.jp/nyushi2026_50/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020402",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.aomori-u.ac.jp/nyushi2026_50/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020403",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.aomori-u.ac.jp/nyushi2026_50/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020404",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "留学生・社会人・東京キャンパス向け選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.aomori-u.ac.jp/nyushi2026_50/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "薬剤師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020404",
+      "department_id": "d020404",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "高等学校教諭一種免許状（情報・公民・商業等）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "中学校教諭一種免許状（社会等）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 97.6,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "日本原燃",
+      "リサイクル燃料貯蔵",
+      "エクサ",
+      "青森県立弘前中央高等学校"
+    ],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "薬剤師国家試験（第110回・新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 88.46,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src005",
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "青森大学 公式サイト",
+      "url": "https://www.aomori-u.ac.jp/",
+      "publisher": "学校法人青森山田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "青森大学 学生数等情報公表PDF",
+      "url": "https://www.aomori-u.ac.jp/wp/wp-content/uploads/2026/08/13a737402661c85f5fdaee6247c2263b.pdf",
+      "publisher": "学校法人青森山田学園",
+      "source_type": "official_university",
+      "published_at": "2026-08-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "青森大学 学費PDF（学則別表2）",
+      "url": "https://www.aomori-u.ac.jp/wp/wp-content/uploads/2026/03/64d6979d67ea417782d2f064fa76f09d.pdf",
+      "publisher": "学校法人青森山田学園",
+      "source_type": "official_university",
+      "published_at": "2026-03-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "青森大学 入試情報",
+      "url": "https://www.aomori-u.ac.jp/nyushi2026_50/",
+      "publisher": "学校法人青森山田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "青森大学 就職状況PDF",
+      "url": "https://www.aomori-u.ac.jp/wp/wp-content/uploads/2026/08/454036dc74b3a5cc052a57738a0448dd.pdf",
+      "publisher": "学校法人青森山田学園",
+      "source_type": "official_university",
+      "published_at": "2026-08-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "第110回薬剤師国家試験結果 | 青森大学",
+      "url": "https://www.aomori-u.ac.jp/%E8%96%AC%E5%89%A4%E5%B8%AB%E5%9B%BD%E5%AE%B6%E8%A9%A6%E9%A8%93%E7%B5%90%E6%9E%9C-%E8%96%AC%E5%AD%A6%E9%83%A8/",
+      "publisher": "学校法人青森山田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "社会学部は令和8年度より募集停止（在学生169名あり）。大学院は2013年廃止。キャリアページでは2026年3月卒就職率100%報告もあり（情報公表PDFでは2025年度97.6%）。"
+  }
+}

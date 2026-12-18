@@ -1,0 +1,387 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010014",
+  "id": "u010014",
+  "name": "旭川市立大学",
+  "name_kana": "あさひかわしりつだいがく",
+  "name_en": "Asahikawa City University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "旭川市",
+  "operator": "公立大学法人旭川市立大学",
+  "founded_year": null,
+  "opened_year": 2023,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2023年4月に公立化され、経済学部・保健福祉学部・大学院地域政策研究科に加え、2026年4月に地域創造学部地域創造学科を開設した公立大学。",
+  "official_url": "https://www.asahikawa-u.ac.jp/",
+  "admissions_url": "https://www.asahikawa-u.ac.jp/admission/",
+  "application_guidelines_url": "https://cms.asahikawa-u.ac.jp/wp-content/uploads/2025/09/ec9f47a5390270e1d17bf57f719c2398-1.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.asahikawa-u.ac.jp/opencampus/",
+  "student_counts": {
+    "undergraduate": 853,
+    "graduate": 3,
+    "other": null,
+    "total": 856,
+    "as_of": "2025-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010027",
+      "name": "経済学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010020"
+      ],
+      "departments": [
+        {
+          "department_id": "d010063",
+          "name": "経営経済学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010028",
+      "name": "保健福祉学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010020"
+      ],
+      "departments": [
+        {
+          "department_id": "d010064",
+          "name": "コミュニティ福祉学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010065",
+          "name": "保健看護学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010029",
+      "name": "地域創造学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010020"
+      ],
+      "departments": [
+        {
+          "department_id": "d010066",
+          "name": "地域創造学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010014",
+      "name": "地域政策研究科",
+      "campus_ids": [
+        "c010020"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010020",
+          "name": "地域政策専攻",
+          "course_type": "master",
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010020",
+      "name": "本部キャンパス",
+      "postal_code": "079-8501",
+      "prefecture": "北海道",
+      "municipality": "旭川市",
+      "address": "北海道旭川市永山3条23丁目1番9号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "永山",
+          "line": "JR宗谷本線",
+          "access": "JR永山駅より徒歩約15分",
+          "walk_minutes": 15
+        },
+        {
+          "station": "旭川",
+          "line": "JR函館本線・宗谷本線・富良野線",
+          "access": "道北バス約30分「永山2条22丁目（旭川市立大学前）」下車",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010027",
+        "f010028",
+        "f010029"
+      ],
+      "official_url": null,
+      "source_id": "src004"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010027",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 535800,
+      "facility_fee": null,
+      "other_fees": 20000,
+      "first_year_total": 855800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src005"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010028",
+      "department_id": "d010064",
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 535800,
+      "facility_fee": null,
+      "other_fees": 220000,
+      "first_year_total": 1055800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src005"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010028",
+      "department_id": "d010065",
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 535800,
+      "facility_fee": null,
+      "other_fees": 320000,
+      "first_year_total": 1155800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://cms.asahikawa-u.ac.jp/wp-content/uploads/2025/09/ec9f47a5390270e1d17bf57f719c2398-1.pdf",
+    "admissions_url": "https://www.asahikawa-u.ac.jp/admission/",
+    "methods": []
+  },
+  "qualifications": [
+    {
+      "name": "中学校教諭一種免許状（社会）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "高等学校教諭一種免許状（地理歴史・公民・商業・福祉）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "看護師・保健師・助産師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010028",
+      "department_id": "d010065",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "社会福祉士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010028",
+      "department_id": "d010064",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [
+      "経済100%・保健看護100%・コミュニティ福祉96%（2024年度学科別就職決定率）"
+    ],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2024,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src007"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2024,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src007"
+      },
+      {
+        "name": "社会福祉士国家試験",
+        "year": 2024,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 63.0,
+        "source_id": "src007"
+      },
+      {
+        "name": "精神保健福祉士国家試験",
+        "year": 2024,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 80.0,
+        "source_id": "src007"
+      }
+    ],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "旭川市立大学公式サイト",
+      "url": "https://www.asahikawa-u.ac.jp/",
+      "publisher": "旭川市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "新学部・学科案内（2026年4月開設） | 旭川市立大学",
+      "url": "https://www.asahikawa-u.ac.jp/new-academics/",
+      "publisher": "旭川市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "在籍者数 | 旭川市立大学",
+      "url": "https://www.asahikawa-u.ac.jp/disclosure/univ/enrollment/",
+      "publisher": "旭川市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "オープンキャンパス | 旭川市立大学",
+      "url": "https://www.asahikawa-u.ac.jp/opencampus/",
+      "publisher": "旭川市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "2026年度入学者選抜要項（PDF）",
+      "url": "https://cms.asahikawa-u.ac.jp/wp-content/uploads/2025/09/ec9f47a5390270e1d17bf57f719c2398-1.pdf",
+      "publisher": "旭川市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "教職課程 | 旭川市立大学",
+      "url": "https://www.asahikawa-u.ac.jp/disclosure/univ/teaching/",
+      "publisher": "旭川市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "大学案内・就職・国家試験実績 | 旭川市立大学",
+      "url": "https://www.asahikawa-u.ac.jp/acu-guide/",
+      "publisher": "旭川市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "admissions",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026年4月地域創造学部開設確認済（同学部学費詳細は未確認）。学生数は2025-05-01時点（856人、短期大学部203人は別）。旭川市内在住者は入学金210,000円（市外300,000円）。 2024年度学科別就職決定率および国家試験合格率を確認済。 学費1：市外。 学費2：市外。 学費3：市外。"
+  }
+}

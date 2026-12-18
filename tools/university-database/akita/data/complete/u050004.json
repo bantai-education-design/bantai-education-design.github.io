@@ -1,0 +1,340 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u050004",
+  "id": "u050004",
+  "name": "秋田公立美術大学",
+  "name_kana": "あきたこうりつびじゅつだいがく",
+  "name_en": "Akita University of Art",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "秋田県",
+  "municipality": "秋田市",
+  "operator": "公立大学法人秋田公立美術大学",
+  "founded_year": 1952,
+  "opened_year": 2013,
+  "founder": "秋田市（前身：秋田市立工芸学校→秋田公立美術工芸短期大学）",
+  "philosophy": "新しい芸術領域の創造と挑戦、秋田の伝統・文化の継承発展、グローバル人材育成、まちづくり・地域社会貢献",
+  "mission": "領域横断的な基礎教育と5専攻での実践を通じて、地域資源と現代アート・デザインを結ぶ創造的人材を育成する。",
+  "history_summary": "1952年秋田市立工芸学校設立、1995年秋田公立美術工芸短期大学開学。2013年4月に4年制の秋田公立美術大学を開学し、2017年修士課程・2019年博士課程（複合芸術研究科）を開設。",
+  "feature_summary": "秋田市新屋を拠点に1・2年次前期の横断的基礎教育と2年次後期からの5専攻（アーツ＆ルーツ・ビジュアルアーツ・ものづくりデザイン・コミュニケーションデザイン・景観デザイン）で学ぶ公立美術大学。",
+  "official_url": "https://www.akibi.ac.jp/",
+  "admissions_url": "https://www.akibi.ac.jp/user/entry",
+  "application_guidelines_url": "https://www.akibi.ac.jp/akibi_cms/assets/uploads/2026/07/R9yoko_AUA.pdf",
+  "brochure_request_url": "https://www.akibi.ac.jp/user/request",
+  "open_campus_url": "https://www.akibi.ac.jp/user/entry",
+  "student_counts": {
+    "undergraduate": 433,
+    "graduate": 28,
+    "other": 0,
+    "total": 461,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "芸術・デザイン・音楽"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f050401",
+      "name": "美術学部",
+      "academic_field_tags": [
+        "芸術・デザイン・音楽"
+      ],
+      "campus_ids": [
+        "c050401"
+      ],
+      "departments": [
+        {
+          "department_id": "d050401",
+          "name": "美術学科（アーツ＆ルーツ・ビジュアルアーツ・ものづくりデザイン・コミュニケーションデザイン・景観デザイン専攻）",
+          "academic_field_tags": [
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g050401",
+      "name": "複合芸術研究科",
+      "campus_ids": [
+        "c050401"
+      ],
+      "programs": [
+        {
+          "program_id": "gp050401",
+          "name": "複合芸術専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        },
+        {
+          "program_id": "gp050402",
+          "name": "複合芸術専攻（博士課程）",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c050401",
+      "name": "本学キャンパス",
+      "postal_code": "010-1632",
+      "prefecture": "秋田県",
+      "municipality": "秋田市",
+      "address": "秋田県秋田市新屋大川町12-3",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "新屋駅",
+          "line": "JR羽越本線",
+          "access": "JR新屋駅から徒歩15分、または秋田駅西口からバス約20分「美術大学前」下車徒歩1分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f050401"
+      ],
+      "official_url": "https://www.akibi.ac.jp/access",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f050401",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-09-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f050401",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 423000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 958800,
+      "currency": "JPY",
+      "as_of": "2026-09-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.akibi.ac.jp/akibi_cms/assets/uploads/2026/07/R9yoko_AUA.pdf",
+    "admissions_url": "https://www.akibi.ac.jp/user/entry",
+    "methods": [
+      {
+        "method_id": "a050401",
+        "faculty_id": "f050401",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・中期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.akibi.ac.jp/akibi_cms/assets/uploads/2026/09/R9yoko_ippan.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a050402",
+        "faculty_id": "f050401",
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（推薦Ⅰ一般・特別等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.akibi.ac.jp/user/entry",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校教諭一種免許状（美術）・高等学校教諭一種免許状（美術・工芸）",
+      "type": "teaching_license",
+      "faculty_id": "f050401",
+      "department_id": "d050401",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    },
+    {
+      "name": "博物館学芸員資格",
+      "type": "certification",
+      "faculty_id": "f050401",
+      "department_id": "d050401",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    },
+    {
+      "name": "二級建築士・木造建築士受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f050401",
+      "department_id": "d050401",
+      "program_id": null,
+      "condition": "所定科目修得要",
+      "source_id": "src005"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-07-09",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [
+      {
+        "title": "アーツ＆ルーツ・地域資源活用",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      },
+      {
+        "title": "ものづくりデザイン・伝統工芸継承",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      },
+      {
+        "title": "複合芸術研究",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      }
+    ],
+    "institutes": [
+      {
+        "title": "アトリエももさだ",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      },
+      {
+        "title": "美大サテライトセンター",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      }
+    ],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "秋田公立美術大学 大学紹介・沿革・アクセス",
+      "url": "https://www.akibi.ac.jp/about",
+      "publisher": "公立大学法人秋田公立美術大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "令和8年度 入学者・在学生数（2026年5月1日時点）",
+      "url": "https://www.akibi.ac.jp/akibi_cms/assets/uploads/2026/05/5_nyugakusha.pdf",
+      "publisher": "公立大学法人秋田公立美術大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入学金・学費 | 秋田公立美術大学",
+      "url": "https://www.akibi.ac.jp/user/tuition",
+      "publisher": "公立大学法人秋田公立美術大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "令和9年度入学者選抜要項 | 秋田公立美術大学",
+      "url": "https://www.akibi.ac.jp/akibi_cms/assets/uploads/2026/07/R9yoko_AUA.pdf",
+      "publisher": "公立大学法人秋田公立美術大学",
+      "source_type": "official_university",
+      "published_at": "2026-07-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "取得可能資格 | 秋田公立美術大学",
+      "url": "https://www.akibi.ac.jp/campus/career/obtainable",
+      "publisher": "公立大学法人秋田公立美術大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "令和7年度学部4年生進路状況 | 秋田公立美術大学",
+      "url": "https://www.akibi.ac.jp/akibi_cms/assets/uploads/2026/07/9dc956345ccc05570cf2da405ac25da3.pdf",
+      "publisher": "公立大学法人秋田公立美術大学",
+      "source_type": "official_university",
+      "published_at": "2026-07-09",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers",
+      "research"
+    ],
+    "pending_sections": [
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F105210101086。入学料は秋田市民282,000円（初年度817,800円）・秋田市民以外423,000円（初年度958,800円）。入学手続後のその他経費別途。主な就職先・大学院進学率の最新完全内訳は未確認。"
+  }
+}

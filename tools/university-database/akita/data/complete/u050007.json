@@ -1,0 +1,344 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u050007",
+  "id": "u050007",
+  "name": "日本赤十字東北看護大学",
+  "name_kana": "にほんせきじゅうじとうほくかんごだいがく",
+  "name_en": "The Japanese Red Cross Tohoku College of Nursing",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "秋田県",
+  "municipality": "秋田市",
+  "operator": "学校法人日本赤十字学園",
+  "founded_year": 1996,
+  "opened_year": 2009,
+  "founder": "学校法人日本赤十字学園（前身：日本赤十字秋田短期大学）",
+  "philosophy": "人道（赤十字の基本原則）",
+  "mission": "赤十字の理念に基づき、東北地域の保健・医療・災害看護を担う実践力ある看護専門職を育成する。",
+  "history_summary": "1996年日本赤十字秋田短期大学開学、2009年4月日本赤十字秋田看護大学開学、2013年大学院看護学研究科設置。2025年4月1日に「日本赤十字東北看護大学」へ名称変更。",
+  "feature_summary": "2025年4月に日本赤十字秋田看護大学から改称した赤十字学園系の看護単科大学。全国に広がる赤十字病院ネットワークを活かした臨床実習と災害看護教育、大学院博士課程までの一貫した看護研究環境を備える。",
+  "official_url": "https://www.rctohoku.ac.jp/",
+  "admissions_url": "https://www.rctohoku.ac.jp/examination/e_faculty/",
+  "application_guidelines_url": "https://www.rctohoku.ac.jp/examination/kango/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": 443,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f050701",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c050701"
+      ],
+      "departments": [
+        {
+          "department_id": "d050701",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g050701",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c050701"
+      ],
+      "programs": [
+        {
+          "program_id": "gp050701",
+          "name": "看護学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        },
+        {
+          "program_id": "gp050702",
+          "name": "看護学専攻（博士課程）",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c050701",
+      "name": "本学キャンパス",
+      "postal_code": "010-1493",
+      "prefecture": "秋田県",
+      "municipality": "秋田市",
+      "address": "秋田県秋田市上北手猿田字苗代沢17-3",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "秋田駅",
+          "line": "JR秋田新幹線・奥羽本線・羽越本線",
+          "access": "JR秋田駅東口から秋田中央交通バス「日赤病院前」下車",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f050701"
+      ],
+      "official_url": "https://www.rctohoku.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f050701",
+      "department_id": "d050701",
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 850000,
+      "facility_fee": 300000,
+      "other_fees": 300000,
+      "first_year_total": 1750000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.rctohoku.ac.jp/examination/kango/",
+    "admissions_url": "https://www.rctohoku.ac.jp/examination/e_faculty/",
+    "methods": [
+      {
+        "method_id": "a050701",
+        "faculty_id": "f050701",
+        "department_id": "d050701",
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（旧・自己推薦選抜）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.rctohoku.ac.jp/examination/kango/",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a050702",
+        "faculty_id": "f050701",
+        "department_id": "d050701",
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（公募制推薦選抜等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.rctohoku.ac.jp/examination/kango/",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a050703",
+        "faculty_id": "f050701",
+        "department_id": "d050701",
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.rctohoku.ac.jp/examination/kango/",
+        "source_id": "src007"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f050701",
+      "department_id": "d050701",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "保健師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f050701",
+      "department_id": "d050701",
+      "program_id": null,
+      "condition": "選択制",
+      "source_id": "src004"
+    }
+  ],
+  "careers": {
+    "employment_rate": 94.8,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "秋田赤十字病院",
+      "秋田大学医学部附属病院",
+      "市立秋田総合病院",
+      "仙台赤十字病院",
+      "東北大学病院",
+      "日本赤十字社医療センター"
+    ],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（第115回・新卒）",
+        "year": 2026,
+        "pass_rate": 93.1,
+        "examinees": 101,
+        "passers": 94,
+        "source_id": "src004"
+      },
+      {
+        "name": "看護師国家試験（第115回・全体）",
+        "year": 2026,
+        "pass_rate": 91.5,
+        "examinees": 106,
+        "passers": 97,
+        "source_id": "src004"
+      },
+      {
+        "name": "保健師国家試験（第112回・全体）",
+        "year": 2026,
+        "pass_rate": 82.6,
+        "examinees": 23,
+        "passers": 19,
+        "source_id": "src004"
+      }
+    ],
+    "source_ids": [
+      "src004",
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "日本赤十字東北看護大学 公式サイト",
+      "url": "https://www.rctohoku.ac.jp/",
+      "publisher": "学校法人日本赤十字学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "日本赤十字東北看護大学 学生情報（大学ポートレート・2026年度）",
+      "url": "https://up-j.shigaku.go.jp/school/category06/00000000269206000.html",
+      "publisher": "日本私立学校振興・共済事業団",
+      "source_type": "official_organization",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学生納付金・その他の費用〈看護学部〉 | 日本赤十字東北看護大学",
+      "url": "https://www.rctohoku.ac.jp/faculty/expenses/",
+      "publisher": "学校法人日本赤十字学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "国家試験合格実績（看護学部） | 日本赤十字東北看護大学",
+      "url": "https://www.rctohoku.ac.jp/faculty/national_exam/",
+      "publisher": "学校法人日本赤十字学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "進路・就職（看護学部） | 日本赤十字東北看護大学",
+      "url": "https://www.rctohoku.ac.jp/faculty/career/",
+      "publisher": "学校法人日本赤十字学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "2027年度 看護学部 入試情報 | 日本赤十字東北看護大学",
+      "url": "https://www.rctohoku.ac.jp/examination/e_faculty/",
+      "publisher": "学校法人日本赤十字学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "2027年度 看護学部 選抜区分 | 日本赤十字東北看護大学",
+      "url": "https://www.rctohoku.ac.jp/examination/kango/",
+      "publisher": "学校法人日本赤十字学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "qualifications",
+      "careers",
+      "admissions"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F105310101119。2025年4月1日に日本赤十字秋田看護大学より改称。併設の介護福祉短期大学部は2027年度以降募集停止（短大のため母集団除外）。other_fees=300,000円は実験実習費。2027年度入試方式（総合型選抜［旧・自己推薦選抜］・学校推薦型選抜・一般選抜）を確認済み。学部/院別の在籍内訳は未確認のため部分登録。"
+  }
+}

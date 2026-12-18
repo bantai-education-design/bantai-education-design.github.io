@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010033",
+  "id": "u010033",
+  "name": "育英館大学",
+  "name_kana": "いくえいかんだいがく",
+  "name_en": "Ikueikan University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "稚内市",
+  "operator": "学校法人育英館",
+  "founded_year": null,
+  "opened_year": 2000,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "日本最北端の大学（旧称：稚内北星学園大学、2022年4月改称）。情報メディア学部情報メディア学科を擁し、稚内本校に加えて京都キャンパス（サテライト校）を展開している。",
+  "official_url": "https://www.ikueikan.ac.jp/",
+  "admissions_url": "https://www.ikueikan.ac.jp/exam/nyushi/",
+  "application_guidelines_url": "https://www.ikueikan.ac.jp/exam/nyushi/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.ikueikan.ac.jp/category/open-campus/",
+  "student_counts": {
+    "undergraduate": 150,
+    "graduate": null,
+    "other": null,
+    "total": 150,
+    "as_of": null,
+    "source_id": "src005"
+  },
+  "academic_field_tags": [
+    "情報・AI・工学",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010079",
+      "name": "情報メディア学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010045",
+        "c010046"
+      ],
+      "departments": [
+        {
+          "department_id": "d010162",
+          "name": "情報メディア学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c010045",
+      "name": "稚内本校",
+      "postal_code": "097-0013",
+      "prefecture": "北海道",
+      "municipality": "稚内市",
+      "address": "北海道稚内市若葉台1-2290-28",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "南稚内",
+          "line": "JR宗谷本線",
+          "access": "宗谷バス富岡線「大学前」下車徒歩7分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010079"
+      ],
+      "official_url": null,
+      "source_id": "src002"
+    },
+    {
+      "campus_id": "c010046",
+      "name": "京都キャンパス（サテライト校）",
+      "postal_code": "612-0822",
+      "prefecture": "京都府",
+      "municipality": "京都市伏見区",
+      "address": "京都府京都市伏見区深草鞍ケ谷45-5",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "JR藤森",
+          "line": "JR奈良線",
+          "access": "JR藤森駅より徒歩約15分",
+          "walk_minutes": 15
+        },
+        {
+          "station": "藤森",
+          "line": "京阪本線",
+          "access": "藤森駅より徒歩約20分",
+          "walk_minutes": 20
+        }
+      ],
+      "faculty_ids": [
+        "f010079"
+      ],
+      "official_url": null,
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 800000,
+      "facility_fee": null,
+      "other_fees": 215000,
+      "first_year_total": 1215000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src006"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.ikueikan.ac.jp/exam/nyushi/",
+    "admissions_url": "https://www.ikueikan.ac.jp/exam/nyushi/",
+    "methods": [
+      {
+        "method_id": "a010124",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（AO・自己推薦）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ikueikan.ac.jp/exam/nyushi/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a010125",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・公募制）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ikueikan.ac.jp/exam/nyushi/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a010126",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ikueikan.ac.jp/exam/nyushi/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a010127",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.ikueikan.ac.jp/exam/nyushi/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a010128",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "専門/総合学科卒業生・社会人・留学生新入学選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ikueikan.ac.jp/exam/nyushi/",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校教諭一種免許状（数学）",
+      "type": "teaching_license",
+      "faculty_id": "f010079",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "高等学校教諭一種免許状（数学・情報）",
+      "type": "teaching_license",
+      "faculty_id": "f010079",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 6.3,
+    "main_employers": [
+      "ネットワンシステムズ",
+      "北海道リコー",
+      "北洋銀行",
+      "稚内市役所"
+    ],
+    "main_career_fields": [
+      "IT・情報通信",
+      "金融",
+      "公務員（令和7年度稚内本校100%・京都C 87.5%）"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src006",
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "育英館大学公式サイト",
+      "url": "https://www.ikueikan.ac.jp/",
+      "publisher": "育英館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "アクセス | 育英館大学",
+      "url": "https://www.ikueikan.ac.jp/access/",
+      "publisher": "育英館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "京都キャンパス | 育英館大学",
+      "url": "https://www.ikueikan.ac.jp/scis/",
+      "publisher": "育英館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "資格取得支援 | 育英館大学",
+      "url": "https://www.ikueikan.ac.jp/employment/certification/",
+      "publisher": "育英館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "大学ポートレート 育英館大学（2026年データ）",
+      "url": "https://up-j.shigaku.go.jp/school/category06/00000000006901000.html",
+      "publisher": "日本私立学校振興・共済事業団",
+      "source_type": "official_organization",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "情報公表・大学評価（学費・進路実績） | 育英館大学",
+      "url": "https://www.ikueikan.ac.jp/introduction/corporation/",
+      "publisher": "育英館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "就職実績 | 育英館大学",
+      "url": "https://www.ikueikan.ac.jp/employment/results/",
+      "publisher": "育英館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "一次公式ページでの学費詳細内訳が未確認のためtuitionは空配列。学生数は大学ポートレート2026年データ（150人、基準月日未明記）。 一次公式学費（学納金1,200,000円＋諸会費15,000円＝初年度計1,215,000円）および令和7年度就職率（稚内本校100%・京都87.5%）を確認済。"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u020002",
+  "id": "u020002",
+  "name": "青森公立大学",
+  "name_kana": "あおもりこうりつだいがく",
+  "name_en": "Aomori Public University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "青森県",
+  "municipality": "青森市",
+  "operator": "公立大学法人青森公立大学",
+  "founded_year": 1993,
+  "opened_year": 1993,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "青森市に本部を置く経営経済学部の単科公立大学で、経営・経済・地域みらいの3学科を擁する。少人数教育と地域社会に根ざした実学・データ分析・地域課題解決の学びを展開している。",
+  "official_url": "https://www.nebuta.ac.jp/",
+  "admissions_url": "https://admission.nebuta.ac.jp/",
+  "application_guidelines_url": "https://admission.nebuta.ac.jp/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://admission.nebuta.ac.jp/event/open-campus/",
+  "student_counts": {
+    "undergraduate": 1257,
+    "graduate": 6,
+    "other": 0,
+    "total": 1263,
+    "as_of": "2025-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f020201",
+      "name": "経営経済学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c020201"
+      ],
+      "departments": [
+        {
+          "department_id": "d020201",
+          "name": "経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d020202",
+          "name": "経済学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d020203",
+          "name": "地域みらい学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g020201",
+      "name": "経営経済学研究科",
+      "campus_ids": [
+        "c020201"
+      ],
+      "programs": [
+        {
+          "program_id": "gp020201",
+          "name": "博士前期課程",
+          "course_type": "master",
+          "source_id": "src002"
+        },
+        {
+          "program_id": "gp020202",
+          "name": "博士後期課程",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c020201",
+      "name": "本部キャンパス",
+      "postal_code": "030-0196",
+      "prefecture": "青森県",
+      "municipality": "青森市",
+      "address": "青森県青森市大字合子沢字山崎153番地4",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "青森駅",
+          "line": "JR奥羽本線・青い森鉄道",
+          "access": "青森市営バスまたはJRバス東北で約40分「青森公立大学前」下車",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f020201"
+      ],
+      "official_url": "https://www.nebuta.ac.jp/",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f020201",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 313200,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 30000,
+      "first_year_total": 879000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://admission.nebuta.ac.jp/",
+    "admissions_url": "https://admission.nebuta.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a020201",
+        "faculty_id": "f020201",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://admission.nebuta.ac.jp/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020202",
+        "faculty_id": "f020201",
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://admission.nebuta.ac.jp/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "高等学校教諭一種免許状（商業・公民）",
+      "type": "teaching_license",
+      "faculty_id": "f020201",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    },
+    {
+      "name": "高等学校教諭専修免許状（商業・公民）",
+      "type": "teaching_license",
+      "faculty_id": "f020201",
+      "department_id": null,
+      "program_id": null,
+      "condition": "大学院修了要件",
+      "source_id": "src002"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.6,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [
+      "日本銀行",
+      "三井住友銀行",
+      "青森みちのく銀行",
+      "青森県",
+      "ソフトバンク",
+      "KDDI",
+      "鹿島建設",
+      "JR東日本",
+      "イオンリテール",
+      "セブン-イレブン・ジャパン"
+    ],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "青森公立大学 公式サイト",
+      "url": "https://www.nebuta.ac.jp/",
+      "publisher": "公立大学法人青森公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "青森公立大学 大学概要・情報公表PDF",
+      "url": "https://www.nebuta.ac.jp/wp-content/uploads/2026/06/6.pdf",
+      "publisher": "公立大学法人青森公立大学",
+      "source_type": "official_university",
+      "published_at": "2026-06-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "授業料・入学料 | 青森公立大学",
+      "url": "https://www.nebuta.ac.jp/university-information/jouhoukouhyou/jugyouryou-nyuugakuryou",
+      "publisher": "公立大学法人青森公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "青森公立大学 入試情報サイト",
+      "url": "https://admission.nebuta.ac.jp/",
+      "publisher": "公立大学法人青森公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費は県外入学料(313,200円)基準で掲載（市内圏5市町村は156,600円→初年度722,400円、その他県内は219,200円→初年度785,000円）。"
+  }
+}

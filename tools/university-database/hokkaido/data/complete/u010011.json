@@ -1,0 +1,372 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010011",
+  "id": "u010011",
+  "name": "名寄市立大学",
+  "name_kana": "なよろしりつだいがく",
+  "name_en": "Nayoro City University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "名寄市",
+  "operator": "名寄市",
+  "founded_year": 1960,
+  "opened_year": 2006,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "名寄市が直営する公立大学であり、保健福祉学部4学科（栄養・看護・社会福祉・社会保育）にて少人数教育のもと対人ケアの専門職を養成している。",
+  "official_url": "https://www.nayoro.ac.jp/",
+  "admissions_url": "https://www.nayoro.ac.jp/portal_site/",
+  "application_guidelines_url": "https://www.nayoro.ac.jp/exam/bosyu/index.html",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.nayoro.ac.jp/exam/open/opencampus.html",
+  "student_counts": {
+    "undergraduate": 777,
+    "graduate": 0,
+    "other": null,
+    "total": 777,
+    "as_of": "2025-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども",
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010023",
+      "name": "保健福祉学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010016"
+      ],
+      "departments": [
+        {
+          "department_id": "d010054",
+          "name": "栄養学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src004"
+        },
+        {
+          "department_id": "d010055",
+          "name": "看護学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src004"
+        },
+        {
+          "department_id": "d010056",
+          "name": "社会福祉学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src004"
+        },
+        {
+          "department_id": "d010057",
+          "name": "社会保育学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src004"
+        }
+      ],
+      "source_id": "src004"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c010016",
+      "name": "本部キャンパス",
+      "postal_code": "096-8641",
+      "prefecture": "北海道",
+      "municipality": "名寄市",
+      "address": "北海道名寄市西4条北8丁目1番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "名寄",
+          "line": "JR宗谷本線",
+          "access": "JR名寄駅よりタクシー約5分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010023"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010023",
+      "department_id": "d010054",
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": null,
+      "other_fees": 207000,
+      "first_year_total": 1024800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010023",
+      "department_id": "d010055",
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": null,
+      "other_fees": 297000,
+      "first_year_total": 1114800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010023",
+      "department_id": "d010056",
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": null,
+      "other_fees": 202000,
+      "first_year_total": 1019800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010023",
+      "department_id": "d010057",
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": null,
+      "other_fees": 202000,
+      "first_year_total": 1019800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.nayoro.ac.jp/exam/bosyu/index.html",
+    "admissions_url": "https://www.nayoro.ac.jp/portal_site/",
+    "methods": [
+      {
+        "method_id": "a010030",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.nayoro.ac.jp/portal_site/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a010031",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.nayoro.ac.jp/portal_site/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a010032",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.nayoro.ac.jp/portal_site/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a010033",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人選抜・3年次編入学",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nayoro.ac.jp/portal_site/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010023",
+      "department_id": "d010054",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "看護師・保健師・助産師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010023",
+      "department_id": "d010055",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "社会福祉士・精神保健福祉士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010023",
+      "department_id": "d010056",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "保育士・幼稚園教諭・特別支援学校教諭免許状",
+      "type": "teaching_license",
+      "faculty_id": "f010023",
+      "department_id": "d010057",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "名寄市立大学公式サイト",
+      "url": "https://www.nayoro.ac.jp/",
+      "publisher": "名寄市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "2025自己点検評価報告書（PDF）",
+      "url": "http://www.nayoro.ac.jp/guide/accreditation/jikotenken/files/2025jikoten.pdf",
+      "publisher": "名寄市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "納付金のご案内 | 名寄市立大学",
+      "url": "https://www.nayoro.ac.jp/guide/fee/index.html",
+      "publisher": "名寄市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "学部・学科 | 名寄市立大学",
+      "url": "https://www.nayoro.ac.jp/faculty/",
+      "publisher": "名寄市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "募集要項 | 名寄市立大学",
+      "url": "https://www.nayoro.ac.jp/exam/bosyu/index.html",
+      "publisher": "名寄市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "オープンキャンパス | 名寄市立大学",
+      "url": "https://www.nayoro.ac.jp/exam/open/opencampus.html",
+      "publisher": "名寄市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学生数は2025-05-01時点（777人）。学費は地域外入学金282,000円基準（上川・宗谷・留萌管内高校卒業者は入学金188,000円）。短期大学部併設・大学院なし。 令和9年度入試方式を確認済。最新就職率・国試実績は未確認。"
+  }
+}

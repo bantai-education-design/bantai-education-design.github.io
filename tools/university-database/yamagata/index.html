@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>山形県の大学検索・比較 | Ban.Tai</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#162f49;font:16px/1.7 system-ui,sans-serif;overflow-wrap:anywhere}
+header{background:#123453;color:white;border-bottom:5px solid #38c4ad}main,header div{max-width:1120px;margin:auto;padding:24px}
+header a{color:#caf5ee}h1{font-size:clamp(24px,4vw,36px);margin:12px 0}nav,form,footer{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input,select,button,nav a{border:1px solid #bbccdb;background:white;border-radius:9px;padding:10px;font:inherit;min-width:0;max-width:100%}
+input{flex:1 1 220px}a{color:#075c85}nav a{text-decoration:none;padding:5px 10px}
+button,nav a[aria-current]{background:#006c64;color:white;border-color:transparent;cursor:pointer}button:disabled{background:#536a7b;cursor:default}
+section,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
+article,dialog{background:white;border:1px solid #dce4eb;border-radius:16px;padding:20px;color:inherit}
+article{display:flex;flex-direction:column}article footer{margin-top:auto;justify-content:space-between}
+h2,h3,p{margin:8px 0 14px}small{color:#006c64;font-weight:bold}dialog{width:min(940px,95%);max-height:90dvh}
+dialog::backdrop{background:#10253c99}dialog>button{position:sticky;top:0;float:right}dialog .grid{clear:both}summary,label{cursor:pointer}
+#bar{position:sticky;bottom:0;background:#f3f6fa;padding:10px 0}main{padding-bottom:0}
+@media(max-width:540px){main,header div,article,dialog{padding:14px}select{flex:auto}}
+</style>
+<header><div><a href="../">Ban.Tai　/　全国大学データベース</a><h1>山形県の大学</h1>2026年度　北海道・東北の92校から探す</div></header>
+<main><nav aria-label="地域一覧"></nav><p>各大学の公表資料に基づく部分登録です。未確認の項目は大学公式サイトでご確認ください。</p>
+<form><input type="search" placeholder="大学名・市区町村・学部・学科" aria-label="キーワード">
+<select id="type" aria-label="設置区分"><option value="">全設置区分</option><option value="national">国立</option><option value="public">公立</option><option value="private">私立</option></select>
+<select id="field" aria-label="学問分野"><option value="">全分野</option></select>
+<select id="sort" aria-label="並び順"><option>標準順</option><option>大学名順</option></select><button type="reset">リセット</button></form>
+<h2 id="count" aria-live="polite">読み込み中</h2><section></section><footer id="bar"><button id="compare" disabled>比較する（0/4）</button>2〜4校を選択</footer>
+<dialog><button onclick="this.parentElement.close()">閉じる</button><div class="grid"></div></dialog></main>
+<script src="../north/app.js"></script></html>

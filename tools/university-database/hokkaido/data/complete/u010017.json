@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010017",
+  "id": "u010017",
+  "name": "函館大学",
+  "name_kana": "はこだてだいがく",
+  "name_en": "Hakodate University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "函館市",
+  "operator": "学校法人野又学園",
+  "founded_year": 1938,
+  "opened_year": 1965,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1965年開学。商学部商学科を擁し、道南地域のビジネス・商業分野の実践教育を行う私立単科大学。",
+  "official_url": "https://www.hakodate-u.ac.jp/",
+  "admissions_url": null,
+  "application_guidelines_url": "https://www.hakodate-u.ac.jp/admission/designated/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.hakodate-u.ac.jp/campusevent/opencampus/",
+  "student_counts": {
+    "undergraduate": 297,
+    "graduate": 0,
+    "other": 0,
+    "total": 297,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010035",
+      "name": "商学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010024"
+      ],
+      "departments": [
+        {
+          "department_id": "d010075",
+          "name": "商学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c010024",
+      "name": "本部キャンパス",
+      "postal_code": "042-0955",
+      "prefecture": "北海道",
+      "municipality": "函館市",
+      "address": "北海道函館市高丘町51-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "函館",
+          "line": "JR函館本線",
+          "access": "JR函館駅よりバス約36分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010035"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010035",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1272000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.hakodate-u.ac.jp/admission/designated/",
+    "admissions_url": null,
+    "methods": [
+      {
+        "method_id": "a010051",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（一般・地域）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": null,
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010052",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・専門/総合学科・一般・付属校）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": null,
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010053",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（A・B日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": null,
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010054",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（A・B日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": null,
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010055",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人・シニア・編入学者選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": null,
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [
+      "IT",
+      "金融",
+      "メーカー",
+      "サービス・商業（函館近郊42.1%）"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src004",
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "函館大学公式サイト",
+      "url": "https://www.hakodate-u.ac.jp/",
+      "publisher": "函館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "在学生数 | 函館大学",
+      "url": "https://www.hakodate-u.ac.jp/information/number_students/",
+      "publisher": "函館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費・奨学金 | 函館大学",
+      "url": "https://www.hakodate-u.ac.jp/admission/scholarship/",
+      "publisher": "函館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "募集要項・入試方式 | 函館大学",
+      "url": "https://www.hakodate-u.ac.jp/admission/designated/",
+      "publisher": "函館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "2025年度就職実績（PDF） | 函館大学",
+      "url": "https://www.hakodate-u.ac.jp/wp-content/uploads/2020/09/HP%E6%8E%B2%E8%BC%89%E7%94%A8%EF%BC%9A2025%E5%B9%B4%E5%BA%A6%E5%B0%B1%E8%81%B7%E5%AE%9F%E7%B8%BE.pdf",
+      "publisher": "函館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "令和8年度初年度合計1,272,000円を確認済（内訳詳細は未確認のためnull）。大学院なし。 2025年度就職内定率100%（実就職率95%）および2027年度入試方式を確認済。"
+  }
+}

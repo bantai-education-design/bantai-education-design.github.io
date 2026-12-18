@@ -1,0 +1,387 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u020006",
+  "id": "u020006",
+  "name": "柴田学園大学",
+  "name_kana": "しばたがくえんだいがく",
+  "name_en": "Shibata Gakuen University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "青森県",
+  "municipality": "弘前市",
+  "operator": "学校法人柴田学園",
+  "founded_year": 1923,
+  "opened_year": 1969,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "弘前市に本部を置く生活創生学部の私立大学（2021年に東北女子大学から共学化・改称）。健康栄養・こども発達・フードマネジメントの3学科を擁し、食・健康・保育教育の実践的専門人材を育成する。",
+  "official_url": "https://univ.shibata.ac.jp/",
+  "admissions_url": "https://univ.shibata.ac.jp/admission/guidelines/",
+  "application_guidelines_url": "https://univ.shibata.ac.jp/admission/guidelines/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://univ.shibata.ac.jp/admission/opencampus/",
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": 0,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "理学・農学・環境・食",
+    "教育・保育・子ども",
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f020601",
+      "name": "生活創生学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食",
+        "教育・保育・子ども",
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c020601"
+      ],
+      "departments": [
+        {
+          "department_id": "d020601",
+          "name": "健康栄養学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d020602",
+          "name": "こども発達学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d020603",
+          "name": "フードマネジメント学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c020601",
+      "name": "本部キャンパス",
+      "postal_code": "036-8530",
+      "prefecture": "青森県",
+      "municipality": "弘前市",
+      "address": "青森県弘前市清原1-1-16",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "弘前駅",
+          "line": "JR奥羽本線・弘南鉄道",
+          "access": "弘南バス「学園町」徒歩8分または「柴田幼稚園前」徒歩3分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f020601"
+      ],
+      "official_url": "https://univ.shibata.ac.jp/access/",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f020601",
+      "department_id": "d020601",
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 700000,
+      "facility_fee": 300000,
+      "other_fees": 104000,
+      "first_year_total": 1304000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f020601",
+      "department_id": "d020602",
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 700000,
+      "facility_fee": 300000,
+      "other_fees": 4000,
+      "first_year_total": 1204000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f020601",
+      "department_id": "d020603",
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 700000,
+      "facility_fee": 300000,
+      "other_fees": 104000,
+      "first_year_total": 1304000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://univ.shibata.ac.jp/admission/guidelines/",
+    "admissions_url": "https://univ.shibata.ac.jp/admission/guidelines/",
+    "methods": [
+      {
+        "method_id": "a020601",
+        "faculty_id": "f020601",
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://univ.shibata.ac.jp/admission/guidelines/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020602",
+        "faculty_id": "f020601",
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://univ.shibata.ac.jp/admission/guidelines/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020603",
+        "faculty_id": "f020601",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://univ.shibata.ac.jp/admission/guidelines/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020604",
+        "faculty_id": "f020601",
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://univ.shibata.ac.jp/admission/guidelines/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020605",
+        "faculty_id": "f020601",
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人・編入学選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://univ.shibata.ac.jp/admission/guidelines/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020601",
+      "department_id": "d020601",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "栄養士免許",
+      "type": "national_license",
+      "faculty_id": "f020601",
+      "department_id": "d020601",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "栄養教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": "f020601",
+      "department_id": "d020601",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "小学校教諭一種・幼稚園教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": "f020601",
+      "department_id": "d020602",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士資格",
+      "type": "national_license",
+      "faculty_id": "f020601",
+      "department_id": "d020602",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "中学校・高等学校教諭一種免許状（家庭）",
+      "type": "teaching_license",
+      "faculty_id": "f020601",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "柴田学園大学 公式サイト",
+      "url": "https://univ.shibata.ac.jp/",
+      "publisher": "学校法人柴田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "アクセス | 柴田学園大学",
+      "url": "https://univ.shibata.ac.jp/access/",
+      "publisher": "学校法人柴田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費 | 柴田学園大学",
+      "url": "https://univ.shibata.ac.jp/admission/school-expenses/",
+      "publisher": "学校法人柴田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "募集要項 | 柴田学園大学",
+      "url": "https://univ.shibata.ac.jp/admission/guidelines/",
+      "publisher": "学校法人柴田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "就職実績 | 柴田学園大学",
+      "url": "https://univ.shibata.ac.jp/career/results/",
+      "publisher": "学校法人柴田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "最新学生数・最新就職率・最新管理栄養士国家試験合格率は一次資料未確認のためnull。"
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010038",
+  "id": "u010038",
+  "name": "北海道武蔵女子大学",
+  "name_kana": "ほっかいどうむさしじょしだいがく",
+  "name_en": "Hokkaido Musashi Women's University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "札幌市北区",
+  "operator": "学校法人北海道武蔵女子学園",
+  "founded_year": 1967,
+  "opened_year": 2024,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1967年創立の短期大学を基盤に2024年4月に開学し、経営学部経営学科を設置。2028年春には男女共学化と新学科「グローバルサービス学科」開設を予定している。",
+  "official_url": "https://www.hmu.ac.jp/",
+  "admissions_url": "https://www.hmu.ac.jp/entry/",
+  "application_guidelines_url": "https://www.hmu.ac.jp/for-admission/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.hmu.ac.jp/opencampus-m4/",
+  "student_counts": {
+    "undergraduate": 229,
+    "graduate": 0,
+    "other": 0,
+    "total": 229,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010087",
+      "name": "経営学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010053"
+      ],
+      "departments": [
+        {
+          "department_id": "d010178",
+          "name": "経営学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c010053",
+      "name": "本部キャンパス",
+      "postal_code": "001-0022",
+      "prefecture": "北海道",
+      "municipality": "札幌市北区",
+      "address": "北海道札幌市北区北22条西13丁目",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "北24条",
+          "line": "札幌市営地下鉄南北線",
+          "access": "中央バス・JRバス「武蔵女子学園」下車徒歩1〜2分",
+          "walk_minutes": null
+        },
+        {
+          "station": "八軒",
+          "line": "JR学園都市線",
+          "access": "JR八軒駅より徒歩15分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f010087"
+      ],
+      "official_url": null,
+      "source_id": "src004"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010087",
+      "department_id": "d010178",
+      "program_id": null,
+      "admission_fee": 165000,
+      "annual_tuition": 830000,
+      "facility_fee": null,
+      "other_fees": 191410,
+      "first_year_total": 1186410,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.hmu.ac.jp/for-admission/",
+    "admissions_url": "https://www.hmu.ac.jp/entry/",
+    "methods": [
+      {
+        "method_id": "a010149",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（高大ブリッジ入試等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hmu.ac.jp/entry/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a010150",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校制）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hmu.ac.jp/entry/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a010151",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hmu.ac.jp/entry/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a010152",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.hmu.ac.jp/entry/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a010153",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "編入学試験",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hmu.ac.jp/entry/",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "図書館司書",
+      "type": "certification",
+      "faculty_id": "f010087",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [
+      "2024年4月開学のため四大卒業生未輩出（併設短大2025年春就職決定率98.6%）"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "北海道武蔵女子大学公式サイト",
+      "url": "https://www.hmu.ac.jp/",
+      "publisher": "北海道武蔵女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "入学定員・収容定員・在籍者数等（2026年5月1日現在・PDF）",
+      "url": "https://www.hmu.ac.jp/musashi/wp-content/uploads/2026/07/A_12.-Student-Enrollment-Capacity-International-Students-and-Enrollment-Capacity-Fulfillment-Rate.pdf",
+      "publisher": "北海道武蔵女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費 | 北海道武蔵女子大学",
+      "url": "https://www.hmu.ac.jp/entry/tuition-m4/",
+      "publisher": "北海道武蔵女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "試験会場・アクセス | 北海道武蔵女子大学",
+      "url": "https://www.hmu.ac.jp/entry/exam-place/",
+      "publisher": "北海道武蔵女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "学び・資格 | 北海道武蔵女子大学",
+      "url": "https://www.hmu.ac.jp/m2/learning-m2/economy/",
+      "publisher": "北海道武蔵女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "受験生の方へ・入試情報 | 北海道武蔵女子大学",
+      "url": "https://www.hmu.ac.jp/for-admission/",
+      "publisher": "北海道武蔵女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2024年4月開学のため2026-05-01時点は1〜3年次のみ在籍（229人、併設短期大学341人は別）。2028年春に男女共学化・新学科開設予定。大学院なし。 2027年度入試方式を確認済。四大は2024年4月開学のため卒業生未輩出。"
+  }
+}

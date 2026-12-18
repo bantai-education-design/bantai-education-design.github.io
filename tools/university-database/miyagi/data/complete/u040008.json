@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u040008",
+  "id": "u040008",
+  "name": "仙台青葉学院大学",
+  "name_kana": "せんだいせいようがくいんだいがく",
+  "name_en": "Sendai Seiyo Gakuin University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "宮城県",
+  "municipality": "仙台市若林区",
+  "operator": "学校法人北杜学園",
+  "founded_year": 2023,
+  "opened_year": 2024,
+  "founder": "学校法人北杜学園",
+  "philosophy": "医療・看護・リハビリテーションの高度な専門性と豊かな人間性の育成",
+  "mission": "東北の医療・保健・福祉を支える実践力豊かな看護師・理学療法士・作業療法士を養成する。",
+  "history_summary": "2023年設置認可、2024年4月看護学部・リハビリテーション学部の2学部で新設開学。",
+  "feature_summary": "2024年4月に開学した医療系私立大学。仙台駅東口徒歩10分の五橋キャンパス（看護）と長町キャンパス（リハビリテーション：PT・OT）の都市型2キャンパスを展開する。1期生は2028年3月卒業予定。",
+  "official_url": "https://seiyogakuin.ac.jp/university/examinee/",
+  "admissions_url": "https://seiyogakuin.ac.jp/university/examinee/",
+  "application_guidelines_url": "https://seiyogakuin.ac.jp/university/examinee/webapplication/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://seiyogakuin.ac.jp/university/examinee/",
+  "student_counts": {
+    "undergraduate": 579,
+    "graduate": 0,
+    "other": 0,
+    "total": 579,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・歯・リハ"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f040801",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・歯・リハ"
+      ],
+      "campus_ids": [
+        "c040801"
+      ],
+      "departments": [
+        {
+          "department_id": "d040801",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f040802",
+      "name": "リハビリテーション学部",
+      "academic_field_tags": [
+        "医療・看護・薬・歯・リハ"
+      ],
+      "campus_ids": [
+        "c040802"
+      ],
+      "departments": [
+        {
+          "department_id": "d040802",
+          "name": "リハビリテーション学科（理学療法学専攻・作業療法学専攻）",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c040801",
+      "name": "五橋キャンパス（本部）",
+      "postal_code": "984-0022",
+      "prefecture": "宮城県",
+      "municipality": "仙台市若林区",
+      "address": "宮城県仙台市若林区五橋3-5-75",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "仙台駅",
+          "line": "JR各線",
+          "access": "JR仙台駅東口から徒歩約10分",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [
+        "f040801"
+      ],
+      "official_url": "https://seiyogakuin.ac.jp/university/examinee/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c040802",
+      "name": "長町キャンパス",
+      "postal_code": "982-0011",
+      "prefecture": "宮城県",
+      "municipality": "仙台市太白区",
+      "address": "宮城県仙台市太白区長町4-3-55",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "長町駅",
+          "line": "仙台市地下鉄南北線・JR東北本線",
+          "access": "地下鉄長町駅から徒歩約5分",
+          "walk_minutes": 5
+        }
+      ],
+      "faculty_ids": [
+        "f040802"
+      ],
+      "official_url": "https://seiyogakuin.ac.jp/university/examinee/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f040801",
+      "department_id": "d040801",
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 1560000,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1810000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src002"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f040802",
+      "department_id": "d040802",
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 1640000,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1890000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://seiyogakuin.ac.jp/university/examinee/webapplication/",
+    "application_guidelines_url": "https://seiyogakuin.ac.jp/university/examinee/",
+    "admissions_url": "https://seiyogakuin.ac.jp/university/examinee/",
+    "methods": [
+      {
+        "method_id": "a040801",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜・共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://seiyogakuin.ac.jp/university/examinee/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a040802",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜・学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://seiyogakuin.ac.jp/university/examinee/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": "f040801",
+      "department_id": "d040801",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "理学療法士・作業療法士国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": "f040802",
+      "department_id": "d040802",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "仙台青葉学院大学 受験生サイト",
+      "url": "https://seiyogakuin.ac.jp/university/examinee/",
+      "publisher": "学校法人北杜学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "看護学部 学費 | 仙台青葉学院大学",
+      "url": "https://seiyogakuin.ac.jp/university/examinee/schoolexpenses/nurse/",
+      "publisher": "学校法人北杜学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "リハビリテーション学部 学費 | 仙台青葉学院大学",
+      "url": "https://seiyogakuin.ac.jp/university/examinee/schoolexpenses/rehab/",
+      "publisher": "学校法人北杜学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "令和8年度 在籍学生数・教員数（2026年5月1日現在） | 仙台青葉学院大学",
+      "url": "https://seiyogakuin.ac.jp/wp/wp-content/uploads/2026/06/Gakuseisu2026.pdf",
+      "publisher": "学校法人北杜学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F104310100996。2024年4月開学のため卒業実績は2028年3月まで該当なし。2026年5月1日現在在籍学生数579名（看護学部289名・リハビリテーション学部290名、本務教員53名）を公式公表PDFより確認済み。大学院なし（[]確認済）。"
+  }
+}

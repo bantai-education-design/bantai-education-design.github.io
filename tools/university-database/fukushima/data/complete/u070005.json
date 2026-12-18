@@ -1,0 +1,369 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u070005",
+  "id": "u070005",
+  "name": "奥羽大学",
+  "name_kana": "おううだいがく",
+  "name_en": "Ohu University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "福島県",
+  "municipality": "郡山市",
+  "operator": "学校法人晴川学舎",
+  "founded_year": 1972,
+  "opened_year": 1972,
+  "founder": "学校法人晴川学舎（1972年東北歯科大学として開学）",
+  "philosophy": "人間性豊かな歯科医師・薬剤師の育成と地域医療への貢献",
+  "mission": "歯学部・薬学部の6年一貫教育と歯学部附属病院の臨床実習により実践的な医療人を育成する。",
+  "history_summary": "1972年4月東北歯科大学開学。1989年4月奥羽大学へ名称変更、2005年薬学部開設（旧文学部は2007年廃止）。JR郡山富田駅徒歩3分の郡山キャンパスに歯・薬2学部と附属病院を擁する。",
+  "feature_summary": "郡山市に歯学部・薬学部の6年制医療系2学部と歯学部附属病院を構える私立大学。少人数教育や特待生制度を整備し、2026年国家試験新卒合格率は歯科医師57.4%・薬剤師75.0%（厚労省公式集計）。",
+  "official_url": "https://www.ohu-u.ac.jp/",
+  "admissions_url": "https://www.ohu-u.ac.jp/pdf/guide_20250605.pdf",
+  "application_guidelines_url": "https://www.ohu-u.ac.jp/pdf/guide_20250605.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.ohu-u.ac.jp/",
+  "student_counts": {
+    "undergraduate": 629,
+    "graduate": 58,
+    "other": 0,
+    "total": 687,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・歯・リハ"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f070501",
+      "name": "歯学部",
+      "academic_field_tags": [
+        "医療・看護・薬・歯・リハ"
+      ],
+      "campus_ids": [
+        "c070501"
+      ],
+      "departments": [
+        {
+          "department_id": "d070501",
+          "name": "歯学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f070502",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "医療・看護・薬・歯・リハ"
+      ],
+      "campus_ids": [
+        "c070501"
+      ],
+      "departments": [
+        {
+          "department_id": "d070502",
+          "name": "薬学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g070501",
+      "name": "歯学研究科",
+      "campus_ids": [
+        "c070501"
+      ],
+      "programs": [
+        {
+          "program_id": "gp070501",
+          "name": "歯学専攻（博士課程・4年制）",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c070501",
+      "name": "郡山キャンパス（本部）",
+      "postal_code": "963-8041",
+      "prefecture": "福島県",
+      "municipality": "郡山市",
+      "address": "福島県郡山市富田町字三角堂31-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "郡山富田駅",
+          "line": "JR磐越西線",
+          "access": "JR磐越西線「郡山富田」駅より徒歩3分（JR郡山駅からタクシー約10分）",
+          "walk_minutes": 3
+        }
+      ],
+      "faculty_ids": [
+        "f070501",
+        "f070502"
+      ],
+      "official_url": "https://www.ohu-u.ac.jp/information/access.html",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f070501",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 500000,
+      "annual_tuition": 3500000,
+      "facility_fee": 0,
+      "other_fees": 50000,
+      "first_year_total": 4050000,
+      "currency": "JPY",
+      "as_of": "2025-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f070502",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1500000,
+      "facility_fee": 0,
+      "other_fees": 40000,
+      "first_year_total": 1740000,
+      "currency": "JPY",
+      "as_of": "2025-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2026,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.ohu-u.ac.jp/pdf/guide_20250605.pdf",
+    "admissions_url": "https://www.ohu-u.ac.jp/pdf/guide_20250605.pdf",
+    "methods": [
+      {
+        "method_id": "a070501",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜・大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ohu-u.ac.jp/pdf/guide_20250605.pdf",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a070502",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜・学校推薦型選抜・特待生選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ohu-u.ac.jp/pdf/guide_20250605.pdf",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "歯科医師国家試験受験資格、薬剤師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "奥羽大学歯学部附属病院",
+      "東北大学病院",
+      "太田病院",
+      "総合南東北病院",
+      "アインホールディングス",
+      "日本調剤",
+      "クオール"
+    ],
+    "main_career_fields": [
+      "臨床研修歯科医・病院薬剤師・調剤薬局・ドラッグストア・公務員"
+    ],
+    "national_exam_results": [
+      {
+        "name": "第119回歯科医師国家試験（新卒）",
+        "year": 2026,
+        "examinees": 47,
+        "passers": 27,
+        "pass_rate": 57.4,
+        "source_id": "src005"
+      },
+      {
+        "name": "第119回歯科医師国家試験（全体）",
+        "year": 2026,
+        "examinees": 112,
+        "passers": 41,
+        "pass_rate": 36.6,
+        "source_id": "src005"
+      },
+      {
+        "name": "第111回薬剤師国家試験（新卒）",
+        "year": 2026,
+        "examinees": 72,
+        "passers": 54,
+        "pass_rate": 75.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "第111回薬剤師国家試験（全体）",
+        "year": 2026,
+        "examinees": 162,
+        "passers": 82,
+        "pass_rate": 50.6,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src004",
+      "src005",
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [
+      {
+        "title": "奥羽大学歯学部附属病院",
+        "summary": "10診療科・13専門外来・22床を有する地域中核歯科病院。障がい児者歯科の日帰り全身麻酔件数は令和7年度183件。",
+        "field_tags": [
+          "医療・看護・薬・歯・リハ"
+        ],
+        "source_id": "src002"
+      },
+      {
+        "title": "薬用植物園・少人数6年一貫教育",
+        "summary": "薬学部専用の薬用植物園とピアチューター制度・授業料免除特待生制度を整備。",
+        "field_tags": [
+          "医療・看護・薬・歯・リハ"
+        ],
+        "source_id": "src002"
+      }
+    ],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "奥羽大学 公式サイト・アクセス",
+      "url": "https://www.ohu-u.ac.jp/information/access.html",
+      "publisher": "学校法人晴川学舎",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "奥羽大学 令和7年度自己点検・評価報告書（2026年5月1日現在）",
+      "url": "https://www.ohu-u.ac.jp/information/tenken-pdf/tenken-r07-1.pdf",
+      "publisher": "学校法人晴川学舎",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "奥羽大学 2026年度入試概要・学費",
+      "url": "https://www.ohu-u.ac.jp/pdf/guide_20250605.pdf",
+      "publisher": "学校法人晴川学舎",
+      "source_type": "official_university",
+      "published_at": "2025-06-05",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "奥羽大学 薬学部就職データ・歯学部進路",
+      "url": "https://www.ohu-u.ac.jp/faculty/pharmacy/employ_data.html",
+      "publisher": "学校法人晴川学舎",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "厚生労働省 第119回歯科医師国家試験 学校別合格者状況",
+      "url": "https://www.mhlw.go.jp/content/10803000/001674238.pdf",
+      "publisher": "厚生労働省",
+      "source_type": "government",
+      "published_at": "2026-03-16",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "厚生労働省 第111回薬剤師国家試験 大学別合格者状況",
+      "url": "https://www.mhlw.go.jp/content/11121000/001678072.pdf",
+      "publisher": "厚生労働省",
+      "source_type": "government",
+      "published_at": "2026-03-25",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers",
+      "research"
+    ],
+    "pending_sections": [
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード F107310101313。2026年5月1日現在 学部629名・院58名・専任教員170名。国家試験実績は厚労省公式集計を収録。"
+  }
+}

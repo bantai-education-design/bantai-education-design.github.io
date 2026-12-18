@@ -1,0 +1,233 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u040012",
+  "id": "u040012",
+  "name": "東北生活文化大学",
+  "name_kana": "とうほくせいかつぶんかだいがく",
+  "name_en": "Tohoku Seikatsu Bunka University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "宮城県",
+  "municipality": "仙台市泉区",
+  "operator": "学校法人三島学園",
+  "founded_year": 1900,
+  "opened_year": 1958,
+  "founder": "三島駒治・よし（学校法人三島学園）",
+  "philosophy": "生活文化の創造と専門職業人の育成",
+  "mission": "家政・服飾・健康栄養・美術表現の実践教育を通じ、暮らしと文化を豊かにする人材を育成する。",
+  "history_summary": "1900年東北女子職業学校創立。1958年三島学園女子大学開学、1987年男女共学化に伴い東北生活文化大学へ改称。2018年美術学部を開設。",
+  "feature_summary": "仙台市泉区虹の丘に家政学部（服飾文化・健康栄養学専攻）と美術学部（美術表現学科）を擁する少人数制の私立大学。2025年度卒就職内定率は95.7%（併設の短期大学部は2027年度以降募集停止を公表済）。",
+  "official_url": "https://www.mishima.ac.jp/tsb/",
+  "admissions_url": "https://www.mishima.ac.jp/tsb/admission/guide/overview/",
+  "application_guidelines_url": "https://www.mishima.ac.jp/tsb/admission/guide/overview/",
+  "brochure_request_url": "https://www.mishima.ac.jp/tsb/request/",
+  "open_campus_url": "https://www.mishima.ac.jp/tsb/",
+  "student_counts": {
+    "undergraduate": 431,
+    "graduate": 0,
+    "other": 0,
+    "total": 431,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "理学・農学・環境・食",
+    "芸術・デザイン・スポーツ",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f041201",
+      "name": "家政学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c041201"
+      ],
+      "departments": [
+        {
+          "department_id": "d041201",
+          "name": "家政学科（服飾文化専攻・健康栄養学専攻）",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f041202",
+      "name": "美術学部",
+      "academic_field_tags": [
+        "芸術・デザイン・スポーツ"
+      ],
+      "campus_ids": [
+        "c041201"
+      ],
+      "departments": [
+        {
+          "department_id": "d041202",
+          "name": "美術表現学科",
+          "academic_field_tags": [
+            "芸術・デザイン・スポーツ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c041201",
+      "name": "虹の丘キャンパス（本部）",
+      "postal_code": "981-8585",
+      "prefecture": "宮城県",
+      "municipality": "仙台市泉区",
+      "address": "宮城県仙台市泉区虹の丘1-18-2",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "八乙女駅",
+          "line": "仙台市地下鉄南北線",
+          "access": "八乙女駅からバス約10分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f041201",
+        "f041202"
+      ],
+      "official_url": "https://www.mishima.ac.jp/tsb/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.mishima.ac.jp/tsb/admission/guide/overview/",
+    "admissions_url": "https://www.mishima.ac.jp/tsb/admission/guide/overview/",
+    "methods": [
+      {
+        "method_id": "a041201",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜・共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mishima.ac.jp/tsb/admission/guide/overview/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a041202",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜・学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mishima.ac.jp/tsb/admission/guide/overview/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士受験資格・栄養士・家庭科/美術科教員免許",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 95.7,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src003"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "東北生活文化大学 公式サイト",
+      "url": "https://www.mishima.ac.jp/tsb/",
+      "publisher": "学校法人三島学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数（2026年5月1日） | 東北生活文化大学",
+      "url": "https://www.mishima.ac.jp/tsb/about/info/student/",
+      "publisher": "学校法人三島学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "就職・進路実績 | 東北生活文化大学",
+      "url": "https://www.mishima.ac.jp/tsb/support/employment/",
+      "publisher": "学校法人三島学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "tuition",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F104310100932。入学金250,000円のみ確認済（授業料・初年度合計はPDF埋め込み未確認のためtuition=[]としpending_sectionsへ計上）。大学院なし（[]確認済）。併設の短期大学部は2027年度以降募集停止公表済。"
+  }
+}

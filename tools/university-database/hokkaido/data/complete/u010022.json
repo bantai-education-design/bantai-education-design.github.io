@@ -1,0 +1,386 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010022",
+  "id": "u010022",
+  "name": "酪農学園大学",
+  "name_kana": "らくのうがくえんだいがく",
+  "name_en": "Rakuno Gakuen University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "江別市",
+  "operator": "学校法人酪農学園",
+  "founded_year": 1933,
+  "opened_year": 1960,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "農食環境学群（4学類、2026年農環境情報学類開設）と獣医学群（2学類）、大学院2研究科を擁し、農学・食・環境・獣医療の教育研究を行う私立大学。",
+  "official_url": "https://www.rakuno.ac.jp/",
+  "admissions_url": "https://nyushi.rakuno.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": "https://nyushi.rakuno.ac.jp/event/opencampus.html",
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "理学・農学・環境・食",
+    "医療・看護・薬・保健",
+    "情報・AI・工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010052",
+      "name": "農食環境学群",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010031"
+      ],
+      "departments": [
+        {
+          "department_id": "d010117",
+          "name": "循環農学類",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010118",
+          "name": "食と健康学類",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010119",
+          "name": "環境共生学類",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010120",
+          "name": "農環境情報学類（2026年開設）",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010053",
+      "name": "獣医学群",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010031"
+      ],
+      "departments": [
+        {
+          "department_id": "d010121",
+          "name": "獣医学類",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010122",
+          "name": "獣医保健看護学類",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010030",
+      "name": "酪農学研究科",
+      "campus_ids": [
+        "c010031"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010036",
+          "name": "酪農学専攻・食品栄養科学専攻",
+          "course_type": "other",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g010031",
+      "name": "獣医学研究科",
+      "campus_ids": [
+        "c010031"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010037",
+          "name": "獣医学専攻・獣医保健看護学専攻",
+          "course_type": "other",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010031",
+      "name": "本部キャンパス",
+      "postal_code": "069-8501",
+      "prefecture": "北海道",
+      "municipality": "江別市",
+      "address": "北海道江別市文京台緑町582",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "大麻",
+          "line": "JR函館本線",
+          "access": "JR大麻駅より徒歩15分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f010052",
+        "f010053"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010052",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1540000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src002"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010053",
+      "department_id": "d010121",
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 2590000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src002"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://nyushi.rakuno.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a010076",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://nyushi.rakuno.ac.jp/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010077",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://nyushi.rakuno.ac.jp/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010078",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://nyushi.rakuno.ac.jp/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010079",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人特別選抜・外国人留学生・編入学試験",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://nyushi.rakuno.ac.jp/",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "獣医師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010053",
+      "department_id": "d010121",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [
+      "獣医療・動物看護（就職率100%）",
+      "農業・食品・環境"
+    ],
+    "national_exam_results": [
+      {
+        "name": "獣医師国家試験（新卒）",
+        "year": 2026,
+        "examinees": 101,
+        "passers": 86,
+        "pass_rate": 85.1,
+        "source_id": "src004"
+      },
+      {
+        "name": "愛玩動物看護師国家試験（新卒）",
+        "year": 2026,
+        "examinees": 68,
+        "passers": 59,
+        "pass_rate": 86.8,
+        "source_id": "src004"
+      },
+      {
+        "name": "管理栄養士国家試験（新卒）",
+        "year": 2026,
+        "examinees": 38,
+        "passers": 25,
+        "pass_rate": 65.8,
+        "source_id": "src004"
+      }
+    ],
+    "source_ids": [
+      "src003",
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "酪農学園大学公式サイト",
+      "url": "https://www.rakuno.ac.jp/",
+      "publisher": "酪農学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学費 | 酪農学園大学受験生サイト",
+      "url": "https://nyushi.rakuno.ac.jp/guidance/tuition.html",
+      "publisher": "酪農学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "就職実績 | 酪農学園大学",
+      "url": "https://nyushi.rakuno.ac.jp/future/performance.html",
+      "publisher": "酪農学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "2025年度国家試験合格状況（2026-04-01） | 酪農学園大学",
+      "url": "https://nyushi.rakuno.ac.jp/archives/13367.html",
+      "publisher": "酪農学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "在籍学生総数は一次未確認のためnull（2026年度入学者644名）。学費は学類により1,540,000〜2,590,000円。 2025年度新卒国家試験合格率（獣医師85.1%・愛玩動物看護師86.8%・管理栄養士65.8%）を確認済。"
+  }
+}

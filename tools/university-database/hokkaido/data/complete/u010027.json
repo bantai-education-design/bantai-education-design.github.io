@@ -1,0 +1,397 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010027",
+  "id": "u010027",
+  "name": "札幌国際大学",
+  "name_kana": "さっぽろこくさいだいがく",
+  "name_en": "Sapporo International University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "札幌市清田区",
+  "operator": "学校法人札幌国際大学",
+  "founded_year": 1969,
+  "opened_year": 1993,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "人文（国際教養・心理）・観光・スポーツ人間の3学部と大学院3研究科を擁し、国際・観光・スポーツ・心理分野の実践教育を展開する私立大学。",
+  "official_url": "https://www.siu.ac.jp/",
+  "admissions_url": "https://www.siu.ac.jp/admission/",
+  "application_guidelines_url": "https://www.siu.ac.jp/upbeat/admission/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.siu.ac.jp/upbeat/",
+  "student_counts": {
+    "undergraduate": 1726,
+    "graduate": 53,
+    "other": null,
+    "total": 1779,
+    "as_of": null,
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "国際・語学",
+    "人文・心理・社会・福祉",
+    "スポーツ・健康",
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010068",
+      "name": "人文学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010037"
+      ],
+      "departments": [
+        {
+          "department_id": "d010142",
+          "name": "国際教養学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010143",
+          "name": "心理学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010069",
+      "name": "観光学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010037"
+      ],
+      "departments": [
+        {
+          "department_id": "d010144",
+          "name": "観光ビジネス学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010070",
+      "name": "スポーツ人間学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010037"
+      ],
+      "departments": [
+        {
+          "department_id": "d010145",
+          "name": "スポーツビジネス学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010146",
+          "name": "スポーツ指導学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010040",
+      "name": "地域社会研究科",
+      "campus_ids": [
+        "c010037"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010046",
+          "name": "地域社会専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g010041",
+      "name": "観光学研究科",
+      "campus_ids": [
+        "c010037"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010047",
+          "name": "観光学専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g010042",
+      "name": "心理学研究科",
+      "campus_ids": [
+        "c010037"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010048",
+          "name": "臨床心理学専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010037",
+      "name": "本部キャンパス",
+      "postal_code": "004-8602",
+      "prefecture": "北海道",
+      "municipality": "札幌市清田区",
+      "address": "北海道札幌市清田区清田4条1-4-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "福住",
+          "line": "札幌市営地下鉄東豊線",
+          "access": "バス乗車後徒歩5〜8分",
+          "walk_minutes": null
+        },
+        {
+          "station": "南郷18丁目",
+          "line": "札幌市営地下鉄東西線",
+          "access": "バス乗車後徒歩5〜8分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010068",
+        "f010069",
+        "f010070"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2023,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 230000,
+      "annual_tuition": 810000,
+      "facility_fee": 50000,
+      "other_fees": 108800,
+      "first_year_total": 1198800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.siu.ac.jp/upbeat/admission/",
+    "admissions_url": "https://www.siu.ac.jp/admission/",
+    "methods": [
+      {
+        "method_id": "a010094",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.siu.ac.jp/admission/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010095",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校制・公募制）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.siu.ac.jp/admission/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010096",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.siu.ac.jp/admission/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010097",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.siu.ac.jp/admission/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010098",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（課外活動・社会人・帰国子女・長期履修・秋期等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.siu.ac.jp/admission/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": 97.3,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "ANA新千歳空港",
+      "北海道旅客鉄道",
+      "北海道教育委員会",
+      "札幌市"
+    ],
+    "main_career_fields": [
+      "観光・航空・運輸",
+      "教育・公務員",
+      "心理・サービス"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src004",
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "札幌国際大学公式サイト",
+      "url": "https://www.siu.ac.jp/",
+      "publisher": "札幌国際大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "大学ポートレート 札幌国際大学（2026年データ）",
+      "url": "https://up-j.shigaku.go.jp/school/category06/00000000006401000.html",
+      "publisher": "日本私立学校振興・共済事業団",
+      "source_type": "official_organization",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費 | 札幌国際大学",
+      "url": "https://www.siu.ac.jp/upbeat/admission/tuition_fee/daigaku/",
+      "publisher": "札幌国際大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入試情報 | 札幌国際大学",
+      "url": "https://www.siu.ac.jp/admission/",
+      "publisher": "札幌国際大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "就職・資格取得実績DATA | 札幌国際大学",
+      "url": "https://www.siu.ac.jp/careersupport/data/",
+      "publisher": "札幌国際大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学生数は大学ポートレート2026年データ（具体基準月日未明記のためas_of=null）。学費ページは2023年4月入学実績表記。短期大学部は募集停止。 2025年度大学就職希望者内定率97.3%（291/299名）および2027年度入試方式を確認済。"
+  }
+}

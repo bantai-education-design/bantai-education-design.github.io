@@ -1,0 +1,358 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010037",
+  "id": "u010037",
+  "name": "北海道千歳リハビリテーション大学",
+  "name_kana": "ほっかいどうちとせりはびりてーしょんだいがく",
+  "name_en": "Hokkaido Chitose College of Rehabilitation",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "千歳市",
+  "operator": "学校法人淳心学園",
+  "founded_year": 2017,
+  "opened_year": 2017,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2017年開学。健康科学部リハビリテーション学科（理学療法学専攻・作業療法学専攻）を擁し、1年次からの少人数ゼミ教育と臨床実習により理学療法士・作業療法士を養成している。",
+  "official_url": "https://www.chitose-reha.ac.jp/",
+  "admissions_url": "https://www.chitose-reha.ac.jp/examination/",
+  "application_guidelines_url": "https://www.chitose-reha.ac.jp/examination/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.chitose-reha.ac.jp/examinee/",
+  "student_counts": {
+    "undergraduate": 375,
+    "graduate": 0,
+    "other": 0,
+    "total": 375,
+    "as_of": null,
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010086",
+      "name": "健康科学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010052"
+      ],
+      "departments": [
+        {
+          "department_id": "d010177",
+          "name": "リハビリテーション学科",
+          "academic_field_tags": [],
+          "programs": [
+            {
+              "program_id": "p010003",
+              "name": "理学療法学専攻",
+              "type": "major",
+              "academic_field_tags": [],
+              "source_id": "src003"
+            },
+            {
+              "program_id": "p010004",
+              "name": "作業療法学専攻",
+              "type": "major",
+              "academic_field_tags": [],
+              "source_id": "src003"
+            }
+          ],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c010052",
+      "name": "本部キャンパス",
+      "postal_code": "066-0055",
+      "prefecture": "北海道",
+      "municipality": "千歳市",
+      "address": "北海道千歳市里美2丁目10番",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "千歳",
+          "line": "JR千歳線",
+          "access": "千歳相互観光バス約22分「千歳リハ大学前」下車徒歩3分（無料スクールバスあり）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010086"
+      ],
+      "official_url": null,
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010086",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 1300000,
+      "facility_fee": null,
+      "other_fees": 50000,
+      "first_year_total": 1650000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src002"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.chitose-reha.ac.jp/examination/",
+    "admissions_url": "https://www.chitose-reha.ac.jp/examination/",
+    "methods": [
+      {
+        "method_id": "a010144",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（A・B・C）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.chitose-reha.ac.jp/examination/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a010145",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "指定校推薦型選抜・学校推薦型選抜（Ⅰ期・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.chitose-reha.ac.jp/examination/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a010146",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.chitose-reha.ac.jp/examination/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a010147",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.chitose-reha.ac.jp/examination/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a010148",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人特別選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.chitose-reha.ac.jp/examination/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "理学療法士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010086",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src003"
+    },
+    {
+      "name": "作業療法士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010086",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src003"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [
+      "北海道大学病院",
+      "手稲渓仁会病院",
+      "札幌渓仁会リハビリテーション病院",
+      "帯広厚生病院"
+    ],
+    "main_career_fields": [
+      "病院・リハビリテーション医療"
+    ],
+    "national_exam_results": [
+      {
+        "name": "理学療法士国家試験（第61回）",
+        "year": 2026,
+        "examinees": 73,
+        "passers": 73,
+        "pass_rate": 100.0,
+        "source_id": "src007"
+      },
+      {
+        "name": "作業療法士国家試験（第61回）",
+        "year": 2026,
+        "examinees": 18,
+        "passers": 18,
+        "pass_rate": 100.0,
+        "source_id": "src007"
+      }
+    ],
+    "source_ids": [
+      "src005",
+      "src006",
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "北海道千歳リハビリテーション大学公式サイト",
+      "url": "https://www.chitose-reha.ac.jp/",
+      "publisher": "北海道千歳リハビリテーション大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学費・アクセス案内 | 北海道千歳リハビリテーション大学",
+      "url": "https://www.chitose-reha.ac.jp/examination/tuition/",
+      "publisher": "北海道千歳リハビリテーション大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "情報公開 | 北海道千歳リハビリテーション大学",
+      "url": "https://www.chitose-reha.ac.jp/about/disclosure/",
+      "publisher": "北海道千歳リハビリテーション大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "大学ポートレート 北海道千歳リハビリテーション大学（2026年データ）",
+      "url": "https://up-j.shigaku.go.jp/school/category06/00000000013301000.html",
+      "publisher": "日本私立学校振興・共済事業団",
+      "source_type": "official_organization",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "入試概要 | 北海道千歳リハビリテーション大学",
+      "url": "https://www.chitose-reha.ac.jp/examination/",
+      "publisher": "北海道千歳リハビリテーション大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "第61回理学療法士・作業療法士国家試験結果（2026年3月）",
+      "url": "https://www.chitose-reha.ac.jp/news/uncategorized/18244/",
+      "publisher": "北海道千歳リハビリテーション大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "就職実績データ | 北海道千歳リハビリテーション大学",
+      "url": "https://www.chitose-reha.ac.jp/career/data/",
+      "publisher": "北海道千歳リハビリテーション大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学生数は大学ポートレート2026年データ（375人、基準月日未明記のためas_of=null）。大学院なし。 第61回（2026年3月発表）PT 100%（73/73）・OT 100%（18/18）および令和9年度入試方式を確認済。"
+  }
+}

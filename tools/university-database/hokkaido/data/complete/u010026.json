@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010026",
+  "id": "u010026",
+  "name": "北海道情報大学",
+  "name_kana": "ほっかいどうじょうほうだいがく",
+  "name_en": "Hokkaido Information University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "江別市",
+  "operator": "学校法人電子開発学園",
+  "founded_year": 1989,
+  "opened_year": 1989,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1989年開学のIT・情報系総合大学。総合情報・医療情報・情報メディアの3学部および通信教育部、大学院総合情報学研究科を擁する。",
+  "official_url": "https://www.do-johodai.ac.jp/",
+  "admissions_url": "https://www.do-johodai.ac.jp/examinee/examinfo/",
+  "application_guidelines_url": "https://www.do-johodai.ac.jp/examinee/examinfo/ap/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.do-johodai.ac.jp/examinee/opencampus/contact/",
+  "student_counts": {
+    "undergraduate": 1669,
+    "graduate": 14,
+    "other": 3238,
+    "total": 4921,
+    "as_of": "2025-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "情報・AI・工学",
+    "医療・看護・薬・保健",
+    "芸術・デザイン・音楽",
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010065",
+      "name": "総合情報学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010036"
+      ],
+      "departments": [
+        {
+          "department_id": "d010139",
+          "name": "総合情報学科（2026年改組・2027年情報理工学科開設予定・通信教育部併設）",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010066",
+      "name": "医療情報学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010036"
+      ],
+      "departments": [
+        {
+          "department_id": "d010140",
+          "name": "医療情報学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010067",
+      "name": "情報メディア学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010036"
+      ],
+      "departments": [
+        {
+          "department_id": "d010141",
+          "name": "情報メディア学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010039",
+      "name": "総合情報学研究科",
+      "campus_ids": [
+        "c010036"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010045",
+          "name": "総合情報学専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010036",
+      "name": "本部キャンパス",
+      "postal_code": "069-8585",
+      "prefecture": "北海道",
+      "municipality": "江別市",
+      "address": "北海道江別市西野幌59-2",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "野幌",
+          "line": "JR函館本線",
+          "access": "JR野幌駅よりバス約5分または徒歩約25分",
+          "walk_minutes": 25
+        }
+      ],
+      "faculty_ids": [
+        "f010065",
+        "f010066",
+        "f010067"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1020000,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1220000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 30000,
+      "annual_tuition": 120000,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 150000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.do-johodai.ac.jp/examinee/examinfo/ap/",
+    "admissions_url": "https://www.do-johodai.ac.jp/examinee/examinfo/",
+    "methods": [
+      {
+        "method_id": "a010089",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（通常枠・特定分野能力枠・起業スタートアップ枠）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.do-johodai.ac.jp/examinee/examinfo/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010090",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.do-johodai.ac.jp/examinee/examinfo/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010091",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.do-johodai.ac.jp/examinee/examinfo/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010092",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.do-johodai.ac.jp/examinee/examinfo/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010093",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜・3年次編入学選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.do-johodai.ac.jp/examinee/examinfo/",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": 96.3,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "日本IBMデジタルサービス",
+      "富士ソフト",
+      "HBA",
+      "クリプトン・フューチャー・メディア",
+      "北海道大学病院",
+      "JR北海道"
+    ],
+    "main_career_fields": [
+      "ICT・ソフトウェア",
+      "医療情報",
+      "流通・サービス"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src003",
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "北海道情報大学公式サイト",
+      "url": "https://www.do-johodai.ac.jp/",
+      "publisher": "北海道情報大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数・教員数（2025年5月1日現在・PDF）",
+      "url": "https://www.do-johodai.ac.jp/_cmswp/wp-content/uploads/info_StudentsPerTeacher2025.pdf",
+      "publisher": "北海道情報大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入試情報 | 北海道情報大学",
+      "url": "https://www.do-johodai.ac.jp/examinee/examinfo/",
+      "publisher": "北海道情報大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "就職データ | 北海道情報大学",
+      "url": "https://www.do-johodai.ac.jp/examinee/recruit/result_data/",
+      "publisher": "北海道情報大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学生数other=3,238は通信教育部正科生（通学学部1,669＋院14＋通信3,238＝4,921）。通学学費は学部により1,220,000〜1,320,000円（2027年度予定）。 令和7年度卒就職率96.3%および2027年度入試方式を確認済。 学費2：通信。"
+  }
+}

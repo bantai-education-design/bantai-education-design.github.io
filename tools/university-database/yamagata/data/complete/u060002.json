@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u060002",
+  "id": "u060002",
+  "name": "山形県立保健医療大学",
+  "name_kana": "やまがたけんりつほけんいりょうだいがく",
+  "name_en": "Yamagata Prefectural University of Health Sciences",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "山形県",
+  "municipality": "山形市",
+  "operator": "公立大学法人山形県立保健医療大学",
+  "founded_year": 1997,
+  "opened_year": 2000,
+  "founder": "山形県",
+  "philosophy": "幅広い教養と豊かな人間性を備え、高度な知識と技術で県民の健康と福祉の向上に寄与する専門職の育成",
+  "mission": "看護・理学療法・作業療法の専門教育と研究を地域に還元し、山形県の保健医療を支える。",
+  "history_summary": "1997年山形県立保健医療短期大学開学、2000年4年制大学開学、2004年大学院修士課程・2017年博士後期課程開設、2009年公立大学法人化。",
+  "feature_summary": "山形市上柳に看護・理学療法・作業療法の3学科と大学院博士後期課程までを擁する公立医療系大学。令和7年度卒就職率は3学科とも100.0%、第115回看護師国家試験98.4%など高い実績を維持している。",
+  "official_url": "https://www.yachts.ac.jp/",
+  "admissions_url": "https://www.yachts.ac.jp/admissions-info/",
+  "application_guidelines_url": "https://www.yachts.ac.jp/admission/faculty/overview/",
+  "brochure_request_url": "https://www.yachts.ac.jp/admission/faculty/overview/seikyu.html",
+  "open_campus_url": "https://www.yachts.ac.jp/admissions-info/",
+  "student_counts": {
+    "undergraduate": 417,
+    "graduate": 46,
+    "other": 0,
+    "total": 463,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・歯・リハ"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f060201",
+      "name": "保健医療学部",
+      "academic_field_tags": [
+        "医療・看護・薬・歯・リハ"
+      ],
+      "campus_ids": [
+        "c060201"
+      ],
+      "departments": [
+        {
+          "department_id": "d060201",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d060202",
+          "name": "理学療法学科",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d060203",
+          "name": "作業療法学科",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g060201",
+      "name": "保健医療学研究科",
+      "campus_ids": [
+        "c060201"
+      ],
+      "programs": [
+        {
+          "program_id": "gp060201",
+          "name": "保健医療学専攻（博士前期・博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c060201",
+      "name": "上柳キャンパス（本部）",
+      "postal_code": "990-2212",
+      "prefecture": "山形県",
+      "municipality": "山形市",
+      "address": "山形県山形市上柳260番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "南出羽駅",
+          "line": "JR奥羽本線",
+          "access": "JR南出羽駅から徒歩約10分（JR山形駅からバス約30分）",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [
+        "f060201"
+      ],
+      "official_url": "https://www.yachts.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f060201",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f060201",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 564000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1099800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.yachts.ac.jp/admission/faculty/overview/",
+    "admissions_url": "https://www.yachts.ac.jp/admissions-info/",
+    "methods": [
+      {
+        "method_id": "a060201",
+        "faculty_id": "f060201",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.yachts.ac.jp/admissions-info/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a060202",
+        "faculty_id": "f060201",
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜・総合型選抜（山形県内定着枠）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.yachts.ac.jp/admissions-info/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師（選択）・助産師（選択）国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": "f060201",
+      "department_id": "d060201",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "理学療法士国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": "f060201",
+      "department_id": "d060202",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "作業療法士国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": "f060201",
+      "department_id": "d060203",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第115回看護師国家試験",
+        "year": 2026,
+        "examinees": 64,
+        "passers": 63,
+        "pass_rate": 98.4,
+        "source_id": "src004"
+      },
+      {
+        "name": "第112回保健師国家試験（全体）",
+        "year": 2026,
+        "examinees": 57,
+        "passers": 47,
+        "pass_rate": 82.5,
+        "source_id": "src004"
+      },
+      {
+        "name": "第61回理学療法士国家試験",
+        "year": 2026,
+        "examinees": 19,
+        "passers": 18,
+        "pass_rate": 94.7,
+        "source_id": "src004"
+      },
+      {
+        "name": "第61回作業療法士国家試験",
+        "year": 2026,
+        "examinees": 17,
+        "passers": 16,
+        "pass_rate": 94.1,
+        "source_id": "src004"
+      }
+    ],
+    "source_ids": [
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "山形県立保健医療大学 公式サイト",
+      "url": "https://www.yachts.ac.jp/",
+      "publisher": "公立大学法人山形県立保健医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "大学ポートレート（山形県立保健医療大学・2026年5月1日）",
+      "url": "https://portraits.niad.ac.jp/univ/outline/1122/1122.html",
+      "publisher": "独立行政法人大学改革支援・学位授与機構",
+      "source_type": "official_organization",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "授業料・入学料 | 山形県立保健医療大学",
+      "url": "https://www.yachts.ac.jp/admission/tuition/",
+      "publisher": "公立大学法人山形県立保健医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "令和7年度就職・進学状況および国家試験実績 | 山形県立保健医療大学",
+      "url": "https://www.yachts.ac.jp/life/employment/hts.ac.jp/life/media-download/3212/a44fc7eb78d122e0/",
+      "publisher": "公立大学法人山形県立保健医療大学",
+      "source_type": "official_university",
+      "published_at": "2026-03-31",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F106210101183。入学料は県内者282,000円（初年度817,800円）・県外者564,000円（初年度1,099,800円、別途後援会費20,000円等）。第109回助産師国試最新値は未確認。"
+  }
+}

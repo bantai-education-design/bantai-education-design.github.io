@@ -1,0 +1,366 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u060004",
+  "id": "u060004",
+  "name": "東北公益文科大学",
+  "name_kana": "とうほくこうえきぶんかだいがく",
+  "name_en": "Tohoku University of Community Service and Science",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "山形県",
+  "municipality": "酒田市",
+  "operator": "公立大学法人東北公益文科大学",
+  "founded_year": 2000,
+  "opened_year": 2001,
+  "founder": "学校法人東北公益文科大学（2026年4月1日公立大学法人へ移行）",
+  "philosophy": "知を咲かす（人材育成）・知を結ぶ（公益学の確立）・知をひらく（地域共創）",
+  "mission": "「公益」を冠する日本初の大学として、庄内・東北を拠点に持続可能な地域社会と国際共生を担う人材を育成する。",
+  "history_summary": "2001年酒田市に公設民営の私立大学として開学。2005年修士課程・2007年博士後期課程開設。2026年4月1日付で公立大学法人東北公益文科大学へ移行し、同時に国際学部国際コミュニケーション学科を新設。",
+  "feature_summary": "2026年4月に公立大学法人化し、公益学部に加え国際学部を新設した庄内地域の公立大学。酒田（学部）・鶴岡（大学院）の2キャンパスを展開し、令和7年度卒就職率97.7%を達成している。",
+  "official_url": "https://www.koeki-u.ac.jp/",
+  "admissions_url": "https://www.koeki-u.ac.jp/site/admissions/entrance-examination-outline.html",
+  "application_guidelines_url": "https://www.koeki-u.ac.jp/uploaded/library/27gakuseiboshu-yoko.pdf",
+  "brochure_request_url": "https://www.koeki-u.ac.jp/site/admissions/shiryoseikyu.html",
+  "open_campus_url": "https://www.koeki-u.ac.jp/site/admissions/entrance-examination-outline.html",
+  "student_counts": {
+    "undergraduate": 918,
+    "graduate": 12,
+    "other": 0,
+    "total": 930,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "人文・心理・社会・福祉",
+    "国際・語学",
+    "工学・建築・情報・データ"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f060401",
+      "name": "公益学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "人文・心理・社会・福祉",
+        "工学・建築・情報・データ"
+      ],
+      "campus_ids": [
+        "c060401"
+      ],
+      "departments": [
+        {
+          "department_id": "d060401",
+          "name": "公益学科（経済・経営／政策／地域福祉／観光・まちづくり／メディア情報の5コース）",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f060402",
+      "name": "国際学部",
+      "academic_field_tags": [
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c060401"
+      ],
+      "departments": [
+        {
+          "department_id": "d060402",
+          "name": "国際コミュニケーション学科（2026年4月新設）",
+          "academic_field_tags": [
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g060401",
+      "name": "公益学研究科",
+      "campus_ids": [
+        "c060402"
+      ],
+      "programs": [
+        {
+          "program_id": "gp060401",
+          "name": "公益学専攻（修士課程）・公益学研究専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c060401",
+      "name": "酒田キャンパス（本部・学部）",
+      "postal_code": "998-8580",
+      "prefecture": "山形県",
+      "municipality": "酒田市",
+      "address": "山形県酒田市飯森山三丁目5番地の1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "酒田駅",
+          "line": "JR羽越本線",
+          "access": "JR酒田駅から酒田市福祉乗合バス「酒田駅大学線」利用",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f060401",
+        "f060402"
+      ],
+      "official_url": "https://www.koeki-u.ac.jp/site/about-us/access.html",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c060402",
+      "name": "鶴岡キャンパス（大学院）",
+      "postal_code": "997-0035",
+      "prefecture": "山形県",
+      "municipality": "鶴岡市",
+      "address": "山形県鶴岡市馬場町14番1号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "鶴岡駅",
+          "line": "JR羽越本線",
+          "access": "JR鶴岡駅から庄内交通バス「致道博物館」下車",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.koeki-u.ac.jp/site/about-us/access.html",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 564000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1099800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.koeki-u.ac.jp/site/admissions/application.html",
+    "application_guidelines_url": "https://www.koeki-u.ac.jp/uploaded/library/27gakuseiboshu-yoko.pdf",
+    "admissions_url": "https://www.koeki-u.ac.jp/site/admissions/entrance-examination-outline.html",
+    "methods": [
+      {
+        "method_id": "a060401",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": 110,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.koeki-u.ac.jp/uploaded/library/2027nyugakushasenbatsu-guide.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a060402",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（山形県内枠・庄内枠含む）",
+        "quota": 100,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.koeki-u.ac.jp/uploaded/library/2027nyugakushasenbatsu-guide.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a060403",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜・特別選抜（社会人・帰国生・留学生・編入）",
+        "quota": 25,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.koeki-u.ac.jp/uploaded/library/2027nyugakushasenbatsu-guide.pdf",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "社会福祉士国家試験受験資格、中学校教諭一種（社会・英語）、高等学校教諭一種（公民・地歴・英語）",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 97.7,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 2.6,
+    "main_employers": [
+      "山形県",
+      "酒田市",
+      "鶴岡市",
+      "OKIサーキットテクノロジー",
+      "山形銀行",
+      "荘内銀行"
+    ],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第38回社会福祉士国家試験（現役）",
+        "year": 2026,
+        "examinees": 16,
+        "passers": 11,
+        "pass_rate": 68.8,
+        "source_id": "src005"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "東北公益文科大学 公式サイト（2026年4月公立化）",
+      "url": "https://www.koeki-u.ac.jp/",
+      "publisher": "公立大学法人東北公益文科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "令和7年度事業報告・学生数（2026年5月1日現在） | 東北公益文科大学",
+      "url": "https://www.koeki-u.ac.jp/site/about-us/financial-report-r7.html",
+      "publisher": "公立大学法人東北公益文科大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費・奨学制度 | 東北公益文科大学",
+      "url": "https://www.koeki-u.ac.jp/site/admissions/syonendogakuno.html",
+      "publisher": "公立大学法人東北公益文科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "2027年度入学者選抜ガイド | 東北公益文科大学",
+      "url": "https://www.koeki-u.ac.jp/uploaded/library/2027nyugakushasenbatsu-guide.pdf",
+      "publisher": "公立大学法人東北公益文科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "進路状況・国家試験合格実績 | 東北公益文科大学",
+      "url": "https://www.koeki-u.ac.jp/site/student/shinro-jyokyo.html",
+      "publisher": "公立大学法人東北公益文科大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "文部科学省 学校コード一覧（2026年5月20日更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F106210000014（2026年4月1日公立大学法人化に伴い旧私立コードF106310101216から変更）。同時に国際学部国際コミュニケーション学科を新設。入学金は県内者282,000円（初年度817,800円）・県外者564,000円（初年度1,099,800円）。"
+  }
+}

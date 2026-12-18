@@ -1,0 +1,387 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010034",
+  "id": "u010034",
+  "name": "札幌大谷大学",
+  "name_kana": "さっぽろおおたにだいがく",
+  "name_en": "Sapporo Otani University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "札幌市東区",
+  "operator": "学校法人札幌大谷学園",
+  "founded_year": 1906,
+  "opened_year": 2006,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1906年創立の北海女学校を源流とし、2026年度現在は芸術学部（音楽・美術）と社会学部を擁する。2027年4月に「札幌芸術大学」へ名称変更し、芸術学部へデザイン学科を新設予定（社会学部地域社会学科は募集停止予定）。",
+  "official_url": "https://www.sapporo-otani.ac.jp/",
+  "admissions_url": "https://www.sapporo-otani.ac.jp/admission/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.sapporo-otani.ac.jp/oc/tour/",
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": 0,
+    "other": null,
+    "total": 716,
+    "as_of": null,
+    "source_id": "src006"
+  },
+  "academic_field_tags": [
+    "芸術・デザイン・音楽",
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010080",
+      "name": "芸術学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010047"
+      ],
+      "departments": [
+        {
+          "department_id": "d010163",
+          "name": "音楽学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010164",
+          "name": "美術学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010081",
+      "name": "社会学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010047"
+      ],
+      "departments": [
+        {
+          "department_id": "d010165",
+          "name": "地域社会学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c010047",
+      "name": "本部キャンパス",
+      "postal_code": "065-8567",
+      "prefecture": "北海道",
+      "municipality": "札幌市東区",
+      "address": "北海道札幌市東区北16条東9丁目1番1号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "東区役所前",
+          "line": "札幌市営地下鉄東豊線",
+          "access": "2・3番出口より徒歩7分",
+          "walk_minutes": 7
+        },
+        {
+          "station": "環状通東",
+          "line": "札幌市営地下鉄東豊線",
+          "access": "1番出口より徒歩7分",
+          "walk_minutes": 7
+        }
+      ],
+      "faculty_ids": [
+        "f010080",
+        "f010081"
+      ],
+      "official_url": null,
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010080",
+      "department_id": "d010164",
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 900000,
+      "facility_fee": null,
+      "other_fees": 423960,
+      "first_year_total": 1523960,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010081",
+      "department_id": "d010165",
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 700000,
+      "facility_fee": null,
+      "other_fees": 273960,
+      "first_year_total": 1173960,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.sapporo-otani.ac.jp/admission/",
+    "methods": [
+      {
+        "method_id": "a010129",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sapporo-otani.ac.jp/admission/",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a010130",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校制・公募制・特別指定校）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sapporo-otani.ac.jp/admission/",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a010131",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（対面・オンライン等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sapporo-otani.ac.jp/admission/",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a010132",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.sapporo-otani.ac.jp/admission/",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a010133",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "自己推薦型選抜等",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sapporo-otani.ac.jp/admission/",
+        "source_id": "src007"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校・高等学校教諭一種免許状（音楽・美術・社会／公民）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 96.0,
+    "employment_rate_as_of": "2025-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "札幌交響楽団",
+      "北海道庁",
+      "札幌市役所",
+      "北海道銀行",
+      "北洋銀行"
+    ],
+    "main_career_fields": [
+      "音楽・芸術・デザイン",
+      "教育・公務員",
+      "金融・一般企業"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src007",
+      "src008",
+      "src009"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "札幌大谷大学公式サイト",
+      "url": "https://www.sapporo-otani.ac.jp/",
+      "publisher": "札幌大谷大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "札幌芸術大学公式サイト（2027年4月名称変更予定）",
+      "url": "https://www.satsugei.ac.jp/",
+      "publisher": "学校法人札幌大谷学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "アクセス | 札幌大谷大学",
+      "url": "https://www.sapporo-otani.ac.jp/access/",
+      "publisher": "札幌大谷大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "美術学科 学費 | 札幌大谷大学",
+      "url": "https://www.sapporo-otani.ac.jp/department/art/admission/tuition/",
+      "publisher": "札幌大谷大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "地域社会学科 学費 | 札幌大谷大学",
+      "url": "https://www.sapporo-otani.ac.jp/department/society/admission/tuition/",
+      "publisher": "札幌大谷大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "大学ポートレート 札幌大谷大学（2026年データ）",
+      "url": "https://up-j.shigaku.go.jp/school/category06/00000000007401000.html",
+      "publisher": "日本私立学校振興・共済事業団",
+      "source_type": "official_organization",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "学科別入試情報 | 札幌大谷大学",
+      "url": "https://www.sapporo-otani.ac.jp/admission/",
+      "publisher": "札幌大谷大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "就職率推移（2024年度・PDF） | 札幌大谷大学",
+      "url": "https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/career/employment/employment_rate_2024.pdf",
+      "publisher": "札幌大谷大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src009",
+      "title": "過去の主な就職先 | 札幌大谷大学",
+      "url": "https://www.sapporo-otani.ac.jp/career/employment/",
+      "publisher": "札幌大谷大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2027年4月「札幌芸術大学」へ名称変更・デザイン学科新設予定（社会学部地域社会学科は廃止・募集停止予定）。音楽学科2026年度学費は未確認。大学院なし。 2024年度学部計就職率96.0%（音楽100%・美術93.0%・地域社会100%）および入試方式を確認済。"
+  }
+}

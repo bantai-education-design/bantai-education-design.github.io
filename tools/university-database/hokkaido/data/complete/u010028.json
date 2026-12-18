@@ -1,0 +1,376 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010028",
+  "id": "u010028",
+  "name": "北翔大学",
+  "name_kana": "ほくしょうだいがく",
+  "name_en": "Hokusho University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "江別市",
+  "operator": "学校法人北翔大学",
+  "founded_year": 1939,
+  "opened_year": 1997,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "生涯スポーツ学部・教育文化学部の2学部と大学院3研究科を江別本部および札幌円山の2キャンパスで展開する私立大学。",
+  "official_url": "https://www.hokusho-u.ac.jp/",
+  "admissions_url": "https://www.hokusho-u.ac.jp/admission/exam_info/",
+  "application_guidelines_url": "https://www.hokusho-u.ac.jp/admission/web_entry/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 2045,
+    "graduate": 37,
+    "other": null,
+    "total": 2082,
+    "as_of": null,
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "スポーツ・健康",
+    "教育・保育・子ども",
+    "芸術・デザイン・音楽",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010071",
+      "name": "生涯スポーツ学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010038"
+      ],
+      "departments": [
+        {
+          "department_id": "d010147",
+          "name": "生涯スポーツ学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010072",
+      "name": "教育文化学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010038"
+      ],
+      "departments": [
+        {
+          "department_id": "d010148",
+          "name": "教育学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010149",
+          "name": "芸術学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010150",
+          "name": "心理カウンセリング学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010043",
+      "name": "生涯スポーツ学研究科",
+      "campus_ids": [
+        "c010038"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010049",
+          "name": "生涯スポーツ学専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g010044",
+      "name": "生涯学習学研究科",
+      "campus_ids": [
+        "c010038"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010050",
+          "name": "生涯学習学専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g010045",
+      "name": "臨床心理学研究科",
+      "campus_ids": [
+        "c010038"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010051",
+          "name": "臨床心理学専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010038",
+      "name": "本部キャンパス",
+      "postal_code": "069-8511",
+      "prefecture": "北海道",
+      "municipality": "江別市",
+      "address": "北海道江別市文京台23",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "大麻",
+          "line": "JR函館本線",
+          "access": "JR大麻駅より徒歩15分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f010071",
+        "f010072"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c010039",
+      "name": "札幌円山キャンパス",
+      "postal_code": "064-0801",
+      "prefecture": "北海道",
+      "municipality": "札幌市中央区",
+      "address": "北海道札幌市中央区南1条西22-1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "円山公園",
+          "line": "札幌市営地下鉄東西線",
+          "access": "円山公園駅より徒歩圏内",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 310000,
+      "annual_tuition": 850000,
+      "facility_fee": 250000,
+      "other_fees": null,
+      "first_year_total": 1410000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.hokusho-u.ac.jp/admission/web_entry/",
+    "admissions_url": "https://www.hokusho-u.ac.jp/admission/exam_info/",
+    "methods": [
+      {
+        "method_id": "a010099",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜制度",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hokusho-u.ac.jp/admission/exam_info/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010100",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜制度",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hokusho-u.ac.jp/admission/exam_info/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010101",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜制度",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hokusho-u.ac.jp/admission/exam_info/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010102",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜制度",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.hokusho-u.ac.jp/admission/exam_info/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010103",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜入学制度",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hokusho-u.ac.jp/admission/exam_info/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [
+      "公立学校教員（令和8年度採用合格170名）",
+      "スポーツ・保育・芸術"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "北翔大学公式サイト",
+      "url": "https://www.hokusho-u.ac.jp/",
+      "publisher": "北翔大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "大学ポートレート 北翔大学（2026年データ）",
+      "url": "https://up-j.shigaku.go.jp/school/category06/00000000006501000.html",
+      "publisher": "日本私立学校振興・共済事業団",
+      "source_type": "official_organization",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費 | 北翔大学",
+      "url": "https://www.hokusho-u.ac.jp/admission/fee/fee_01/",
+      "publisher": "北翔大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入試情報 | 北翔大学",
+      "url": "https://www.hokusho-u.ac.jp/admission/exam_info/",
+      "publisher": "北翔大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学生数は大学ポートレート2026年データ（基準月日未明記のためas_of=null）。学費は2027年度初年度計1,410,000円を確認済。 2027年度入試方式および令和8年度公立学校教員採用合格170名を確認済（就職率%はPDF未取得のためnull）。"
+  }
+}

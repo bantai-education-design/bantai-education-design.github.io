@@ -1,0 +1,474 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u020010",
+  "id": "u020010",
+  "name": "弘前学院大学",
+  "name_kana": "ひろさきがくいんだいがく",
+  "name_en": "Hirosaki Gakuin University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "青森県",
+  "municipality": "弘前市",
+  "operator": "学校法人弘前学院",
+  "founded_year": 1886,
+  "opened_year": 1971,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1886年創立のキリスト教主義学校を源流とし、弘前市に本部を置く私立大学。文学部・社会福祉学部・看護学部の3学部と2大学院研究科を擁し、人文・福祉・看護分野の少人数教育を展開している。",
+  "official_url": "https://www.hirogaku.ac.jp/",
+  "admissions_url": "https://www.hirogaku.ac.jp/admissions/",
+  "application_guidelines_url": "https://www.hirogaku.ac.jp/admissions/boshuyoko/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.hirogaku.ac.jp/admissions/open_campus/",
+  "student_counts": {
+    "undergraduate": 512,
+    "graduate": 3,
+    "other": 0,
+    "total": 515,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "国際・語学",
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f021001",
+      "name": "文学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉",
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c021001"
+      ],
+      "departments": [
+        {
+          "department_id": "d021001",
+          "name": "英語・英米文学科",
+          "academic_field_tags": [
+            "国際・語学",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        },
+        {
+          "department_id": "d021002",
+          "name": "日本語・日本文学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "faculty_id": "f021002",
+      "name": "社会福祉学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c021001"
+      ],
+      "departments": [
+        {
+          "department_id": "d021003",
+          "name": "社会福祉学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "faculty_id": "f021003",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c021001"
+      ],
+      "departments": [
+        {
+          "department_id": "d021004",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g021001",
+      "name": "文学研究科",
+      "campus_ids": [
+        "c021001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp021001",
+          "name": "日本文学専攻",
+          "course_type": "master",
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "graduate_school_id": "g021002",
+      "name": "社会福祉学研究科",
+      "campus_ids": [
+        "c021001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp021002",
+          "name": "人間福祉専攻",
+          "course_type": "master",
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c021001",
+      "name": "本部キャンパス",
+      "postal_code": "036-8577",
+      "prefecture": "青森県",
+      "municipality": "弘前市",
+      "address": "青森県弘前市大字稔町13-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f021001",
+        "f021002",
+        "f021003"
+      ],
+      "official_url": "https://www.hirogaku.ac.jp/about/access/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f021001",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 280000,
+      "annual_tuition": null,
+      "facility_fee": 280000,
+      "other_fees": null,
+      "first_year_total": 1210000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f021002",
+      "department_id": "d021003",
+      "program_id": null,
+      "admission_fee": 280000,
+      "annual_tuition": null,
+      "facility_fee": 280000,
+      "other_fees": null,
+      "first_year_total": 1260000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f021003",
+      "department_id": "d021004",
+      "program_id": null,
+      "admission_fee": 280000,
+      "annual_tuition": null,
+      "facility_fee": 280000,
+      "other_fees": null,
+      "first_year_total": 1460000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.hirogaku.ac.jp/admissions/boshuyoko/",
+    "admissions_url": "https://www.hirogaku.ac.jp/admissions/",
+    "methods": [
+      {
+        "method_id": "a021001",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（未来デザイン入試Ⅰ〜Ⅳ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hirogaku.ac.jp/admissions/boshuyoko/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a021002",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（Ⅰ〜Ⅲ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hirogaku.ac.jp/admissions/boshuyoko/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a021003",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般入試（Ⅰ・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hirogaku.ac.jp/admissions/boshuyoko/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a021004",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "一般入試（共通テスト利用 A・B・C日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.hirogaku.ac.jp/admissions/boshuyoko/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a021005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別入試（社会人・帰国子女・編入・転入・外国人留学生）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hirogaku.ac.jp/admissions/boshuyoko/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f021003",
+      "department_id": "d021004",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "保健師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f021003",
+      "department_id": "d021004",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "社会福祉士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f021002",
+      "department_id": "d021003",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "精神保健福祉士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f021002",
+      "department_id": "d021003",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": 93.3,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 84.9,
+        "source_id": "src006"
+      },
+      {
+        "name": "保健師国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 62.5,
+        "source_id": "src006"
+      },
+      {
+        "name": "社会福祉士国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 63.6,
+        "source_id": "src006"
+      },
+      {
+        "name": "精神保健福祉士国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 77.8,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "弘前学院大学 公式サイト",
+      "url": "https://www.hirogaku.ac.jp/",
+      "publisher": "学校法人弘前学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "令和8年5月1日 学生数PDF",
+      "url": "https://www.hirogaku.ac.jp/wp-content/uploads/2026/05/4_R80501.pdf",
+      "publisher": "学校法人弘前学院",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学部・大学院 | 弘前学院大学",
+      "url": "https://www.hirogaku.ac.jp/course/",
+      "publisher": "学校法人弘前学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "学費・奨学金 | 弘前学院大学",
+      "url": "https://www.hirogaku.ac.jp/support/college_life/school-fees/",
+      "publisher": "学校法人弘前学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "募集要項 | 弘前学院大学",
+      "url": "https://www.hirogaku.ac.jp/admissions/boshuyoko/",
+      "publisher": "学校法人弘前学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "進路・就職状況（令和8年5月1日公表）",
+      "url": "https://www.hirogaku.ac.jp/wp-content/uploads/2026/05/8_R80501.pdf",
+      "publisher": "学校法人弘前学院",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費は諸会費（10万円程度）別途。最寄駅・アクセス詳細と主な就職先は今後の追記対象。"
+  }
+}

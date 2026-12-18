@@ -1,0 +1,330 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010004",
+  "id": "u010004",
+  "name": "小樽商科大学",
+  "name_kana": "おたるしょうかだいがく",
+  "name_en": "Otaru University of Commerce",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "小樽市",
+  "operator": "国立大学法人北海道国立大学機構",
+  "founded_year": 1911,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1911年創立の小樽高等商業学校を前身とし、北海道国立大学機構を構成する国立社会科学系単科大学。商学部（昼間・夜間主の4学科）および大学院商学研究科（アントレプレナーシップ専攻専門職含む）を擁する。",
+  "official_url": "https://www.otaru-uc.ac.jp/",
+  "admissions_url": "https://nyushi.otaru-uc.ac.jp/",
+  "application_guidelines_url": "https://nyushi.otaru-uc.ac.jp/examination/guideline/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://nyushi.otaru-uc.ac.jp/examination/opencampus/",
+  "student_counts": {
+    "undergraduate": 2243,
+    "graduate": 92,
+    "other": null,
+    "total": 2335,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "情報・AI・工学",
+    "国際・語学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010015",
+      "name": "商学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010009"
+      ],
+      "departments": [
+        {
+          "department_id": "d010037",
+          "name": "経済学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010038",
+          "name": "商学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010039",
+          "name": "企業法学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010040",
+          "name": "社会情報学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010004",
+      "name": "商学研究科",
+      "campus_ids": [
+        "c010009"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010004",
+          "name": "現代商学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp010005",
+          "name": "アントレプレナーシップ専攻",
+          "course_type": "professional",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010009",
+      "name": "本部キャンパス",
+      "postal_code": "047-8501",
+      "prefecture": "北海道",
+      "municipality": "小樽市",
+      "address": "北海道小樽市緑3-5-21",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "小樽",
+          "line": "JR函館本線",
+          "access": "JR小樽駅よりバスまたは徒歩",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010015"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010015",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": null,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://nyushi.otaru-uc.ac.jp/examination/guideline/",
+    "admissions_url": "https://nyushi.otaru-uc.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a010012",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（昼間前期・後期／夜間主前期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://nyushi.otaru-uc.ac.jp/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a010013",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（昼間・夜間主）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://nyushi.otaru-uc.ac.jp/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a010014",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "グローカル総合入試",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://nyushi.otaru-uc.ac.jp/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a010015",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人・帰国子女・私費外国人・再入学",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://nyushi.otaru-uc.ac.jp/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": 98.8,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "東日本電信電話",
+      "NTTデータ",
+      "北海道銀行",
+      "北洋銀行",
+      "アクセンチュア",
+      "札幌市"
+    ],
+    "main_career_fields": [
+      "金融・保険",
+      "情報通信",
+      "公務員",
+      "コンサル・商社"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005",
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "教育情報 | 小樽商科大学",
+      "url": "https://www.otaru-uc.ac.jp/summary/education_info/",
+      "publisher": "小樽商科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "令和8年度自己点検評価（PDF） | 小樽商科大学",
+      "url": "https://www.otaru-uc.ac.jp/wp-content/uploads/2026/11/R8jikotenken2.pdf",
+      "publisher": "小樽商科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "オープンキャンパス | 小樽商科大学",
+      "url": "https://nyushi.otaru-uc.ac.jp/examination/opencampus/",
+      "publisher": "小樽商科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "大学の概要 | 北海道国立大学機構",
+      "url": "https://www.nuc-hokkaido.ac.jp/university/",
+      "publisher": "国立大学法人北海道国立大学機構",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "入試情報・募集要項 | 小樽商科大学",
+      "url": "https://nyushi.otaru-uc.ac.jp/examination/guideline/",
+      "publisher": "小樽商科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "キャリア支援・就職実績 | 小樽商科大学",
+      "url": "https://nyushi.otaru-uc.ac.jp/career/careersupport/",
+      "publisher": "小樽商科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "昼間標準学費・2026-05-01学生数を確認済。夜間主・専門職学費、バス所要分数、資格一覧は未確認。 2025年度就職内定率98.8%（昼間98.6%・夜間主100.0%）および令和9年度入試方式を確認済。"
+  }
+}

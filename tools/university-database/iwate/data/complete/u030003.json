@@ -1,0 +1,560 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u030003",
+  "id": "u030003",
+  "name": "岩手医科大学",
+  "name_kana": "いわていかだいがく",
+  "name_en": "Iwate Medical University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岩手県",
+  "municipality": "紫波郡矢巾町",
+  "operator": "学校法人岩手医科大学",
+  "founded_year": 1897,
+  "opened_year": 1947,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "岩手県矢巾町に本部・附属病院本院・医歯薬看の4学部を集約する医療系総合大学。同一キャンパスでの多職種連携教育と先端臨床実習を通じ、北東北の高度医療・地域医療を担う医療専門職を育成している。",
+  "official_url": "https://www.iwate-med.ac.jp/",
+  "admissions_url": "https://www.iwate-med.ac.jp/admission/",
+  "application_guidelines_url": "https://www.iwate-med.ac.jp/admission/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.iwate-med.ac.jp/news/n3-event/260722-nyushi/",
+  "student_counts": {
+    "undergraduate": 1579,
+    "graduate": 150,
+    "other": 0,
+    "total": 1729,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f030301",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c030301"
+      ],
+      "departments": [
+        {
+          "department_id": "d030301",
+          "name": "医学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f030302",
+      "name": "歯学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c030301"
+      ],
+      "departments": [
+        {
+          "department_id": "d030302",
+          "name": "歯学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f030303",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c030301"
+      ],
+      "departments": [
+        {
+          "department_id": "d030303",
+          "name": "薬学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f030304",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c030301"
+      ],
+      "departments": [
+        {
+          "department_id": "d030304",
+          "name": "看護学科（4年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g030301",
+      "name": "医学研究科",
+      "campus_ids": [
+        "c030301",
+        "c030302"
+      ],
+      "programs": [
+        {
+          "program_id": "gp030301",
+          "name": "修士課程・博士課程",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g030302",
+      "name": "歯学研究科",
+      "campus_ids": [
+        "c030301"
+      ],
+      "programs": [
+        {
+          "program_id": "gp030302",
+          "name": "博士課程",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g030303",
+      "name": "薬学研究科",
+      "campus_ids": [
+        "c030301"
+      ],
+      "programs": [
+        {
+          "program_id": "gp030303",
+          "name": "博士課程",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c030301",
+      "name": "矢巾キャンパス（本部）",
+      "postal_code": "028-3694",
+      "prefecture": "岩手県",
+      "municipality": "紫波郡矢巾町",
+      "address": "岩手県紫波郡矢巾町医大通一丁目1番1号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "矢幅駅",
+          "line": "JR東北本線",
+          "access": "徒歩約15分（または岩手県交通バス「医大矢巾キャンパス」下車）",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f030301",
+        "f030302",
+        "f030303",
+        "f030304"
+      ],
+      "official_url": "https://www.iwate-med.ac.jp/library/acc2.html",
+      "source_id": "src004"
+    },
+    {
+      "campus_id": "c030302",
+      "name": "内丸キャンパス",
+      "postal_code": "020-8505",
+      "prefecture": "岩手県",
+      "municipality": "盛岡市",
+      "address": "岩手県盛岡市内丸19番1号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "盛岡駅",
+          "line": "JR・IGR",
+          "access": "バスで「中央通1丁目」または「バスセンター」方面下車",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.iwate-med.ac.jp/school_life/campus/uchimaru-campus/",
+      "source_id": "src004"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f030301",
+      "department_id": "d030301",
+      "program_id": null,
+      "admission_fee": 2000000,
+      "annual_tuition": 2500000,
+      "facility_fee": 1000000,
+      "other_fees": 3500000,
+      "first_year_total": 9000000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f030302",
+      "department_id": "d030302",
+      "program_id": null,
+      "admission_fee": 600000,
+      "annual_tuition": 2500000,
+      "facility_fee": 1000000,
+      "other_fees": 2000000,
+      "first_year_total": 6100000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f030303",
+      "department_id": "d030303",
+      "program_id": null,
+      "admission_fee": 350000,
+      "annual_tuition": 1300000,
+      "facility_fee": 400000,
+      "other_fees": 125000,
+      "first_year_total": 2175000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f030304",
+      "department_id": "d030304",
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 1000000,
+      "facility_fee": 250000,
+      "other_fees": 150000,
+      "first_year_total": 1650000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.iwate-med.ac.jp/admission/",
+    "admissions_url": "https://www.iwate-med.ac.jp/admission/",
+    "methods": [
+      {
+        "method_id": "a030301",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.iwate-med.ac.jp/admission/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a030302",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.iwate-med.ac.jp/admission/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a030303",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（歯学部・看護学部）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.iwate-med.ac.jp/admission/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a030304",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.iwate-med.ac.jp/admission/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a030305",
+        "faculty_id": "f030302",
+        "department_id": "d030302",
+        "program_id": null,
+        "category": "special",
+        "name": "編入学者選抜（歯学部等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.iwate-med.ac.jp/admission/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "医師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f030301",
+      "department_id": "d030301",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "歯科医師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f030302",
+      "department_id": "d030302",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "薬剤師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f030303",
+      "department_id": "d030303",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "看護師・保健師・助産師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f030304",
+      "department_id": "d030304",
+      "program_id": null,
+      "condition": "保健師・助産師は選択制",
+      "source_id": "src004"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "医師国家試験（第120回・新卒）",
+        "year": 2026,
+        "examinees": 136,
+        "passers": 126,
+        "pass_rate": 92.6,
+        "source_id": "src004"
+      },
+      {
+        "name": "歯科医師国家試験（第119回・新卒）",
+        "year": 2026,
+        "examinees": 46,
+        "passers": 30,
+        "pass_rate": 65.2,
+        "source_id": "src004"
+      },
+      {
+        "name": "薬剤師国家試験（第111回・新卒）",
+        "year": 2026,
+        "examinees": 30,
+        "passers": 24,
+        "pass_rate": 80.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "看護師国家試験（第115回・新卒）",
+        "year": 2026,
+        "examinees": 89,
+        "passers": 87,
+        "pass_rate": 97.7,
+        "source_id": "src004"
+      },
+      {
+        "name": "保健師国家試験（第112回・新卒）",
+        "year": 2026,
+        "examinees": 20,
+        "passers": 18,
+        "pass_rate": 90.0,
+        "source_id": "src004"
+      },
+      {
+        "name": "助産師国家試験（第109回・新卒）",
+        "year": 2026,
+        "examinees": 10,
+        "passers": 10,
+        "pass_rate": 100.0,
+        "source_id": "src004"
+      }
+    ],
+    "source_ids": [
+      "src004",
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "岩手医科大学 公式サイト",
+      "url": "https://www.iwate-med.ac.jp/",
+      "publisher": "学校法人岩手医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "令和8年度 学生数等情報公表PDF",
+      "url": "https://www.iwate-med.ac.jp/wp/wp-content/uploads/2026/09/e362dc09cb80ab83d27efc9675b59808-5.pdf",
+      "publisher": "学校法人岩手医科大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "岩手医科大学学則 別表第2（学費）",
+      "url": "https://www.iwate-med.ac.jp/wp/wp-content/uploads/2026/09/80cde32df52b8aa7a17e71d27993f20d.pdf",
+      "publisher": "学校法人岩手医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "令和7年度事業報告書 | 岩手医科大学",
+      "url": "https://www.iwate-med.ac.jp/wp/wp-content/uploads/2026/09/1e61e724afb2492d97a23070929634c6.pdf",
+      "publisher": "学校法人岩手医科大学",
+      "source_type": "official_university",
+      "published_at": "2026-09-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "受験生サイト | 岩手医科大学",
+      "url": "https://www.iwate-med.ac.jp/admission/",
+      "publisher": "学校法人岩手医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "第111回薬剤師国家試験結果",
+      "url": "https://www.iwate-med.ac.jp/wp/wp-content/uploads/2026/09/eca102535a6610a00aecc1d025d49ed5.pdf",
+      "publisher": "学校法人岩手医科大学",
+      "source_type": "official_university",
+      "published_at": "2026-03-25",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026年3月発表の医療系6国家試験（新卒）実績をすべて収録。薬学部・看護学部の就職率は公式サイト画像掲載のため未抽出（null）。"
+  }
+}

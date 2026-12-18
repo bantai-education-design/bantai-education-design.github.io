@@ -1,0 +1,380 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010018",
+  "id": "u010018",
+  "name": "藤女子大学",
+  "name_kana": "ふじじょしだいがく",
+  "name_en": "Fuji Women's University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "札幌市北区",
+  "operator": "学校法人藤天使学園",
+  "founded_year": 1925,
+  "opened_year": 1961,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1925年創立・1961年開学のカトリック系女子大学。文学部と2025年4月改称のウェルビーイング学部、大学院ウェルビーイング学研究科（共学）を北16条・花川の2キャンパスで展開。",
+  "official_url": "https://www.fujijoshi.ac.jp/",
+  "admissions_url": "https://www.fujijoshi.ac.jp/entry",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.fujijoshi.ac.jp/entry/event/description_at_campusfest",
+  "student_counts": {
+    "undergraduate": 1426,
+    "graduate": 11,
+    "other": null,
+    "total": 1437,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "国際・語学",
+    "教育・保育・子ども",
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010036",
+      "name": "文学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010025"
+      ],
+      "departments": [
+        {
+          "department_id": "d010076",
+          "name": "英語文化学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010077",
+          "name": "日本語・日本文学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010078",
+          "name": "文化総合学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010037",
+      "name": "ウェルビーイング学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010026"
+      ],
+      "departments": [
+        {
+          "department_id": "d010079",
+          "name": "地域創生学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010080",
+          "name": "食環境マネジメント学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010081",
+          "name": "子ども教育学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010018",
+      "name": "ウェルビーイング学研究科",
+      "campus_ids": [
+        "c010025",
+        "c010026"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010024",
+          "name": "人間生活学専攻ほか（共学）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010025",
+      "name": "北16条キャンパス",
+      "postal_code": "001-0016",
+      "prefecture": "北海道",
+      "municipality": "札幌市北区",
+      "address": "北海道札幌市北区北16条西2丁目",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "北18条",
+          "line": "札幌市営地下鉄南北線",
+          "access": "北18条駅より徒歩5分",
+          "walk_minutes": 5
+        }
+      ],
+      "faculty_ids": [
+        "f010036"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c010026",
+      "name": "花川キャンパス",
+      "postal_code": "061-3204",
+      "prefecture": "北海道",
+      "municipality": "石狩市",
+      "address": "北海道石狩市花川南4条5丁目",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "麻生",
+          "line": "札幌市営地下鉄南北線",
+          "access": "麻生駅より中央バス利用",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010037"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 260000,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1240000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.fujijoshi.ac.jp/entry",
+    "methods": [
+      {
+        "method_id": "a010056",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fujijoshi.ac.jp/entry",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010057",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（姉妹校・カトリック校・女子校・指定校・公募）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fujijoshi.ac.jp/entry",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010058",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（A日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fujijoshi.ac.jp/entry",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010059",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用入学試験",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.fujijoshi.ac.jp/entry",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010060",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "編入学試験",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fujijoshi.ac.jp/entry",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": 97.3,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 3.5,
+    "main_employers": [
+      "ニトリ",
+      "イオン北海道",
+      "北海道銀行",
+      "北洋銀行",
+      "ANA",
+      "JAL"
+    ],
+    "main_career_fields": [
+      "一般企業",
+      "教員",
+      "専門職",
+      "公務員"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src004",
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "藤女子大学公式サイト",
+      "url": "https://www.fujijoshi.ac.jp/",
+      "publisher": "藤女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "在籍学生数 | 藤女子大学",
+      "url": "https://www.fujijoshi.ac.jp/guide/public-info/edu-4-3",
+      "publisher": "藤女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "2026年度学費 | 藤女子大学",
+      "url": "https://www.fujijoshi.ac.jp/support/fee/2026_receipt",
+      "publisher": "藤女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入試情報 | 藤女子大学",
+      "url": "https://www.fujijoshi.ac.jp/entry",
+      "publisher": "藤女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "就職実績 | 藤女子大学",
+      "url": "https://www.fujijoshi.ac.jp/career/affair",
+      "publisher": "藤女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2025年4月ウェルビーイング学部へ改称。学費は学科により初年度計1,240,000〜1,360,000円（別途委託徴収金11,000円）。 2025年度卒就職率97.3%・進学率約3.5%および入試方式を確認済。"
+  }
+}

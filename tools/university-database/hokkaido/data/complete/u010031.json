@@ -1,0 +1,468 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010031",
+  "id": "u010031",
+  "name": "北海道文教大学",
+  "name_kana": "ほっかいどうぶんきょうだいがく",
+  "name_en": "Hokkaido Bunkyo University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "恵庭市",
+  "operator": "学校法人鶴岡学園",
+  "founded_year": 1942,
+  "opened_year": 1999,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "恵庭市にキャンパスを構え、国際・人間科学・医療保健科学の3学部および大学院4研究科を擁する医療・福祉・教育・国際系の総合私立大学。",
+  "official_url": "https://www.do-bunkyodai.ac.jp/",
+  "admissions_url": "https://www.do-bunkyodai.ac.jp/examination_information",
+  "application_guidelines_url": "https://www.do-bunkyodai.ac.jp/examination_information/guideline",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.do-bunkyodai.ac.jp/examination_information/opencampus",
+  "student_counts": {
+    "undergraduate": 1773,
+    "graduate": 35,
+    "other": null,
+    "total": 1808,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "国際・語学",
+    "教育・保育・子ども",
+    "理学・農学・環境・食",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010075",
+      "name": "国際学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010043"
+      ],
+      "departments": [
+        {
+          "department_id": "d010153",
+          "name": "国際コミュニケーション学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010154",
+          "name": "国際教養学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010076",
+      "name": "人間科学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010043"
+      ],
+      "departments": [
+        {
+          "department_id": "d010155",
+          "name": "健康栄養学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010156",
+          "name": "こども発達学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010157",
+          "name": "地域未来学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010077",
+      "name": "医療保健科学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010043"
+      ],
+      "departments": [
+        {
+          "department_id": "d010158",
+          "name": "看護学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010159",
+          "name": "リハビリテーション学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010047",
+      "name": "グローバルコミュニケーション研究科",
+      "campus_ids": [
+        "c010043"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010053",
+          "name": "グローバルコミュニケーション専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g010048",
+      "name": "こども発達学研究科",
+      "campus_ids": [
+        "c010043"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010054",
+          "name": "こども発達学専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g010049",
+      "name": "健康栄養科学研究科",
+      "campus_ids": [
+        "c010043"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010055",
+          "name": "健康栄養科学専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g010050",
+      "name": "リハビリテーション科学研究科",
+      "campus_ids": [
+        "c010043"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010056",
+          "name": "リハビリテーション科学専攻",
+          "course_type": "other",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010043",
+      "name": "本部キャンパス",
+      "postal_code": "061-1449",
+      "prefecture": "北海道",
+      "municipality": "恵庭市",
+      "address": "北海道恵庭市黄金中央5-196-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "恵庭",
+          "line": "JR千歳線",
+          "access": "JR恵庭駅より徒歩8分",
+          "walk_minutes": 8
+        }
+      ],
+      "faculty_ids": [
+        "f010075",
+        "f010076",
+        "f010077"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2025,
+      "faculty_id": "f010075",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1214160,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010076",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1308160,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010077",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1658870,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.do-bunkyodai.ac.jp/examination_information/guideline",
+    "admissions_url": "https://www.do-bunkyodai.ac.jp/examination_information",
+    "methods": [
+      {
+        "method_id": "a010114",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（ディスカバリー育成型・運動選手自己アピール型等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.do-bunkyodai.ac.jp/examination_information",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010115",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・一般）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.do-bunkyodai.ac.jp/examination_information",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010116",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（A期3科目型・2科目型等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.do-bunkyodai.ac.jp/examination_information",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010117",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.do-bunkyodai.ac.jp/examination_information",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010118",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（社会人・帰国生・外国人留学生等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.do-bunkyodai.ac.jp/examination_information",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [
+      "看護・リハビリテーション",
+      "食・栄養",
+      "教育・国際"
+    ],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2025,
+        "examinees": 79,
+        "passers": 78,
+        "pass_rate": 98.7,
+        "source_id": "src004"
+      },
+      {
+        "name": "理学療法士国家試験",
+        "year": 2025,
+        "examinees": 97,
+        "passers": 88,
+        "pass_rate": 90.7,
+        "source_id": "src004"
+      },
+      {
+        "name": "作業療法士国家試験",
+        "year": 2025,
+        "examinees": 39,
+        "passers": 34,
+        "pass_rate": 87.2,
+        "source_id": "src004"
+      },
+      {
+        "name": "管理栄養士国家試験",
+        "year": 2025,
+        "examinees": 99,
+        "passers": 45,
+        "pass_rate": 45.5,
+        "source_id": "src004"
+      }
+    ],
+    "source_ids": [
+      "src003",
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "北海道文教大学公式サイト",
+      "url": "https://www.do-bunkyodai.ac.jp/",
+      "publisher": "北海道文教大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "在学生数 | 北海道文教大学",
+      "url": "https://www.do-bunkyodai.ac.jp/university/students",
+      "publisher": "北海道文教大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入試情報・募集要項 | 北海道文教大学",
+      "url": "https://www.do-bunkyodai.ac.jp/examination_information",
+      "publisher": "北海道文教大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "大学概要2026（PDF） | 北海道文教大学",
+      "url": "https://www.do-bunkyodai.ac.jp/wp-content/uploads/2026/08/gaiyo2026.pdf",
+      "publisher": "北海道文教大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "初年度計は学科により人間科学部1,308,160〜1,368,160円、医療保健科学部1,658,870〜1,858,870円（国際学部は令和7年度確認額1,214,160円）。 2025年度国家試験合格実績および令和9年度入試方式を確認済（全体就職率%は未確認）。"
+  }
+}

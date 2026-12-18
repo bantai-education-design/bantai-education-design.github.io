@@ -1,0 +1,730 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u040001",
+  "id": "u040001",
+  "name": "東北大学",
+  "name_kana": "とうほくだいがく",
+  "name_en": "Tohoku University",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "宮城県",
+  "municipality": "仙台市青葉区",
+  "operator": "国立大学法人東北大学",
+  "founded_year": 1907,
+  "opened_year": 1907,
+  "founder": "日本国（東北帝国大学として設置）",
+  "philosophy": "研究第一・門戸開放・実学尊重",
+  "mission": "世界最高水準の研究・教育と社会価値創造を推進し、グローバルリーダーを育成する。",
+  "history_summary": "1907年東北帝国大学として創立。1913年に日本初の女子大学生を受け入れ、1947年東北大学に改称。2024年に日本初の国際卓越研究大学に認定。2027年4月にゲートウェイカレッジを開設予定。",
+  "feature_summary": "仙台市内の片平・川内・青葉山・星陵の4キャンパスに10学部・15研究科・3専門職大学院を擁する研究型総合国立大学。学部卒業生の半数以上（57.5%）が大学院へ進学し、2027年4月には学際融合型のゲートウェイカレッジを開設予定。",
+  "official_url": "https://www.tohoku.ac.jp/",
+  "admissions_url": "https://admissions.tohoku.ac.jp/ja/entrance-info/undergraduate-info/general_selection/",
+  "application_guidelines_url": "https://admissions.tohoku.ac.jp/ja/entrance-info/undergraduate-info/general_selection/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://admissions.tohoku.ac.jp/",
+  "student_counts": {
+    "undergraduate": 10733,
+    "graduate": 7242,
+    "other": 0,
+    "total": 17975,
+    "as_of": "2025-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども",
+    "経済・経営・法・政治",
+    "理学・農学・環境・食",
+    "医療・看護・薬・歯・リハ",
+    "工学・建築・情報・データ"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f040101",
+      "name": "文学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c040102"
+      ],
+      "departments": [
+        {
+          "department_id": "d040101",
+          "name": "人文社会学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f040102",
+      "name": "教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c040102"
+      ],
+      "departments": [
+        {
+          "department_id": "d040102",
+          "name": "教育科学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f040103",
+      "name": "法学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c040102"
+      ],
+      "departments": [
+        {
+          "department_id": "d040103",
+          "name": "法学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f040104",
+      "name": "経済学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c040102"
+      ],
+      "departments": [
+        {
+          "department_id": "d040104",
+          "name": "経済学科・経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f040105",
+      "name": "理学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c040103"
+      ],
+      "departments": [
+        {
+          "department_id": "d040105",
+          "name": "数学・物理・宇宙地球物理・化学・地圏環境科学・地球惑星物質科学・生物学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f040106",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医療・看護・薬・歯・リハ"
+      ],
+      "campus_ids": [
+        "c040104"
+      ],
+      "departments": [
+        {
+          "department_id": "d040106",
+          "name": "医学科・保健学科",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f040107",
+      "name": "歯学部",
+      "academic_field_tags": [
+        "医療・看護・薬・歯・リハ"
+      ],
+      "campus_ids": [
+        "c040104"
+      ],
+      "departments": [
+        {
+          "department_id": "d040107",
+          "name": "歯学科",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f040108",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "医療・看護・薬・歯・リハ"
+      ],
+      "campus_ids": [
+        "c040103"
+      ],
+      "departments": [
+        {
+          "department_id": "d040108",
+          "name": "創薬科学科・薬学科",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f040109",
+      "name": "工学部",
+      "academic_field_tags": [
+        "工学・建築・情報・データ"
+      ],
+      "campus_ids": [
+        "c040103"
+      ],
+      "departments": [
+        {
+          "department_id": "d040109",
+          "name": "機械知能・航空工／電気情報物理工／化学・バイオ工／材料科学総合／建築・社会環境工学科",
+          "academic_field_tags": [
+            "工学・建築・情報・データ"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f040110",
+      "name": "農学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c040103"
+      ],
+      "departments": [
+        {
+          "department_id": "d040110",
+          "name": "生物生産科学科・応用生物化学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g040101",
+      "name": "文学・教育学・法学・経済学研究科",
+      "campus_ids": [
+        "c040102"
+      ],
+      "programs": [
+        {
+          "program_id": "gp040101",
+          "name": "博士前期課程・博士後期課程",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g040102",
+      "name": "理学・薬学・工学・農学・情報科学・生命科学・環境科学・医工学・国際文化研究科",
+      "campus_ids": [
+        "c040103",
+        "c040101",
+        "c040102"
+      ],
+      "programs": [
+        {
+          "program_id": "gp040102",
+          "name": "博士前期課程・博士後期課程",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g040103",
+      "name": "医学系・歯学研究科",
+      "campus_ids": [
+        "c040104"
+      ],
+      "programs": [
+        {
+          "program_id": "gp040103",
+          "name": "修士課程・博士課程",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g040104",
+      "name": "専門職大学院（法科大学院・公共政策大学院・会計大学院）",
+      "campus_ids": [
+        "c040101",
+        "c040102"
+      ],
+      "programs": [
+        {
+          "program_id": "gp040104",
+          "name": "専門職学位課程",
+          "course_type": "professional",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c040101",
+      "name": "片平キャンパス（本部）",
+      "postal_code": "980-8577",
+      "prefecture": "宮城県",
+      "municipality": "仙台市青葉区",
+      "address": "宮城県仙台市青葉区片平2-1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "青葉通一番町駅",
+          "line": "仙台市地下鉄東西線",
+          "access": "青葉通一番町駅から徒歩約10分",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.tohoku.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c040102",
+      "name": "川内キャンパス",
+      "postal_code": "980-8576",
+      "prefecture": "宮城県",
+      "municipality": "仙台市青葉区",
+      "address": "宮城県仙台市青葉区川内41",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "川内駅",
+          "line": "仙台市地下鉄東西線",
+          "access": "川内駅下車すぐ",
+          "walk_minutes": 1
+        }
+      ],
+      "faculty_ids": [
+        "f040101",
+        "f040102",
+        "f040103",
+        "f040104"
+      ],
+      "official_url": "https://www.tohoku.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c040103",
+      "name": "青葉山キャンパス",
+      "postal_code": "980-8578",
+      "prefecture": "宮城県",
+      "municipality": "仙台市青葉区",
+      "address": "宮城県仙台市青葉区荒巻字青葉6-3",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "青葉山駅",
+          "line": "仙台市地下鉄東西線",
+          "access": "青葉山駅下車すぐ",
+          "walk_minutes": 1
+        }
+      ],
+      "faculty_ids": [
+        "f040105",
+        "f040108",
+        "f040109",
+        "f040110"
+      ],
+      "official_url": "https://www.tohoku.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c040104",
+      "name": "星陵キャンパス",
+      "postal_code": "980-8575",
+      "prefecture": "宮城県",
+      "municipality": "仙台市青葉区",
+      "address": "宮城県仙台市青葉区星陵町2-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "北四番丁駅",
+          "line": "仙台市地下鉄南北線",
+          "access": "北四番丁駅から徒歩約15分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f040106",
+        "f040107"
+      ],
+      "official_url": "https://www.tohoku.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://admissions.tohoku.ac.jp/ja/entrance-info/undergraduate-info/general_selection/",
+    "admissions_url": "https://admissions.tohoku.ac.jp/ja/entrance-info/undergraduate-info/general_selection/",
+    "methods": [
+      {
+        "method_id": "a040101",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・後期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://admissions.tohoku.ac.jp/ja/entrance-info/undergraduate-info/general_selection/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a040102",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（AO入試Ⅱ期・Ⅲ期・グローバル入試）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admissions.tohoku.ac.jp/ja/entrance-info/undergraduate-info/general_selection/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a040103",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜・ゲートウェイカレッジ選抜（2027年4月開設）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admissions.tohoku.ac.jp/ja/entrance-info/undergraduate-info/gateway_college/",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "医師・歯科医師・薬剤師・看護師・保健師・診療放射線技師・臨床検査技師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    },
+    {
+      "name": "中学校・高等学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": 57.5,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第120回医師国家試験（全体）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 92.5,
+        "source_id": "src007"
+      },
+      {
+        "name": "第120回医師国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 94.7,
+        "source_id": "src007"
+      },
+      {
+        "name": "第119回歯科医師国家試験（全体）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 65.2,
+        "source_id": "src008"
+      },
+      {
+        "name": "第119回歯科医師国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 85.1,
+        "source_id": "src008"
+      },
+      {
+        "name": "第111回薬剤師国家試験（全体）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 80.0,
+        "source_id": "src009"
+      },
+      {
+        "name": "第111回薬剤師国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src009"
+      },
+      {
+        "name": "第115回看護師国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 95.8,
+        "source_id": "src007"
+      }
+    ],
+    "source_ids": [
+      "src007",
+      "src008",
+      "src009"
+    ]
+  },
+  "research": {
+    "strengths": [
+      {
+        "title": "国際卓越研究大学（材料科学・スピントロニクス・災害科学・次世代放射光NanoTerasu）",
+        "summary": null,
+        "field_tags": [
+          "工学・建築・情報・データ",
+          "理学・農学・環境・食"
+        ],
+        "source_id": "src001"
+      }
+    ],
+    "institutes": [
+      {
+        "title": "金属材料研究所・加齢医学研究所・災害科学国際研究所",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      }
+    ],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "東北大学 公式サイト",
+      "url": "https://www.tohoku.ac.jp/",
+      "publisher": "国立大学法人東北大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学部・大学院 | 東北大学",
+      "url": "https://www.tohoku.ac.jp/japanese/academics/",
+      "publisher": "国立大学法人東北大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学生数（2025年5月1日現在） | 東北大学",
+      "url": "https://www.tohoku.ac.jp/japanese/profile/about/06/about0601/",
+      "publisher": "国立大学法人東北大学",
+      "source_type": "official_university",
+      "published_at": "2025-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入学料・授業料 | 東北大学",
+      "url": "https://www.tohoku.ac.jp/japanese/studentinfo/studentlife/04/studentlife0401/",
+      "publisher": "国立大学法人東北大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "一般選抜・入学者選抜情報 | 東北大学入試センター",
+      "url": "https://admissions.tohoku.ac.jp/ja/entrance-info/undergraduate-info/general_selection/",
+      "publisher": "国立大学法人東北大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "ゲートウェイカレッジ（2027年4月開設） | 東北大学入試センター",
+      "url": "https://admissions.tohoku.ac.jp/ja/entrance-info/undergraduate-info/gateway_college/",
+      "publisher": "国立大学法人東北大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "卒業者・修了者進路状況（2024年度卒） | 東北大学",
+      "url": "https://www.tohoku.ac.jp/japanese/profile/about/06/about0604/",
+      "publisher": "国立大学法人東北大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "第119回歯科医師国家試験 大学別合格者数 | 厚生労働省",
+      "url": "https://www.mhlw.go.jp/content/10803000/001674238.pdf",
+      "publisher": "厚生労働省",
+      "source_type": "government",
+      "published_at": "2026-03-16",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src009",
+      "title": "第111回薬剤師国家試験 大学別合格者数 | 厚生労働省",
+      "url": "https://www.mhlw.go.jp/content/11121000/001678072.pdf",
+      "publisher": "厚生労働省",
+      "source_type": "government",
+      "published_at": "2026-03-25",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers",
+      "research"
+    ],
+    "pending_sections": [
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F104110100856。学生数は2025-05-01現在（学部10,733・院7,242・計17,975）。2024年度学部卒進学率57.5%（1,403/2,439名）。就職希望者ベース就職率は未確認のためnull。2027年4月ゲートウェイカレッジ開設予定。"
+  }
+}

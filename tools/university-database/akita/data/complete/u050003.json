@@ -1,0 +1,438 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u050003",
+  "id": "u050003",
+  "name": "国際教養大学",
+  "name_kana": "こくさいきょうようだいがく",
+  "name_en": "Akita International University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "秋田県",
+  "municipality": "秋田市",
+  "operator": "公立大学法人国際教養大学",
+  "founded_year": 2004,
+  "opened_year": 2004,
+  "founder": "秋田県（初代理事長・学長：中嶋嶺雄）",
+  "philosophy": "国際教養教育（AILA：応用国際教養教育）",
+  "mission": "英語によるリベラルアーツ教育と海外留学を通じて、国際社会で活躍するグローバルリーダーを育成する。",
+  "history_summary": "2004年4月に1学部1学科で開学。2008年に中嶋記念図書館竣工・専門職大学院設置、2014年スーパーグローバル大学創成支援採択、2021年新カリキュラムAILA導入、2024年開学20周年。",
+  "feature_summary": "英語による少人数リベラルアーツ教育、1年間の海外留学義務、1年次の寮生活義務、24時間365日開館の中嶋記念図書館を特徴とする公立大学。52カ国・地域211大学との学生交流提携を持つ。",
+  "official_url": "https://web.aiu.ac.jp/",
+  "admissions_url": "https://admission.aiu.ac.jp/",
+  "application_guidelines_url": "https://web.aiu.ac.jp/about/brochure/",
+  "brochure_request_url": "https://admission.aiu.ac.jp/order/",
+  "open_campus_url": "https://admission.aiu.ac.jp/",
+  "student_counts": {
+    "undergraduate": 874,
+    "graduate": 61,
+    "other": 0,
+    "total": 935,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "国際・語学",
+    "経済・経営・法・政治",
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f050301",
+      "name": "国際教養学部",
+      "academic_field_tags": [
+        "国際・語学",
+        "経済・経営・法・政治",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c050301"
+      ],
+      "departments": [
+        {
+          "department_id": "d050301",
+          "name": "国際教養学科（グローバル・ビジネス／グローバル・スタディズ／グローバル・コネクティビティ領域）",
+          "academic_field_tags": [
+            "国際・語学",
+            "経済・経営・法・政治",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g050301",
+      "name": "グローバル・コミュニケーション実践研究科（専門職大学院）",
+      "campus_ids": [
+        "c050301"
+      ],
+      "programs": [
+        {
+          "program_id": "gp050301",
+          "name": "英語教育実践・日本語教育実践・発信力実践領域（専門職学位課程）",
+          "course_type": "professional",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c050301",
+      "name": "本学キャンパス",
+      "postal_code": "010-1292",
+      "prefecture": "秋田県",
+      "municipality": "秋田市",
+      "address": "秋田県秋田市雄和椿川字奥椿岱",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "和田駅",
+          "line": "JR奥羽本線",
+          "access": "JR和田駅から車・バス約10分（秋田空港から車約5分・バス約10分）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f050301"
+      ],
+      "official_url": "https://web.aiu.ac.jp/access/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f050301",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 696000,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 978000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f050301",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 423000,
+      "annual_tuition": 696000,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1119000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f050301",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 896000,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1178000,
+      "currency": "JPY",
+      "as_of": "2026-03-27",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f050301",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 423000,
+      "annual_tuition": 896000,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1319000,
+      "currency": "JPY",
+      "as_of": "2026-03-27",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://admission.aiu.ac.jp/ug/application/",
+    "application_guidelines_url": "https://web.aiu.ac.jp/wp-content/uploads/2026/09/2026brochure.pdf",
+    "admissions_url": "https://admission.aiu.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a050301",
+        "faculty_id": "f050301",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（A日程・B日程）",
+        "quota": 95,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://admission.aiu.ac.jp/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a050302",
+        "faculty_id": "f050301",
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型入試",
+        "quota": 35,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admission.aiu.ac.jp/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a050303",
+        "faculty_id": "f050301",
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合選抜型入試・グローバル・セミナー／ワークショップ入試",
+        "quota": 40,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admission.aiu.ac.jp/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a050304",
+        "faculty_id": "f050301",
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "ギャップイヤー入試・国際入試・社会人・編入学",
+        "quota": 18,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admission.aiu.ac.jp/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "高等学校教諭一種免許状（英語）",
+      "type": "teaching_license",
+      "faculty_id": "f050301",
+      "department_id": "d050301",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "中学校・高等学校教諭専修免許状（英語）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "専門職大学院ELT領域修了＋一種免許状取得が前提",
+      "source_id": "src006"
+    },
+    {
+      "name": "登録日本語教員（基礎試験免除・実践研修修了みなし）",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "専門職大学院JLT領域修了＋応用試験合格要",
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.0,
+    "employment_rate_as_of": "2025-05-01",
+    "graduate_school_rate": 11.0,
+    "main_employers": [
+      "三菱商事",
+      "三井物産",
+      "住友商事",
+      "伊藤忠商事",
+      "外務省",
+      "経済産業省",
+      "JICA",
+      "ソニー",
+      "トヨタ自動車",
+      "任天堂",
+      "ANA",
+      "JAL",
+      "秋田銀行"
+    ],
+    "main_career_fields": [
+      "製造(28%)",
+      "サービス(17%)",
+      "情報通信(16%)",
+      "学術研究・専門技術(12%)"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005",
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [
+      {
+        "title": "応用国際教養教育（AILA）",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      },
+      {
+        "title": "英語・日本語教育実践",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      },
+      {
+        "title": "グローバル・地域共創（秋田COI-NEXT）",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      }
+    ],
+    "institutes": [
+      {
+        "title": "中嶋記念図書館",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      },
+      {
+        "title": "能動的学修センター（ALC）",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      }
+    ],
+    "notable_projects": [
+      {
+        "title": "秋田COI-NEXT ソウゾウの森プロジェクト",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      }
+    ],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "国際教養大学 大学概要・研究科の概要",
+      "url": "https://web.aiu.ac.jp/about/disclosure/summary/",
+      "publisher": "公立大学法人国際教養大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "国際教養大学 学生情報（2026年5月1日現在）",
+      "url": "https://web.aiu.ac.jp/about/disclosure/student/",
+      "publisher": "公立大学法人国際教養大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "国際教養大学 学部学費",
+      "url": "https://web.aiu.ac.jp/undergraduate/tuition/",
+      "publisher": "公立大学法人国際教養大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "授業料改定について（2027年4月以降の入学者）",
+      "url": "https://web.aiu.ac.jp/news/92855/",
+      "publisher": "公立大学法人国際教養大学",
+      "source_type": "official_university",
+      "published_at": "2026-03-27",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "国際教養大学 大学案内2026-2027",
+      "url": "https://web.aiu.ac.jp/wp-content/uploads/2026/09/2026brochure.pdf",
+      "publisher": "公立大学法人国際教養大学",
+      "source_type": "official_university",
+      "published_at": "2026-09-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "教職課程 | 国際教養大学",
+      "url": "https://web.aiu.ac.jp/undergraduate/curriculum/tlp/",
+      "publisher": "公立大学法人国際教養大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "卒業生の主な就職・進学先 | 国際教養大学",
+      "url": "https://web.aiu.ac.jp/career/employment/",
+      "publisher": "公立大学法人国際教養大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers",
+      "research"
+    ],
+    "pending_sections": [
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F105210101077。入学金は秋田県内282,000円・県外423,000円。2027年4月入学者より授業料が年額696,000円から896,000円へ改定されるため2026・2027両年度を収録。"
+  }
+}
