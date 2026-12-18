@@ -1,6 +1,6 @@
 (()=>{
-const KEY='bantai:university-db:tokyo:favorites:v1';
-const NOTES_KEY='bantai:university-db:tokyo:favorite-notes:v1';
+const KEY=window.universityRegion?'bantai:university-db:north:favorites:v1':'bantai:university-db:tokyo:favorites:v1';
+const NOTES_KEY=window.universityRegion?'bantai:university-db:north:favorite-notes:v1':'bantai:university-db:tokyo:favorite-notes:v1';
 let favorites=new Set();
 let notes={};
 try{favorites=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'));}catch{}
@@ -52,6 +52,7 @@ if(matchMedia('(max-width:620px)').matches){topButton.style.right='12px';topButt
 // be duplicated by legacy snapshots.
 (async()=>{
   try{
+    if(window.universityRegion)return;
     const manifestResponse=await fetch('data/public-academic-baseline/manifest.json');
     if(!manifestResponse.ok)return;
     const manifest=await manifestResponse.json();
@@ -87,13 +88,14 @@ if(matchMedia('(max-width:620px)').matches){topButton.style.right='12px';topButt
 })();
 
 // Finished card layer: one common quality standard for all 144 universities.
-const cardCss=document.createElement('link');cardCss.rel='stylesheet';cardCss.href='assets/card-finish.css';document.head.appendChild(cardCss);
-const searchVisibilityCss=document.createElement('link');searchVisibilityCss.rel='stylesheet';searchVisibilityCss.href='assets/mobile-search-visibility.css?v=20260824-1749';document.head.appendChild(searchVisibilityCss);
-const cardScript=document.createElement('script');cardScript.src='assets/card-finish.js';cardScript.defer=true;document.head.appendChild(cardScript);
+const sharedAssets=window.universityRegion?'../tokyo/assets/':'assets/';
+const cardCss=document.createElement('link');cardCss.rel='stylesheet';cardCss.href=sharedAssets+'card-finish.css';document.head.appendChild(cardCss);
+const searchVisibilityCss=document.createElement('link');searchVisibilityCss.rel='stylesheet';searchVisibilityCss.href=sharedAssets+'mobile-search-visibility.css?v=20260824-1749';document.head.appendChild(searchVisibilityCss);
+const cardScript=document.createElement('script');cardScript.src=sharedAssets+'card-finish.js';cardScript.defer=true;document.head.appendChild(cardScript);
 
 // Owner photo registration entry: keep it directly on the Tokyo DB page.
 const photoRegisterScript=document.createElement('script');
-photoRegisterScript.src='assets/photo-register-entry.js?v=20261108';
+photoRegisterScript.src=sharedAssets+'photo-register-entry.js?v=20261108';
 photoRegisterScript.defer=true;
 document.head.appendChild(photoRegisterScript);
 })();

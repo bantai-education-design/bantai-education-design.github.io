@@ -1,60 +1,78 @@
-'use strict';
-const $=q=>document.querySelector(q);
-const escapeText=v=>String(v??'未確認').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const link=(url,label)=>/^https?:\/\//i.test(url)?`<a target="_blank" rel="noopener" href="${escapeText(url)}">${escapeText(label)} ↗</a> `:'';
-const types={national:'国立',public:'公立',private:'私立'};
-const tags=x=>[...new Set([...(x.academic_field_tags||[]),...x.academics.flatMap(f=>f.academic_field_tags||[])])];
-const names=items=>items.map(o=>o.name).join('・')||'未確認';
-const yen=n=>n==null?'未確認':n.toLocaleString('ja-JP')+'円';
-const info=x=>`<small>${types[x.establishment_type]}　${escapeText(x.prefecture+x.municipality)}${x.status==='admissions_stopped'?'　募集停止':''}</small>
-<h2>${escapeText(x.name)}</h2><p>${escapeText(names(x.academics))}</p>`;
-function show(items){
-  $('.grid').innerHTML=items.map(x=>`<article>${info(x)}
-  <div>${link(x.official_url,'大学公式')}${link(x.admissions_url||x.admissions.admissions_url,'入試')}${link(x.application_guidelines_url,'募集要項')}</div>
-  <p>${escapeText(x.feature_summary)}</p>
-  <h3>学生数</h3>${x.student_counts.total==null?'総数未確認':x.student_counts.total.toLocaleString()+'人'}　${escapeText(x.student_counts.as_of||'')}
-  <h3>学部・学科</h3>${x.academics.map(f=>escapeText(f.name)+' ／ '+escapeText(names(f.departments))).join('<br>')||'未確認'}
-  <h3>大学院</h3>${escapeText(names(x.graduate_schools))}
-  <h3>キャンパス</h3>${x.campuses.map(c=>link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(c.address+' '+x.name),c.name+' '+c.address)).join('<br>')||'未確認'}
-  <h3>学費</h3>${x.tuition.map((t,i)=>`学費${i+1}（${t.academic_year}年度） 入学料 ${yen(t.admission_fee)} ／ 年間授業料 ${yen(t.annual_tuition)} ／ 初年度計 ${yen(t.first_year_total)}`).join('<br>')||(x.status==='admissions_stopped'?'募集停止':'未確認')}
-  <h3>確認状況・学費区分</h3>${escapeText(x.verification.notes)}
-  <h3>出典</h3>${x.sources.map(s=>link(s.url,s.title)+' '+escapeText(s.verified_at)).join('<br>')}</article>`).join('');
-  $('dialog').showModal();
-  $('dialog').scrollTop=0;
-}
-async function init(){
-  const get=async name=>{const r=await fetch('../north/'+name+'.json');if(!r.ok)throw Error(name);return r.json()};
-  const [index,all]=await Promise.all([get('index'),get('profiles')]);
-  const slug=location.pathname.split('/').filter(Boolean).slice(-1)[0].replace('index.html','')||location.pathname.split('/').at(-2);
-  const areas=new Map([['north','全域'],...all.map(x=>[index[x.university_id].slug,x.prefecture])]);
-  $('nav').innerHTML=[...areas].map(([key,title])=>`<a href="../${key}/" ${key===slug?'aria-current="page"':''}>${escapeText(title)}</a>`).join('');
-  const rows=all.filter(x=>slug==='north'||index[x.university_id].slug===slug);
-  for(const t of [...new Set(rows.flatMap(tags))].sort())$('#field').add(new Option(t,t));
-  const selected=new Set();
-  const normalize=s=>s.normalize('NFKC').toLowerCase();
-  function render(){
-    const q=normalize($('input').value.trim());
-    const list=rows.filter(x=>(!$('#type').value||x.establishment_type===$('#type').value)&&
-      (!$('#field').value||tags(x).includes($('#field').value))&&
-      normalize([x.name,x.name_kana,x.name_en,x.municipality,names(x.academics),names(x.academics.flatMap(f=>f.departments)),...tags(x)].join(' ')).includes(q));
-    if($('#sort').selectedIndex)list.sort((a,b)=>(a.name_kana||a.name).localeCompare(b.name_kana||b.name,'ja'));
-    $('#count').textContent=list.length+'校 / '+rows.length+'校';
-    $('section').innerHTML=list.map(x=>`<article>${info(x)}<footer><button>詳細・出典</button><label><input type="checkbox" ${selected.has(x)?'checked':''}> 比較</label></footer></article>`).join('');
-    document.querySelectorAll('section article').forEach((card,i)=>{
-      card.querySelector('button').onclick=()=>show([list[i]]);
-      card.querySelector('input').onchange=e=>{if(e.target.checked)selected.add(list[i]);else selected.delete(list[i]);update()};
+// Adapter for the verified regional profiles. Keep search, filtering and comparison shared.
+window.universityRegion = (() => {
+  'use strict';
+  const prefectures = {"hokkaido":"北海道","aomori":"青森県","iwate":"岩手県","miyagi":"宮城県","akita":"秋田県","yamagata":"山形県","fukushima":"福島県"};
+  const read = async file => {
+    const response = await fetch(file);
+    if (!response.ok) throw new Error(file);
+    return response.json();
+  };
+  const money = n => Number.isFinite(n) ? n.toLocaleString('ja-JP')+'円' : '未確認';
+  const link = (url, title) => /^https?:\/\//i.test(url)
+    ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(title)} ↗</a>` : '';
+  const unique = list => [...new Set(list.filter(Boolean))];
+  let loading;
+  function load() {
+    loading = Promise.all([read('index.json'), read('profiles.json')]).then(([registry, profiles]) => {
+      if (!profiles.length || profiles.length !== Object.keys(registry).length ||
+          new Set(profiles.map(x=>x.id)).size !== profiles.length ||
+          profiles.some(x=>!registry[x.id] || registry[x.id].name!==x.name ||
+            x.id!==x.university_id || prefectures[registry[x.id].slug]!==x.prefecture))
+        throw new Error('地域別索引と大学情報が一致しません');
+      const academics = {faculties:[],departments:[],graduateSchools:[],source:'merged'};
+      const rows = profiles.map(x => {
+        state.completeProfiles.set(x.id,x);
+        const own = item => ({...item,university_id:x.id});
+        for (const f of x.academics) {
+          academics.faculties.push({...own(f),id:f.faculty_id});
+          for (const d of f.departments) academics.departments.push({...own(d),id:d.department_id,faculty_id:f.faculty_id});
+        }
+        for(const g of x.graduate_schools) academics.graduateSchools.push({...own(g),id:g.graduate_school_id});
+        return {...x, admissions_status:x.status==='admissions_stopped'?'stopped':'active',
+          admissions_url:x.admissions_url||x.admissions?.admissions_url,
+          application_guidelines_url:x.application_guidelines_url||x.admissions?.application_guidelines_url,
+          web_application_url:x.admissions?.web_application_url,
+          academic_field_tags:unique([...(x.academic_field_tags||[]),...x.academics.flatMap(f=>f.academic_field_tags||[])])};
+      });
+      const tags = document.querySelector('#profile-field');
+      unique(rows.flatMap(r=>r.academic_field_tags)).sort((a,b)=>a.localeCompare(b,'ja'))
+        .forEach(t=>tags.add(new Option(t,'tag:'+t)));
+      tags.onchange=()=>runField(tags.value);
+      new MutationObserver(()=>{tags.value=state.field.startsWith('tag:')?state.field:'all'}).observe(grid,{childList:true});
+      const byId = fn => Object.fromEntries(rows.map(x=>[x.id,fn(x)]));
+      const campuses = {universities:byId(x=>({campuses:x.campuses,prefectures:unique(x.campuses.map(c=>c.prefecture))}))};
+      const access = {universities:byId(x=>({stations:x.campuses.flatMap(c=>c.nearest_stations||[]).filter(s=>s.station)}))};
+      const qualifications = {groups:unique(rows.flatMap(r=>r.qualifications.map(q=>q.name))).sort((a,b)=>a.localeCompare(b,'ja')),
+        universities:byId(x=>({qualifications:x.qualifications.map(q=>({...q,group:q.name}))}))};
+      return {bundle:[rows,academics,{},{},{}],campuses,access,qualifications};
     });
-    update();
+    return loading.then(data=>data.bundle);
   }
-  function update(){
-    $('#compare').disabled=selected.size<2;
-    $('#compare').textContent='比較する（'+selected.size+'/4）';
-    document.querySelectorAll('section input').forEach(c=>c.disabled=!c.checked&&selected.size>=4);
+  function fees(x) {
+    if(x.status==='admissions_stopped')return '募集停止';
+    return x.tuition.map((fee,i)=>`<p><strong>${fee.academic_year}年度${x.tuition.length>1?'・区分'+(i+1):''}　初年度計 ${money(fee.first_year_total)}</strong><br>入学料 ${money(fee.admission_fee)} ／ 年間授業料 ${money(fee.annual_tuition)}</p>`).join('')
+      + (x.tuition.length>1?'<small>区分の違いは詳細の注記と出典をご確認ください。</small>':'') || '未確認';
   }
-  $('#compare').onclick=()=>show([...selected]);
-  $('form').onsubmit=e=>e.preventDefault();
-  $('form').oninput=render;
-  $('form').onreset=()=>{selected.clear();setTimeout(render)};
-  render();
-}
-init().catch(e=>{console.error(e);$('#count').textContent='読み込めませんでした。再読み込みしてください。'});
+  function units(x) {
+    return [...x.academics,...x.graduate_schools].map(u=>
+      `<div class="detail-unit"><strong>${esc(u.name)}</strong><div>${(u.departments||u.programs||[]).map(p=>`<span>${esc(p.name||p)}</span>`).join('')}</div></div>`).join('');
+  }
+  function enrich(dialog,x) {
+    dialog.querySelector('.detail-primary').remove();
+    const section = (title,content) => `<section class="detail-section"><h3>${title}</h3>${content}</section>`;
+    const places = x.campuses.map(c=>'<p>'+link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(c.address+' '+x.name),c.name+'　'+c.address)+'<br>'+
+      (c.nearest_stations||[]).map(s=>esc(s.access||s.station)).join('<br>')+'</p>').join('');
+    const refs = x.sources.map(s=>'<li>'+link(s.url,s.title)+'　'+esc(s.verified_at)+'</li>').join('');
+    dialog.querySelector('.detail-actions').insertAdjacentHTML('beforebegin',
+      section('キャンパス・交通',places||'未確認')+
+      section('学費',fees(x)+'<p>'+esc(x.verification.notes||'')+'</p>')+
+      section('入試・募集要項',[(x.admissions?.methods||[]).map(m=>esc(m.name)).join('・')||'方式未確認',
+        link(x.application_guidelines_url,'募集要項'),link(x.open_campus_url,'オープンキャンパス')].filter(Boolean).join('<br>'))+
+      section('資格・受験資格',x.qualifications.map(q=>esc(q.name)+(q.condition?'　'+esc(q.condition):'')).join('<br>')||'未確認')+
+      section('出典・確認日','<ul>'+refs+'</ul>'));
+  }
+  function visual(row) {
+    return `<div class="card-visual region-art"><span class="visual-label">${typeLabel[row.establishment_type]}</span><span>${esc(row.prefecture)}</span></div>`;
+  }
+  return {prefectures,load,index:key=>loading.then(data=>data[key]),fees,units,enrich,visual};
+})();
