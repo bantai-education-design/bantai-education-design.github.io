@@ -1,0 +1,354 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u250002",
+  "id": "u250002",
+  "name": "滋賀医科大学",
+  "name_kana": null,
+  "name_en": "Shiga University of Medical Science",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "滋賀県",
+  "municipality": "大津市",
+  "operator": "国立大学法人滋賀医科大学",
+  "founded_year": 1974,
+  "opened_year": 1974,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "医学部（医学科・看護学科）および医学系研究科を大津市瀬田の単一キャンパスに擁する国立医科大学。2025年10月にマレーシア国民大学との国際連携エイジングサイエンス専攻を設置。",
+  "official_url": "https://www.shiga-med.ac.jp/",
+  "admissions_url": "https://www.shiga-med.ac.jp/admission/undergraduate/requirements",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 906,
+    "graduate": 221,
+    "other": 0,
+    "total": 1127,
+    "as_of": "2026-05-01",
+    "source_id": "src005"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f250004",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c250004"
+      ],
+      "departments": [
+        {
+          "department_id": "d250004",
+          "name": "医学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d250005",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g250004",
+      "name": "医学系研究科",
+      "campus_ids": [
+        "c250004"
+      ],
+      "programs": [
+        {
+          "program_id": "gp250008",
+          "name": "医学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp250009",
+          "name": "国際連携エイジングサイエンス専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp250010",
+          "name": "看護学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp250011",
+          "name": "看護学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c250004",
+      "name": "瀬田キャンパス",
+      "postal_code": "520-2192",
+      "prefecture": "滋賀県",
+      "municipality": "大津市",
+      "address": "滋賀県大津市瀬田月輪町",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "JR瀬田駅",
+          "line": "JR琵琶湖線",
+          "access": "JR瀬田駅より帝産バス約15分（タクシー約10分）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f250004"
+      ],
+      "official_url": "https://www.shiga-med.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.shiga-med.ac.jp/admission/undergraduate/requirements",
+    "methods": [
+      {
+        "method_id": "a250006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・地域医療枠あり）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.shiga-med.ac.jp/admission/undergraduate/requirements",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a250007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（一般・地元医療枠）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.shiga-med.ac.jp/admission/undergraduate/requirements",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a250008",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "transfer",
+        "name": "医学科2年次学士編入学",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shiga-med.ac.jp/admission/undergraduate/requirements",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "医師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "医学科卒業",
+      "source_id": "src001"
+    },
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "看護学科卒業",
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師・助産師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "看護学科選択課程修得",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.1,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "医師国家試験（第120回・新卒）",
+        "year": 2026,
+        "examinees": 108,
+        "passers": 106,
+        "pass_rate": 98.1,
+        "source_id": "src005"
+      },
+      {
+        "name": "看護師国家試験（第115回・新卒）",
+        "year": 2026,
+        "examinees": 59,
+        "passers": 59,
+        "pass_rate": 100.0,
+        "source_id": "src005"
+      },
+      {
+        "name": "保健師国家試験（第112回・新卒）",
+        "year": 2026,
+        "examinees": 30,
+        "passers": 29,
+        "pass_rate": 96.7,
+        "source_id": "src005"
+      },
+      {
+        "name": "助産師国家試験（第109回・新卒）",
+        "year": 2026,
+        "examinees": 8,
+        "passers": 8,
+        "pass_rate": 100.0,
+        "source_id": "src005"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "滋賀医科大学 公式サイト",
+      "url": "https://www.shiga-med.ac.jp/",
+      "publisher": "滋賀医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "アクセス",
+      "url": "https://www.shiga-med.ac.jp/access",
+      "publisher": "滋賀医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入学料・授業料",
+      "url": "https://www.shiga-med.ac.jp/education-and-support/student-life/tuition-and-fees",
+      "publisher": "滋賀医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "学部入試募集要項",
+      "url": "https://www.shiga-med.ac.jp/admission/undergraduate/requirements",
+      "publisher": "滋賀医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "大学概要2026",
+      "url": "https://www.shiga-med.ac.jp/sites/default/files/2026-06/new_gaiyou2026_mihiraki.pdf",
+      "publisher": "滋賀医科大学",
+      "source_type": "official_university",
+      "published_at": "2026-06-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "読み仮名は公式明記未確認のためnull。学部学生906名（医学科660・看護学科246）。専任教員400名。代表就職率98.1%（医学科106/108、看護学科は進学者除く100.0%［58/58］）。2026年1月医療データサイエンスセンター設置。"
+  }
+}

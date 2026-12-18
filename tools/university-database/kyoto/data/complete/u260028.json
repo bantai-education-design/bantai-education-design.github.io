@@ -1,0 +1,344 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u260028",
+  "id": "u260028",
+  "name": "京都文教大学",
+  "name_kana": "きょうとぶんきょうだいがく",
+  "name_en": "Kyoto Bunkyo University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "京都府",
+  "municipality": "宇治市",
+  "operator": "学校法人京都文教学園",
+  "founded_year": 1904,
+  "opened_year": 1996,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "宇治市にキャンパスを置く心理・社会・教育系の大学。総合社会・臨床心理・こども教育の3学部と臨床心理学研究科を擁する。",
+  "official_url": "https://www.kbu.ac.jp/",
+  "admissions_url": "https://www.kbu.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1780,
+    "graduate": 74,
+    "other": null,
+    "total": 1854,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f260139",
+      "name": "総合社会学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c260044"
+      ],
+      "departments": [
+        {
+          "department_id": "d260298",
+          "name": "総合社会学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260140",
+      "name": "臨床心理学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c260044"
+      ],
+      "departments": [
+        {
+          "department_id": "d260299",
+          "name": "臨床心理学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260141",
+      "name": "こども教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c260044"
+      ],
+      "departments": [
+        {
+          "department_id": "d260300",
+          "name": "こども教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g260061",
+      "name": "臨床心理学研究科",
+      "campus_ids": [
+        "c260044"
+      ],
+      "programs": [
+        {
+          "program_id": "gp260086",
+          "name": "臨床心理学専攻（修士）",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp260087",
+          "name": "臨床心理学専攻（博士後期）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c260044",
+      "name": "宇治キャンパス",
+      "postal_code": "611-0041",
+      "prefecture": "京都府",
+      "municipality": "宇治市",
+      "address": "京都府宇治市槇島町千足80",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "向島",
+          "line": "近鉄京都線",
+          "access": "向島駅からスクールバス約5分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f260139",
+        "f260140",
+        "f260141"
+      ],
+      "official_url": "https://www.kbu.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 150000,
+      "annual_tuition": 960000,
+      "facility_fee": 300000,
+      "other_fees": 30660,
+      "first_year_total": 1440660,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.kbu.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a260090",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kbu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260091",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kbu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260092",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kbu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260093",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.kbu.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "公認心理師受験資格（学部カリキュラム）",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "臨床心理学部",
+      "source_id": "src001"
+    },
+    {
+      "name": "小学校・幼稚園教諭一種免許状・保育士",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "こども教育学部",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 97.2,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src003"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "京都文教大学 公式サイト",
+      "url": "https://www.kbu.ac.jp/",
+      "publisher": "京都文教大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "京都文教大学 在学生数公表資料",
+      "url": "https://www.kbu.ac.jp/pub_info/univ/pdf/3-1-2.pdf",
+      "publisher": "京都文教大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "京都文教大学 後援会報（進路実績）",
+      "url": "https://www.kbu.ac.jp/kbu/koenkai/about/newsletter/2025_01.pdf",
+      "publisher": "京都文教大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "文部科学省 全国学校コード（2026/5/20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026-05-01学生数1,854名（学部1,780+院74）、教員66名。2024年度卒就職率97.2%(388/399)。初年度学費1,440,660円。"
+  }
+}

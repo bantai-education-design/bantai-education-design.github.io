@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u280016",
+  "id": "u280016",
+  "name": "兵庫大学",
+  "name_kana": "ひょうごだいがく",
+  "name_en": "HYOGO UNIVERSITY",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "兵庫県",
+  "municipality": "加古川市",
+  "operator": "学校法人睦学園",
+  "founded_year": 1995,
+  "opened_year": 1995,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "加古川市に現代ビジネス・健康科学・教育・看護・生涯福祉の5学部と2研究科（＋短期大学部併設）を擁する大学。2026年4月に栄養・健康スポーツ関連学科を改称。",
+  "official_url": "https://www.hyogo-dai.ac.jp/",
+  "admissions_url": "https://www.hyogo-dai.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1638,
+    "graduate": 29,
+    "other": 299,
+    "total": 1968,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "法・政治・経済・経営",
+    "医・歯・薬・看護・医療",
+    "教育・心理",
+    "環境・生活"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f280063",
+      "name": "現代ビジネス学部",
+      "academic_field_tags": [
+        "法・政治・経済・経営"
+      ],
+      "campus_ids": [
+        "c280024"
+      ],
+      "departments": [
+        {
+          "department_id": "d280107",
+          "name": "現代ビジネス学科",
+          "academic_field_tags": [
+            "法・政治・経済・経営"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f280064",
+      "name": "健康科学部",
+      "academic_field_tags": [
+        "環境・生活",
+        "医・歯・薬・看護・医療"
+      ],
+      "campus_ids": [
+        "c280024"
+      ],
+      "departments": [
+        {
+          "department_id": "d280108",
+          "name": "栄養マネジメント学科",
+          "academic_field_tags": [
+            "環境・生活",
+            "医・歯・薬・看護・医療"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d280109",
+          "name": "健康スポーツ学科",
+          "academic_field_tags": [
+            "環境・生活",
+            "医・歯・薬・看護・医療"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f280065",
+      "name": "教育学部",
+      "academic_field_tags": [
+        "教育・心理"
+      ],
+      "campus_ids": [
+        "c280024"
+      ],
+      "departments": [
+        {
+          "department_id": "d280110",
+          "name": "教育学科",
+          "academic_field_tags": [
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f280066",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医・歯・薬・看護・医療"
+      ],
+      "campus_ids": [
+        "c280024"
+      ],
+      "departments": [
+        {
+          "department_id": "d280111",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医・歯・薬・看護・医療"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f280067",
+      "name": "生涯福祉学部",
+      "academic_field_tags": [
+        "環境・生活"
+      ],
+      "campus_ids": [
+        "c280024"
+      ],
+      "departments": [
+        {
+          "department_id": "d280112",
+          "name": "社会福祉学科",
+          "academic_field_tags": [
+            "環境・生活"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g280014",
+      "name": "2研究科",
+      "campus_ids": [
+        "c280024"
+      ],
+      "programs": [
+        {
+          "program_id": "gp280014",
+          "name": "修士課程",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c280024",
+      "name": "本部キャンパス",
+      "postal_code": "675-0195",
+      "prefecture": "兵庫県",
+      "municipality": "加古川市",
+      "address": "平岡町新在家2301",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "東加古川",
+          "line": "JR神戸線",
+          "access": "徒歩",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f280063",
+        "f280064",
+        "f280065",
+        "f280066",
+        "f280067"
+      ],
+      "official_url": "https://www.hyogo-dai.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.hyogo-dai.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a280030",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hyogo-dai.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a280031",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hyogo-dai.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "兵庫大学公式サイト",
+      "url": "https://www.hyogo-dai.ac.jp/",
+      "publisher": "兵庫大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "文部科学省 学校コード一覧（2026-05-20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "admissions"
+    ],
+    "pending_sections": [
+      "tuition",
+      "careers",
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費区分1,090,000／1,220,000／1,550,000円の学科別PDF対応未確認のため保留。学生数は学部1,638・院29・短大299・公表総計1,968名（内訳差2名は公式注記通り）。"
+  }
+}

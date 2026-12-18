@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u250007",
+  "id": "u250007",
+  "name": "びわこ成蹊スポーツ大学",
+  "name_kana": "びわこせいけいすぽーつだいがく",
+  "name_en": "BIWAKO SEIKEI SPORT COLLEGE",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "滋賀県",
+  "municipality": "大津市",
+  "operator": "学校法人大阪成蹊学園",
+  "founded_year": 1933,
+  "opened_year": 2003,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "琵琶湖西岸の大津市北比良に位置するスポーツ系単科大学。競技スポーツ・スポーツ健康科学・スポーツビジネス・保健体育教育などを横断的に学ぶスポーツ学部とスポーツ学研究科を擁する。",
+  "official_url": "https://biwako-seikei.jp/",
+  "admissions_url": "https://biwako-seikei.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1491,
+    "graduate": 17,
+    "other": 0,
+    "total": 1508,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "体育・スポーツ・健康",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f250013",
+      "name": "スポーツ学部",
+      "academic_field_tags": [
+        "体育・スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c250009"
+      ],
+      "departments": [
+        {
+          "department_id": "d250025",
+          "name": "スポーツ学科",
+          "academic_field_tags": [
+            "体育・スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g250011",
+      "name": "スポーツ学研究科",
+      "campus_ids": [
+        "c250009"
+      ],
+      "programs": [
+        {
+          "program_id": "gp250029",
+          "name": "スポーツ学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c250009",
+      "name": "志賀キャンパス",
+      "postal_code": "520-0503",
+      "prefecture": "滋賀県",
+      "municipality": "大津市",
+      "address": "滋賀県大津市北比良1204",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "JR比良駅",
+          "line": "JR湖西線",
+          "access": "JR比良駅より徒歩約15分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f250013"
+      ],
+      "official_url": "https://biwako-seikei.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 950000,
+      "facility_fee": 270000,
+      "other_fees": 45660,
+      "first_year_total": 1515660,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://biwako-seikei.jp/",
+    "methods": [
+      {
+        "method_id": "a250022",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://biwako-seikei.jp/disclosure/pdf/expense.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a250023",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://biwako-seikei.jp/disclosure/pdf/expense.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a250024",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://biwako-seikei.jp/disclosure/pdf/expense.pdf",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校・高等学校教諭一種免許状（保健体育）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "所定単位修得",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 92.4,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "びわこ成蹊スポーツ大学 公式サイト",
+      "url": "https://biwako-seikei.jp/",
+      "publisher": "びわこ成蹊スポーツ大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "アクセス",
+      "url": "https://biwako-seikei.jp/access/",
+      "publisher": "びわこ成蹊スポーツ大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費・納付金一覧",
+      "url": "https://biwako-seikei.jp/disclosure/pdf/expense.pdf",
+      "publisher": "びわこ成蹊スポーツ大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "学生数・進路実績",
+      "url": "https://biwako-seikei.jp/disclosure/pdf/num_students.pdf",
+      "publisher": "びわこ成蹊スポーツ大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "専任教員51名。初年度納付金1,515,660円（入学金250,000円+授業料950,000円+施設設備費270,000円+その他45,660円）。就職率92.4%（2025年度卒）。"
+  }
+}

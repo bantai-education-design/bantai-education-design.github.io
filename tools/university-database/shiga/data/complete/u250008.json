@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u250008",
+  "id": "u250008",
+  "name": "びわこ学院大学",
+  "name_kana": "びわこがくいんだいがく",
+  "name_en": "BIWAKO-GAKUIN UNIVERSITY",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "滋賀県",
+  "municipality": "東近江市",
+  "operator": "学校法人滋賀学園",
+  "founded_year": 1933,
+  "opened_year": 2009,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "近江鉄道「大学前駅」徒歩1分の東近江キャンパスに教育福祉学部（子ども学科・スポーツ教育学科）を置く私立大学。併設の短期大学部は2027年度以降の募集停止を発表。",
+  "official_url": "https://www.biwakogakuin.ac.jp/",
+  "admissions_url": "https://www.biwakogakuin.ac.jp/wp-content/uploads/2026/08/nyushi_digest2027.pdf",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども",
+    "体育・スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f250014",
+      "name": "教育福祉学部",
+      "academic_field_tags": [
+        "教育・保育・子ども",
+        "体育・スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c250010"
+      ],
+      "departments": [
+        {
+          "department_id": "d250026",
+          "name": "子ども学科",
+          "academic_field_tags": [
+            "教育・保育・子ども",
+            "体育・スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d250027",
+          "name": "スポーツ教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども",
+            "体育・スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c250010",
+      "name": "東近江キャンパス",
+      "postal_code": "527-8533",
+      "prefecture": "滋賀県",
+      "municipality": "東近江市",
+      "address": "滋賀県東近江市布施町29",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "大学前駅",
+          "line": "近江鉄道本線",
+          "access": "近江鉄道「大学前駅」より徒歩約1分",
+          "walk_minutes": 1
+        }
+      ],
+      "faculty_ids": [
+        "f250014"
+      ],
+      "official_url": "https://www.biwakogakuin.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 850000,
+      "facility_fee": 280000,
+      "other_fees": 0,
+      "first_year_total": 1330000,
+      "currency": "JPY",
+      "as_of": "2026-08-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.biwakogakuin.ac.jp/wp-content/uploads/2026/08/nyushi_digest2027.pdf",
+    "methods": [
+      {
+        "method_id": "a250025",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.biwakogakuin.ac.jp/wp-content/uploads/2026/08/nyushi_digest2027.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a250026",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.biwakogakuin.ac.jp/wp-content/uploads/2026/08/nyushi_digest2027.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a250027",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.biwakogakuin.ac.jp/wp-content/uploads/2026/08/nyushi_digest2027.pdf",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "小学校・特別支援学校教諭免許状／保育士資格",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "子ども学科所定単位修得",
+      "source_id": "src001"
+    },
+    {
+      "name": "中学校・高等学校教諭一種免許状（保健体育）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "スポーツ教育学科所定単位修得",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.1,
+    "employment_rate_as_of": "2024-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "びわこ学院大学 公式サイト",
+      "url": "https://www.biwakogakuin.ac.jp/",
+      "publisher": "びわこ学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "大学概要・アクセス",
+      "url": "https://www.biwakogakuin.ac.jp/introduction/about",
+      "publisher": "びわこ学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入試ダイジェスト2027",
+      "url": "https://www.biwakogakuin.ac.jp/wp-content/uploads/2026/08/nyushi_digest2027.pdf",
+      "publisher": "びわこ学院大学",
+      "source_type": "official_university",
+      "published_at": "2026-08-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "就職・キャリア実績",
+      "url": "https://www.biwakogakuin.ac.jp/career",
+      "publisher": "びわこ学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "basic",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "最新在籍学生数は公式公開表の表組崩れにより未確認のためnull（basic保留）。専任教員23名。初年度納付金1,330,000円（2027年度）。就職率99.1%（2024年3月卒）。併設短期大学部は2027年度以降募集停止発表（2025-12-22）。"
+  }
+}

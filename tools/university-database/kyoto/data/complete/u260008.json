@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u260008",
+  "id": "u260008",
+  "name": "平安女学院大学",
+  "name_kana": "へいあんじょがくいんだいがく",
+  "name_en": "Heian Jogakuin (St. Agnes') University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "京都府",
+  "municipality": "京都市上京区",
+  "operator": "学校法人平安女学院",
+  "founded_year": 1875,
+  "opened_year": 2000,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1875年創立のキリスト教系女子大学。京都御所西の京都キャンパスと大阪高槻キャンパスで国際観光と子ども教育の2学部を展開する。",
+  "official_url": "https://www.heian.ac.jp/",
+  "admissions_url": "https://www.heian.ac.jp/exam/admission",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 354,
+    "graduate": 0,
+    "other": null,
+    "total": 354,
+    "as_of": "2026-05-01",
+    "source_id": "src005"
+  },
+  "academic_field_tags": [
+    "国際・語学",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f260023",
+      "name": "国際観光学部",
+      "academic_field_tags": [
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c260012"
+      ],
+      "departments": [
+        {
+          "department_id": "d260052",
+          "name": "国際観光学科",
+          "academic_field_tags": [
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260024",
+      "name": "子ども教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c260012"
+      ],
+      "departments": [
+        {
+          "department_id": "d260053",
+          "name": "子ども教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c260012",
+      "name": "京都キャンパス",
+      "postal_code": "602-8029",
+      "prefecture": "京都府",
+      "municipality": "京都市上京区",
+      "address": "京都府京都市上京区武衛陣町221",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "丸太町",
+          "line": "京都市営地下鉄烏丸線",
+          "access": "丸太町駅から徒歩約5分",
+          "walk_minutes": 5
+        }
+      ],
+      "faculty_ids": [
+        "f260023",
+        "f260024"
+      ],
+      "official_url": "https://www.heian.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c260013",
+      "name": "大阪高槻キャンパス",
+      "postal_code": "569-1092",
+      "prefecture": "大阪府",
+      "municipality": "高槻市",
+      "address": "大阪府高槻市南平台5-81-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "高槻",
+          "line": "JR京都線",
+          "access": "JR高槻駅からバス約17分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.heian.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 980000,
+      "facility_fee": 170000,
+      "other_fees": 0,
+      "first_year_total": 1400000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.heian.ac.jp/exam/admission",
+    "methods": [
+      {
+        "method_id": "a260016",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.heian.ac.jp/exam/admission",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260017",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（公募・指定校等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.heian.ac.jp/exam/admission",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260018",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般入試（A・B）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.heian.ac.jp/exam/admission",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260019",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "共通テスト利用型",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.heian.ac.jp/exam/admission",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "幼稚園・小学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "子ども教育学部",
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "子ども教育学部",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.9,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "平安女学院大学 公式サイト",
+      "url": "https://www.heian.ac.jp/",
+      "publisher": "平安女学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "平安女学院大学 アクセス",
+      "url": "https://www.heian.ac.jp/access",
+      "publisher": "平安女学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "平安女学院大学 学費",
+      "url": "https://www.heian.ac.jp/exam/tuition",
+      "publisher": "平安女学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "平安女学院大学 入試情報",
+      "url": "https://www.heian.ac.jp/exam/admission",
+      "publisher": "平安女学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "平安女学院大学 組織・学生・就職",
+      "url": "https://www.heian.ac.jp/about/organization/univ",
+      "publisher": "平安女学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "文部科学省 全国学校コード（2026/5/20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2025年度就職希望者比：国際観光96.3%(54/55)、子ども教育100.0%(39/39)、全学合算98.9%(93/94)。専任教員32名。大学院なし。"
+  }
+}

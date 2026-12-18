@@ -1,0 +1,274 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u260031",
+  "id": "u260031",
+  "name": "京都医療科学大学",
+  "name_kana": "きょうといりょうかがくだいがく",
+  "name_en": "Kyoto University of Medical Science",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "京都府",
+  "municipality": "南丹市",
+  "operator": "学校法人島津学園",
+  "founded_year": 1927,
+  "opened_year": 2007,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "島津製作所創業者ゆかりの診療放射線技師養成単科大学。医療科学部放射線技術学科で就職率100%・高い国家試験合格実績を維持している。",
+  "official_url": "https://www.kyoto-msc.jp/",
+  "admissions_url": "https://www.kyoto-msc.jp/admission/wp-content/uploads/2026/06/Exam-guide2027.pdf",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 366,
+    "graduate": 0,
+    "other": null,
+    "total": 366,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f260143",
+      "name": "医療科学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c260048"
+      ],
+      "departments": [
+        {
+          "department_id": "d260303",
+          "name": "放射線技術学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c260048",
+      "name": "園部キャンパス",
+      "postal_code": "622-0041",
+      "prefecture": "京都府",
+      "municipality": "南丹市",
+      "address": "京都府南丹市園部町小山東町今北1-3",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "園部",
+          "line": "JR嵯峨野線",
+          "access": "園部駅から徒歩約4分",
+          "walk_minutes": 4
+        }
+      ],
+      "faculty_ids": [
+        "f260143"
+      ],
+      "official_url": "https://www.kyoto-msc.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 900000,
+      "facility_fee": 350000,
+      "other_fees": 320000,
+      "first_year_total": 1820000,
+      "currency": "JPY",
+      "as_of": "2026-06-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.kyoto-msc.jp/admission/wp-content/uploads/2026/06/Exam-guide2027.pdf",
+    "methods": [
+      {
+        "method_id": "a260098",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kyoto-msc.jp/admission/wp-content/uploads/2026/06/Exam-guide2027.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260099",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kyoto-msc.jp/admission/wp-content/uploads/2026/06/Exam-guide2027.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260100",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kyoto-msc.jp/admission/wp-content/uploads/2026/06/Exam-guide2027.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260101",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.kyoto-msc.jp/admission/wp-content/uploads/2026/06/Exam-guide2027.pdf",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "診療放射線技師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "医療科学部放射線技術学科",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第78回診療放射線技師国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": 70,
+        "pass_rate": 91.0,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "京都医療科学大学 公式サイト",
+      "url": "https://www.kyoto-msc.jp/",
+      "publisher": "京都医療科学大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "京都医療科学大学 アクセス",
+      "url": "https://www.kyoto-msc.jp/campus_info/access/",
+      "publisher": "京都医療科学大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "京都医療科学大学 2027年度入試ガイド",
+      "url": "https://www.kyoto-msc.jp/admission/wp-content/uploads/2026/06/Exam-guide2027.pdf",
+      "publisher": "京都医療科学大学",
+      "source_type": "official_university",
+      "published_at": "2026-06-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "文部科学省 全国学校コード（2026/5/20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026-05-01学生数366名・教員21名。就職率100%(70/70)、第78回診療放射線技師91%（合格70名）。2027年度大学院設置申請は取下げ（大学院なし）。"
+  }
+}

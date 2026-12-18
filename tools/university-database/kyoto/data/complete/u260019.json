@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u260019",
+  "id": "u260019",
+  "name": "京都ノートルダム女子大学",
+  "name_kana": "きょうとのーとるだむじょしだいがく",
+  "name_en": "Kyoto Notre Dame University",
+  "establishment_type": "private",
+  "status": "admissions_stopped",
+  "prefecture": "京都府",
+  "municipality": "京都市左京区",
+  "operator": "学校法人ノートルダム女学院",
+  "founded_year": 1961,
+  "opened_year": 1961,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "カトリック系女子大学。2026年度以降の学生募集を停止し2029年3月末で閉学予定（心理学科の教育資産は京都産業大学へ移譲）。",
+  "official_url": "https://www.notredame.ac.jp/",
+  "admissions_url": "https://www.notredame.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 794,
+    "graduate": 22,
+    "other": null,
+    "total": 816,
+    "as_of": "2025-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "国際・語学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f260085",
+      "name": "国際言語文化学部（2026年度以降募集停止）",
+      "academic_field_tags": [
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c260027"
+      ],
+      "departments": [
+        {
+          "department_id": "d260178",
+          "name": "英語英文学科",
+          "academic_field_tags": [
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260179",
+          "name": "国際日本文化学科",
+          "academic_field_tags": [
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260086",
+      "name": "現代人間学部（2026年度以降募集停止）",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c260027"
+      ],
+      "departments": [
+        {
+          "department_id": "d260180",
+          "name": "心理学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260181",
+          "name": "生活環境学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260182",
+          "name": "こども教育学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g260045",
+      "name": "心理学研究科・人間文化研究科（2026年度以降募集停止）",
+      "campus_ids": [
+        "c260027"
+      ],
+      "programs": [
+        {
+          "program_id": "gp260060",
+          "name": "修士・博士課程",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c260027",
+      "name": "北山キャンパス",
+      "postal_code": "606-0847",
+      "prefecture": "京都府",
+      "municipality": "京都市左京区",
+      "address": "京都府京都市左京区下鴨南野々神町1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "北山",
+          "line": "京都市営地下鉄烏丸線",
+          "access": "北山駅から徒歩約7分",
+          "walk_minutes": 7
+        }
+      ],
+      "faculty_ids": [
+        "f260085",
+        "f260086"
+      ],
+      "official_url": "https://www.notredame.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2025,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 840000,
+      "facility_fee": 340000,
+      "other_fees": 18000,
+      "first_year_total": 1398000,
+      "currency": "JPY",
+      "as_of": "2025-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": null,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.notredame.ac.jp/",
+    "methods": []
+  },
+  "qualifications": [
+    {
+      "name": "公認心理師受験資格（在学生対象）",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "心理学科",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 97.4,
+    "employment_rate_as_of": "2025-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "公認心理師国家試験",
+        "year": 2025,
+        "examinees": 7,
+        "passers": 4,
+        "pass_rate": 57.1,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "京都ノートルダム女子大学 公式サイト",
+      "url": "https://www.notredame.ac.jp/",
+      "publisher": "京都ノートルダム女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "京都ノートルダム女子大学 アクセス",
+      "url": "https://www.notredame.ac.jp/access/",
+      "publisher": "京都ノートルダム女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "京都ノートルダム女子大学 学費・奨学金",
+      "url": "https://www.notredame.ac.jp/campuslife/tuition_support/",
+      "publisher": "京都ノートルダム女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "文部科学省 全国学校コード（2026/5/20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026年度以降学生募集停止・2029年3月閉学予定（status=admissions_stopped）。学費は募集停止前の参考値（2025年度1,398,000円）。"
+  }
+}

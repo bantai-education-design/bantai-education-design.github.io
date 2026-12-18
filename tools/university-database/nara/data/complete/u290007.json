@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u290007",
+  "id": "u290007",
+  "name": "奈良大学",
+  "name_kana": "ならだいがく",
+  "name_en": "Nara University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "奈良県",
+  "municipality": "奈良市",
+  "operator": "学校法人奈良大学",
+  "founded_year": 1925,
+  "opened_year": 1969,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "史学・地理・文化財分野に強みを持つ文学部・社会学部（＋通信教育部文学部）の私立大学。2025年3月卒就職決定率98.0%。",
+  "official_url": "https://www.nara-u.ac.jp/",
+  "admissions_url": "https://www.nara-u.ac.jp/admission/about/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1775,
+    "graduate": null,
+    "other": 1697,
+    "total": null,
+    "as_of": "2025-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "人文・国際",
+    "教育・心理",
+    "法・政治・経済・経営"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f290012",
+      "name": "文学部",
+      "academic_field_tags": [
+        "人文・国際"
+      ],
+      "campus_ids": [
+        "c290011"
+      ],
+      "departments": [
+        {
+          "department_id": "d290030",
+          "name": "国文学科",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d290031",
+          "name": "史学科",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d290032",
+          "name": "地理学科",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d290033",
+          "name": "文化財学科",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f290013",
+      "name": "社会学部",
+      "academic_field_tags": [
+        "教育・心理",
+        "法・政治・経済・経営"
+      ],
+      "campus_ids": [
+        "c290011"
+      ],
+      "departments": [
+        {
+          "department_id": "d290034",
+          "name": "心理学科",
+          "academic_field_tags": [
+            "教育・心理",
+            "法・政治・経済・経営"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d290035",
+          "name": "総合社会学科",
+          "academic_field_tags": [
+            "教育・心理",
+            "法・政治・経済・経営"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f290014",
+      "name": "通信教育部文学部",
+      "academic_field_tags": [
+        "人文・国際"
+      ],
+      "campus_ids": [
+        "c290011"
+      ],
+      "departments": [
+        {
+          "department_id": "d290036",
+          "name": "文化財歴史学科",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g290009",
+      "name": "文学研究科",
+      "campus_ids": [
+        "c290011"
+      ],
+      "programs": [
+        {
+          "program_id": "gp290012",
+          "name": "国文学・地理学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp290013",
+          "name": "文化財史料学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g290010",
+      "name": "社会学研究科",
+      "campus_ids": [
+        "c290011"
+      ],
+      "programs": [
+        {
+          "program_id": "gp290014",
+          "name": "社会学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c290011",
+      "name": "本部キャンパス",
+      "postal_code": "631-8502",
+      "prefecture": "奈良県",
+      "municipality": "奈良市",
+      "address": "山陵町1500",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "高の原",
+          "line": "近鉄京都線",
+          "access": "バス約5分・徒歩約18分",
+          "walk_minutes": 18
+        }
+      ],
+      "faculty_ids": [
+        "f290012",
+        "f290013",
+        "f290014"
+      ],
+      "official_url": "https://www.nara-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 100000,
+      "annual_tuition": 820000,
+      "facility_fee": 200000,
+      "other_fees": 30000,
+      "first_year_total": 1150000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.nara-u.ac.jp/admission/about/",
+    "methods": [
+      {
+        "method_id": "a290016",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（AO第1〜3回・校友特別・社会人等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nara-u.ac.jp/admission/about/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a290017",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・課題提示型・基礎学力型A/B）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nara-u.ac.jp/admission/about/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a290018",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期A/B・中期・後期・共通テスト利用）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.nara-u.ac.jp/admission/about/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校・高等学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "必要単位修得",
+      "source_id": "src001"
+    },
+    {
+      "name": "学芸員・司書・司書教諭",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "必要単位修得",
+      "source_id": "src001"
+    },
+    {
+      "name": "測量士補・GIS学術士・地域調査士・社会調査士・認定心理士",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "必要単位修得",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.0,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "奈良大学公式サイト",
+      "url": "https://www.nara-u.ac.jp/",
+      "publisher": "奈良大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "入試概要",
+      "url": "https://www.nara-u.ac.jp/admission/about/",
+      "publisher": "奈良大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費・納付金",
+      "url": "https://www.nara-u.ac.jp/student/fees/",
+      "publisher": "奈良大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "教育情報の公開・学生数（2025）",
+      "url": "https://www.nara-u.ac.jp/about/pdf/disclosure/jyoukyou_2025release.pdf",
+      "publisher": "奈良大学",
+      "source_type": "official_university",
+      "published_at": "2025-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "就職データ",
+      "url": "https://www.nara-u.ac.jp/career/data/",
+      "publisher": "奈良大学",
+      "source_type": "official_university",
+      "published_at": "2025-03-31",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "文部科学省 学校コード一覧（2026-05-20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "初年度納入金：国文・史学1,150,000円（100,000+820,000+200,000+30,000）、地理・文化財・心理・総合社会1,180,000円（実験実習費30,000円追加）。2025年5月1日現在、通学学部1,775名・通信教育部1,697名（大学院生数はPDF表列ズレのためnull）。"
+  }
+}

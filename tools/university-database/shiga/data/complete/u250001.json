@@ -1,0 +1,464 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u250001",
+  "id": "u250001",
+  "name": "滋賀大学",
+  "name_kana": null,
+  "name_en": "Shiga University",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "滋賀県",
+  "municipality": "彦根市",
+  "operator": "国立大学法人滋賀大学",
+  "founded_year": 1875,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "日本初のデータサイエンス学部を擁し、教育・経済・データサイエンスの3学部を彦根・大津の2キャンパスで展開する国立大学。2027年1月に彦根キャンパスでDSみらい創造館が供用開始予定。",
+  "official_url": "https://www.shiga-u.ac.jp/",
+  "admissions_url": "https://www.shiga-u.ac.jp/admission/examination_info/guideline/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 3546,
+    "graduate": 307,
+    "other": 9,
+    "total": 3862,
+    "as_of": "2026-05-01",
+    "source_id": "src005"
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども",
+    "経済・経営・法・政治",
+    "情報・AI・工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f250001",
+      "name": "教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c250001"
+      ],
+      "departments": [
+        {
+          "department_id": "d250001",
+          "name": "学校教育教員養成課程",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f250002",
+      "name": "経済学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c250001"
+      ],
+      "departments": [
+        {
+          "department_id": "d250002",
+          "name": "総合経済学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f250003",
+      "name": "データサイエンス学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c250001"
+      ],
+      "departments": [
+        {
+          "department_id": "d250003",
+          "name": "データサイエンス学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g250001",
+      "name": "教育学研究科",
+      "campus_ids": [
+        "c250001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp250001",
+          "name": "高度教職実践専攻",
+          "course_type": "professional",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g250002",
+      "name": "経済学研究科",
+      "campus_ids": [
+        "c250001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp250002",
+          "name": "経済学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp250003",
+          "name": "経営学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp250004",
+          "name": "経営分析学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp250005",
+          "name": "経済経営リスク専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g250003",
+      "name": "データサイエンス研究科",
+      "campus_ids": [
+        "c250001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp250006",
+          "name": "データサイエンス専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp250007",
+          "name": "データサイエンス専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c250001",
+      "name": "彦根キャンパス",
+      "postal_code": "522-8522",
+      "prefecture": "滋賀県",
+      "municipality": "彦根市",
+      "address": "滋賀県彦根市馬場1-1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "JR彦根駅",
+          "line": "JR琵琶湖線",
+          "access": "JR彦根駅西口より徒歩25分または直行バス約10分",
+          "walk_minutes": 25
+        }
+      ],
+      "faculty_ids": [
+        "f250001",
+        "f250002",
+        "f250003"
+      ],
+      "official_url": "https://www.shiga-u.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c250002",
+      "name": "大津キャンパス",
+      "postal_code": "520-0862",
+      "prefecture": "滋賀県",
+      "municipality": "大津市",
+      "address": "滋賀県大津市平津2-5-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "JR石山駅",
+          "line": "JR琵琶湖線",
+          "access": "JR石山駅より京阪バス「滋賀大前」下車徒歩約7分",
+          "walk_minutes": 7
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.shiga-u.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c250003",
+      "name": "大津サテライトプラザ",
+      "postal_code": "520-0056",
+      "prefecture": "滋賀県",
+      "municipality": "大津市",
+      "address": "滋賀県大津市末広町1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "JR大津駅",
+          "line": "JR琵琶湖線",
+          "access": "JR大津駅より徒歩約1分",
+          "walk_minutes": 1
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.shiga-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-12-18",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.shiga-u.ac.jp/admission/examination_info/guideline/",
+    "methods": [
+      {
+        "method_id": "a250001",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.shiga-u.ac.jp/admission/examination_info/guideline/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a250002",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.shiga-u.ac.jp/admission/examination_info/guideline/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a250003",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（データサイエンス I・II／経済）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.shiga-u.ac.jp/admission/examination_info/guideline/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a250004",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人・私費外国人留学生選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shiga-u.ac.jp/admission/examination_info/guideline/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a250005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "transfer",
+        "name": "3年次編入学",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shiga-u.ac.jp/admission/examination_info/guideline/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "教員免許状（幼稚園・小学校・中学校・高等学校・特別支援学校）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "教育学部・各学部教職課程の所定単位修得",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 87.6,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "滋賀大学 公式サイト",
+      "url": "https://www.shiga-u.ac.jp/",
+      "publisher": "滋賀大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "彦根キャンパス アクセス",
+      "url": "https://www.shiga-u.ac.jp/access/access-hikone/",
+      "publisher": "滋賀大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入学料・授業料",
+      "url": "https://www.shiga-u.ac.jp/admission/admission_fee/adm_fee/",
+      "publisher": "滋賀大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "募集要項",
+      "url": "https://www.shiga-u.ac.jp/admission/examination_info/guideline/",
+      "publisher": "滋賀大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "学生数（令和8年5月1日現在）",
+      "url": "https://www.shiga-u.ac.jp/wp/wp-content/uploads/2_gakuseisu_2026.pdf",
+      "publisher": "滋賀大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "卒業・修了後の進路状況（2025年度卒）",
+      "url": "https://www.shiga-u.ac.jp/wp/wp-content/uploads/6_shinro_2026.pdf",
+      "publisher": "滋賀大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "読み仮名は公式明記未確認のためnull。初年度納付金817,800円は入学料282,000円+授業料535,800円（保険料等込は教育・DS 822,460円、経済 821,100円）。学生数その他9名は専攻科。就職率87.6%（699/798、進学者除く就職希望者ベースは94.1%［699/743］）。2025年度経済学部夜間主コース募集停止。"
+  }
+}

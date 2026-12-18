@@ -1,0 +1,394 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u260026",
+  "id": "u260026",
+  "name": "明治国際医療大学",
+  "name_kana": "めいじこくさいいりょうだいがく",
+  "name_en": "Meiji University of Integrative Medicine",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "京都府",
+  "municipality": "南丹市",
+  "operator": "学校法人明治東洋医学院",
+  "founded_year": 1925,
+  "opened_year": 1983,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1925年創立の統合医療系大学。看護・保健医療（救急救命・柔道整復）・鍼灸の3学部と附属病院を擁し、チーム医療とスポーツ医療人材を育成する。",
+  "official_url": "https://www.meiji-u.ac.jp/",
+  "admissions_url": "https://www.meiji-u.ac.jp/admission/about/files/2026guide.pdf",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 837,
+    "graduate": 39,
+    "other": null,
+    "total": 876,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f260135",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c260041"
+      ],
+      "departments": [
+        {
+          "department_id": "d260283",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260136",
+      "name": "保健医療学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c260041"
+      ],
+      "departments": [
+        {
+          "department_id": "d260284",
+          "name": "救急救命学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260285",
+          "name": "柔道整復学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260137",
+      "name": "鍼灸学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c260041"
+      ],
+      "departments": [
+        {
+          "department_id": "d260286",
+          "name": "鍼灸学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g260058",
+      "name": "鍼灸学研究科",
+      "campus_ids": [
+        "c260041"
+      ],
+      "programs": [
+        {
+          "program_id": "gp260081",
+          "name": "鍼灸学専攻（修士）",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp260082",
+          "name": "鍼灸学専攻（博士後期）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g260059",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c260041"
+      ],
+      "programs": [
+        {
+          "program_id": "gp260083",
+          "name": "看護学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c260041",
+      "name": "日吉キャンパス",
+      "postal_code": "629-0392",
+      "prefecture": "京都府",
+      "municipality": "南丹市",
+      "address": "京都府南丹市日吉町保野田ヒノ谷6-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "鍼灸大学前",
+          "line": "JR山陰本線",
+          "access": "鍼灸大学前駅から徒歩すぐ",
+          "walk_minutes": 1
+        }
+      ],
+      "faculty_ids": [
+        "f260135",
+        "f260136",
+        "f260137"
+      ],
+      "official_url": "https://www.meiji-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1350000,
+      "facility_fee": 360000,
+      "other_fees": 0,
+      "first_year_total": 1910000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1100000,
+      "facility_fee": 360000,
+      "other_fees": 0,
+      "first_year_total": 1660000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.meiji-u.ac.jp/admission/about/files/2026guide.pdf",
+    "methods": [
+      {
+        "method_id": "a260082",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.meiji-u.ac.jp/admission/about/files/2026guide.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260083",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.meiji-u.ac.jp/admission/about/files/2026guide.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260084",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.meiji-u.ac.jp/admission/about/files/2026guide.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260085",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.meiji-u.ac.jp/admission/about/files/2026guide.pdf",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "看護学部",
+      "source_id": "src001"
+    },
+    {
+      "name": "救急救命士・柔道整復師・はり師・きゅう師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "保健医療学部・鍼灸学部",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "明治国際医療大学 公式サイト",
+      "url": "https://www.meiji-u.ac.jp/",
+      "publisher": "明治国際医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "明治国際医療大学 情報公開",
+      "url": "https://www.meiji-u.ac.jp/about/public/",
+      "publisher": "明治国際医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "明治国際医療大学 2026年度入試ガイド",
+      "url": "https://www.meiji-u.ac.jp/admission/about/files/2026guide.pdf",
+      "publisher": "明治国際医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "明治国際医療大学 2026年度入学者・在籍者数",
+      "url": "https://www.meiji-u.ac.jp/upload/ck/common/files/2026nyugakusya.pdf",
+      "publisher": "明治国際医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "文部科学省 全国学校コード（2026/5/20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費は看護・鍼灸・柔整1,910,000円、救急救命1,660,000円。2026-05-01学生数876名（学部837+院39）。全体就職率%未確認のためcareers保留。"
+  }
+}

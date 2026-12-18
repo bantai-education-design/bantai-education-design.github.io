@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u300003",
+  "id": "u300003",
+  "name": "高野山大学",
+  "name_kana": "こうやさんだいがく",
+  "name_en": "Koyasan University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "和歌山県",
+  "municipality": "伊都郡高野町",
+  "operator": "学校法人高野山学園",
+  "founded_year": 1886,
+  "opened_year": 1926,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "真言密教の聖地・高野山に本部を置く伝統ある仏教系大学（2026年で創立140周年・大学昇格100周年）。文学部教育学科は2026年度より学生募集停止。",
+  "official_url": "https://www.koyasan-u.ac.jp/",
+  "admissions_url": "https://www.koyasan-u.ac.jp/admission/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 303,
+    "graduate": 74,
+    "other": 1,
+    "total": 378,
+    "as_of": null,
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "人文・国際"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f308009",
+      "name": "文学部",
+      "academic_field_tags": [
+        "人文・国際"
+      ],
+      "campus_ids": [
+        "c308005"
+      ],
+      "departments": [
+        {
+          "department_id": "d308009",
+          "name": "密教学科",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d308010",
+          "name": "教育学科（2026年度募集停止）",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g308007",
+      "name": "文学研究科",
+      "campus_ids": [
+        "c308005"
+      ],
+      "programs": [
+        {
+          "program_id": "gp308009",
+          "name": "密教学専攻（修士・博士後期）",
+          "course_type": "other",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp308010",
+          "name": "仏教学専攻（修士・博士後期）",
+          "course_type": "other",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c308005",
+      "name": "高野山キャンパス（本部）",
+      "postal_code": "648-0280",
+      "prefecture": "和歌山県",
+      "municipality": "伊都郡高野町",
+      "address": "高野山385",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "高野山",
+          "line": "南海高野線",
+          "access": "南海りんかんバス「千手院橋」下車徒歩約4分",
+          "walk_minutes": 4
+        }
+      ],
+      "faculty_ids": [
+        "f308009"
+      ],
+      "official_url": "https://www.koyasan-u.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c308006",
+      "name": "河内長野キャンパス",
+      "postal_code": "586-0094",
+      "prefecture": "大阪府",
+      "municipality": "河内長野市",
+      "address": "小山田町1685",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "千代田",
+          "line": "南海高野線",
+          "access": "大阪千代田短期大学を共同使用",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.koyasan-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 760000,
+      "facility_fee": 220000,
+      "other_fees": 80000,
+      "first_year_total": 1260000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.koyasan-u.ac.jp/admission/",
+    "methods": [
+      {
+        "method_id": "a308006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（I〜III期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.koyasan-u.ac.jp/admission/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a308007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（併設校・指定校）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.koyasan-u.ac.jp/admission/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a308008",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（I〜III期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.koyasan-u.ac.jp/admission/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "高野山大学公式サイト",
+      "url": "https://www.koyasan-u.ac.jp/",
+      "publisher": "高野山大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "入試・選抜情報",
+      "url": "https://www.koyasan-u.ac.jp/admission/",
+      "publisher": "高野山大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費・納付金",
+      "url": "https://www.koyasan-u.ac.jp/campuslife/tuition/",
+      "publisher": "高野山大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "2026年度在籍者数",
+      "url": "https://www.koyasan-u.ac.jp/notice/news/detail/6277/",
+      "publisher": "高野山大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "文学部教育学科募集停止告知",
+      "url": "https://www.koyasan-u.ac.jp/notice/news/detail/5383/",
+      "publisher": "高野山大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "文部科学省 学校コード一覧（2026-05-20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文学部教育学科は2026年度より募集停止。2026年11月に密教学科通信教育課程構想告知あり。初年度納入金：密教学科1,260,000円（200,000+760,000+220,000+80,000）、教育学科1,460,000円、院1,170,000円。公式ページに「就職率97.4%」記載あるも年度・母数未記載のためcareers保留。"
+  }
+}

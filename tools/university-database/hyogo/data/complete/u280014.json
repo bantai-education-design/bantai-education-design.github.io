@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u280014",
+  "id": "u280014",
+  "name": "神戸親和大学",
+  "name_kana": "こうべしんわだいがく",
+  "name_en": "KOBE SHINWA UNIVERSITY",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "兵庫県",
+  "municipality": "神戸市北区",
+  "operator": "学校法人親和学園",
+  "founded_year": 1966,
+  "opened_year": 1966,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2023年に旧神戸親和女子大学から男女共学化・改称。文学部・教育学部（通信教育課程あり）を設置し、2025年度学部就職率97.9%。",
+  "official_url": "https://www.kobe-shinwa.ac.jp/",
+  "admissions_url": "https://www.kobe-shinwa.ac.jp/admission/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1857,
+    "graduate": 33,
+    "other": 105,
+    "total": 1995,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "人文・国際",
+    "教育・心理"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f280059",
+      "name": "文学部",
+      "academic_field_tags": [
+        "人文・国際",
+        "教育・心理"
+      ],
+      "campus_ids": [
+        "c280022"
+      ],
+      "departments": [
+        {
+          "department_id": "d280100",
+          "name": "国際文化学科",
+          "academic_field_tags": [
+            "人文・国際",
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d280101",
+          "name": "心理学科",
+          "academic_field_tags": [
+            "人文・国際",
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f280060",
+      "name": "教育学部",
+      "academic_field_tags": [
+        "教育・心理"
+      ],
+      "campus_ids": [
+        "c280022"
+      ],
+      "departments": [
+        {
+          "department_id": "d280102",
+          "name": "教育学科",
+          "academic_field_tags": [
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d280103",
+          "name": "スポーツ教育学科",
+          "academic_field_tags": [
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g280013",
+      "name": "文学研究科",
+      "campus_ids": [
+        "c280022"
+      ],
+      "programs": [
+        {
+          "program_id": "gp280013",
+          "name": "修士課程",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c280022",
+      "name": "本部キャンパス",
+      "postal_code": "651-1111",
+      "prefecture": "兵庫県",
+      "municipality": "神戸市北区",
+      "address": "鈴蘭台北町7-13-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "鈴蘭台",
+          "line": "神戸電鉄",
+          "access": "徒歩",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f280059",
+        "f280060"
+      ],
+      "official_url": "https://www.kobe-shinwa.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1410000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src002"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.kobe-shinwa.ac.jp/admission/",
+    "methods": [
+      {
+        "method_id": "a280026",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kobe-shinwa.ac.jp/admission/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a280027",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kobe-shinwa.ac.jp/admission/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": 97.9,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "神戸親和大学公式サイト",
+      "url": "https://www.kobe-shinwa.ac.jp/",
+      "publisher": "神戸親和大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "入試情報",
+      "url": "https://www.kobe-shinwa.ac.jp/admission/",
+      "publisher": "神戸親和大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "文部科学省 学校コード一覧（2026-05-20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2023年共学化・改称（旧神戸親和女子大）。学生数は通学学部1,857＋院33＋通信105＝1,995名。2026学費：文1,410,000円、教育1,430,000円、スポーツ教育1,510,000円（委託19,300円別）。"
+  }
+}

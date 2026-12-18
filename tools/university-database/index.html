@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>全国大学データベース | Ban.Tai Education Design</title>
-<meta name="description" content="北海道・東北92大学、関東272大学、中部139大学、大阪府の23大学、計526大学を公開中。大学検索・比較、大学駅伝、大学音楽コンクール、写真投稿へ進めるBan.Tai全国大学データベースの入口です。">
+<meta name="description" content="北海道・東北92大学、関東272大学、中部139大学、近畿123大学（うち大阪府の23大学）、計626大学を公開中。大学検索・比較、大学駅伝、大学音楽コンクール、写真投稿へ進めるBan.Tai全国大学データベースの入口です。">
 <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,8 +33,8 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
 .uni-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
 .uni-cta-primary{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;background:#f5b942;color:#0c1e35;font-size:.9rem;font-weight:800;text-decoration:none;box-shadow:0 6px 18px rgba(245,185,66,.28);transition:transform .15s ease,background .15s ease}
 .uni-cta-primary:hover{background:#fcd34d;transform:translateY(-1px)}
-.uni-cta-ghost,.uni-cta-north,.uni-cta-chubu{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:.84rem;font-weight:700;text-decoration:none;transition:background .15s ease}
-.uni-cta-ghost:hover,.uni-cta-north:hover,.uni-cta-chubu:hover{background:rgba(255,255,255,.18)}
+.uni-cta-ghost,.uni-cta-north,.uni-cta-chubu,.uni-cta-kinki{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:.84rem;font-weight:700;text-decoration:none;transition:background .15s ease}
+.uni-cta-ghost:hover,.uni-cta-north:hover,.uni-cta-chubu:hover,.uni-cta-kinki:hover{background:rgba(255,255,255,.18)}
 
 .uni-pref-pills{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:.78rem}
 .uni-pref-pills-label{color:rgba(226,232,240,.78);font-weight:700;margin-right:2px}
@@ -167,6 +167,7 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
       <a href="/tools/university-database/tokyo/">関東（272校）</a>
       <a href="/tools/university-database/north/">北海道・東北（92校）</a>
       <a href="/tools/university-database/chubu/">中部（139校）</a>
+      <a href="/tools/university-database/kinki/">近畿（123校）</a>
       <a href="/tools/university-database/osaka/">大阪府（23校）</a>
       <a href="/tools/university-database/awards/">全国大会実績</a>
       <a href="/tools/university-database/guide/">大会出場ガイド</a>
@@ -181,8 +182,8 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
     <div>
       <span class="uni-kicker">UNIVERSITY DATABASE</span>
       <h1>全国大学データベース</h1>
-      <p class="uni-lead">北海道・東北92校、関東272校、中部139校、大阪府の23校、計526校を掲載。地域ごとに学部・学科や所在地を比較できます。全国の大学の運動・武道、文化・演劇・音楽の大会実績と出場ガイドも調べられます。</p>
-      <div class="uni-cta-row"><a class="uni-cta-primary" href="/tools/university-database/tokyo/">関東272校を検索・比較 →</a><a class="uni-cta-north" href="/tools/university-database/north/">北海道・東北92校を検索・比較 →</a><a class="uni-cta-chubu" href="/tools/university-database/chubu/">中部139校を検索・比較 →</a><a class="uni-cta-ghost" href="/tools/university-database/osaka/">大阪府23校を検索・比較 →</a></div>
+      <p class="uni-lead">北海道・東北92校、関東272校、中部139校、近畿123校（うち大阪府の23校）、計626校を掲載。地域ごとに学部・学科や所在地を比較できます。全国の大学の運動・武道、文化・演劇・音楽の大会実績と出場ガイドも調べられます。</p>
+      <div class="uni-cta-row"><a class="uni-cta-primary" href="/tools/university-database/tokyo/">関東272校を検索・比較 →</a><a class="uni-cta-north" href="/tools/university-database/north/">北海道・東北92校を検索・比較 →</a><a class="uni-cta-chubu" href="/tools/university-database/chubu/">中部139校を検索・比較 →</a><a class="uni-cta-kinki" href="/tools/university-database/kinki/">近畿123校を検索・比較 →</a><a class="uni-cta-ghost" href="/tools/university-database/osaka/">大阪府23校を検索・比較 →</a></div>
       
     </div>
 
@@ -256,19 +257,22 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
     </div>
   </section>
 
-  <section class="uni-north-panel uni-osaka-panel" aria-label="大阪府の地域一覧" style="margin-top:16px">
+  <section class="uni-north-panel uni-kinki-panel" aria-label="近畿の地域一覧" style="margin-top:16px">
     <div class="uni-north-head">
       <div class="uni-north-title">
-        <h2>大阪府の大学</h2>
-        <span data-osaka-total-meta>大阪府の収録大学 23校（国立2・公立1・私立20 ／ 私立33校は調査中）</span>
+        <h2>近畿地方の大学</h2>
+        <span data-kinki-total-meta>近畿7府県の収録大学の合計 123校（国立14・公立14・私立95 ／ 大阪府の私立33校は調査中）</span>
       </div>
-      <a class="uni-cta-primary" href="/tools/university-database/osaka/">大阪府23校を検索・比較 →</a>
+      <a class="uni-cta-primary" href="/tools/university-database/kinki/">近畿123校を検索・比較 →</a>
     </div>
     <div class="uni-north-grid">
-      <a class="uni-mini-stat" href="/tools/university-database/osaka/?type=national" data-osaka-type="national"><span>大阪府の国立大学（大阪大・大阪教育大）</span><strong>2</strong></a>
-      <a class="uni-mini-stat" href="/tools/university-database/osaka/?type=public" data-osaka-type="public"><span>大阪府の公立大学（大阪公立大学）</span><strong>1</strong></a>
-      <a class="uni-mini-stat" href="/tools/university-database/osaka/?type=private" data-osaka-type="private"><span>大阪府の私立大学（公開済み）</span><strong>20</strong></a>
-      <a class="uni-mini-stat" href="/tools/university-database/osaka/#coverage" data-osaka-pending><span>登録候補56校のうち調査中の私立大学</span><strong>33</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/kinki/?pref=mie" data-kinki-pref="三重県"><span>三重県の大学（国立1・公立1・私立5）</span><strong>7</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/kinki/?pref=shiga" data-kinki-pref="滋賀県"><span>滋賀県の大学（国立2・公立1・私立6）</span><strong>9</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/kinki/?pref=kyoto" data-kinki-pref="京都府"><span>京都府の大学（国立3・公立4・私立27）</span><strong>34</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/kinki/?pref=osaka" data-kinki-pref="大阪府"><span>大阪府の大学（国立2・公立1・私立20 ／ 調査中33）</span><strong>23</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/kinki/?pref=hyogo" data-kinki-pref="兵庫県"><span>兵庫県の大学（国立2・公立4・私立29）</span><strong>35</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/kinki/?pref=nara" data-kinki-pref="奈良県"><span>奈良県の大学（国立3・公立2・私立5）</span><strong>10</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/kinki/?pref=wakayama" data-kinki-pref="和歌山県"><span>和歌山県の大学（国立1・公立1・私立3）</span><strong>5</strong></a>
     </div>
   </section>
   <!-- 受験生・保護者が大学検索の使い方を理解するための特集記事。コラム一覧と同じ正本記事を参照します。 -->
@@ -336,7 +340,7 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
   </section>
 
   <section class="uni-roadmap">
-    <div><strong>全国へ順次拡張中：</strong><span>関東1都6県（272校）・北海道・東北7道県（92校）・中部8県（139校）・大阪府（23校・残り私立33校調査中）の計526校を統一インターフェースで公開中です。</span></div>
+    <div><strong>全国へ順次拡張中：</strong><span>関東1都6県（272校）・北海道東北7道県（92校）・中部8県（139校）・近畿7府県（123校／うち大阪府23校・残り私立33校調査中）の計626校を統一インターフェースで公開中です。</span></div>
     <a href="/databases/">← DB・情報検索へ戻る</a>
   </section>
 <section class="db-entry-nav" aria-label="伝統文化への入口"><h2>日本の伝統文化・国際交流</h2><div class="db-entry-grid"><article class="db-entry-panel"><h3>和太鼓・箏曲・邦楽</h3><p>全国大会や演奏活動、海外公演の紹介。</p><a href="/tools/university-database/music/#traditional-music">大学の和太鼓・箏曲・邦楽 →</a><a href="/databases/">教育情報DB総合入口 →</a></article></div></section>
@@ -416,21 +420,34 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
       meta.textContent='中部8県の収録大学の合計 '+chubuRows.length+'校（国立'+count(chubuRows,'national')+'・公立'+count(chubuRows,'public')+'・私立'+count(chubuRows,'private')+'）※山梨県は関東登録枠';
     }
   });
-  get('osaka/data/manifest.json').then(function(m){
-    if(!m||!m.type_counts)return;
-    ['national','public','private'].forEach(function(t){
-      var box=document.querySelector('[data-osaka-type="'+t+'"]');
-      if(box&&Number.isInteger(m.type_counts[t])){
-        box.querySelector('strong').textContent=String(m.type_counts[t]);
+  Promise.all([get('kinki/profiles.json'), get('osaka/data/manifest.json')]).then(function(res){
+    var kinkiRows=Array.isArray(res[0])?res[0]:[];
+    var m=res[1]&&res[1].type_counts?res[1]:null;
+    if(!kinkiRows.length)return;
+    var count=function(arr,t){return arr.filter(function(r){return r.establishment_type===t;}).length;};
+    ['三重県','滋賀県','京都府','兵庫県','奈良県','和歌山県'].forEach(function(p){
+      var sub=kinkiRows.filter(function(r){return r.prefecture===p;});
+      var box=document.querySelector('[data-kinki-pref="'+p+'"]');
+      if(box&&sub.length){
+        box.querySelector('strong').textContent=String(sub.length);
+        box.querySelector('span').textContent=p+'の大学（国立'+count(sub,'national')+'・公立'+count(sub,'public')+'・私立'+count(sub,'private')+'）';
       }
     });
-    var pend=document.querySelector('[data-osaka-pending]');
-    if(pend&&Number.isInteger(m.private_pending_count)){
-      pend.querySelector('strong').textContent=String(m.private_pending_count);
+    if(m){
+      var obox=document.querySelector('[data-kinki-pref="大阪府"]');
+      if(obox&&Number.isInteger(m.universities)){
+        obox.querySelector('strong').textContent=String(m.universities);
+        obox.querySelector('span').textContent='大阪府の大学（国立'+m.type_counts.national+'・公立'+m.type_counts.public+'・私立'+m.type_counts.private+' ／ 調査中'+m.private_pending_count+'）';
+      }
     }
-    var meta=document.querySelector('[data-osaka-total-meta]');
-    if(meta&&Number.isInteger(m.universities)){
-      meta.textContent='大阪府の収録大学 '+m.universities+'校（国立'+m.type_counts.national+'・公立'+m.type_counts.public+'・私立'+m.type_counts.private+' ／ 私立'+m.private_pending_count+'校は調査中）';
+    var meta=document.querySelector('[data-kinki-total-meta]');
+    if(meta){
+      var nat=count(kinkiRows,'national')+(m?m.type_counts.national:0);
+      var pub=count(kinkiRows,'public')+(m?m.type_counts.public:0);
+      var priv=count(kinkiRows,'private')+(m?m.type_counts.private:0);
+      var tot=kinkiRows.length+(m?m.universities:0);
+      var pend=m?m.private_pending_count:33;
+      meta.textContent='近畿7府県の収録大学の合計 '+tot+'校（国立'+nat+'・公立'+pub+'・私立'+priv+' ／ 大阪府の私立'+pend+'校は調査中）';
     }
   });
 })();

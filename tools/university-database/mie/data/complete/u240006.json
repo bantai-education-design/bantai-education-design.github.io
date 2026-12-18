@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u240006",
+  "id": "u240006",
+  "name": "鈴鹿大学",
+  "name_kana": "すずかだいがく",
+  "name_en": "Suzuka University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "三重県",
+  "municipality": "鈴鹿市",
+  "operator": "学校法人享栄学園",
+  "founded_year": 1913,
+  "opened_year": 1994,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "国際地域学部とこども教育学部の2学部と大学院国際学研究科を擁する私立大学。多文化共生・スポーツ・保育・教育・養護教諭養成に特色。",
+  "official_url": "https://www.suzuka.ac.jp/",
+  "admissions_url": "https://admissions.suzuka.ac.jp/exam/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 697,
+    "graduate": 26,
+    "other": 0,
+    "total": 723,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "国際・語学",
+    "経済・経営・法・政治",
+    "教育・保育・子ども",
+    "スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f240016",
+      "name": "国際地域学部",
+      "academic_field_tags": [
+        "国際・語学",
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c240007"
+      ],
+      "departments": [
+        {
+          "department_id": "d240028",
+          "name": "国際地域学科",
+          "academic_field_tags": [
+            "国際・語学",
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f240017",
+      "name": "こども教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c240007"
+      ],
+      "departments": [
+        {
+          "department_id": "d240029",
+          "name": "こども教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g240012",
+      "name": "国際学研究科",
+      "campus_ids": [
+        "c240007"
+      ],
+      "programs": [
+        {
+          "program_id": "gp240035",
+          "name": "国際社会専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c240007",
+      "name": "鈴鹿キャンパス",
+      "postal_code": "510-0298",
+      "prefecture": "三重県",
+      "municipality": "鈴鹿市",
+      "address": "三重県鈴鹿市郡山町663-222",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "中瀬古駅",
+          "line": "伊勢鉄道伊勢線",
+          "access": "徒歩6分（近鉄千里駅から三重交通バス7分またはスクールバス6分）",
+          "walk_minutes": 6
+        }
+      ],
+      "faculty_ids": [
+        "f240016",
+        "f240017"
+      ],
+      "official_url": "https://www.suzuka.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 750000,
+      "facility_fee": 320000,
+      "other_fees": 0,
+      "first_year_total": 1320000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 810000,
+      "facility_fee": 370000,
+      "other_fees": 0,
+      "first_year_total": 1430000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://admissions.suzuka.ac.jp/exam/",
+    "methods": [
+      {
+        "method_id": "a240024",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（自己PR・スポーツ・OC利用・秋季）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admissions.suzuka.ac.jp/exam/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240025",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・公募）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admissions.suzuka.ac.jp/exam/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240026",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（一般学力試験）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admissions.suzuka.ac.jp/exam/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240027",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "一般選抜（大学入学共通テスト利用）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://admissions.suzuka.ac.jp/exam/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240028",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（外国人留学生・社会人・帰国生徒）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admissions.suzuka.ac.jp/exam/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "幼稚園・小学校・中学校（保健）・高等学校（保健）・養護教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "こども教育学部等所定課程",
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士証",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "こども教育学部所定課程",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 86.2,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "鈴鹿大学 公式トップ",
+      "url": "https://www.suzuka.ac.jp/",
+      "publisher": "鈴鹿大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "鈴鹿大学 アクセス",
+      "url": "https://www.suzuka.ac.jp/access/",
+      "publisher": "鈴鹿大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "鈴鹿大学 学費・奨学金制度",
+      "url": "https://admissions.suzuka.ac.jp/tuition/",
+      "publisher": "鈴鹿大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "鈴鹿大学 2026年度在籍者数PDF",
+      "url": "https://www.suzuka.ac.jp/wp-content/uploads/2026/09/1a777a6d548845124a480710fa55b2da.pdf",
+      "publisher": "鈴鹿大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "鈴鹿大学 令和8年度修学支援更新確認申請書PDF",
+      "url": "https://www.suzuka.ac.jp/wp-content/uploads/2026/09/3cb05b67f8ac9781c276ac355fa2d816.pdf",
+      "publisher": "鈴鹿大学",
+      "source_type": "official_university",
+      "published_at": "2026-09-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "専任教員41名（2026-05-01現在、学長1名別）。施設費欄は教育充実費＋施設維持費の合算（国際地域280,000+40,000=320,000、こども教育330,000+40,000=370,000）。就職率86.2%は全卒業者ベース（50/58、国際地域77.1%・こども教育100%）。併設短大部は2025年4月募集停止。"
+  }
+}

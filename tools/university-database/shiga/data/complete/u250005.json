@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u250005",
+  "id": "u250005",
+  "name": "聖泉大学",
+  "name_kana": "せいせんだいがく",
+  "name_en": "SEISEN UNIVERSITY",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "滋賀県",
+  "municipality": "彦根市",
+  "operator": "学校法人聖泉学園",
+  "founded_year": 1985,
+  "opened_year": 2003,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "彦根市にキャンパスを置く看護・医療系中心の私立大学。人間学部は2024年度より募集停止し、看護学部・看護学研究科・別科助産専攻による看護専門職養成に注力している。",
+  "official_url": "https://www.seisen.ac.jp/",
+  "admissions_url": "https://www.seisen.ac.jp/admissions/entrance/tuition",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 373,
+    "graduate": 13,
+    "other": 10,
+    "total": 396,
+    "as_of": "2025-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f250010",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c250007"
+      ],
+      "departments": [
+        {
+          "department_id": "d250020",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f250011",
+      "name": "人間学部（2024年度〜募集停止・在学生のみ）",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c250007"
+      ],
+      "departments": [
+        {
+          "department_id": "d250021",
+          "name": "人間心理学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g250009",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c250007"
+      ],
+      "programs": [
+        {
+          "program_id": "gp250026",
+          "name": "看護学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c250007",
+      "name": "彦根キャンパス",
+      "postal_code": "521-1123",
+      "prefecture": "滋賀県",
+      "municipality": "彦根市",
+      "address": "滋賀県彦根市肥田町720",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "JR稲枝駅",
+          "line": "JR琵琶湖線",
+          "access": "JR稲枝駅より徒歩15分またはスクールバス約3分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f250010",
+        "f250011"
+      ],
+      "official_url": "https://www.seisen.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1050000,
+      "facility_fee": 290000,
+      "other_fees": 250000,
+      "first_year_total": 1790000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.seisen.ac.jp/admissions/entrance/tuition",
+    "methods": [
+      {
+        "method_id": "a250016",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.seisen.ac.jp/admissions/entrance/tuition",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a250017",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.seisen.ac.jp/admissions/entrance/tuition",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a250018",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.seisen.ac.jp/admissions/entrance/tuition",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "看護学科卒業",
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "看護学科選択課程修得",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（第115回・新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 94.1,
+        "source_id": "src004"
+      }
+    ],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "聖泉大学 公式サイト",
+      "url": "https://www.seisen.ac.jp/",
+      "publisher": "聖泉大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "アクセス",
+      "url": "https://www.seisen.ac.jp/intro/access",
+      "publisher": "聖泉大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費（2026年度）",
+      "url": "https://www.seisen.ac.jp/admissions/entrance/tuition",
+      "publisher": "聖泉大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "第115回看護師国家試験結果",
+      "url": "https://www.seisen.ac.jp/news_topics/51623",
+      "publisher": "聖泉大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学生数その他10名は別科助産専攻。専任教員34名。看護学部初年度納付金のその他250,000円は実験実習費。最新就職率は公式一次資料未確認のためnull（careers保留）。2027年度新学部設置計画は2025年12月に断念。"
+  }
+}

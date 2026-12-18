@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u280012",
+  "id": "u280012",
+  "name": "神戸薬科大学",
+  "name_kana": "こうべやっかだいがく",
+  "name_en": "Kobe Pharmaceutical University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "兵庫県",
+  "municipality": "神戸市東灘区",
+  "operator": "学校法人神戸薬科大学",
+  "founded_year": 1932,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "伝統ある6年制薬学単科大学。第111回薬剤師国家試験（2026年3月）で新卒合格率84.68%、全体78.53%。",
+  "official_url": "https://www.kobepharma-u.ac.jp/",
+  "admissions_url": "https://www.kobepharma-u.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "医・歯・薬・看護・医療"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f280055",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "医・歯・薬・看護・医療"
+      ],
+      "campus_ids": [
+        "c280020"
+      ],
+      "departments": [
+        {
+          "department_id": "d280094",
+          "name": "薬学科（6年制）",
+          "academic_field_tags": [
+            "医・歯・薬・看護・医療"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g280011",
+      "name": "薬学研究科",
+      "campus_ids": [
+        "c280020"
+      ],
+      "programs": [
+        {
+          "program_id": "gp280011",
+          "name": "博士課程",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c280020",
+      "name": "本部キャンパス",
+      "postal_code": "658-8558",
+      "prefecture": "兵庫県",
+      "municipality": "神戸市東灘区",
+      "address": "本山北町4-19-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "摂津本山",
+          "line": "JR神戸線",
+          "access": "徒歩",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f280055"
+      ],
+      "official_url": "https://www.kobepharma-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 400000,
+      "annual_tuition": 1500000,
+      "facility_fee": 500000,
+      "other_fees": 0,
+      "first_year_total": 2400000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.kobepharma-u.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a280022",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kobepharma-u.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a280023",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kobepharma-u.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "薬剤師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "6年制薬学科卒業見込み",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第111回薬剤師国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 84.68,
+        "source_id": "src002"
+      },
+      {
+        "name": "第111回薬剤師国家試験（全体）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 78.53,
+        "source_id": "src002"
+      }
+    ],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "神戸薬科大学公式サイト",
+      "url": "https://www.kobepharma-u.ac.jp/",
+      "publisher": "神戸薬科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "教育情報・国家試験結果",
+      "url": "https://www.kobepharma-u.ac.jp/guide/publication/educational.html",
+      "publisher": "神戸薬科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費・奨学金",
+      "url": "https://www.kobepharma-u.ac.jp/exam/admissions/tuition-scholarship/",
+      "publisher": "神戸薬科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "文部科学省 学校コード一覧（2026-05-20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費400,000＋1,500,000＋500,000＝2,400,000円（諸会費31,000円別）。学生数未確認。"
+  }
+}

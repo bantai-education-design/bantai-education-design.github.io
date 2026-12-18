@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u280003",
+  "id": "u280003",
+  "name": "神戸市外国語大学",
+  "name_kana": "こうべしがいこくごだいがく",
+  "name_en": "Kobe City University of Foreign Studies",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "兵庫県",
+  "municipality": "神戸市西区",
+  "operator": "公立大学法人神戸市外国語大学",
+  "founded_year": 1946,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "神戸市が設置する全国唯一の公立外国語単科大学。英米・ロシア・中国・イスパニア・国際関係の5学科と第2部英米学科を擁し、実践的な外国語運用能力と国際教養を養成。",
+  "official_url": "https://www.kobe-cufs.ac.jp/",
+  "admissions_url": "https://www.kobe-cufs.ac.jp/admissions/university/guide/index.html",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 2068,
+    "graduate": 109,
+    "other": null,
+    "total": 2177,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "人文・国際"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f280013",
+      "name": "外国語学部",
+      "academic_field_tags": [
+        "人文・国際"
+      ],
+      "campus_ids": [
+        "c280007"
+      ],
+      "departments": [
+        {
+          "department_id": "d280028",
+          "name": "英米学科",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d280029",
+          "name": "ロシア学科",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d280030",
+          "name": "中国学科",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d280031",
+          "name": "イスパニア学科",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d280032",
+          "name": "国際関係学科",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f280014",
+      "name": "外国語学部（第2部）",
+      "academic_field_tags": [
+        "人文・国際"
+      ],
+      "campus_ids": [
+        "c280007"
+      ],
+      "departments": [
+        {
+          "department_id": "d280033",
+          "name": "英米学科（第2部）",
+          "academic_field_tags": [
+            "人文・国際"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g280004",
+      "name": "外国語学研究科",
+      "campus_ids": [
+        "c280007"
+      ],
+      "programs": [
+        {
+          "program_id": "gp280004",
+          "name": "修士・博士課程",
+          "course_type": "other",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c280007",
+      "name": "学園都市キャンパス（本部）",
+      "postal_code": "651-2187",
+      "prefecture": "兵庫県",
+      "municipality": "神戸市西区",
+      "address": "学園東町9-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "学園都市",
+          "line": "神戸市営地下鉄西神・山手線",
+          "access": "徒歩",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f280013",
+        "f280014"
+      ],
+      "official_url": "https://www.kobe-cufs.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.kobe-cufs.ac.jp/admissions/university/guide/index.html",
+    "methods": [
+      {
+        "method_id": "a280006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.kobe-cufs.ac.jp/admissions/university/guide/index.html",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a280007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kobe-cufs.ac.jp/admissions/university/guide/index.html",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "神戸市外国語大学公式サイト",
+      "url": "https://www.kobe-cufs.ac.jp/",
+      "publisher": "神戸市外国語大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "入試案内",
+      "url": "https://www.kobe-cufs.ac.jp/admissions/university/guide/index.html",
+      "publisher": "神戸市外国語大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入学料・授業料",
+      "url": "https://www.kobe-cufs.ac.jp/campuslife/tuition/index.html",
+      "publisher": "神戸市外国語大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "収容定員・在籍学生数",
+      "url": "https://www.kobe-cufs.ac.jp/about/capacity.html",
+      "publisher": "神戸市外国語大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "文部科学省 学校コード一覧（2026-05-20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions"
+    ],
+    "pending_sections": [
+      "careers",
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "市内在住者入学料282,000円（市外423,000円・計958,800円）。諸経費118,300円別。第2部は市内408,900円／市外479,400円。学部内訳：第1部1,694名・第2部374名。"
+  }
+}

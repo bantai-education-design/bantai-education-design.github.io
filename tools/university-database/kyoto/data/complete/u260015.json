@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u260015",
+  "id": "u260015",
+  "name": "種智院大学",
+  "name_kana": "しゅちいんだいがく",
+  "name_en": "Shuchiin University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "京都府",
+  "municipality": "京都市伏見区",
+  "operator": "学校法人綜藝種智院",
+  "founded_year": 1881,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "弘法大師空海の綜藝種智院（828年）を起源とする真言宗系大学。人文学部仏教学科・社会福祉学科の2学科で少人数教育を行う。",
+  "official_url": "https://www.shuchiin.ac.jp/",
+  "admissions_url": "https://www.shuchiin.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": 0,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f260054",
+      "name": "人文学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c260021"
+      ],
+      "departments": [
+        {
+          "department_id": "d260113",
+          "name": "仏教学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260114",
+          "name": "社会福祉学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c260021",
+      "name": "向島キャンパス",
+      "postal_code": "612-8156",
+      "prefecture": "京都府",
+      "municipality": "京都市伏見区",
+      "address": "京都府京都市伏見区向島西定請70",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "向島",
+          "line": "近鉄京都線",
+          "access": "向島駅から徒歩約10分",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [
+        "f260054"
+      ],
+      "official_url": "https://www.shuchiin.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 750000,
+      "facility_fee": 220000,
+      "other_fees": 0,
+      "first_year_total": 1170000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.shuchiin.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a260043",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shuchiin.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260044",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shuchiin.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260045",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shuchiin.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "社会福祉士・精神保健福祉士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "社会福祉学科",
+      "source_id": "src001"
+    },
+    {
+      "name": "中学校・高等学校教諭一種免許状（宗教）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "仏教学科",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "種智院大学 公式サイト",
+      "url": "https://www.shuchiin.ac.jp/",
+      "publisher": "種智院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "種智院大学 沿革",
+      "url": "https://www.shuchiin.ac.jp/about/history.html",
+      "publisher": "種智院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "種智院大学 学費",
+      "url": "https://www.shuchiin.ac.jp/campuslife/academic_fee.html",
+      "publisher": "種智院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "文部科学省 全国学校コード（2026/5/20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費小計1,170,000円（入学200,000+授業750,000+施設220,000、諸費別途）。大学院なし。最新在学生数・就職率%は未確認のためcareers保留。"
+  }
+}

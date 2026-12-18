@@ -1,0 +1,405 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u260006",
+  "id": "u260006",
+  "name": "京都府立医科大学",
+  "name_kana": "きょうとふりついかだいがく",
+  "name_en": "Kyoto Prefectural University of Medicine",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "京都府",
+  "municipality": "京都市上京区",
+  "operator": "京都府公立大学法人",
+  "founded_year": 1872,
+  "opened_year": 1921,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1872年創立の歴史ある公立医科大学。医学部医学科・看護学科を擁し、附属病院を拠点に高度な臨床医学・看護学教育を展開する。",
+  "official_url": "https://www.kpu-m.ac.jp/",
+  "admissions_url": "https://www.kpu-m.ac.jp/doc/examination/exam_gakubu/files/39035.pdf",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1008,
+    "graduate": 340,
+    "other": null,
+    "total": 1348,
+    "as_of": "2025-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f260020",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c260009"
+      ],
+      "departments": [
+        {
+          "department_id": "d260047",
+          "name": "医学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260048",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g260027",
+      "name": "医学研究科",
+      "campus_ids": [
+        "c260009"
+      ],
+      "programs": [
+        {
+          "program_id": "gp260033",
+          "name": "医学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g260028",
+      "name": "保健看護学研究科",
+      "campus_ids": [
+        "c260009"
+      ],
+      "programs": [
+        {
+          "program_id": "gp260034",
+          "name": "保健看護学専攻（博士前期）",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp260035",
+          "name": "保健看護学専攻（博士後期）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c260009",
+      "name": "河原町キャンパス",
+      "postal_code": "602-8566",
+      "prefecture": "京都府",
+      "municipality": "京都市上京区",
+      "address": "京都府京都市上京区河原町通広小路上る梶井町465",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "神宮丸太町",
+          "line": "京阪鴨東線",
+          "access": "神宮丸太町駅から徒歩約10分",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [
+        "f260020"
+      ],
+      "official_url": "https://www.kpu-m.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c260010",
+      "name": "広小路キャンパス",
+      "postal_code": "602-0857",
+      "prefecture": "京都府",
+      "municipality": "京都市上京区",
+      "address": "京都府京都市上京区清和院口寺町東入中御霊町410",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "出町柳",
+          "line": "京阪本線",
+          "access": "出町柳駅から徒歩約15分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.kpu-m.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 120000,
+      "first_year_total": 937800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src002"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 493000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 120000,
+      "first_year_total": 1148800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src002"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 169200,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 705000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src002"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src002"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.kpu-m.ac.jp/doc/examination/exam_gakubu/files/39035.pdf",
+    "methods": [
+      {
+        "method_id": "a260011",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.kpu-m.ac.jp/doc/examination/exam_gakubu/files/39035.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260012",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（京都府地域枠・全国一般枠・看護）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.kpu-m.ac.jp/doc/examination/exam_gakubu/files/39035.pdf",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "医師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "医学部医学科",
+      "source_id": "src001"
+    },
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "医学部看護学科",
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師・助産師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "看護学科選択制",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "医師国家試験（R6年度）",
+        "year": 2025,
+        "examinees": 118,
+        "passers": 111,
+        "pass_rate": 94.1,
+        "source_id": "src004"
+      },
+      {
+        "name": "看護師国家試験（R6年度）",
+        "year": 2025,
+        "examinees": 84,
+        "passers": 82,
+        "pass_rate": 97.6,
+        "source_id": "src004"
+      },
+      {
+        "name": "保健師国家試験（R6年度）",
+        "year": 2025,
+        "examinees": 20,
+        "passers": 20,
+        "pass_rate": 100.0,
+        "source_id": "src004"
+      },
+      {
+        "name": "助産師国家試験（R6年度）",
+        "year": 2025,
+        "examinees": 8,
+        "passers": 8,
+        "pass_rate": 100.0,
+        "source_id": "src004"
+      }
+    ],
+    "source_ids": [
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "京都府立医科大学 公式サイト",
+      "url": "https://www.kpu-m.ac.jp/",
+      "publisher": "京都府立医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "京都府立医科大学 令和8年度入学者選抜案内",
+      "url": "https://www.kpu-m.ac.jp/doc/examination/exam_gakubu/files/39035.pdf",
+      "publisher": "京都府立医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "京都府公立大学法人 令和7事業年度事業報告書",
+      "url": "https://www.kpu-m.ac.jp/corporation/articles/zaimu/files/42831.pdf",
+      "publisher": "京都府公立大学法人",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "京都府立医科大学 国家試験合格実績",
+      "url": "https://www.kpu-m.ac.jp/doc/examination/exam_gakubu/kokushi.html",
+      "publisher": "京都府立医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "文部科学省 全国学校コード（2026/5/20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費は医学科（府内937,800円/府外1,148,800円）・看護学科（府内705,000円/府外817,800円）を併記。全体就職率%表記未確認のためcareers保留（国試実績は確認済）。"
+  }
+}

@@ -44,8 +44,8 @@ with sync_playwright() as pw:
         assert p.locator('[data-total-stat] strong').inner_text() == '272'
         assert p.locator('[data-pref-stat]').count() == 7
         assert p.locator('[data-total-stat] span').inner_text().startswith('関東1都6県')
-        assert '大阪府の23校、計526校' in p.locator('.uni-lead').inner_text()
-        assert p.locator('.uni-osaka-panel').is_visible()
+        assert '近畿123校（うち大阪府の23校）、計626校' in p.locator('.uni-lead').inner_text()
+        assert p.locator('.uni-kinki-panel').is_visible()
         assert '大阪府23校' in p.locator('.uni-cta-ghost').inner_text()
         p.screenshot(path=f'osaka-previews/hub{w}.png')
 
