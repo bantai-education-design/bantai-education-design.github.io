@@ -1,0 +1,36 @@
+/* Unified Osaka Prefecture University Database Theme */
+.osaka-hero .hero-copy:before{
+  content:'UNIVERSITY DATABASE · OSAKA'!important;
+}
+.osaka-coverage-notice{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.osaka-coverage-notice strong{
+  color:#0c1b33;
+}
+.card-old-name{
+  margin:0 0 6px;
+  font-size:.76rem;
+  color:#475569;
+  font-weight:600;
+}
+.ref-area-list .ref-area-row{
+  grid-template-columns:8.2em 2.8em 1fr;
+}
+.ref-area-row.is-pending-note{
+  cursor:default;
+  border-style:dashed;
+  background:#fffaf0;
+}
+.ref-area-row.is-pending-note .ref-area-num{
+  color:#b45309;
+}
+@media(max-width:620px){
+  .ref-area-list .ref-area-row{
+    grid-template-columns:7.6em 2.6em 1fr;
+  }
+}
