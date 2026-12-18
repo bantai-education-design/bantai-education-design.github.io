@@ -1,0 +1,16 @@
+.area-switch{display:flex;align-items:center;justify-content:center;gap:clamp(4px,2vw,28px);background:white;border-bottom:1px solid #dce4eb;font-weight:700;font-size:.91rem}
+.area-switch a{padding:12px 8px 10px;text-decoration:none;color:#37516a;border-bottom:3px solid transparent}
+.area-switch a[aria-current],.area-switch a:hover{border-color:#bf8e14;color:#082844;background:#fff9e8}
+.area-switch a:nth-child(3){margin-left:4vw}
+#search,#compare,#discover,#tokyo-grid{scroll-margin-top:68px}
+body .region-art.card-visual{display:grid;place-items:center;background:linear-gradient(120deg,#0a294a,#155774);color:#fff;font:700 1.5rem/1.2 "Yu Mincho",serif;letter-spacing:.13em}
+.region-art .visual-label{font:700 .8rem/1.4 system-ui;letter-spacing:normal}
+.detail-section{overflow-wrap:anywhere}
+.detail-section li{margin:.6em 0}
+.detail-section a{color:#0b5f85}
+#tokyo-grid .tokyo-card[hidden]{display:none!important}
+@media(max-width:640px){
+.area-switch{gap:0;font-size:clamp(11px,3.3vw,14px);justify-content:space-evenly}
+.area-switch a{padding:12px 3px}
+.area-switch a:nth-child(3){margin-left:0}
+}

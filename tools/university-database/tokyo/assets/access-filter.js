@@ -15,7 +15,7 @@ function decorate(){
     anchor?.insertAdjacentElement('afterend',box);
   }
 }
-fetch('../access/access.json').then(r=>r.ok?r.json():null).then(d=>{
+(window.universityRegion ? window.universityRegion.index('access') : fetch('../access/access.json').then(r=>r.ok?r.json():null)).then(d=>{
   if(!d)return;
   state.accessIdx=new Map(Object.entries(d.universities||{}));
   const wait=()=>{if(!state.rows.length){setTimeout(wait,100);return;}if(typeof render==='function')render();decorate();};

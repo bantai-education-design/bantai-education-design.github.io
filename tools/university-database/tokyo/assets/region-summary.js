@@ -1,7 +1,7 @@
 // 収録件数・品質表示を、読み込んだ全地域（関東1都6県）の実データから表示する。
 (()=>{
 if(typeof state==='undefined')return;
-const PREFS=['東京都','埼玉県','神奈川県','千葉県','茨城県','栃木県','群馬県'];
+const PREFS=Object.values(PREF_CODES);
 const NOTES={};
 const byPref=p=>state.rows.filter(r=>(r.prefecture||r.headquarters?.prefecture||'東京都')===p);
 const count=(rows,t)=>rows.filter(r=>r.establishment_type===t).length;
@@ -17,7 +17,7 @@ function apply(){
   const set=(sel,v)=>{const el=document.querySelector(sel);if(el)el.textContent=v};
   set('#quality-official',`${rows.filter(r=>r.official_url).length}/${total}`);
   set('#quality-location',`${rows.filter(r=>r.municipality||r.headquarters?.municipality).length}/${total}`);
-  set('#quality-address',`本部所在地を確認 ${rows.filter(r=>r.headquarters?.address).length}/${total}校。`);
+  if(!window.universityRegion)set('#quality-address',`本部所在地を確認 ${rows.filter(r=>r.headquarters?.address).length}/${total}校。`);
   set('#quality-admissions',`${rows.filter(r=>r.admissions_url||r.admissions_status==='stopped').length}/${total}`);
   const fourth=[...document.querySelectorAll('.trust-item strong')].find(s=>/公開完成|学部・学科/.test(s.textContent));
   if(fourth){const b=fourth.querySelector('b');if(b)b.textContent=`${total}/${total}`}

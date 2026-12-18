@@ -53,16 +53,10 @@ function buildSection(){
             <span class="guided-q-no">Q3</span>
             <label class="guided-q-title" for="guided-pref">通える地域はどこですか？</label>
             <select id="guided-pref" class="guided-select">
-              <option value="all">指定しない（4都県すべて）</option>
-              <option value="東京都">東京都</option>
-              <option value="埼玉県">埼玉県</option>
-              <option value="神奈川県">神奈川県</option>
-              <option value="千葉県">千葉県</option>
-              <option value="茨城県">茨城県</option>
-              <option value="栃木県">栃木県</option>
-              <option value="群馬県">群馬県</option>
+              <option value="all">指定しない（全域）</option>
+              ${Object.values(PREF_CODES).map(p=>`<option value="${p}">${p}</option>`).join('')}
             </select>
-            <label class="guided-check"><input type="checkbox" id="guided-campus" disabled><span>他県本部でも、その都県にキャンパスがある大学を含める</span></label>
+            <label class="guided-check"><input type="checkbox" id="guided-campus" disabled><span>選んだ地域にキャンパスがある大学も含める</span></label>
           </div>
           <div class="guided-q">
             <span class="guided-q-no">Q4</span>
@@ -177,7 +171,7 @@ function updateGuidedPreview(){
   }
   if(!listEl)return;
   if(!hasAny){
-    listEl.innerHTML='<p class="guided-empty-hint">例えば「Q1：医療・看護・薬・保健」＋「Q3：埼玉県」などを選ぶと、該当する大学と一致理由がここに表示されます。</p>';
+    listEl.innerHTML='<p class="guided-empty-hint">例えば「Q1：医療・看護・薬・保健」＋「Q3：通える地域」などを選ぶと、該当する大学と一致理由がここに表示されます。</p>';
     return;
   }
   if(!matches.length){
@@ -239,6 +233,7 @@ function init(){
   });
 
   const waitData=()=>{
+    if(document.querySelector('#tokyo-grid .empty')&&!state.rows.length)return;
     if(!state.rows.length||!state.qualIdx.size){setTimeout(waitData,200);return;}
     populateQualifications();
     if(!body.hidden)updateGuidedPreview();

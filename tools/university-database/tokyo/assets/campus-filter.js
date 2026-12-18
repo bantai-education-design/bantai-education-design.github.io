@@ -56,7 +56,7 @@ function decorate(){
     (card.querySelector('h3')||card.firstElementChild)?.insertAdjacentElement('afterend',badge);
   }
 }
-fetch(INDEX_URL).then(r=>r.ok?r.json():null).then(doc=>{
+(window.universityRegion ? window.universityRegion.index('campuses') : fetch(INDEX_URL).then(r=>r.ok?r.json():null)).then(doc=>{
   if(!doc)return;
   state.campusIdx=new Map(Object.entries(doc.universities||{}));
   const wait=()=>{if(!state.rows.length||!document.querySelector('#pref-filters')){setTimeout(wait,100);return;}place();sync();if(typeof render==='function')render();};

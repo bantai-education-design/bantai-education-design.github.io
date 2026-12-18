@@ -1,6 +1,6 @@
 (()=>{
-const KEY='bantai:university-db:tokyo:favorites:v1';
-const NOTES_KEY='bantai:university-db:tokyo:favorite-notes:v1';
+const KEY=window.universityRegion?'bantai:university-db:north:favorites:v1':'bantai:university-db:tokyo:favorites:v1';
+const NOTES_KEY=window.universityRegion?'bantai:university-db:north:favorite-notes:v1':'bantai:university-db:tokyo:favorite-notes:v1';
 let favorites=new Set();
 let notes={};
 try{favorites=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'));}catch{}
@@ -52,6 +52,7 @@ if(matchMedia('(max-width:620px)').matches){topButton.style.right='12px';topButt
 // be duplicated by legacy snapshots.
 (async()=>{
   try{
+    if(window.universityRegion)return;
     const manifestResponse=await fetch('data/public-academic-baseline/manifest.json');
     if(!manifestResponse.ok)return;
     const manifest=await manifestResponse.json();

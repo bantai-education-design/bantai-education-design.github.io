@@ -46,7 +46,7 @@ function decorate(){
     anchor?.insertAdjacentElement('afterend',box);
   }
 }
-fetch(URL).then(r=>r.ok?r.json():null).then(d=>{
+(window.universityRegion ? window.universityRegion.index('qualifications') : fetch(URL).then(r=>r.ok?r.json():null)).then(d=>{
   if(!d)return;doc=d;
   state.qualIdx=new Map(Object.entries(d.universities||{}).map(([id,v])=>[id,v.qualifications||[]]));
   const wait=()=>{if(!state.rows.length||!document.querySelector('#type-filters')){setTimeout(wait,100);return;}place();sync();if(typeof render==='function')render();};
