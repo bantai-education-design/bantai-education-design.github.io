@@ -1,0 +1,690 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u380001",
+  "id": "u380001",
+  "name": "愛媛大学",
+  "name_kana": "えひめだいがく",
+  "name_en": "Ehime University",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "愛媛県",
+  "municipality": "松山市",
+  "operator": "国立大学法人愛媛大学",
+  "founded_year": 1876,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "法文・教育・社会共創・理・医・工・農の7学部を擁する四国最大級の国立総合大学。",
+  "official_url": "https://www.ehime-u.ac.jp/",
+  "admissions_url": "https://www.ehime-u.ac.jp/entrance/admission-expense/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 8150,
+    "graduate": 1350,
+    "other": 0,
+    "total": 9500,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "情報・AI・工学",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f380001",
+      "name": "法文学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c380001"
+      ],
+      "departments": [
+        {
+          "department_id": "d380001",
+          "name": "人文社会学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f380002",
+      "name": "教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c380001"
+      ],
+      "departments": [
+        {
+          "department_id": "d380002",
+          "name": "学校教育教員養成課程",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f380003",
+      "name": "社会共創学部",
+      "academic_field_tags": [
+        "情報・AI・工学",
+        "経済・経営・法・政治",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c380001"
+      ],
+      "departments": [
+        {
+          "department_id": "d380003",
+          "name": "産業マネジメント学科",
+          "academic_field_tags": [
+            "情報・AI・工学",
+            "経済・経営・法・政治",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d380004",
+          "name": "産業イノベーション学科",
+          "academic_field_tags": [
+            "情報・AI・工学",
+            "経済・経営・法・政治",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d380005",
+          "name": "環境デザイン学科",
+          "academic_field_tags": [
+            "情報・AI・工学",
+            "経済・経営・法・政治",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d380006",
+          "name": "地域資源マネジメント学科",
+          "academic_field_tags": [
+            "情報・AI・工学",
+            "経済・経営・法・政治",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f380004",
+      "name": "理学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c380001"
+      ],
+      "departments": [
+        {
+          "department_id": "d380007",
+          "name": "理学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f380005",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c380001"
+      ],
+      "departments": [
+        {
+          "department_id": "d380008",
+          "name": "医学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d380009",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f380006",
+      "name": "工学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c380001"
+      ],
+      "departments": [
+        {
+          "department_id": "d380010",
+          "name": "工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f380007",
+      "name": "農学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c380001"
+      ],
+      "departments": [
+        {
+          "department_id": "d380011",
+          "name": "食料生産学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d380012",
+          "name": "生命機能学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d380013",
+          "name": "生物環境学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g380001",
+      "name": "人文社会科学研究科",
+      "campus_ids": [
+        "c380001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp380001",
+          "name": "人文社会科学研究科",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g380002",
+      "name": "教育学研究科",
+      "campus_ids": [
+        "c380001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp380002",
+          "name": "教育学研究科",
+          "course_type": "professional",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g380003",
+      "name": "医学系研究科",
+      "campus_ids": [
+        "c380001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp380003",
+          "name": "医学系研究科",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g380004",
+      "name": "理工学研究科",
+      "campus_ids": [
+        "c380001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp380004",
+          "name": "理工学研究科",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g380005",
+      "name": "農学研究科",
+      "campus_ids": [
+        "c380001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp380005",
+          "name": "農学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g380006",
+      "name": "連合農学研究科",
+      "campus_ids": [
+        "c380001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp380006",
+          "name": "連合農学研究科",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c380001",
+      "name": "城北キャンパス（本部）",
+      "postal_code": "790-8577",
+      "prefecture": "愛媛県",
+      "municipality": "松山市",
+      "address": "愛媛県松山市道後樋又10番13号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f380001",
+        "f380002",
+        "f380003",
+        "f380004",
+        "f380005",
+        "f380006",
+        "f380007"
+      ],
+      "official_url": "https://www.ehime-u.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c380002",
+      "name": "重信キャンパス",
+      "postal_code": "791-0295",
+      "prefecture": "愛媛県",
+      "municipality": "東温市",
+      "address": "愛媛県東温市志津川454",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.ehime-u.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c380003",
+      "name": "樽味キャンパス",
+      "postal_code": "790-8566",
+      "prefecture": "愛媛県",
+      "municipality": "松山市",
+      "address": "愛媛県松山市樽味3丁目5番7号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.ehime-u.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c380004",
+      "name": "持田地区",
+      "postal_code": "790-0855",
+      "prefecture": "愛媛県",
+      "municipality": "松山市",
+      "address": "愛媛県松山市持田町1丁目5番22号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.ehime-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 64660,
+      "first_year_total": 882460,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.ehime-u.ac.jp/entrance/admission-expense/",
+    "methods": [
+      {
+        "method_id": "a380001",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ehime-u.ac.jp/entrance/admission-expense/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a380002",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ehime-u.ac.jp/entrance/admission-expense/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a380003",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.ehime-u.ac.jp/entrance/admission-expense/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a380004",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（社会人・帰国生・留学生等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ehime-u.ac.jp/entrance/admission-expense/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "医師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "看護師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "幼稚園教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "小学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "中学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "高等学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "特別支援学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "養護教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "学芸員",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "社会調査士",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "測量士補",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": 28.1,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "愛媛大学 大学生活情報",
+      "url": "https://www.ehime-u.ac.jp/data/",
+      "publisher": "国立大学法人愛媛大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "愛媛大学 入学時の諸経費等",
+      "url": "https://www.ehime-u.ac.jp/entrance/admission-expense/",
+      "publisher": "国立大学法人愛媛大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "アドバンストソーシャルマネジメント学環の設置について",
+      "url": "https://www.ehime-u.ac.jp/wp-content/uploads/2026/07/pr_20260710_sou1.pdf",
+      "publisher": "国立大学法人愛媛大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学生数は大学概要2026記載の概数。2027年4月博士課程アドバンストソーシャルマネジメント学環を新設予定。学費は法文昼・教育・社会共創・理・工（農888,460円、医973,600円、看護904,170円、法文夜間主471,660円）。"
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u370004",
+  "id": "u370004",
+  "name": "高松大学",
+  "name_kana": "たかまつだいがく",
+  "name_en": "Takamatsu University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "香川県",
+  "municipality": "高松市",
+  "operator": "学校法人四国高松学園",
+  "founded_year": 1969,
+  "opened_year": 1996,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "経営学部・発達科学部の2学部を擁し、令和7年度学部就職率98.0%を達成した高松市の地域密着型私立大学。",
+  "official_url": "https://www.takamatsu-u.ac.jp/",
+  "admissions_url": "https://www.takamatsu-u.ac.jp/wp-content/uploads/2026/06/2027nyushi_gaiyo.pdf",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 567,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども",
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f370011",
+      "name": "経営学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c370007"
+      ],
+      "departments": [
+        {
+          "department_id": "d370014",
+          "name": "経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f370012",
+      "name": "発達科学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c370007"
+      ],
+      "departments": [
+        {
+          "department_id": "d370015",
+          "name": "子ども発達学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g370011",
+      "name": "経営学研究科",
+      "campus_ids": [
+        "c370007"
+      ],
+      "programs": [
+        {
+          "program_id": "gp370011",
+          "name": "経営学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c370007",
+      "name": "高松キャンパス（本部）",
+      "postal_code": "761-0194",
+      "prefecture": "香川県",
+      "municipality": "高松市",
+      "address": "香川県高松市春日町960番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f370011",
+        "f370012"
+      ],
+      "official_url": "https://www.takamatsu-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2025,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 700000,
+      "facility_fee": 250000,
+      "other_fees": 100000,
+      "first_year_total": 1250000,
+      "currency": "JPY",
+      "as_of": "2025-07-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.takamatsu-u.ac.jp/wp-content/uploads/2026/06/2027nyushi_gaiyo.pdf",
+    "methods": [
+      {
+        "method_id": "a370013",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.takamatsu-u.ac.jp/wp-content/uploads/2026/06/2027nyushi_gaiyo.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a370014",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.takamatsu-u.ac.jp/wp-content/uploads/2026/06/2027nyushi_gaiyo.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a370015",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.takamatsu-u.ac.jp/wp-content/uploads/2026/06/2027nyushi_gaiyo.pdf",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a370016",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.takamatsu-u.ac.jp/wp-content/uploads/2026/06/2027nyushi_gaiyo.pdf",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "高等学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "幼稚園教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "小学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "特別支援学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "認定絵本士",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "高松大学 公式サイト",
+      "url": "https://www.takamatsu-u.ac.jp/",
+      "publisher": "学校法人四国高松学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "高松大学 令和8年度事業報告書",
+      "url": "https://www.takamatsu-u.ac.jp/wp-content/uploads/2026/06/R080612_jigyohoukoku.pdf",
+      "publisher": "学校法人四国高松学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "高松大学 学生数（2026年5月1日現在）",
+      "url": "https://www.takamatsu-u.ac.jp/intro/info/kakomi04/",
+      "publisher": "学校法人四国高松学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026年4月経営学部グローカルビジネスコース設置。令和7年度学部就職率98.0%（146/149）、大学院100%。"
+  }
+}
