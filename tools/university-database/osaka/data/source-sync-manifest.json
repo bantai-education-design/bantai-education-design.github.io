@@ -2,46 +2,46 @@
   "schema": "university-regional-source-sync-v1",
   "source_repository": "bantai-education-design/daigaku_DB",
   "source_ref": "main",
-  "source_commit": "94663b6be05eea2c138c271ffd23bea9a084e11c",
+  "source_commit": "87729d59bd36db2f1db27e8713e1becbc4e1ed61",
   "source_root": "data/prefectures/osaka",
   "public_repository": "bantai-education-design/bantai-education-design.github.io",
   "public_root": "tools/university-database/osaka/data",
-  "generated_at": "2026-12-18T07:30:11+09:00",
+  "generated_at": "2026-12-18T12:26:46+09:00",
   "prefecture": "大阪府",
-  "expected_university_count": 3,
+  "expected_university_count": 11,
   "expected_establishment_counts": {
     "national": 2,
     "public": 1,
-    "private": 0
+    "private": 8
   },
   "files": [
     {
       "file": "departments_osaka_all.generated.json",
-      "git_blob_sha": "5ffc87cd76e0fbd729af8801b781c00ace69b29a"
+      "git_blob_sha": "25706421a211f7694a47c7e2ab7da64e3260eb28"
     },
     {
       "file": "faculties_osaka_all.generated.json",
-      "git_blob_sha": "46575cccd1621f2be1d9061ba8898e146e04cd46"
+      "git_blob_sha": "0571bbe3973eabf9731f32ae48d1a548615706bc"
     },
     {
       "file": "graduate_schools_osaka_all.generated.json",
-      "git_blob_sha": "a364efa0f517986affdd842ae4326bf7998d05f4"
+      "git_blob_sha": "bbb6b5e835cab10a77985011755324665d6e954b"
     },
     {
       "file": "manifest.json",
-      "git_blob_sha": "a10bf6a141dbed58501c0c5b34490252b5a7a53f"
+      "git_blob_sha": "e5b5e06b3736267946ff6cbcc13eab6f34f96466"
     },
     {
       "file": "osaka_campuses_01.json",
-      "git_blob_sha": "c196cddc3b78bb8d10c544e9fbc82ec1e847b15c"
+      "git_blob_sha": "c1cdf6aa45502867c259adb3de7a4ccff6d24df1"
     },
     {
       "file": "osaka_core_01.json",
-      "git_blob_sha": "3554221c797a62bb6e12c34fb477c49ea698c206"
+      "git_blob_sha": "898ebbbab73330acbb884bfb02773ce02df700f4"
     },
     {
       "file": "universities_osaka_all.generated.json",
-      "git_blob_sha": "dcc8476a37df28c2d30490662cd60deee4902536"
+      "git_blob_sha": "1d495c2076801271dc03f075760d7a40f339d893"
     }
   ]
 }
