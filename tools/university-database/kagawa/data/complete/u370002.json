@@ -1,0 +1,336 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u370002",
+  "id": "u370002",
+  "name": "香川県立保健医療大学",
+  "name_kana": "かがわけんりつほけんいりょうだいがく",
+  "name_en": "Kagawa Prefectural University of Health Sciences",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "香川県",
+  "municipality": "高松市",
+  "operator": "香川県",
+  "founded_year": 1999,
+  "opened_year": 2004,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "看護学科・臨床検査学科を持つ公立医療大学。保健師・助産師・臨床検査技師国家試験で合格率100%を達成。",
+  "official_url": "https://www.kagawa-puhs.ac.jp/",
+  "admissions_url": "https://www.kagawa-puhs.ac.jp/admission/about/documents.php",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 358,
+    "graduate": 45,
+    "other": 0,
+    "total": 403,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f370007",
+      "name": "保健医療学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c370005"
+      ],
+      "departments": [
+        {
+          "department_id": "d370009",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d370010",
+          "name": "臨床検査学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g370007",
+      "name": "保健医療学研究科",
+      "campus_ids": [
+        "c370005"
+      ],
+      "programs": [
+        {
+          "program_id": "gp370007",
+          "name": "保健医療学研究科",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c370005",
+      "name": "牟礼キャンパス（本部）",
+      "postal_code": "761-0123",
+      "prefecture": "香川県",
+      "municipality": "高松市",
+      "address": "香川県高松市牟礼町原281番地1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f370007"
+      ],
+      "official_url": "https://www.kagawa-puhs.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 197400,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 146000,
+      "first_year_total": 879200,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.kagawa-puhs.ac.jp/admission/about/documents.php",
+    "methods": [
+      {
+        "method_id": "a370005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kagawa-puhs.ac.jp/admission/about/documents.php",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a370006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.kagawa-puhs.ac.jp/admission/about/documents.php",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a370007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.kagawa-puhs.ac.jp/admission/about/documents.php",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "臨床検査技師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "助産師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "食品衛生管理者",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "食品衛生監視員",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2026,
+        "examinees": 70,
+        "passers": 67,
+        "pass_rate": 95.7,
+        "source_id": "src001"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2026,
+        "examinees": 10,
+        "passers": 10,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "助産師国家試験",
+        "year": 2026,
+        "examinees": 7,
+        "passers": 7,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "臨床検査技師国家試験",
+        "year": 2026,
+        "examinees": 20,
+        "passers": 20,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "香川県立保健医療大学 公式サイト",
+      "url": "https://www.kagawa-puhs.ac.jp/",
+      "publisher": "香川県立保健医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "香川県立保健医療大学 大学概要",
+      "url": "https://www.kagawa-puhs.ac.jp/about/pdf/summary.pdf",
+      "publisher": "香川県立保健医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "香川県立保健医療大学 学納金",
+      "url": "https://www.kagawa-puhs.ac.jp/admission/fee/",
+      "publisher": "香川県立保健医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "県内者初年度計879,200円（入学金197,400円）、県外者初年度計1,048,400円（入学金366,600円）。令和8年3月卒学部90名のうち就職72・進学18。"
+  }
+}

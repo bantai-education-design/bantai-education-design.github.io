@@ -1,0 +1,412 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u380005",
+  "id": "u380005",
+  "name": "聖カタリナ大学",
+  "name_kana": "せいかたりなだいがく",
+  "name_en": "St. Catherine University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "愛媛県",
+  "municipality": "松山市",
+  "operator": "学校法人聖カタリナ学園",
+  "founded_year": 1988,
+  "opened_year": 1988,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2025年4月に健康社会学部を改組した福祉・スポーツ・看護の私立大学。看護学科は2025年度就職率100%。",
+  "official_url": "https://www.catherine.ac.jp/",
+  "admissions_url": "https://catherine-nyushi.com/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 883,
+    "graduate": 8,
+    "other": 0,
+    "total": 891,
+    "as_of": "2023-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉",
+    "スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f380016",
+      "name": "健康社会学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉",
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c380009"
+      ],
+      "departments": [
+        {
+          "department_id": "d380024",
+          "name": "現代人間学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉",
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d380025",
+          "name": "健康スポーツ学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉",
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f380017",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c380009"
+      ],
+      "departments": [
+        {
+          "department_id": "d380026",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g380014",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c380009"
+      ],
+      "programs": [
+        {
+          "program_id": "gp380014",
+          "name": "看護学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c380009",
+      "name": "北条キャンパス（本部）",
+      "postal_code": "799-2496",
+      "prefecture": "愛媛県",
+      "municipality": "松山市",
+      "address": "愛媛県松山市北条660",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f380016",
+        "f380017"
+      ],
+      "official_url": "https://www.catherine.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c380010",
+      "name": "松山市駅キャンパス",
+      "postal_code": "790-0022",
+      "prefecture": "愛媛県",
+      "municipality": "松山市",
+      "address": "愛媛県松山市永代町10番地1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.catherine.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 700000,
+      "facility_fee": 100000,
+      "other_fees": 180000,
+      "first_year_total": 1180000,
+      "currency": "JPY",
+      "as_of": "2026-12-18",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://catherine-nyushi.com/",
+    "methods": [
+      {
+        "method_id": "a380018",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://catherine-nyushi.com/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a380019",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://catherine-nyushi.com/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a380020",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://catherine-nyushi.com/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a380021",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://catherine-nyushi.com/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a380022",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（社会人・帰国生・留学生等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://catherine-nyushi.com/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "社会福祉士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "精神保健福祉士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "看護師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "養護教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "中学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "高等学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "健康運動指導士",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 94.4,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（令和6年度）",
+        "year": 2025,
+        "examinees": 67,
+        "passers": 65,
+        "pass_rate": 97.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "保健師国家試験（令和6年度）",
+        "year": 2025,
+        "examinees": 15,
+        "passers": 15,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "教育情報の公表",
+      "url": "https://www.catherine.ac.jp/about/data",
+      "publisher": "聖カタリナ大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学費（2027年度入学生）",
+      "url": "https://catherine-nyushi.com/exam/tuition/",
+      "publisher": "聖カタリナ大学入試情報サイト",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "卒業生就職状況（2026年5月1日現在）",
+      "url": "https://www.catherine.ac.jp/career/alumini",
+      "publisher": "聖カタリナ大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2025年4月人間健康福祉学部を健康社会学部へ改組。学費は健康社会学部1,180,000円（看護学部1,745,000円）。学生数は公式公開最新確認値2023-05-01時点。"
+  }
+}

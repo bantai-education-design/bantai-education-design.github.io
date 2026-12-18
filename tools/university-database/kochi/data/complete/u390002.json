@@ -1,0 +1,469 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u390002",
+  "id": "u390002",
+  "name": "高知県立大学",
+  "name_kana": "こうちけんりつだいがく",
+  "name_en": "University of Kochi",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "高知県",
+  "municipality": "高知市",
+  "operator": "高知県公立大学法人",
+  "founded_year": 1944,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "文化・看護・社会福祉・健康栄養の4学部を擁する公立大学。社会福祉士国家試験で新卒合格率100%（第38回）を達成。",
+  "official_url": "https://www.u-kochi.ac.jp/",
+  "admissions_url": "https://www.u-kochi.ac.jp/site/nyushi/index-2.html",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1449,
+    "graduate": 87,
+    "other": 0,
+    "total": 1536,
+    "as_of": "2025-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉",
+    "スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f390007",
+      "name": "文化学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c390004"
+      ],
+      "departments": [
+        {
+          "department_id": "d390013",
+          "name": "文化学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f390008",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c390004"
+      ],
+      "departments": [
+        {
+          "department_id": "d390014",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f390009",
+      "name": "社会福祉学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c390004"
+      ],
+      "departments": [
+        {
+          "department_id": "d390015",
+          "name": "社会福祉学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f390010",
+      "name": "健康栄養学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c390004"
+      ],
+      "departments": [
+        {
+          "department_id": "d390016",
+          "name": "健康栄養学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g390002",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c390004"
+      ],
+      "programs": [
+        {
+          "program_id": "gp390002",
+          "name": "看護学研究科",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g390003",
+      "name": "人間生活学研究科",
+      "campus_ids": [
+        "c390004"
+      ],
+      "programs": [
+        {
+          "program_id": "gp390003",
+          "name": "人間生活学研究科",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c390004",
+      "name": "池キャンパス（本部）",
+      "postal_code": "781-8515",
+      "prefecture": "高知県",
+      "municipality": "高知市",
+      "address": "高知県高知市池2751番1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f390007",
+        "f390008",
+        "f390009",
+        "f390010"
+      ],
+      "official_url": "https://www.u-kochi.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c390005",
+      "name": "永国寺キャンパス",
+      "postal_code": "780-8515",
+      "prefecture": "高知県",
+      "municipality": "高知市",
+      "address": "高知県高知市永国寺町2番22号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.u-kochi.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 141000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 676800,
+      "currency": "JPY",
+      "as_of": "2026-03-18",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.u-kochi.ac.jp/site/nyushi/index-2.html",
+    "methods": [
+      {
+        "method_id": "a390005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u-kochi.ac.jp/site/nyushi/index-2.html",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a390006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.u-kochi.ac.jp/site/nyushi/index-2.html",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a390007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（社会人・帰国生・留学生等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u-kochi.ac.jp/site/nyushi/index-2.html",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "社会福祉士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "精神保健福祉士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "介護福祉士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "管理栄養士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "栄養士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "中学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "高等学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "養護教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "栄養教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（第115回）",
+        "year": 2026,
+        "examinees": 83,
+        "passers": 81,
+        "pass_rate": 97.6,
+        "source_id": "src001"
+      },
+      {
+        "name": "社会福祉士国家試験（第38回・総数）",
+        "year": 2026,
+        "examinees": 74,
+        "passers": 72,
+        "pass_rate": 97.3,
+        "source_id": "src001"
+      },
+      {
+        "name": "管理栄養士国家試験（第40回・新卒）",
+        "year": 2026,
+        "examinees": 42,
+        "passers": 28,
+        "pass_rate": 66.7,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "入学料・授業料・その他納入金",
+      "url": "https://www.u-kochi.ac.jp/soshiki/4/nyuugakuryoujyugyouryou.html",
+      "publisher": "高知県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "高知県立大学 年報（2026年11月）",
+      "url": "https://www.u-kochi.ac.jp/kouhou/media20261120.pdf",
+      "publisher": "高知県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "【令和9年度入学生より】高知県立大学授業料免除制度",
+      "url": "https://www.u-kochi.ac.jp/site/gakuseiseisatsu-syusyoku/menjo-new.html",
+      "publisher": "高知県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "昼間県内生初年度計676,800円（県外生817,800円）。2027年4月入学生より独自授業料免除制度を新設。学生数は2025-05-01確定値。"
+  }
+}

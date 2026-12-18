@@ -1,0 +1,294 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u360002",
+  "id": "u360002",
+  "name": "鳴門教育大学",
+  "name_kana": "なるときょういくだいがく",
+  "name_en": "Naruto University of Education",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "徳島県",
+  "municipality": "鳴門市",
+  "operator": "国立大学法人鳴門教育大学",
+  "founded_year": 1981,
+  "opened_year": 1981,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "教員養成に特化した国立単科大学。学部教員就職率89.4%で国立教員養成系44大学・学部中3年連続1位。",
+  "official_url": "https://www.naruto-u.ac.jp/",
+  "admissions_url": "https://www.naruto-u.ac.jp/category/undergraduate-admission/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 442,
+    "graduate": 505,
+    "other": 0,
+    "total": 947,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f360007",
+      "name": "学校教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c360005"
+      ],
+      "departments": [
+        {
+          "department_id": "d360010",
+          "name": "学校教育教員養成課程",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g360007",
+      "name": "学校教育研究科",
+      "campus_ids": [
+        "c360005"
+      ],
+      "programs": [
+        {
+          "program_id": "gp360007",
+          "name": "学校教育研究科",
+          "course_type": "professional",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g360008",
+      "name": "兵庫教育大学大学院連合学校教育学研究科",
+      "campus_ids": [
+        "c360005"
+      ],
+      "programs": [
+        {
+          "program_id": "gp360008",
+          "name": "兵庫教育大学大学院連合学校教育学研究科",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c360005",
+      "name": "鳴門キャンパス（本部）",
+      "postal_code": "772-8502",
+      "prefecture": "徳島県",
+      "municipality": "鳴門市",
+      "address": "徳島県鳴門市鳴門町高島字中島748番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f360007"
+      ],
+      "official_url": "https://www.naruto-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.naruto-u.ac.jp/category/undergraduate-admission/",
+    "methods": [
+      {
+        "method_id": "a360005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.naruto-u.ac.jp/category/undergraduate-admission/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a360006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.naruto-u.ac.jp/category/undergraduate-admission/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "幼稚園教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "小学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "中学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "高等学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "特別支援学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 89.4,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "鳴門教育大学 公式サイト",
+      "url": "https://www.naruto-u.ac.jp/",
+      "publisher": "国立大学法人鳴門教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "鳴門教育大学 大学概要2026",
+      "url": "https://www.naruto-u.ac.jp/wp-content/uploads/2026/11/gaiyou2026.pdf",
+      "publisher": "国立大学法人鳴門教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "鳴門教育大学 学生数資料（2026年5月1日現在）",
+      "url": "https://www.naruto-u.ac.jp/wp-content/uploads/2026/07/media-20260701080804-1rPNnSfQ.pdf",
+      "publisher": "国立大学法人鳴門教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "連合博士課程の本学配属33人は別掲。2025年4月教師のためのAI・DS研究開発センター、2026年4月臨床教育学研究開発機構設置。"
+  }
+}
