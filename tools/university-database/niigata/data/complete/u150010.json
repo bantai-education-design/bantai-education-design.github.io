@@ -1,0 +1,444 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150010",
+  "id": "u150010",
+  "name": "新潟青陵大学",
+  "name_kana": "にいがたせいりょうだいがく",
+  "name_en": "Niigata Seiryo University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "新潟市",
+  "operator": "学校法人新潟青陵学園",
+  "founded_year": 1900,
+  "opened_year": 2000,
+  "founder": "下田歌子女史の教育思想をもとに設立",
+  "philosophy": "日進の学理を応用し、勉めて現今の社会に適応すべき実学を教授する",
+  "mission": "こころの豊かな看護と福祉の実践",
+  "history_summary": "1900年裁縫伝習所設立を源流とし、2000年4月開学。看護学部・福祉心理子ども学部の2学部と2大学院研究科を展開。",
+  "feature_summary": "看護・福祉・臨床心理・子ども発達分野の実践教育と高い国家試験合格実績（助産師・介護福祉士・公認心理師100%）を誇る大学。",
+  "official_url": "https://www.n-seiryo.ac.jp/",
+  "admissions_url": "https://www.n-seiryo.ac.jp/entrance/nsu/type/general/",
+  "application_guidelines_url": "https://www.n-seiryo.ac.jp/entrance/nsu/type/general/",
+  "brochure_request_url": "https://www.n-seiryo.ac.jp/request/",
+  "open_campus_url": "https://www.n-seiryo.ac.jp/entrance/opencampus/7506/",
+  "student_counts": {
+    "undergraduate": 1080,
+    "graduate": 41,
+    "other": 0,
+    "total": 1121,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f151001",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c151001"
+      ],
+      "departments": [
+        {
+          "department_id": "d151001",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f151002",
+      "name": "福祉心理子ども学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉",
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c151001"
+      ],
+      "departments": [
+        {
+          "department_id": "d151002",
+          "name": "社会福祉学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d151003",
+          "name": "臨床心理学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d151004",
+          "name": "子ども発達学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g151001",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c151001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp151001",
+          "name": "看護学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g151002",
+      "name": "臨床心理学研究科",
+      "campus_ids": [
+        "c151001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp151002",
+          "name": "臨床心理学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c151001",
+      "name": "水道町キャンパス",
+      "postal_code": "951-8121",
+      "prefecture": "新潟県",
+      "municipality": "新潟市中央区",
+      "address": "新潟県新潟市中央区水道町1丁目5939番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "白山駅",
+          "line": "JR越後線",
+          "access": "JR越後線「白山駅」徒歩15分、またはJR新潟駅から新潟交通バス「新潟青陵大学前」下車（約20分）",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f151001",
+        "f151002"
+      ],
+      "official_url": "https://www.n-seiryo.ac.jp/guide/access/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f151001",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1180000,
+      "facility_fee": 350000,
+      "other_fees": 302600,
+      "first_year_total": 2032600,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f151002",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 840000,
+      "facility_fee": 350000,
+      "other_fees": 81030,
+      "first_year_total": 1471030,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.n-seiryo.ac.jp/entrance/nsu/type/general/",
+    "application_guidelines_url": "https://www.n-seiryo.ac.jp/entrance/nsu/type/general/",
+    "admissions_url": "https://www.n-seiryo.ac.jp/entrance/nsu/type/general/",
+    "methods": [
+      {
+        "method_id": "a151001",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.n-seiryo.ac.jp/entrance/nsu/type/general/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151002",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（公募・指定校）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.n-seiryo.ac.jp/entrance/nsu/type/general/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151003",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜・特待生選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.n-seiryo.ac.jp/entrance/nsu/type/general/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151004",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.n-seiryo.ac.jp/entrance/nsu/type/general/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師・助産師・社会福祉士・精神保健福祉士・介護福祉士・公認心理師受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "保育士・幼稚園教諭一種・小学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.8,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 3.8,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（2025年度）",
+        "year": 2026,
+        "examinees": null,
+        "passers": 90,
+        "pass_rate": 96.8,
+        "source_id": "src006"
+      },
+      {
+        "name": "保健師国家試験（2025年度）",
+        "year": 2026,
+        "examinees": null,
+        "passers": 32,
+        "pass_rate": 91.4,
+        "source_id": "src006"
+      },
+      {
+        "name": "助産師国家試験（2025年度）",
+        "year": 2026,
+        "examinees": null,
+        "passers": 15,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "社会福祉士国家試験（2025年度）",
+        "year": 2026,
+        "examinees": null,
+        "passers": 80,
+        "pass_rate": 76.2,
+        "source_id": "src006"
+      },
+      {
+        "name": "精神保健福祉士国家試験（2025年度）",
+        "year": 2026,
+        "examinees": null,
+        "passers": 21,
+        "pass_rate": 91.3,
+        "source_id": "src006"
+      },
+      {
+        "name": "公認心理師国家試験（2025年度・院）",
+        "year": 2026,
+        "examinees": null,
+        "passers": 11,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "教育理念・目標 | 新潟青陵大学",
+      "url": "https://www.n-seiryo.ac.jp/about/overview/philosophy/",
+      "publisher": "学校法人新潟青陵学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数（2026年5月1日現在PDF） | 新潟青陵大学",
+      "url": "https://www.n-seiryo.ac.jp/wp-content/uploads/2026/09/b55e4cfb65f3fcd6ca5e46124ca6c954.pdf",
+      "publisher": "学校法人新潟青陵学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "交通アクセス | 新潟青陵大学",
+      "url": "https://www.n-seiryo.ac.jp/guide/access/",
+      "publisher": "学校法人新潟青陵学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "2027年度学生納付金 | 新潟青陵大学",
+      "url": "https://www.n-seiryo.ac.jp/entrance/nsu/money/",
+      "publisher": "学校法人新潟青陵学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "2027年度一般選抜・入試情報 | 新潟青陵大学",
+      "url": "https://www.n-seiryo.ac.jp/entrance/nsu/type/general/",
+      "publisher": "学校法人新潟青陵学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "資格・国家試験合格率（2025年度） | 新潟青陵大学",
+      "url": "https://www.n-seiryo.ac.jp/career/qualification-support/",
+      "publisher": "学校法人新潟青陵学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "2025年度大学卒業生 就職状況 | 新潟青陵大学",
+      "url": "https://www.n-seiryo.ac.jp/career/performance/",
+      "publisher": "学校法人新潟青陵学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115310105122。併設の新潟青陵大学短期大学部（635名）は短大のため母集団除外。"
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150021",
+  "id": "u150021",
+  "name": "開志専門職大学",
+  "name_kana": "かいしせんもんしょくだいがく",
+  "name_en": "Kaishi Professional University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "新潟市",
+  "operator": "学校法人新潟総合学院",
+  "founded_year": 2019,
+  "opened_year": 2020,
+  "founder": "学校法人新潟総合学院",
+  "philosophy": "自学・挑戦・創造・貢献",
+  "mission": "実務家教員と600時間以上の企業内実習を通じて実践的な専門職人材を育成する。",
+  "history_summary": "2020年4月新潟県初の専門職大学として開学。2021年アニメ・マンガ学部開設。2026年4月情報学部にゲーム・デジタルビジネス2コース新設。",
+  "feature_summary": "事業創造・情報・アニメマンガの3学部を擁する総合専門職大学。600時間以上の企業内実習とPBLを核に高い実就職実績を誇る。",
+  "official_url": "https://kaishi-pu.ac.jp/",
+  "admissions_url": "https://kaishi-pu.ac.jp/admissions/",
+  "application_guidelines_url": "https://kaishi-pu.ac.jp/topics/260630nyushi",
+  "brochure_request_url": null,
+  "open_campus_url": "https://kaishi-pu.ac.jp/open-campus/",
+  "student_counts": {
+    "undergraduate": 756,
+    "graduate": 0,
+    "other": 0,
+    "total": 756,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "情報・AI・工学",
+    "芸術・デザイン・音楽"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f152101",
+      "name": "事業創造学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c152101"
+      ],
+      "departments": [
+        {
+          "department_id": "d152101",
+          "name": "事業創造学科（専門職）",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f152102",
+      "name": "情報学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c152101"
+      ],
+      "departments": [
+        {
+          "department_id": "d152102",
+          "name": "情報学科（専門職）",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f152103",
+      "name": "アニメ・マンガ学部",
+      "academic_field_tags": [
+        "芸術・デザイン・音楽"
+      ],
+      "campus_ids": [
+        "c152102"
+      ],
+      "departments": [
+        {
+          "department_id": "d152103",
+          "name": "アニメ・マンガ学科（専門職）",
+          "academic_field_tags": [
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c152101",
+      "name": "紫竹山キャンパス（本部）",
+      "postal_code": "950-0914",
+      "prefecture": "新潟県",
+      "municipality": "新潟市中央区",
+      "address": "新潟県新潟市中央区紫竹山6丁目3番5号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "新潟駅",
+          "line": "JR各線",
+          "access": "JR新潟駅バスターミナル15番のりばより乗車5分「弁天橋」下車徒歩約1分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f152101",
+        "f152102"
+      ],
+      "official_url": "https://kaishi-pu.ac.jp/campus/",
+      "source_id": "src003"
+    },
+    {
+      "campus_id": "c152102",
+      "name": "古町ルフルキャンパス",
+      "postal_code": "951-8063",
+      "prefecture": "新潟県",
+      "municipality": "新潟市中央区",
+      "address": "新潟県新潟市中央区古町通7番町1010番 古町ルフル10F・11F",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "新潟駅",
+          "line": "JR各線",
+          "access": "JR新潟駅バスターミナルよりバス約7分「古町」下車徒歩約1分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f152103"
+      ],
+      "official_url": "https://kaishi-pu.ac.jp/campus/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f152101",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 780000,
+      "facility_fee": 200000,
+      "other_fees": 106000,
+      "first_year_total": 1286000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f152102",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 960000,
+      "facility_fee": 240000,
+      "other_fees": 186000,
+      "first_year_total": 1586000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f152103",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 900000,
+      "facility_fee": 200000,
+      "other_fees": 186000,
+      "first_year_total": 1486000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://kaishi-pu.ac.jp/admissions/",
+    "application_guidelines_url": "https://kaishi-pu.ac.jp/topics/260630nyushi",
+    "admissions_url": "https://kaishi-pu.ac.jp/admissions/",
+    "methods": [
+      {
+        "method_id": "a152101",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://kaishi-pu.ac.jp/admissions/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a152102",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://kaishi-pu.ac.jp/admissions/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a152103",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://kaishi-pu.ac.jp/admissions/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a152104",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://kaishi-pu.ac.jp/admissions/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "日商簿記・宅建・FP・基本情報技術者・ITパスポート等",
+      "type": "other",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 1.2,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src002"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "開志専門職大学 公式サイト",
+      "url": "https://kaishi-pu.ac.jp/",
+      "publisher": "学校法人新潟総合学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "入学者・学生に関する情報（2026年5月1日現在・進路） | 開志専門職大学",
+      "url": "https://kaishi-pu.ac.jp/openinfo/gakusei",
+      "publisher": "学校法人新潟総合学院",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "キャンパス・アクセス | 開志専門職大学",
+      "url": "https://kaishi-pu.ac.jp/campus/",
+      "publisher": "学校法人新潟総合学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "2027年度学費・奨学金等 | 開志専門職大学",
+      "url": "https://kaishi-pu.ac.jp/admissions/examination/apartment/",
+      "publisher": "学校法人新潟総合学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "受験生応援サイト・2027入試 | 開志専門職大学",
+      "url": "https://kaishi-pu.ac.jp/admissions/",
+      "publisher": "学校法人新潟総合学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115310105239。大学院なし（[]確認済）。2025年度卒業生167名中就職者158名・進学者2名（就職希望者ベースの公式%は未公表のためemployment_rate=null）。other_feesは実習費＋学友会年会費6,000円。"
+  }
+}

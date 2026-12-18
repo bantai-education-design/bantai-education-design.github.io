@@ -1,0 +1,358 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u230047",
+  "id": "u230047",
+  "name": "愛知産業大学",
+  "name_kana": "あいちさんぎょうだいがく",
+  "name_en": "Aichi Sangyo University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "愛知県",
+  "municipality": "岡崎市",
+  "operator": "学校法人愛知産業大学",
+  "founded_year": 1948,
+  "opened_year": 1992,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "岡崎市に造形学部（建築・スマートデザイン）・経営学部・通信教育部（建築）と造形学研究科を擁する大学。2027年度より情報学部（知能情報・総合情報）を新設予定。2026/5/1総計1,846名。",
+  "official_url": "https://www.asu.ac.jp/",
+  "admissions_url": "https://www.asu.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 662,
+    "graduate": 82,
+    "other": 1102,
+    "total": 1846,
+    "as_of": "2026-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "芸術・デザイン・音楽",
+    "経済・経営・法・政治",
+    "情報・AI・工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f230186",
+      "name": "造形学部",
+      "academic_field_tags": [
+        "芸術・デザイン・音楽",
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c230074"
+      ],
+      "departments": [
+        {
+          "department_id": "d230317",
+          "name": "建築学科",
+          "academic_field_tags": [
+            "芸術・デザイン・音楽",
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230318",
+          "name": "スマートデザイン学科",
+          "academic_field_tags": [
+            "芸術・デザイン・音楽",
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f230187",
+      "name": "経営学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c230074"
+      ],
+      "departments": [
+        {
+          "department_id": "d230319",
+          "name": "総合経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f230188",
+      "name": "通信教育部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c230074"
+      ],
+      "departments": [
+        {
+          "department_id": "d230320",
+          "name": "建築学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g230079",
+      "name": "造形学研究科",
+      "campus_ids": [
+        "c230074"
+      ],
+      "programs": [
+        {
+          "program_id": "gp230083",
+          "name": "建築学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp230084",
+          "name": "デザイン学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c230074",
+      "name": "岡崎キャンパス",
+      "postal_code": "444-0005",
+      "prefecture": "愛知県",
+      "municipality": "岡崎市",
+      "address": "愛知県岡崎市岡町原山12-5",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f230186",
+        "f230187",
+        "f230188"
+      ],
+      "official_url": "https://www.asu.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 280000,
+      "annual_tuition": 800000,
+      "facility_fee": 400000,
+      "other_fees": 100000,
+      "first_year_total": 1580000,
+      "currency": "JPY",
+      "as_of": "2026-12-18",
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 280000,
+      "annual_tuition": 700000,
+      "facility_fee": 400000,
+      "other_fees": 50000,
+      "first_year_total": 1430000,
+      "currency": "JPY",
+      "as_of": "2026-12-18",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.asu.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a230149",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.asu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230150",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.asu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230151",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.asu.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "一級・二級建築士受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "建築学科",
+      "source_id": "src001"
+    },
+    {
+      "name": "教職課程",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "総合経営学科",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 85.0,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "愛知産業大学 学納金・奨学金制度（2027年4月入学）",
+      "url": "https://www.asu.ac.jp/exam/requirements_scholarship",
+      "publisher": "愛知産業大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "愛知産業大学 教員組織・教員の数",
+      "url": "https://www.asu.ac.jp/univ/information/detail/3",
+      "publisher": "愛知産業大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "愛知産業大学 入学者数・在籍学生数",
+      "url": "https://www.asu.ac.jp/univ/information/detail/4",
+      "publisher": "愛知産業大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "愛知産業大学 令和6年度卒業後の進路先の状況PDF",
+      "url": "https://www.asu.ac.jp/pdf/7-2-1-06_%E4%BB%A4%E5%92%8C6%E5%B9%B4%E5%BA%A6%E5%8D%92%E6%A5%AD%E5%BE%8C%E3%81%AE%E9%80%B2%E8%B7%AF%E5%85%88%E3%81%AE%E7%8A%B6%E6%B3%81.pdf",
+      "publisher": "愛知産業大学",
+      "source_type": "official_university",
+      "published_at": "2025-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "文部科学省 全国学校コード一覧（令和8年度）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "tuition",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "campuses",
+      "admissions",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026/5/1 通学662+通信1,102+院82=1,846名。2027年度情報学部（知能情報・総合情報）新設。学費算数検証済（1,580,000円/1,430,000円）。最寄駅アクセス・全入試区分未抽出のためcampuses・admissions保留。"
+  }
+}

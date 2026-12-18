@@ -1,0 +1,396 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u160004",
+  "id": "u160004",
+  "name": "富山国際大学",
+  "name_kana": "とやまこくさいだいがく",
+  "name_en": "Toyama University of International Studies",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "富山県",
+  "municipality": "富山市",
+  "operator": "学校法人富山国際学園",
+  "founded_year": 1963,
+  "opened_year": 1990,
+  "founder": "富山県・経済界主体（学校法人富山国際学園）",
+  "philosophy": "高い知性と広い教養、健全にして豊かな個性",
+  "mission": "共存・共生の精神と知性を磨く教育を基本に、時代の潮流に対応できる、健全にして個性豊かな人材を育成して、国際社会および地域社会の発展に寄与する。",
+  "history_summary": "1963年富山女子短期大学開学。1990年富山国際大学開学。2008年現代社会学部、2009年子ども育成学部設置。2024年福井大学・岐阜聖徳学園大学との連合教職大学院に参画。2026年12月、2030年4月に呉羽キャンパスへ移転集約する計画を公表。",
+  "feature_summary": "東黒牧（現代社会学部）と呉羽（子ども育成学部）の2キャンパスで少人数実践教育を展開。2025年度実績で現代社会学部就職率99.1%・子ども育成学部100%、社会福祉士国家試験現役合格率95.5%の高い実績を持つ。",
+  "official_url": "https://www.tuins.ac.jp/",
+  "admissions_url": "https://www.tuins.ac.jp/admission/",
+  "application_guidelines_url": "https://www.tuins.ac.jp/admission/guideline/",
+  "brochure_request_url": "https://www.tuins.ac.jp/request/",
+  "open_campus_url": "https://www.tuins.ac.jp/admission/event/",
+  "student_counts": {
+    "undergraduate": 772,
+    "graduate": 0,
+    "other": 0,
+    "total": 772,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "経済・経営・法・政治",
+    "教育・保育・子ども",
+    "情報・AI・工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f160014",
+      "name": "現代社会学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉",
+        "経済・経営・法・政治",
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c160007"
+      ],
+      "departments": [
+        {
+          "department_id": "d160030",
+          "name": "現代社会学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉",
+            "経済・経営・法・政治",
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f160015",
+      "name": "子ども育成学部",
+      "academic_field_tags": [
+        "教育・保育・子ども",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c160008"
+      ],
+      "departments": [
+        {
+          "department_id": "d160031",
+          "name": "子ども育成学科",
+          "academic_field_tags": [
+            "教育・保育・子ども",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c160007",
+      "name": "東黒牧キャンパス",
+      "postal_code": "930-1292",
+      "prefecture": "富山県",
+      "municipality": "富山市",
+      "address": "富山県富山市東黒牧65-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "月岡駅",
+          "line": "富山地方鉄道不二越・上滝線",
+          "access": "富山地鉄「月岡」駅から大学シャトルバス約10分／JR富山駅から富山地鉄バス「富山国際大学」行約40分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f160014"
+      ],
+      "official_url": "https://www.tuins.ac.jp/access/",
+      "source_id": "src004"
+    },
+    {
+      "campus_id": "c160008",
+      "name": "呉羽キャンパス",
+      "postal_code": "930-0196",
+      "prefecture": "富山県",
+      "municipality": "富山市",
+      "address": "富山県富山市願海寺水口444",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "小杉駅",
+          "line": "あいの風とやま鉄道",
+          "access": "小杉駅前から富山地鉄バス約9分「富山短期大学」下車（または「富山短期大学前」徒歩5分）／JR富山駅からバス約25分",
+          "walk_minutes": 5
+        }
+      ],
+      "faculty_ids": [
+        "f160015"
+      ],
+      "official_url": "https://www.tuins.ac.jp/access/",
+      "source_id": "src004"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f160014",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 680000,
+      "facility_fee": 300000,
+      "other_fees": 25300,
+      "first_year_total": 1205300,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f160015",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 730000,
+      "facility_fee": 300000,
+      "other_fees": 33300,
+      "first_year_total": 1263300,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://pay.f-regi.com/fc/tii/admission/",
+    "application_guidelines_url": "https://www.tuins.ac.jp/admission/guideline/",
+    "admissions_url": "https://www.tuins.ac.jp/admission/",
+    "methods": [
+      {
+        "method_id": "a160010",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（一般型Ⅰ・Ⅱ期、社会人・帰国・留学生）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.tuins.ac.jp/admission/guideline/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a160011",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校制・公募制Ⅰ・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.tuins.ac.jp/admission/guideline/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a160012",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（Ⅰ期・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.tuins.ac.jp/admission/guideline/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a160013",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用型選抜（Ⅰ期・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.tuins.ac.jp/admission/guideline/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "小学校教諭一種免許状・幼稚園教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "子ども育成学部",
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "子ども育成学部",
+      "source_id": "src001"
+    },
+    {
+      "name": "社会福祉士（国家試験受験資格）",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "子ども育成学部",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.1,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "社会福祉士国家試験（現役）",
+        "year": 2026,
+        "examinees": 22,
+        "passers": 21,
+        "pass_rate": 95.5,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "学長挨拶・理念・沿革・学部案内",
+      "url": "https://www.tuins.ac.jp/about/philosophy/",
+      "publisher": "富山国際大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "大学ポートレート 富山国際大学 学生情報（2026年）",
+      "url": "https://up-j.shigaku.go.jp/school/category06/00000000381201000.html",
+      "publisher": "日本私立学校振興・共済事業団",
+      "source_type": "official_organization",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学納金・奨学金（令和8年度入学生）",
+      "url": "https://www.tuins.ac.jp/campuslife/expense/",
+      "publisher": "富山国際大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "アクセス案内",
+      "url": "https://www.tuins.ac.jp/access/",
+      "publisher": "富山国際大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "入試ガイドライン・インターネット出願",
+      "url": "https://www.tuins.ac.jp/admission/guideline/",
+      "publisher": "富山国際大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "卒業後の進路データ（2025年度実績）",
+      "url": "https://www.tuins.ac.jp/career/data/",
+      "publisher": "富山国際大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "呉羽キャンパス移転集約計画公表",
+      "url": "https://www.tii.ac.jp/news/533",
+      "publisher": "学校法人富山国際学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "全国学校コード（令和8年5月20日更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "単独大学院なし（福井大・岐阜聖徳学園大との連合教職大学院に参画）。就職率は2025年度実績で現代社会学部99.1%・子ども育成学部100.0%（代表値99.1%）。2030年4月に呉羽キャンパスへ移転集約予定。"
+  }
+}

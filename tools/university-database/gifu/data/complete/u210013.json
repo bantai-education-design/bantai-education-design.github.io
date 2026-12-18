@@ -1,0 +1,372 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u210013",
+  "id": "u210013",
+  "name": "岐阜保健大学",
+  "name_kana": "ぎふほけんだいがく",
+  "name_en": "Gifu University of Health Science",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岐阜県",
+  "municipality": "岐阜市",
+  "operator": "学校法人豊田学園",
+  "founded_year": 2019,
+  "opened_year": 2019,
+  "founder": "河田美紀（学長）",
+  "philosophy": "医療・保健・福祉の現場に寄り添い、確かな専門知識と豊かな人間性を備えた医療人を育成する。",
+  "mission": "看護・理学療法・作業療法の専門教育を通じて地域医療の発展に貢献する。",
+  "history_summary": "2019年4月岐阜保健大学開学、2021年リハビリテーション学部・大学院看護学研究科開設。2027年4月1日「日本保健大学」へ名称変更し名古屋キャンパス（名古屋看護学部）を新設予定。",
+  "feature_summary": "岐阜市東鶉にキャンパスを構える医療系大学。2027年4月「日本保健大学」へ改称・名古屋看護学部開設予定。2026年3月卒国家試験は看護師（新卒）・理学療法士・作業療法士・保健師・助産師で100%合格を達成。",
+  "official_url": "https://www.gifuhoken.ac.jp/",
+  "admissions_url": "https://www.gifuhoken.ac.jp/about/disclosure.html",
+  "application_guidelines_url": "https://www.gifuhoken.ac.jp/admissions/fees.html",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f210033",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c210019"
+      ],
+      "departments": [
+        {
+          "department_id": "d210049",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f210034",
+      "name": "リハビリテーション学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c210019"
+      ],
+      "departments": [
+        {
+          "department_id": "d210050",
+          "name": "理学療法学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src005"
+        },
+        {
+          "department_id": "d210051",
+          "name": "作業療法学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src006"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g210022",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c210019"
+      ],
+      "programs": [
+        {
+          "program_id": "gp210026",
+          "name": "看護学専攻（修士課程：研究・保健師・助産師コース）",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c210019",
+      "name": "岐阜キャンパス",
+      "postal_code": "500-8281",
+      "prefecture": "岐阜県",
+      "municipality": "岐阜市",
+      "address": "岐阜県岐阜市東鶉2丁目92",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "岐阜",
+          "line": "JR東海道本線・名鉄名古屋本線",
+          "access": "JR岐阜駅北口・名鉄岐阜駅前より岐阜バス「岐阜保健大学」行き約18分、下車徒歩1分",
+          "walk_minutes": 1
+        }
+      ],
+      "faculty_ids": [
+        "f210033",
+        "f210034"
+      ],
+      "official_url": "https://www.gifuhoken.ac.jp/about/access.html",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 700000,
+      "facility_fee": 250000,
+      "other_fees": 500000,
+      "first_year_total": 1650000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.gifuhoken.ac.jp/about/disclosure.html",
+    "application_guidelines_url": "https://www.gifuhoken.ac.jp/admissions/fees.html",
+    "admissions_url": "https://www.gifuhoken.ac.jp/about/disclosure.html",
+    "methods": [
+      {
+        "method_id": "a210048",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（Ⅰ・Ⅱ）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.gifuhoken.ac.jp/about/disclosure.html",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a210049",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校制・公募制・専門総合学科）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.gifuhoken.ac.jp/about/disclosure.html",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a210050",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（Ⅰ〜Ⅳ）・特別奨学生入試",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.gifuhoken.ac.jp/about/disclosure.html",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a210051",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（Ⅰ〜Ⅲ）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.gifuhoken.ac.jp/about/disclosure.html",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a210052",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人入試（Ⅰ・Ⅱ）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.gifuhoken.ac.jp/about/disclosure.html",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師（選択制）・理学療法士・作業療法士・助産師（大学院）国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第115回看護師国家試験（新卒）",
+        "year": 2026,
+        "examinees": 45,
+        "passers": 45,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "理学療法士国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src005"
+      },
+      {
+        "name": "作業療法士国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "岐阜保健大学 情報公開（改称・名古屋看護学部届出）",
+      "url": "https://www.gifuhoken.ac.jp/about/disclosure.html",
+      "publisher": "学校法人豊田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "岐阜保健大学 アクセス",
+      "url": "https://www.gifuhoken.ac.jp/about/access.html",
+      "publisher": "学校法人豊田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "岐阜保健大学 学生納付金",
+      "url": "https://www.gifuhoken.ac.jp/admissions/fees.html",
+      "publisher": "学校法人豊田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "岐阜保健大学 名古屋看護学部特設サイト",
+      "url": "https://www.gifuhoken.ac.jp/nagoya_kango/",
+      "publisher": "学校法人豊田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "岐阜保健大学 理学療法学科（国家試験実績）",
+      "url": "https://www.gifuhoken.ac.jp/academics/physical2.html",
+      "publisher": "学校法人豊田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "岐阜保健大学 作業療法学科（国家試験実績）",
+      "url": "https://www.gifuhoken.ac.jp/academics/occupational2.html",
+      "publisher": "学校法人豊田学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "basic",
+      "careers"
+    ],
+    "notes": "2027年4月1日「日本保健大学」へ校名変更・名古屋キャンパス（名古屋市港区千鳥1-13-22、名古屋看護学部・初年度1,700,000円）新設予定。最新在籍学生数および全学就職率の一次数値未取得のためbasic・careersを保留。"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150011",
+  "id": "u150011",
+  "name": "新潟工科大学",
+  "name_kana": "にいがたこうかだいがく",
+  "name_en": "Niigata Institute of Technology",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "柏崎市",
+  "operator": "学校法人新潟工科大学",
+  "founded_year": 1994,
+  "opened_year": 1995,
+  "founder": "新潟県・柏崎市・県内市町村および県内企業（公私協調方式）",
+  "philosophy": null,
+  "mission": "地域産業の発展とものづくりを支える実践的技術者を育成する。",
+  "history_summary": "1990年新潟工科大学設立同盟会発足、1994年法人設立、1995年4月公私協調方式で開学。2026年4月ビジネス構創学系地域イノベーションコース新設。",
+  "feature_summary": "工学部工学科1学科・5学系8コース制で幅広い工学と地域イノベーションを学ぶ柏崎市の工科系大学。令和7年度学部・院ともに就職率100.0%。",
+  "official_url": "https://www.niit.ac.jp/",
+  "admissions_url": "https://www.niit.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 589,
+    "graduate": 28,
+    "other": 0,
+    "total": 617,
+    "as_of": "2024-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "情報・AI・工学",
+    "理学・農学・環境・食",
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f151101",
+      "name": "工学部",
+      "academic_field_tags": [
+        "情報・AI・工学",
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c151101"
+      ],
+      "departments": [
+        {
+          "department_id": "d151101",
+          "name": "工学科（5学系8コース制：ビジネス構創・電子情報・建築都市・機械システム・食品環境化学）",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g151101",
+      "name": "工学研究科",
+      "campus_ids": [
+        "c151101"
+      ],
+      "programs": [
+        {
+          "program_id": "gp151101",
+          "name": "生産開発工学専攻（博士前期課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp151102",
+          "name": "生産開発工学専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c151101",
+      "name": "柏崎キャンパス",
+      "postal_code": "945-1195",
+      "prefecture": "新潟県",
+      "municipality": "柏崎市",
+      "address": "新潟県柏崎市藤橋1719",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "柏崎駅",
+          "line": "JR信越本線・越後線",
+          "access": "JR柏崎駅南口より路線バス約15分「工科大構内」下車",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f151101"
+      ],
+      "official_url": "https://www.niit.ac.jp/outline/access/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f151101",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1380000,
+      "facility_fee": 0,
+      "other_fees": 70000,
+      "first_year_total": 1650000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.niit.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a151101",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.niit.ac.jp/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151102",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.niit.ac.jp/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151103",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.niit.ac.jp/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "教職課程（中学・高校教員免許）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-04-01",
+    "graduate_school_rate": 9.9,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "5学系8コース・沿革 | 新潟工科大学",
+      "url": "https://www.niit.ac.jp/faculty/course/",
+      "publisher": "学校法人新潟工科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数（令和6年5月1日現在PDF） | 新潟工科大学",
+      "url": "https://www.niit.ac.jp/niit-exam/wp-content/uploads/2025/01/gakuseisu.pdf",
+      "publisher": "学校法人新潟工科大学",
+      "source_type": "official_university",
+      "published_at": "2024-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "交通アクセス | 新潟工科大学",
+      "url": "https://www.niit.ac.jp/outline/access/",
+      "publisher": "学校法人新潟工科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "学費 | 新潟工科大学",
+      "url": "https://www.niit.ac.jp/entrance/fee/",
+      "publisher": "学校法人新潟工科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "新潟工科大学 公式サイト（トップ・入試要項案内）",
+      "url": "https://www.niit.ac.jp/",
+      "publisher": "学校法人新潟工科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "令和7年度 進路・就職状況PDF | 新潟工科大学",
+      "url": "https://www.niit.ac.jp/niit-exam/wp-content/themes/niit/file/job/shinro_2025.pdf",
+      "publisher": "学校法人新潟工科大学",
+      "source_type": "official_university",
+      "published_at": "2026-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115310105131。学生数は公式公表の2024-05-01値（計617名）を収録（2025/2026-05-01版未確認のためpartial）。other_fees=70,000円は後援会費50,000円＋合宿費20,000円。"
+  }
+}

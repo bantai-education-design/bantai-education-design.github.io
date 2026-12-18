@@ -1,0 +1,480 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u180005",
+  "id": "u180005",
+  "name": "仁愛大学",
+  "name_kana": "じんあいだいがく",
+  "name_en": "Jin-ai University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "福井県",
+  "municipality": "越前市",
+  "operator": "学校法人福井仁愛学園",
+  "founded_year": 2001,
+  "opened_year": 2001,
+  "founder": "禿了教（学園創立）",
+  "philosophy": "仏教精神（仁愛）に基づき、人間愛にあふれた教養豊かな専門職業人を育成する。",
+  "mission": "心理・ビジネス・食と栄養・子ども教育の分野で地域社会に貢献する。",
+  "history_summary": "2001年4月開学。2026年4月にビジネスコミュニケーション学部を新設し、心理学部・ビジネスコミュニケーション学部・栄養・子ども学部の3学部4学科および大学院心理学研究科へ改組。",
+  "feature_summary": "浄土真宗の「仁愛」の精神を建学の精神とし、公認心理師・臨床心理士養成、管理栄養士（合格率93.6%）、保育者・初等教育者養成に強みを持つ越前市の私立大学。2026年3月卒の就職希望者就職率は100.0%。",
+  "official_url": "https://www.jindai.ac.jp/",
+  "admissions_url": "https://www.jindai.ac.jp/exam/info",
+  "application_guidelines_url": "https://www.jindai.ac.jp/jdmainwp/wp-content/uploads/2026/09/fule_guidelines2027-ver2.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 982,
+    "graduate": 23,
+    "other": 0,
+    "total": 1005,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "経済・経営・法・政治",
+    "理学・農学・環境・食",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f180016",
+      "name": "心理学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c180012"
+      ],
+      "departments": [
+        {
+          "department_id": "d180029",
+          "name": "心理学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "faculty_id": "f180017",
+      "name": "ビジネスコミュニケーション学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c180012"
+      ],
+      "departments": [
+        {
+          "department_id": "d180030",
+          "name": "ビジネスコミュニケーション学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "faculty_id": "f180018",
+      "name": "栄養・子ども学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食",
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c180012"
+      ],
+      "departments": [
+        {
+          "department_id": "d180031",
+          "name": "健康栄養学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食",
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src010"
+        },
+        {
+          "department_id": "d180032",
+          "name": "子ども教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g180011",
+      "name": "心理学研究科",
+      "campus_ids": [
+        "c180012"
+      ],
+      "programs": [
+        {
+          "program_id": "gp180015",
+          "name": "臨床心理学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src005"
+        }
+      ],
+      "source_id": "src005"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c180012",
+      "name": "越前キャンパス",
+      "postal_code": "915-8586",
+      "prefecture": "福井県",
+      "municipality": "越前市",
+      "address": "福井県越前市大手町3-1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "越前たけふ",
+          "line": "JR北陸新幹線・ハピラインふくい線",
+          "access": "北陸新幹線「越前たけふ」駅より直行シャトルバス約5分／ハピライン「武生」駅より約15分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f180016",
+        "f180017",
+        "f180018"
+      ],
+      "official_url": "https://www.jindai.ac.jp/about/other/access",
+      "source_id": "src011"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f180016",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 700000,
+      "facility_fee": 280000,
+      "other_fees": 0,
+      "first_year_total": 1230000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src006"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f180018",
+      "department_id": "d180031",
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 800000,
+      "facility_fee": 290000,
+      "other_fees": 0,
+      "first_year_total": 1340000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src006"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f180018",
+      "department_id": "d180032",
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 700000,
+      "facility_fee": 280000,
+      "other_fees": 20000,
+      "first_year_total": 1250000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src006"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.jindai.ac.jp/jdmainwp/wp-content/uploads/2026/09/fule_guidelines2027-ver2.pdf",
+    "application_guidelines_url": "https://www.jindai.ac.jp/jdmainwp/wp-content/uploads/2026/09/fule_guidelines2027-ver2.pdf",
+    "admissions_url": "https://www.jindai.ac.jp/exam/info",
+    "methods": [
+      {
+        "method_id": "a180016",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（学科特色型・探究活動型・自己推薦型）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.jindai.ac.jp/jdmainwp/wp-content/uploads/2026/09/fule_guidelines2027-ver2.pdf",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a180017",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・併設校・公募）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.jindai.ac.jp/jdmainwp/wp-content/uploads/2026/09/fule_guidelines2027-ver2.pdf",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a180018",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・スカラシップ・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.jindai.ac.jp/jdmainwp/wp-content/uploads/2026/09/fule_guidelines2027-ver2.pdf",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a180019",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（Ⅰ〜Ⅳ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.jindai.ac.jp/jdmainwp/wp-content/uploads/2026/09/fule_guidelines2027-ver2.pdf",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "公認心理師国家試験受験資格・臨床心理士受験資格（大学院修了）",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src009"
+    },
+    {
+      "name": "管理栄養士国家試験受験資格・栄養士免許・栄養教諭一種免許状",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src010"
+    },
+    {
+      "name": "小学校教諭一種・幼稚園教諭一種・保育士資格",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 4.5,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第9回公認心理師国家試験（大学院新卒）",
+        "year": 2026,
+        "examinees": 13,
+        "passers": 10,
+        "pass_rate": 76.9,
+        "source_id": "src009"
+      },
+      {
+        "name": "第9回公認心理師国家試験（学部新卒）",
+        "year": 2026,
+        "examinees": 10,
+        "passers": 6,
+        "pass_rate": 60.0,
+        "source_id": "src009"
+      },
+      {
+        "name": "管理栄養士国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 93.6,
+        "source_id": "src010"
+      }
+    ],
+    "source_ids": [
+      "src008"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "仁愛大学 公式サイト",
+      "url": "https://www.jindai.ac.jp/",
+      "publisher": "学校法人福井仁愛学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "仁愛大学 運営組織",
+      "url": "https://www.jindai.ac.jp/about/overview/org",
+      "publisher": "学校法人福井仁愛学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "仁愛大学 学部等名称変更・改組のお知らせ",
+      "url": "https://www.jindai.ac.jp/news/department-name-change",
+      "publisher": "学校法人福井仁愛学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "仁愛大学 令和8年度出身地別学生数PDF",
+      "url": "https://www.jindai.ac.jp/jdmainwp/wp-content/uploads/2026/02/4.R8_Number_of_Students_by_Hometown.pdf",
+      "publisher": "学校法人福井仁愛学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "仁愛大学 令和8年度修士課程学生数PDF",
+      "url": "https://www.jindai.ac.jp/jdmainwp/wp-content/uploads/2026/02/5.R8_Number_of_Masters_Program_Students.pdf",
+      "publisher": "学校法人福井仁愛学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "仁愛大学 令和9年度学生募集要項PDF",
+      "url": "https://www.jindai.ac.jp/jdmainwp/wp-content/uploads/2026/09/fule_guidelines2027-ver2.pdf",
+      "publisher": "学校法人福井仁愛学園",
+      "source_type": "official_university",
+      "published_at": "2026-09-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "仁愛大学 授業料・入学金",
+      "url": "https://www.jindai.ac.jp/life/fee/tuition",
+      "publisher": "学校法人福井仁愛学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "仁愛大学 進路決定状況PDF（令和7年度卒業生）",
+      "url": "https://www.jindai.ac.jp/images/life/career/results/doc/file_results2025.pdf",
+      "publisher": "学校法人福井仁愛学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src009",
+      "title": "第9回公認心理師国家試験学校別合格率（厚生労働省）",
+      "url": "https://www.mhlw.go.jp/content/12205000/001458792.pdf",
+      "publisher": "厚生労働省",
+      "source_type": "government",
+      "published_at": "2026-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src010",
+      "title": "仁愛大学 健康栄養学科（管理栄養士実績）",
+      "url": "https://www.jindai.ac.jp/department/dietetics",
+      "publisher": "学校法人福井仁愛学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src011",
+      "title": "仁愛大学 アクセス",
+      "url": "https://www.jindai.ac.jp/about/other/access",
+      "publisher": "学校法人福井仁愛学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "2026年4月に3学部4学科へ改組（ビジネスコミュニケーション学部新設、心理学部・栄養・子ども学部・心理学研究科へ名称変更）。学生数1,005名（学部982・大学院23）。学費は心理/ビジネス1,230,000円、健康栄養1,340,000円、子ども教育1,250,000円。"
+  }
+}

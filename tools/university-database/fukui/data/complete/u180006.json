@@ -1,0 +1,404 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u180006",
+  "id": "u180006",
+  "name": "福井医療大学",
+  "name_kana": "ふくいいりょうだいがく",
+  "name_en": "Fukui Health Science University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "福井県",
+  "municipality": "福井市",
+  "operator": "学校法人新田塚学園",
+  "founded_year": 1971,
+  "opened_year": 2017,
+  "founder": "林正岳（理事長）",
+  "philosophy": "医療福祉の現場と密接に連携し、人間性豊かなリハビリテーションおよび看護の専門職を育成する。",
+  "mission": "地域包括ケアと高度チーム医療を支える保健医療人材を輩出する。",
+  "history_summary": "1971年福井高等看護学院創立を源流とし、福井医療短期大学を経て2017年4月開学。2021年大学院修士課程開設、2024年4月に博士前期・博士後期課程へ拡充。",
+  "feature_summary": "福井総合病院等を擁する新田塚医療福祉センターと一体化した臨床実習環境を持つ保健医療系単科大学。PT・OT・ST・看護の4職種を養成し、就職率100%、OT・ST・看護師国家試験100%合格（2025年度）を達成。",
+  "official_url": "https://www.fukui-hsu.ac.jp/",
+  "admissions_url": "https://www.fukui-hsu.ac.jp/requirement/",
+  "application_guidelines_url": "https://www.fukui-hsu.ac.jp/requirement/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 592,
+    "graduate": 40,
+    "other": 0,
+    "total": 632,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f180019",
+      "name": "保健医療学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c180013"
+      ],
+      "departments": [
+        {
+          "department_id": "d180033",
+          "name": "リハビリテーション学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d180034",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g180012",
+      "name": "保健医療学研究科",
+      "campus_ids": [
+        "c180013"
+      ],
+      "programs": [
+        {
+          "program_id": "gp180016",
+          "name": "保健医療学専攻（博士前期課程）",
+          "course_type": "master",
+          "source_id": "src003"
+        },
+        {
+          "program_id": "gp180017",
+          "name": "保健医療学専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c180013",
+      "name": "福井キャンパス",
+      "postal_code": "910-3190",
+      "prefecture": "福井県",
+      "municipality": "福井市",
+      "address": "福井県福井市江上町55字鳥町13-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "新田塚",
+          "line": "えちぜん鉄道三国芦原線",
+          "access": "えちぜん鉄道「新田塚」駅よりバス14分／福井駅西口より京福バス「福井医療大学前」下車25分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f180019"
+      ],
+      "official_url": "https://www.fukui-hsu.ac.jp/about/",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f180019",
+      "department_id": "d180033",
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 900000,
+      "facility_fee": 200000,
+      "other_fees": 200000,
+      "first_year_total": 1550000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f180019",
+      "department_id": "d180033",
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 900000,
+      "facility_fee": 200000,
+      "other_fees": 150000,
+      "first_year_total": 1500000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f180019",
+      "department_id": "d180034",
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 600000,
+      "facility_fee": 200000,
+      "other_fees": 100000,
+      "first_year_total": 1150000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.fukui-hsu.ac.jp/requirement/",
+    "application_guidelines_url": "https://www.fukui-hsu.ac.jp/requirement/",
+    "admissions_url": "https://www.fukui-hsu.ac.jp/requirement/",
+    "methods": [
+      {
+        "method_id": "a180020",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fukui-hsu.ac.jp/requirement/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a180021",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜Ⅰ・Ⅱ（専門総合・指定校・公募）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fukui-hsu.ac.jp/requirement/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a180022",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（第1次A・B日程／第2次）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fukui-hsu.ac.jp/requirement/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a180023",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.fukui-hsu.ac.jp/requirement/",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "理学療法士・作業療法士・言語聴覚士国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src008"
+    },
+    {
+      "name": "看護師国家試験受験資格・養護教諭一種免許状（選択制）",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": 0.7,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "理学療法士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 97.5,
+        "source_id": "src008"
+      },
+      {
+        "name": "作業療法士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src008"
+      },
+      {
+        "name": "言語聴覚士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src008"
+      },
+      {
+        "name": "看護師国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src008"
+      }
+    ],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "福井医療大学 公式サイト",
+      "url": "https://www.fukui-hsu.ac.jp/",
+      "publisher": "学校法人新田塚学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "福井医療大学 大学概要",
+      "url": "https://www.fukui-hsu.ac.jp/about/",
+      "publisher": "学校法人新田塚学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "福井医療大学 大学院保健医療学研究科",
+      "url": "https://www.fukui-hsu.ac.jp/graduate/",
+      "publisher": "学校法人新田塚学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "福井医療大学 2026収容定員及び在籍数PDF",
+      "url": "http://www.fukui-hsu.ac.jp/_wp/wp-content/uploads/2026/05/2026%E5%8F%8E%E5%AE%B9%E5%AE%9A%E5%93%A1%E5%8F%8A%E3%81%B3%E5%9C%A8%E7%B1%8D%E6%95%B0.pdf",
+      "publisher": "学校法人新田塚学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "福井医療大学 学費（2027年度）",
+      "url": "https://www.fukui-hsu.ac.jp/fee/",
+      "publisher": "学校法人新田塚学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "福井医療大学 募集要項",
+      "url": "https://www.fukui-hsu.ac.jp/requirement/",
+      "publisher": "学校法人新田塚学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "福井医療大学 就職支援・実績",
+      "url": "https://www.fukui-hsu.ac.jp/career_support/",
+      "publisher": "学校法人新田塚学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "福井医療大学 国家試験合格率PDF（2025年度）",
+      "url": "http://www.fukui-hsu.ac.jp/_wp/wp-content/uploads/2026/04/%E5%9B%BD%E5%AE%B6%E8%A9%A6%E9%A8%93%E5%90%88%E6%A0%BC%E7%8E%87.pdf",
+      "publisher": "学校法人新田塚学園",
+      "source_type": "official_university",
+      "published_at": "2026-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学生数632名（学部592・大学院40、2026年5月1日現在）。学費はPT/OT 1,550,000円（AT併修コース1,850,000円）、ST 1,500,000円、看護学科1,150,000円（2027年度）。就職率100%（2025年3月卒144/144名・進学1名）。"
+  }
+}

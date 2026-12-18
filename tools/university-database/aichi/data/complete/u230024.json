@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u230024",
+  "id": "u230024",
+  "name": "桜花学園大学",
+  "name_kana": "おうかがくえんだいがく",
+  "name_en": "Ohkagakuen University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "愛知県",
+  "municipality": "豊明市",
+  "operator": "学校法人桜花学園",
+  "founded_year": 1903,
+  "opened_year": 1998,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "教育保育学部・国際学部の2学部を擁する大学。2027年4月に情報科学部を開設予定。2025年3月卒教育保育分野就職率100%。",
+  "official_url": "https://www.ohkagakuen-u.ac.jp/",
+  "admissions_url": "https://www.ohkagakuen-u.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども",
+    "国際・語学",
+    "情報・AI・工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f230123",
+      "name": "教育保育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c230043"
+      ],
+      "departments": [
+        {
+          "department_id": "d230231",
+          "name": "教育保育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f230124",
+      "name": "国際学部",
+      "academic_field_tags": [
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c230043"
+      ],
+      "departments": [
+        {
+          "department_id": "d230232",
+          "name": "国際学科",
+          "academic_field_tags": [
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g230056",
+      "name": "人間文化研究科",
+      "campus_ids": [
+        "c230043"
+      ],
+      "programs": [
+        {
+          "program_id": "gp230060",
+          "name": "人間文化専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c230043",
+      "name": "豊明キャンパス",
+      "postal_code": "470-1193",
+      "prefecture": "愛知県",
+      "municipality": "豊明市",
+      "address": "愛知県豊明市栄町武侍48",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "中京競馬場前",
+          "line": "名鉄名古屋本線",
+          "access": null,
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f230123",
+        "f230124"
+      ],
+      "official_url": "https://www.ohkagakuen-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.ohkagakuen-u.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a230076",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ohkagakuen-u.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230077",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ohkagakuen-u.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230078",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ohkagakuen-u.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "幼稚園・小学校・中学校・高等学校教諭一種免許状・保育士資格",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "桜花学園大学 公式サイト",
+      "url": "https://www.ohkagakuen-u.ac.jp/",
+      "publisher": "桜花学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "文部科学省 全国学校コード一覧（令和8年度）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "academics",
+      "campuses",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "basic",
+      "tuition",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2027/4情報科学部開設予定。授業料等1,212,000〜1,332,000円（入学金別・合計内訳未抽出のためtuition保留）。学生数未抽出のためbasic保留。"
+  }
+}

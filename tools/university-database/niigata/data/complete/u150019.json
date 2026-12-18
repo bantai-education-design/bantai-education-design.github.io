@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150019",
+  "id": "u150019",
+  "name": "新潟リハビリテーション大学",
+  "name_kana": "にいがたりはびりてーしょんだいがく",
+  "name_en": "Niigata University of Rehabilitation",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "村上市",
+  "operator": "学校法人北都健勝学園",
+  "founded_year": 1994,
+  "opened_year": 2007,
+  "founder": "学校法人北都健勝学園",
+  "philosophy": "人の心の杖であれ",
+  "mission": "地域医療とリハビリテーション・心理支援を担う専門職を育成する。",
+  "history_summary": "1994年法人源流、2007年大学院大学開学、2010年医療学部開設。2026年大学院にリハビリテーション看護学コース開設。",
+  "feature_summary": "村上市に立地するリハビリテーション・心理専門大学。第61回国家試験では理学療法士新卒96.7%・作業療法士新卒86.7%の高い合格実績。",
+  "official_url": "https://nur.ac.jp/",
+  "admissions_url": "https://nur.ac.jp/examination/",
+  "application_guidelines_url": "https://nur.ac.jp/cat_ug/20361/",
+  "brochure_request_url": "https://nur.ac.jp/ebook/",
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 151,
+    "graduate": 16,
+    "other": 0,
+    "total": 167,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f151901",
+      "name": "医療学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c151901"
+      ],
+      "departments": [
+        {
+          "department_id": "d151901",
+          "name": "リハビリテーション学科（理学療法学・作業療法学・心理学専攻）",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g151901",
+      "name": "リハビリテーション研究科",
+      "campus_ids": [
+        "c151901"
+      ],
+      "programs": [
+        {
+          "program_id": "gp151901",
+          "name": "リハビリテーション医療学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c151901",
+      "name": "村上キャンパス",
+      "postal_code": "958-0053",
+      "prefecture": "新潟県",
+      "municipality": "村上市",
+      "address": "新潟県村上市上の山2-16",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "村上駅",
+          "line": "JR羽越本線",
+          "access": "JR羽越本線「村上駅」よりバス約15分「岩船連絡所前」下車徒歩1分（無料スクールバス有）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f151901"
+      ],
+      "official_url": "https://nur.ac.jp/access/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f151901",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 280000,
+      "annual_tuition": 950000,
+      "facility_fee": 350000,
+      "other_fees": 170000,
+      "first_year_total": 1750000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f151901",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 280000,
+      "annual_tuition": 650000,
+      "facility_fee": 350000,
+      "other_fees": 70000,
+      "first_year_total": 1350000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://nur.ac.jp/examination/",
+    "application_guidelines_url": "https://nur.ac.jp/cat_ug/20361/",
+    "admissions_url": "https://nur.ac.jp/examination/",
+    "methods": [
+      {
+        "method_id": "a151901",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://nur.ac.jp/examination/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151902",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://nur.ac.jp/examination/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151903",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://nur.ac.jp/examination/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151904",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://nur.ac.jp/examination/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "理学療法士・作業療法士・公認心理師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "認定心理士・産業カウンセラー受験資格",
+      "type": "other",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": 93.0,
+    "employment_rate_as_of": "2026-03-23",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第61回理学療法士国家試験",
+        "year": 2026,
+        "examinees": 30,
+        "passers": 29,
+        "pass_rate": 96.7,
+        "source_id": "src006"
+      },
+      {
+        "name": "第61回作業療法士国家試験",
+        "year": 2026,
+        "examinees": 15,
+        "passers": 13,
+        "pass_rate": 86.7,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "理念・沿革 | 新潟リハビリテーション大学",
+      "url": "https://nur.ac.jp/about/history/",
+      "publisher": "学校法人北都健勝学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数（2026年5月1日現在PDF） | 新潟リハビリテーション大学",
+      "url": "https://nur.ac.jp/reha/wp-content/uploads/number-of-students2026.pdf",
+      "publisher": "学校法人北都健勝学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "交通アクセス | 新潟リハビリテーション大学",
+      "url": "https://nur.ac.jp/access/",
+      "publisher": "学校法人北都健勝学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "学費 | 新潟リハビリテーション大学",
+      "url": "https://nur.ac.jp/examination/tuition/",
+      "publisher": "学校法人北都健勝学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "令和9年度入試案内 | 新潟リハビリテーション大学",
+      "url": "https://nur.ac.jp/examination/",
+      "publisher": "学校法人北都健勝学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "第61回理学療法士・作業療法士国家試験合格報告 | 新潟リハビリテーション大学",
+      "url": "https://nur.ac.jp/cat_news/19971/",
+      "publisher": "学校法人北都健勝学園",
+      "source_type": "official_university",
+      "published_at": "2026-03-23",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "就職実績 | 新潟リハビリテーション大学",
+      "url": "https://nur.ac.jp/job_qualification/employment/",
+      "publisher": "学校法人北都健勝学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115310105211。学費はPT/OT専攻1,750,000円・心理学専攻1,350,000円（実験実習費＋厚生福利費をother_feesへ合算し検算一致）。"
+  }
+}

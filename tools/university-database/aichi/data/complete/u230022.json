@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u230022",
+  "id": "u230022",
+  "name": "名古屋柳城女子大学",
+  "name_kana": "なごやりゅうじょうじょしだいがく",
+  "name_en": "Nagoya Ryujo Women's University",
+  "establishment_type": "private",
+  "status": "admissions_stopped",
+  "prefecture": "愛知県",
+  "municipality": "名古屋市昭和区",
+  "operator": "学校法人柳城学院",
+  "founded_year": 1898,
+  "opened_year": 2020,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2020年開学の保育・幼児教育系単科大学（こども学部）。2026年度より学生募集停止。2025年3月卒就職率100%。",
+  "official_url": "https://www.ryujo-u.ac.jp/",
+  "admissions_url": "https://www.ryujo-u.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 162,
+    "graduate": 0,
+    "other": null,
+    "total": 162,
+    "as_of": "2025-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f230121",
+      "name": "こども学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c230041"
+      ],
+      "departments": [
+        {
+          "department_id": "d230229",
+          "name": "こども学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c230041",
+      "name": "昭和区キャンパス",
+      "postal_code": "466-0034",
+      "prefecture": "愛知県",
+      "municipality": "名古屋市昭和区",
+      "address": "愛知県名古屋市昭和区明月町2-54",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "御器所",
+          "line": "名古屋市営地下鉄鶴舞線・桜通線",
+          "access": null,
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f230121"
+      ],
+      "official_url": "https://www.ryujo-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [],
+  "admissions": {
+    "admission_year": null,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.ryujo-u.ac.jp/",
+    "methods": []
+  },
+  "qualifications": [
+    {
+      "name": "保育士資格・幼稚園教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "名古屋柳城女子大学 公式サイト",
+      "url": "https://www.ryujo-u.ac.jp/",
+      "publisher": "名古屋柳城女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "文部科学省 全国学校コード一覧（令和8年度）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "tuition",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026年度より学生募集停止（status: admissions_stopped）。2025/5/1在籍162名、2025.3卒就職率100%。募集停止のためtuition保留。"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150003",
+  "id": "u150003",
+  "name": "上越教育大学",
+  "name_kana": "じょうえつきょういくだいがく",
+  "name_en": "Joetsu University of Education",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "上越市",
+  "operator": "国立大学法人上越教育大学",
+  "founded_year": 1978,
+  "opened_year": 1978,
+  "founder": "国",
+  "philosophy": "学校教育に関する理論的・実践的な教育研究の推進",
+  "mission": "初等教育教員の養成および現職教員の研究・研鑽を担う。",
+  "history_summary": "1978年10月1日開学（1981年4月第1回学部入学式）。兵庫教育大学大学院連合学校教育学研究科（博士課程）の構成大学。",
+  "feature_summary": "全国トップクラスの教員就職率を誇る国立教育大学。初等教育教員養成の学部と、現職教員・学部新卒者が共に学ぶ教職大学院を備える。",
+  "official_url": "https://www.juen.ac.jp/",
+  "admissions_url": "https://www.juen.ac.jp/060admissions/020faculty/index.html",
+  "application_guidelines_url": "https://www.juen.ac.jp/060admissions/020faculty/index.html",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 690,
+    "graduate": 409,
+    "other": 32,
+    "total": 1131,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f150301",
+      "name": "学校教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c150301"
+      ],
+      "departments": [
+        {
+          "department_id": "d150301",
+          "name": "初等教育教員養成課程（学校教育・教科教育・幼年教育・心理臨床）",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g150301",
+      "name": "学校教育研究科",
+      "campus_ids": [
+        "c150301"
+      ],
+      "programs": [
+        {
+          "program_id": "gp150301",
+          "name": "教育支援高度化専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp150302",
+          "name": "教育実践高度化専攻（教職大学院・専門職学位課程）",
+          "course_type": "professional",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c150301",
+      "name": "上越キャンパス",
+      "postal_code": "943-8512",
+      "prefecture": "新潟県",
+      "municipality": "上越市",
+      "address": "新潟県上越市山屋敷町1番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "春日山駅",
+          "line": "えちごトキめき鉄道妙高はねうまライン",
+          "access": "上越市山屋敷町1番地（詳細は公式アクセス参照）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f150301"
+      ],
+      "official_url": "https://www.juen.ac.jp/050about/010info/010purport.html",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.juen.ac.jp/060admissions/020faculty/index.html",
+    "application_guidelines_url": "https://www.juen.ac.jp/060admissions/020faculty/index.html",
+    "admissions_url": "https://www.juen.ac.jp/060admissions/020faculty/index.html",
+    "methods": [
+      {
+        "method_id": "a150301",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・後期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.juen.ac.jp/060admissions/020faculty/index.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a150302",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.juen.ac.jp/060admissions/020faculty/index.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a150303",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.juen.ac.jp/060admissions/020faculty/index.html",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "小学校・幼稚園・中学校・高等学校・特別支援学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "公認心理師受験資格（大学院修了要件含む）",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 86.6,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 15.0,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "創設の主旨・目的 / 各コース・領域の紹介 | 上越教育大学",
+      "url": "https://www.juen.ac.jp/050about/010info/010purport.html",
+      "publisher": "国立大学法人上越教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数（2026年5月1日現在） | 上越教育大学",
+      "url": "https://www.juen.ac.jp/050about/010info/080data/student.html",
+      "publisher": "国立大学法人上越教育大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "授業料・入学料 | 上越教育大学",
+      "url": "https://www.juen.ac.jp/090campus/050fee/010price.html",
+      "publisher": "国立大学法人上越教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "学部入試情報 | 上越教育大学",
+      "url": "https://www.juen.ac.jp/060admissions/020faculty/index.html",
+      "publisher": "国立大学法人上越教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "令和8年3月卒業・修了者 就職状況 | 上越教育大学",
+      "url": "https://www.juen.ac.jp/140career/050situation.html",
+      "publisher": "国立大学法人上越教育大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115110105064。other=32名は兵庫教育大学大学院連合学校教育学研究科（博士課程）の本学配属学生。employment_rate=86.6%は学部教員就職率（専門職大学院の現職除く教員就職率は90.5%）。"
+  }
+}

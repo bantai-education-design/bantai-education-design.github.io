@@ -1,0 +1,415 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u210008",
+  "id": "u210008",
+  "name": "岐阜女子大学",
+  "name_kana": "ぎふじょしだいがく",
+  "name_en": "Gifu Women's University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岐阜県",
+  "municipality": "岐阜市",
+  "operator": "学校法人華陽学園",
+  "founded_year": 1968,
+  "opened_year": 1968,
+  "founder": "田代久美子（学長）",
+  "philosophy": "豊かな教養と実践的専門能力を兼ね備え、社会で自立して活躍できる女性を育成する。",
+  "mission": "デジタルアーカイブ・教育・建築・栄養の多彩な資格取得支援を通じ地域社会へ貢献する。",
+  "history_summary": "1968年4月岐阜女子大学開学。デジタルアーカイブ教育の先駆校として大学院通信教育課程や沖縄サテライト校も展開。",
+  "feature_summary": "岐阜市太郎丸に本部を置く女子総合大学（文化創造学部・家政学部・2研究科）。令和7年度就職率99.5%、第40回管理栄養士国家試験合格率80.9%を達成。",
+  "official_url": "https://gijodai.jp/",
+  "admissions_url": "https://gijodai.jp/entrance/",
+  "application_guidelines_url": "https://gijodai.jp/entrance/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 653,
+    "graduate": 62,
+    "other": 0,
+    "total": 715,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "人文・社会",
+    "教育・心理",
+    "生活・栄養・家政",
+    "工学・情報・建築"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f210019",
+      "name": "文化創造学部",
+      "academic_field_tags": [
+        "人文・社会",
+        "教育・心理"
+      ],
+      "campus_ids": [
+        "c210011"
+      ],
+      "departments": [
+        {
+          "department_id": "d210031",
+          "name": "文化創造学科",
+          "academic_field_tags": [
+            "人文・社会",
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f210020",
+      "name": "家政学部",
+      "academic_field_tags": [
+        "生活・栄養・家政",
+        "工学・情報・建築"
+      ],
+      "campus_ids": [
+        "c210011"
+      ],
+      "departments": [
+        {
+          "department_id": "d210032",
+          "name": "生活科学科",
+          "academic_field_tags": [
+            "生活・栄養・家政",
+            "工学・情報・建築"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d210033",
+          "name": "健康栄養学科",
+          "academic_field_tags": [
+            "生活・栄養・家政"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g210016",
+      "name": "文化創造学研究科",
+      "campus_ids": [
+        "c210011"
+      ],
+      "programs": [
+        {
+          "program_id": "gp210019",
+          "name": "文化創造学専攻・デジタルアーカイブ専攻・初等教育学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g210017",
+      "name": "生活科学研究科",
+      "campus_ids": [
+        "c210011"
+      ],
+      "programs": [
+        {
+          "program_id": "gp210020",
+          "name": "生活科学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c210011",
+      "name": "太郎丸キャンパス（本部）",
+      "postal_code": "501-2592",
+      "prefecture": "岐阜県",
+      "municipality": "岐阜市",
+      "address": "岐阜県岐阜市太郎丸80",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "岐阜",
+          "line": "JR東海道本線・名鉄名古屋本線",
+          "access": "JR岐阜駅北口・名鉄岐阜駅前より岐阜バス「岐阜女子大」下車約39分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f210019",
+        "f210020"
+      ],
+      "official_url": "https://gijodai.jp/access.html",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f210019",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 180000,
+      "annual_tuition": 750000,
+      "facility_fee": 300000,
+      "other_fees": 110000,
+      "first_year_total": 1340000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f210020",
+      "department_id": "d210032",
+      "program_id": null,
+      "admission_fee": 180000,
+      "annual_tuition": 750000,
+      "facility_fee": 300000,
+      "other_fees": 110000,
+      "first_year_total": 1340000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f210020",
+      "department_id": "d210033",
+      "program_id": null,
+      "admission_fee": 180000,
+      "annual_tuition": 750000,
+      "facility_fee": 300000,
+      "other_fees": 130000,
+      "first_year_total": 1360000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://gijodai.jp/entrance/",
+    "application_guidelines_url": "https://gijodai.jp/entrance/",
+    "admissions_url": "https://gijodai.jp/entrance/",
+    "methods": [
+      {
+        "method_id": "a210024",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（専願Ⅰ〜Ⅱ期・併願Ⅰ〜Ⅴ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://gijodai.jp/entrance/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a210025",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校制・公募制）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://gijodai.jp/entrance/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a210026",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期A・B・中期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://gijodai.jp/entrance/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a210027",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（前期・中期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://gijodai.jp/entrance/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a210028",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人・編入学・留学生入試",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://gijodai.jp/entrance/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士・一級/二級建築士受験資格・栄養士・保育士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    },
+    {
+      "name": "幼稚園・小学校・中学校・高等学校・栄養教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.5,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 1.2,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第40回管理栄養士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": 76,
+        "pass_rate": 80.9,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "岐阜女子大学 教育・研究の概要（2026年5月1日学生数・進路）",
+      "url": "https://gijodai.jp/about/disclosure/education.html",
+      "publisher": "学校法人華陽学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "岐阜女子大学 交通アクセス",
+      "url": "https://gijodai.jp/access.html",
+      "publisher": "学校法人華陽学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "岐阜女子大学 2027年度学費",
+      "url": "https://gijodai.jp/entrance/tuition.html",
+      "publisher": "学校法人華陽学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "岐阜女子大学 2027年度入試要項",
+      "url": "https://gijodai.jp/entrance/",
+      "publisher": "学校法人華陽学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "岐阜女子大学 資格取得",
+      "url": "https://gijodai.jp/qualification.html",
+      "publisher": "学校法人華陽学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "岐阜女子大学 第40回管理栄養士国家試験結果",
+      "url": "https://gijodai.jp/kanei/info/2026/03/2717",
+      "publisher": "学校法人華陽学園",
+      "source_type": "official_university",
+      "published_at": "2026-03-27",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学生数715名（学部653・大学院62［うち通信制49］、2026-05-01現在）。令和7年度卒241名中就職220/希望221（99.5%）・進学3名。"
+  }
+}

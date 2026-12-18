@@ -1,0 +1,374 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u210012",
+  "id": "u210012",
+  "name": "中京学院大学",
+  "name_kana": "ちゅうきょうがくいんだいがく",
+  "name_en": "Chukyo Gakuin University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岐阜県",
+  "municipality": "中津川市",
+  "operator": "学校法人中京学院",
+  "founded_year": 1962,
+  "opened_year": 1993,
+  "founder": "林勇人（学長）",
+  "philosophy": "地域に根ざした実学教育を通じ、主体的に社会に貢献する人材を育成する。",
+  "mission": "東濃地域の産業・医療を支える経営人材および看護専門職を輩出する。",
+  "history_summary": "1962年法人設立、1993年中京学院大学開学。2020年学校法人中京学院へ運営承継。2027年4月1日より「YIC中京学院大学」へ名称変更し、中津川・瑞浪両キャンパスを多治見キャンパスへ統合移転予定。",
+  "feature_summary": "東濃地域に立地する経営・看護の2学部大学（大学院なし）。2027年4月に「YIC中京学院大学」へ改称・多治見へ統合移転予定。令和7年度卒就職率は経営96.1%・看護94.6%、看護師国試新卒89.3%。",
+  "official_url": "https://www.chukyogakuin-u.ac.jp/",
+  "admissions_url": "https://secondhome.chukyogakuin-u.ac.jp/admissions/application_documents/",
+  "application_guidelines_url": "https://secondhome.chukyogakuin-u.ac.jp/admissions/application_documents/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 533,
+    "graduate": 0,
+    "other": 0,
+    "total": 533,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "法・政治・経済・経営",
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f210031",
+      "name": "経営学部",
+      "academic_field_tags": [
+        "法・政治・経済・経営"
+      ],
+      "campus_ids": [
+        "c210017"
+      ],
+      "departments": [
+        {
+          "department_id": "d210047",
+          "name": "経営学科",
+          "academic_field_tags": [
+            "法・政治・経済・経営"
+          ],
+          "programs": [],
+          "source_id": "src004"
+        }
+      ],
+      "source_id": "src004"
+    },
+    {
+      "faculty_id": "f210032",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c210018"
+      ],
+      "departments": [
+        {
+          "department_id": "d210048",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src004"
+        }
+      ],
+      "source_id": "src004"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c210017",
+      "name": "中津川キャンパス（2026年度まで）",
+      "postal_code": "509-9195",
+      "prefecture": "岐阜県",
+      "municipality": "中津川市",
+      "address": "岐阜県中津川市千旦林1-104",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "美乃坂本",
+          "line": "JR中央本線",
+          "access": "JR中央本線「美乃坂本」駅・「中津川」駅圏内（2027年4月多治見キャンパスへ統合移転予定）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f210031"
+      ],
+      "official_url": "https://www.chukyogakuin-u.ac.jp/outline/access/",
+      "source_id": "src003"
+    },
+    {
+      "campus_id": "c210018",
+      "name": "瑞浪キャンパス（2026年度まで）",
+      "postal_code": "509-6192",
+      "prefecture": "岐阜県",
+      "municipality": "瑞浪市",
+      "address": "岐阜県瑞浪市土岐町2216",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "瑞浪",
+          "line": "JR中央本線",
+          "access": "JR中央本線「瑞浪」駅圏内（2027年4月多治見キャンパスへ統合移転予定）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f210032"
+      ],
+      "official_url": "https://www.chukyogakuin-u.ac.jp/outline/access/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f210031",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 660000,
+      "facility_fee": 0,
+      "other_fees": 520000,
+      "first_year_total": 1380000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f210032",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 900000,
+      "facility_fee": 0,
+      "other_fees": 640000,
+      "first_year_total": 1740000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://secondhome.chukyogakuin-u.ac.jp/admissions/application_documents/",
+    "application_guidelines_url": "https://secondhome.chukyogakuin-u.ac.jp/admissions/application_documents/",
+    "admissions_url": "https://secondhome.chukyogakuin-u.ac.jp/admissions/application_documents/",
+    "methods": [
+      {
+        "method_id": "a210043",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（人財育成・ドリームサポート・高大接続等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://secondhome.chukyogakuin-u.ac.jp/admissions/application_documents/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a210044",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・一般推薦）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://secondhome.chukyogakuin-u.ac.jp/admissions/application_documents/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a210045",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（2科目受験型・共通テストプラス型）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://secondhome.chukyogakuin-u.ac.jp/admissions/application_documents/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a210046",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://secondhome.chukyogakuin-u.ac.jp/admissions/application_documents/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a210047",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "3年次編入学・留学生・社会人選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://secondhome.chukyogakuin-u.ac.jp/admissions/application_documents/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師（選択制）国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 95.5,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 0.0,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（令和7年度・新卒）",
+        "year": 2026,
+        "examinees": 56,
+        "passers": 50,
+        "pass_rate": 89.3,
+        "source_id": "src001"
+      },
+      {
+        "name": "保健師国家試験（令和7年度・新卒）",
+        "year": 2026,
+        "examinees": 17,
+        "passers": 11,
+        "pass_rate": 64.7,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "中京学院大学 情報公開・学費・国家試験",
+      "url": "https://www.chukyogakuin-u.ac.jp/outline/disclosure/index",
+      "publisher": "学校法人中京学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "中京学院大学 歴史・沿革",
+      "url": "https://www.chukyogakuin-u.ac.jp/outline/about/history/",
+      "publisher": "学校法人中京学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "中京学院大学 交通アクセス",
+      "url": "https://www.chukyogakuin-u.ac.jp/outline/access/",
+      "publisher": "学校法人中京学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "中京学院大学 在学生数（2026年5月1日現在）",
+      "url": "https://www.chukyogakuin-u.ac.jp/outline/disclosure/data/students/",
+      "publisher": "学校法人中京学院",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "中京学院大学 2027年度出願書類・入試方式",
+      "url": "https://secondhome.chukyogakuin-u.ac.jp/admissions/application_documents/",
+      "publisher": "学校法人中京学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "中京学院大学 卒業者進路（2026年3月卒）",
+      "url": "https://www.chukyogakuin-u.ac.jp/outline/disclosure/data/graduates/",
+      "publisher": "学校法人中京学院",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "2027年4月1日「YIC中京学院大学」へ名称変更（設置法人は学校法人中京学院のまま）および多治見市笠原町2455-12へ統合移転予定。学生数533名（経営365・看護168、2026-05-01現在、大学院なし）。2026年3月卒就職率は経営96.1%（73/76）・看護94.6%（53/56）＝合算126/132（95.5%）。"
+  }
+}

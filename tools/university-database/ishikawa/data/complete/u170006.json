@@ -1,0 +1,328 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u170006",
+  "id": "u170006",
+  "name": "石川県立看護大学",
+  "name_kana": "いしかわけんりつかんごだいがく",
+  "name_en": "Ishikawa Prefectural Nursing University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "石川県",
+  "municipality": "かほく市",
+  "operator": "石川県公立大学法人",
+  "founded_year": 2000,
+  "opened_year": 2000,
+  "founder": "石川県（石川県公立大学法人）",
+  "philosophy": "人間への深い理解と豊かな感性を備えた看護専門職の育成",
+  "mission": "地域保健・医療・福祉の現場および災害看護等に貢献する高度な看護実践者・研究者を育成する。",
+  "history_summary": "1999年12月設置認可、2000年4月開学。2026年4月より保健師教育課程を選択制へ移行し、災害実践看護学連携講座等を拡充。",
+  "feature_summary": "看護学部看護学科と大学院看護学研究科（博士前期・後期、専門看護師・助産実践コースあり）を擁する公立看護単科大学。看護師国家試験98.8%・保健師93.9%の実績を持つ。",
+  "official_url": "https://www.ishikawa-nu.ac.jp/",
+  "admissions_url": "https://www.ishikawa-nu.ac.jp/admissions-guide",
+  "application_guidelines_url": "https://www.ishikawa-nu.ac.jp/admission/faculty_admission-r8",
+  "brochure_request_url": "https://www.ishikawa-nu.ac.jp/university-guide/overview",
+  "open_campus_url": "https://www.ishikawa-nu.ac.jp/admission/mogijugyo",
+  "student_counts": {
+    "undergraduate": 340,
+    "graduate": 64,
+    "other": 0,
+    "total": 404,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f170010",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c170010"
+      ],
+      "departments": [
+        {
+          "department_id": "d170031",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g170012",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c170010"
+      ],
+      "programs": [
+        {
+          "program_id": "gp170020",
+          "name": "看護学専攻（博士前期課程：CNS・助産実践コース等）",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp170021",
+          "name": "看護学専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c170010",
+      "name": "本部キャンパス",
+      "postal_code": "929-1210",
+      "prefecture": "石川県",
+      "municipality": "かほく市",
+      "address": "石川県かほく市学園台1丁目1番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "高松駅",
+          "line": "JR七尾線",
+          "access": "JR七尾線高松駅よりかほく市営バス「看護大学」下車約5分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f170010"
+      ],
+      "official_url": "https://www.ishikawa-nu.ac.jp/access",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 423000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 958800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.ishikawa-nu.ac.jp/admissions-guide",
+    "application_guidelines_url": "https://www.ishikawa-nu.ac.jp/admission/faculty_admission-r8",
+    "admissions_url": "https://www.ishikawa-nu.ac.jp/admissions-guide",
+    "methods": [
+      {
+        "method_id": "a170014",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.ishikawa-nu.ac.jp/admission/faculty_admission-r8",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a170015",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（石川県内高校対象）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ishikawa-nu.ac.jp/admission/faculty_admission-r8",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a170016",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ishikawa-nu.ac.jp/admission/faculty_admission-r8",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師（国家試験受験資格）",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "保健師は2026年度より選択制",
+      "source_id": "src005"
+    },
+    {
+      "name": "助産師・専門看護師（CNS）受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "大学院看護学研究科",
+      "source_id": "src005"
+    }
+  ],
+  "careers": {
+    "employment_rate": 85.6,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": 10.8,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 98.8,
+        "source_id": "src005"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 93.9,
+        "source_id": "src005"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "大学の概要（2026年5月1日現在学生数）",
+      "url": "https://www.ishikawa-nu.ac.jp/university-guide/overview",
+      "publisher": "石川県立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "交通アクセス",
+      "url": "https://www.ishikawa-nu.ac.jp/access",
+      "publisher": "石川県立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入学料・検定料・学費・奨学金",
+      "url": "https://www.ishikawa-nu.ac.jp/admission/fees",
+      "publisher": "石川県立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "学部入試情報・IPNU入試ガイド",
+      "url": "https://www.ishikawa-nu.ac.jp/admission/faculty_admission-r8",
+      "publisher": "石川県立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "取得学位・取得資格・進路",
+      "url": "https://www.ishikawa-nu.ac.jp/undergraduate-school/degree",
+      "publisher": "石川県立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "全国学校コード（令和8年5月20日更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学費2件は石川県内者（817,800円）と県外者（958,800円）。進路実績85.6%は卒業生全体に占める就職者割合（進学10.8%）。"
+  }
+}

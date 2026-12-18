@@ -1,0 +1,454 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u210006",
+  "id": "u210006",
+  "name": "岐阜医療科学大学",
+  "name_kana": "ぎふいりょうかがくだいがく",
+  "name_en": "Gifu University of Medical Science",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岐阜県",
+  "municipality": "関市",
+  "operator": "学校法人神野学園",
+  "founded_year": 1973,
+  "opened_year": 2006,
+  "founder": "山岡一清（学長）",
+  "philosophy": "医療人としての高い倫理観と確かな専門技術を備え、チーム医療を支える人材を育成する。",
+  "mission": "臨床検査・放射線・看護・助産・薬学の多職種連携教育により地域医療に貢献する。",
+  "history_summary": "1973年国際医学総合技術学院開校、1983年岐阜医療技術短期大学開学を経て、2006年4月岐阜医療科学大学開学。2020年可児キャンパスに薬学部を開設。",
+  "feature_summary": "関・可児の2キャンパスに保健科学・看護・薬の3学部と助産学専攻科・大学院を擁する医療系総合大学。第111回薬剤師新卒94.0%・第109回助産師100.0%、各学科90〜99%台の高就職率。",
+  "official_url": "https://www.u-gifu-ms.ac.jp/",
+  "admissions_url": "https://www.u-gifu-ms.ac.jp/admissions/outline/",
+  "application_guidelines_url": "https://www.u-gifu-ms.ac.jp/admissions/outline/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1641,
+    "graduate": 10,
+    "other": 0,
+    "total": 1651,
+    "as_of": "2026-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f210013",
+      "name": "保健科学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c210007"
+      ],
+      "departments": [
+        {
+          "department_id": "d210022",
+          "name": "臨床検査学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d210023",
+          "name": "放射線技術学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f210014",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c210008"
+      ],
+      "departments": [
+        {
+          "department_id": "d210024",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f210015",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c210008"
+      ],
+      "departments": [
+        {
+          "department_id": "d210025",
+          "name": "薬学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g210014",
+      "name": "保健医療学研究科",
+      "campus_ids": [
+        "c210007"
+      ],
+      "programs": [
+        {
+          "program_id": "gp210017",
+          "name": "保健医療学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c210007",
+      "name": "関キャンパス",
+      "postal_code": "501-3892",
+      "prefecture": "岐阜県",
+      "municipality": "関市",
+      "address": "岐阜県関市市平賀字長峰795-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "関富岡",
+          "line": "長良川鉄道",
+          "access": "長良川鉄道「関富岡」駅より徒歩25分／岐阜駅より岐阜バス「岐阜医療科学大」下車",
+          "walk_minutes": 25
+        }
+      ],
+      "faculty_ids": [
+        "f210013"
+      ],
+      "official_url": "https://www.u-gifu-ms.ac.jp/university/access/",
+      "source_id": "src002"
+    },
+    {
+      "campus_id": "c210008",
+      "name": "可児キャンパス",
+      "postal_code": "509-0293",
+      "prefecture": "岐阜県",
+      "municipality": "可児市",
+      "address": "岐阜県可児市虹ヶ丘4-3-3",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "西可児",
+          "line": "名鉄広見線",
+          "access": "名鉄広見線「西可児」駅より徒歩15〜20分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f210014",
+        "f210015"
+      ],
+      "official_url": "https://www.u-gifu-ms.ac.jp/university/access/",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f210013",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 800000,
+      "facility_fee": 0,
+      "other_fees": 838000,
+      "first_year_total": 1888000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f210014",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 800000,
+      "facility_fee": 0,
+      "other_fees": 838000,
+      "first_year_total": 1888000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f210015",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1100000,
+      "facility_fee": 0,
+      "other_fees": 1077000,
+      "first_year_total": 2377000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.u-gifu-ms.ac.jp/admissions/outline/",
+    "application_guidelines_url": "https://www.u-gifu-ms.ac.jp/admissions/outline/",
+    "admissions_url": "https://www.u-gifu-ms.ac.jp/admissions/outline/",
+    "methods": [
+      {
+        "method_id": "a210015",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（多面的評価・適性検査・探究チャレンジ）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u-gifu-ms.ac.jp/admissions/outline/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a210016",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（公募制・指定校制）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u-gifu-ms.ac.jp/admissions/outline/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a210017",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期2科目・3科目・薬学部化学必須・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u-gifu-ms.ac.jp/admissions/outline/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a210018",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用・プラス選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.u-gifu-ms.ac.jp/admissions/outline/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a210019",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人・学士・帰国生徒・連携病院・外国人留学生選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u-gifu-ms.ac.jp/admissions/outline/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "臨床検査技師・診療放射線技師・看護師・保健師・薬剤師・助産師（専攻科）国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src007"
+    }
+  ],
+  "careers": {
+    "employment_rate": 96.0,
+    "employment_rate_as_of": "2026-04-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第111回薬剤師国家試験（新卒）",
+        "year": 2026,
+        "examinees": 50,
+        "passers": 47,
+        "pass_rate": 94.0,
+        "source_id": "src007"
+      },
+      {
+        "name": "第115回看護師国家試験（全体）",
+        "year": 2026,
+        "examinees": 109,
+        "passers": 101,
+        "pass_rate": 92.7,
+        "source_id": "src007"
+      },
+      {
+        "name": "第109回助産師国家試験",
+        "year": 2026,
+        "examinees": 15,
+        "passers": 15,
+        "pass_rate": 100.0,
+        "source_id": "src007"
+      }
+    ],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "岐阜医療科学大学 沿革・情報公開",
+      "url": "https://www.u-gifu-ms.ac.jp/university/about/history/",
+      "publisher": "学校法人神野学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "岐阜医療科学大学 アクセス",
+      "url": "https://www.u-gifu-ms.ac.jp/university/access/",
+      "publisher": "学校法人神野学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "大学ポートレート 岐阜医療科学大学（2026年学生数）",
+      "url": "https://up-j.shigaku.go.jp/school/category06/00000000457701000.html",
+      "publisher": "日本私立学校振興・共済事業団",
+      "source_type": "government",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "岐阜医療科学大学 2027年度学納金",
+      "url": "https://www.u-gifu-ms.ac.jp/admissions/expenses/",
+      "publisher": "学校法人神野学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "岐阜医療科学大学 2027年度入学試験概要",
+      "url": "https://www.u-gifu-ms.ac.jp/admissions/outline/",
+      "publisher": "学校法人神野学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "岐阜医療科学大学 就職実績（2026年3月卒）",
+      "url": "https://www.u-gifu-ms.ac.jp/career/job_result/",
+      "publisher": "学校法人神野学園",
+      "source_type": "official_university",
+      "published_at": "2026-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "岐阜医療科学大学 国家試験合格率",
+      "url": "https://www.u-gifu-ms.ac.jp/career/license_about/",
+      "publisher": "学校法人神野学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学生数1,651名（学部1,641・大学院10、2026年大学ポートレート）。2026年3月卒就職率は臨床検査98.4%・放射線98.7%・看護89.9%（進学10.1%）・薬96.0%・助産100%。"
+  }
+}

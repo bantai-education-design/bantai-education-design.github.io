@@ -1,0 +1,408 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u170009",
+  "id": "u170009",
+  "name": "金沢医科大学",
+  "name_kana": "かなざわいかだいがく",
+  "name_en": "Kanazawa Medical University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "石川県",
+  "municipality": "河北郡内灘町",
+  "operator": "学校法人金沢医科大学",
+  "founded_year": 1972,
+  "opened_year": 1972,
+  "founder": "学校法人金沢医科大学",
+  "philosophy": "人間性豊かな良医の育成・生命への畏敬（Reverentia Vitae）",
+  "mission": "倫理観と高い専門知識・技能を備えた医師および看護専門職を育成し、地域医療と医学の進歩に貢献する。",
+  "history_summary": "1972年学校法人金沢医科大学認可・開学。医学部医学科・看護学部看護学科および大学院医学研究科・看護学研究科と大学病院を擁する北陸唯一の私立医科大学。",
+  "feature_summary": "北陸唯一の私立医科大学。医学部・看護学部と附属病院が同一キャンパスに集積し、第115回看護師新卒98.6%・第109回助産師100.0%・第120回医師新卒86.3%の国家試験実績を持つ。",
+  "official_url": "https://www.kanazawa-med.ac.jp/other/information.html",
+  "admissions_url": "https://www.kanazawa-med.ac.jp/medicine_exam/",
+  "application_guidelines_url": "https://www.kanazawa-med.ac.jp/medicine_exam/assets/m_admissionguide.pdf",
+  "brochure_request_url": "https://www.kanazawa-med.ac.jp/medicine_exam/assets/m_admissionguide.pdf",
+  "open_campus_url": "https://www.kanazawa-med.ac.jp/medicine_exam/",
+  "student_counts": {
+    "undergraduate": 985,
+    "graduate": 52,
+    "other": 22,
+    "total": 1059,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f170020",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c170015"
+      ],
+      "departments": [
+        {
+          "department_id": "d170056",
+          "name": "医学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f170021",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c170015"
+      ],
+      "departments": [
+        {
+          "department_id": "d170057",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g170017",
+      "name": "医学研究科",
+      "campus_ids": [
+        "c170015"
+      ],
+      "programs": [
+        {
+          "program_id": "gp170027",
+          "name": "生命医科学（博士課程）",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g170018",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c170015"
+      ],
+      "programs": [
+        {
+          "program_id": "gp170028",
+          "name": "看護学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c170015",
+      "name": "本部・内灘キャンパス",
+      "postal_code": "920-0293",
+      "prefecture": "石川県",
+      "municipality": "河北郡内灘町",
+      "address": "石川県河北郡内灘町大学1丁目1番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "内灘駅",
+          "line": "北陸鉄道浅野川線",
+          "access": "JR金沢駅東口→北鉄浅野川線「内灘」駅（約17分）→北鉄バス「大学前」下車約10分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f170020",
+        "f170021"
+      ],
+      "official_url": "https://www.kanazawa-med.ac.jp/other/accessmap.html",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f170020",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 2000000,
+      "annual_tuition": 3300000,
+      "facility_fee": 1700000,
+      "other_fees": 4000000,
+      "first_year_total": 11000000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f170021",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 900000,
+      "facility_fee": 200000,
+      "other_fees": 250000,
+      "first_year_total": 1650000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.kanazawa-med.ac.jp/medicine_exam/",
+    "application_guidelines_url": "https://www.kanazawa-med.ac.jp/medicine_exam/assets/m_admissionguide.pdf",
+    "admissions_url": "https://www.kanazawa-med.ac.jp/medicine_exam/",
+    "methods": [
+      {
+        "method_id": "a170025",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kanazawa-med.ac.jp/medicine_exam/assets/m_admissionguide.pdf",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a170026",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（AO・卒業生子女・指定地域）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kanazawa-med.ac.jp/medicine_exam/assets/m_admissionguide.pdf",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a170027",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kanazawa-med.ac.jp/nurse_exam/guidelines/recommendation.html",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "医師（国家試験受験資格）",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "医学部医学科",
+      "source_id": "src007"
+    },
+    {
+      "name": "看護師・保健師・助産師（国家試験受験資格）",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "看護学部看護学科",
+      "source_id": "src008"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.6,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "医師国家試験（第120回・新卒）",
+        "year": 2026,
+        "examinees": 102,
+        "passers": 88,
+        "pass_rate": 86.3,
+        "source_id": "src007"
+      },
+      {
+        "name": "看護師国家試験（第115回・新卒）",
+        "year": 2026,
+        "examinees": 69,
+        "passers": 68,
+        "pass_rate": 98.6,
+        "source_id": "src008"
+      },
+      {
+        "name": "保健師国家試験（第112回・新卒）",
+        "year": 2026,
+        "examinees": 32,
+        "passers": 27,
+        "pass_rate": 84.4,
+        "source_id": "src008"
+      },
+      {
+        "name": "助産師国家試験（第109回・新卒）",
+        "year": 2026,
+        "examinees": 7,
+        "passers": 7,
+        "pass_rate": 100.0,
+        "source_id": "src008"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "学生数（令和8年5月1日現在）",
+      "url": "https://www.kanazawa-med.ac.jp/assets/gakuseisuu%20R8.pdf",
+      "publisher": "金沢医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "大学院医学研究科 資料＆データ",
+      "url": "https://www.kanazawa-med.ac.jp/graduate/outline/data/data05.html",
+      "publisher": "金沢医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "交通アクセス",
+      "url": "https://www.kanazawa-med.ac.jp/other/accessmap.html",
+      "publisher": "金沢医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "医学部学納金",
+      "url": "https://www.kanazawa-med.ac.jp/medicine_exam/life/study-payment.html",
+      "publisher": "金沢医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "看護学部学納金",
+      "url": "https://www.kanazawa-med.ac.jp/nurse_exam/life/study-payment.html",
+      "publisher": "金沢医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "ADMISSION GUIDE 2027",
+      "url": "https://www.kanazawa-med.ac.jp/medicine_exam/assets/m_admissionguide.pdf",
+      "publisher": "金沢医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "医師国家試験合格状況",
+      "url": "https://www.kanazawa-med.ac.jp/medicine/situation.html",
+      "publisher": "金沢医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "看護学部 国家試験合格状況",
+      "url": "https://www.kanazawa-med.ac.jp/nurse/situation.html",
+      "publisher": "金沢医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src009",
+      "title": "全国学校コード（令和8年5月20日更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "basic"
+    ],
+    "notes": "学部985名（2026-05-01）・医学研究科52名＋非正規22名（2026-04-01）を確認済。看護学研究科の2026-05-01現在在籍数のみ未取得のためbasicをpartial扱い。就職率98.6%は看護学部令和8年3月卒実績。"
+  }
+}

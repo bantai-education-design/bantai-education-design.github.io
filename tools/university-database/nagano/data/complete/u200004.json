@@ -1,0 +1,383 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u200004",
+  "id": "u200004",
+  "name": "長野大学",
+  "name_kana": "ながのだいがく",
+  "name_en": "Nagano University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "長野県",
+  "municipality": "上田市",
+  "operator": "公立大学法人長野大学",
+  "founded_year": 1966,
+  "opened_year": 1966,
+  "founder": "小林淳一（学長）",
+  "philosophy": "地域に根ざし、淡々と、しかし力強く、人間と地域社会の共生を探究する。",
+  "mission": "社会福祉・地域経営・情報科学の知を融合し、持続可能な地域づくりを担う実践的人材を育成する。",
+  "history_summary": "1966年本州大学（私立）として開学、1974年長野大学に改称。2017年4月に上田市を設置団体とする公立大学へ移行。2026年4月に「地域経営学部」「共創情報科学部」を新設し3学部体制へ刷新。",
+  "feature_summary": "上田市に本部を置く公立大学。2026年4月の学部再編で社会福祉・地域経営・共創情報科学の3学部体制となった。就職決定率98.7%、第38回社会福祉士93.2%・第28回精神保健福祉士100.0%の好実績。",
+  "official_url": "https://www.nagano.ac.jp/",
+  "admissions_url": "https://www.nagano.ac.jp/upload/app_require/content/2027_bosyuyoko_ippan.pdf",
+  "application_guidelines_url": "https://www.nagano.ac.jp/upload/app_require/content/2027_bosyuyoko_ippan.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1561,
+    "graduate": 38,
+    "other": 0,
+    "total": 1599,
+    "as_of": "2026-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "福祉・社会福祉",
+    "法・政治・経済・経営",
+    "工学・情報・建築"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f208012",
+      "name": "社会福祉学部",
+      "academic_field_tags": [
+        "福祉・社会福祉"
+      ],
+      "campus_ids": [
+        "c208009"
+      ],
+      "departments": [
+        {
+          "department_id": "d208019",
+          "name": "社会福祉学科",
+          "academic_field_tags": [
+            "福祉・社会福祉"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f208013",
+      "name": "地域経営学部",
+      "academic_field_tags": [
+        "法・政治・経済・経営"
+      ],
+      "campus_ids": [
+        "c208009"
+      ],
+      "departments": [
+        {
+          "department_id": "d208020",
+          "name": "地域経営学科",
+          "academic_field_tags": [
+            "法・政治・経済・経営"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f208014",
+      "name": "共創情報科学部",
+      "academic_field_tags": [
+        "工学・情報・建築"
+      ],
+      "campus_ids": [
+        "c208009"
+      ],
+      "departments": [
+        {
+          "department_id": "d208021",
+          "name": "共創情報科学科",
+          "academic_field_tags": [
+            "工学・情報・建築"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g208009",
+      "name": "総合福祉学研究科",
+      "campus_ids": [
+        "c208009"
+      ],
+      "programs": [
+        {
+          "program_id": "gp208010",
+          "name": "社会福祉学専攻（博士前期課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        },
+        {
+          "program_id": "gp208011",
+          "name": "社会福祉学専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        },
+        {
+          "program_id": "gp208012",
+          "name": "発達支援学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c208009",
+      "name": "上田キャンパス",
+      "postal_code": "386-1298",
+      "prefecture": "長野県",
+      "municipality": "上田市",
+      "address": "長野県上田市下之郷658-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "大学前",
+          "line": "上田電鉄別所線",
+          "access": "上田電鉄別所線「大学前」駅より徒歩約10分",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [
+        "f208012",
+        "f208013",
+        "f208014"
+      ],
+      "official_url": "https://www.nagano.ac.jp/access/",
+      "source_id": "src004"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 580000,
+      "facility_fee": 0,
+      "other_fees": 60000,
+      "first_year_total": 922000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 423000,
+      "annual_tuition": 580000,
+      "facility_fee": 0,
+      "other_fees": 60000,
+      "first_year_total": 1063000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.nagano.ac.jp/upload/app_require/content/2027_bosyuyoko_ippan.pdf",
+    "application_guidelines_url": "https://www.nagano.ac.jp/upload/app_require/content/2027_bosyuyoko_ippan.pdf",
+    "admissions_url": "https://www.nagano.ac.jp/upload/app_require/content/2027_bosyuyoko_ippan.pdf",
+    "methods": [
+      {
+        "method_id": "a208012",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・中期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.nagano.ac.jp/upload/app_require/content/2027_bosyuyoko_ippan.pdf",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208013",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nagano.ac.jp/upload/app_require/content/2027_bosyuyoko_ippan.pdf",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208014",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nagano.ac.jp/upload/app_require/content/2027_bosyuyoko_ippan.pdf",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "社会福祉士・精神保健福祉士国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src007"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.7,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第38回社会福祉士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 93.2,
+        "source_id": "src007"
+      },
+      {
+        "name": "第28回精神保健福祉士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src007"
+      }
+    ],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "長野大学 公式サイト",
+      "url": "https://www.nagano.ac.jp/",
+      "publisher": "公立大学法人長野大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "長野大学 学部・大学院",
+      "url": "https://www.nagano.ac.jp/faculty/",
+      "publisher": "公立大学法人長野大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "長野大学 大学概要・学生数",
+      "url": "https://www.nagano.ac.jp/outline/about/",
+      "publisher": "公立大学法人長野大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "長野大学 アクセス",
+      "url": "https://www.nagano.ac.jp/access/",
+      "publisher": "公立大学法人長野大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "長野大学 学費・納付金",
+      "url": "https://www.nagano.ac.jp/campus_life/tution/fee/",
+      "publisher": "公立大学法人長野大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "長野大学 2027年度一般選抜学生募集要項",
+      "url": "https://www.nagano.ac.jp/upload/app_require/content/2027_bosyuyoko_ippan.pdf",
+      "publisher": "公立大学法人長野大学",
+      "source_type": "official_university",
+      "published_at": "2026-07-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "長野大学 就職実績・国家試験実績",
+      "url": "https://www.nagano.ac.jp/campus_life/career_support/achievements/",
+      "publisher": "公立大学法人長野大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "2026年4月より社会福祉学部・地域経営学部・共創情報科学部の3学部新体制。学生数1,599名（学部1,561・大学院38、2026-05-01現在）。学費は上田圏域内922,000円・圏域外1,063,000円の2区分。"
+  }
+}

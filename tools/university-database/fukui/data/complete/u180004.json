@@ -1,0 +1,511 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u180004",
+  "id": "u180004",
+  "name": "福井工業大学",
+  "name_kana": "ふくいこうぎょうだいがく",
+  "name_en": "Fukui University of Technology",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "福井県",
+  "municipality": "福井市",
+  "operator": "学校法人金井学園",
+  "founded_year": 1965,
+  "opened_year": 1965,
+  "founder": "金井兼造",
+  "philosophy": "工学を基盤とした実践的教育により、豊かな人間性と高度な専門技術を備えた人材を育成する。",
+  "mission": "地域社会および国際社会の産業・科学技術・スポーツ文化の発展に貢献する。",
+  "history_summary": "1965年4月開学。2023年4月に環境情報学部を環境学部へ改称し経営情報学部を分離独立。工・環境・経営情報・スポーツ健康科学の4学部8学科と大学院工学研究科を展開。",
+  "feature_summary": "あわら宇宙センターのパラボラアンテナを活用した宇宙・AI教育、原子力技術応用工学、データサイエンス、競技スポーツまで幅広く擁する北陸の理工系総合私立大学。学部就職率99.5%（令和7年度）。",
+  "official_url": "https://www.fukui-ut.ac.jp/",
+  "admissions_url": "https://www.fukui-ut.ac.jp/examination/",
+  "application_guidelines_url": "https://www.fukui-ut.ac.jp/themes/fut2023/examination/images/admission/2027/file_exam_guideline-r9-v2.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1940,
+    "graduate": 53,
+    "other": 0,
+    "total": 1993,
+    "as_of": "2026-05-01",
+    "source_id": "src005"
+  },
+  "academic_field_tags": [
+    "情報・AI・工学",
+    "理学・農学・環境・食",
+    "芸術・デザイン・音楽",
+    "経済・経営・法・政治",
+    "スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f180012",
+      "name": "工学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c180010"
+      ],
+      "departments": [
+        {
+          "department_id": "d180021",
+          "name": "電気電子情報工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d180022",
+          "name": "機械工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d180023",
+          "name": "建築土木工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d180024",
+          "name": "原子力技術応用工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f180013",
+      "name": "環境学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食",
+        "芸術・デザイン・音楽"
+      ],
+      "campus_ids": [
+        "c180010"
+      ],
+      "departments": [
+        {
+          "department_id": "d180025",
+          "name": "環境食品応用化学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d180026",
+          "name": "デザイン学科",
+          "academic_field_tags": [
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f180014",
+      "name": "経営情報学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c180010"
+      ],
+      "departments": [
+        {
+          "department_id": "d180027",
+          "name": "経営情報学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f180015",
+      "name": "スポーツ健康科学部",
+      "academic_field_tags": [
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c180010",
+        "c180011"
+      ],
+      "departments": [
+        {
+          "department_id": "d180028",
+          "name": "スポーツ健康科学科",
+          "academic_field_tags": [
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g180010",
+      "name": "工学研究科",
+      "campus_ids": [
+        "c180010"
+      ],
+      "programs": [
+        {
+          "program_id": "gp180013",
+          "name": "応用理工学専攻（博士前期・博士後期）",
+          "course_type": "master",
+          "source_id": "src002"
+        },
+        {
+          "program_id": "gp180014",
+          "name": "社会システム学専攻（博士前期・博士後期）",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c180010",
+      "name": "福井キャンパス",
+      "postal_code": "910-8505",
+      "prefecture": "福井県",
+      "municipality": "福井市",
+      "address": "福井県福井市学園3丁目6番1号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "福井",
+          "line": "JR北陸新幹線・ハピラインふくい線",
+          "access": "福井駅西口3番のりば京福バス学園線「福井工業大学前」下車約10分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f180012",
+        "f180013",
+        "f180014",
+        "f180015"
+      ],
+      "official_url": "https://www.fukui-ut.ac.jp/introduction/access/",
+      "source_id": "src004"
+    },
+    {
+      "campus_id": "c180011",
+      "name": "あわらキャンパス",
+      "postal_code": "910-4272",
+      "prefecture": "福井県",
+      "municipality": "あわら市",
+      "address": "福井県あわら市北潟213字21番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "芦原温泉",
+          "line": "JR北陸新幹線・ハピラインふくい線",
+          "access": "芦原温泉駅より車で約15分（スポーツ実技施設・あわら宇宙センター）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f180015"
+      ],
+      "official_url": "https://www.fukui-ut.ac.jp/introduction/campus/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f180012",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 1020000,
+      "facility_fee": 290000,
+      "other_fees": 150000,
+      "first_year_total": 1710000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src006"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f180015",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 970000,
+      "facility_fee": 310000,
+      "other_fees": 150000,
+      "first_year_total": 1680000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src006"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.fukui-ut.ac.jp/themes/fut2023/examination/images/admission/2027/file_exam_guideline-r9-v2.pdf",
+    "application_guidelines_url": "https://www.fukui-ut.ac.jp/themes/fut2023/examination/images/admission/2027/file_exam_guideline-r9-v2.pdf",
+    "admissions_url": "https://www.fukui-ut.ac.jp/examination/",
+    "methods": [
+      {
+        "method_id": "a180012",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（目的意識評価・探究学習評価・女子学生・クラブ活動等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fukui-ut.ac.jp/themes/fut2023/examination/images/admission/2027/file_exam_guideline-r9-v2.pdf",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a180013",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（公募制・専門総合学科・指定校）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fukui-ut.ac.jp/themes/fut2023/examination/images/admission/2027/file_exam_guideline-r9-v2.pdf",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a180014",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（Ⅰ期・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fukui-ut.ac.jp/themes/fut2023/examination/images/admission/2027/file_exam_guideline-r9-v2.pdf",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a180015",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（Ⅰ〜Ⅲ期・プラス小論文）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.fukui-ut.ac.jp/themes/fut2023/examination/images/admission/2027/file_exam_guideline-r9-v2.pdf",
+        "source_id": "src007"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "一級・二級建築士受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    },
+    {
+      "name": "第一種放射線取扱主任者・電気主任技術者関連資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    },
+    {
+      "name": "中学校・高等学校教諭一種免許状（数学・理科・情報・工業・保健体育等）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.5,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": 7.1,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "1級建築施工管理技士第1次試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": 18,
+        "pass_rate": 85.7,
+        "source_id": "src009"
+      }
+    ],
+    "source_ids": [
+      "src008"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "福井工業大学 公式サイト",
+      "url": "https://www.fukui-ut.ac.jp/",
+      "publisher": "学校法人金井学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "福井工業大学 組織・教員情報",
+      "url": "https://www.fukui-ut.ac.jp/introduction/about/system/",
+      "publisher": "学校法人金井学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "福井工業大学 キャンパス概要",
+      "url": "https://www.fukui-ut.ac.jp/introduction/campus/",
+      "publisher": "学校法人金井学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "福井工業大学 交通アクセス",
+      "url": "https://www.fukui-ut.ac.jp/introduction/access/",
+      "publisher": "学校法人金井学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "福井工業大学 学生数・教員数（2026年5月1日現在）",
+      "url": "https://www.fukui-ut.ac.jp/introduction/public/student/",
+      "publisher": "学校法人金井学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "福井工業大学 学費（2027年度入学者）",
+      "url": "https://www.fukui-ut.ac.jp/expense/tuition/",
+      "publisher": "学校法人金井学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "福井工業大学 令和9年度入試ガイドライン",
+      "url": "https://www.fukui-ut.ac.jp/themes/fut2023/examination/images/admission/2027/file_exam_guideline-r9-v2.pdf",
+      "publisher": "学校法人金井学園",
+      "source_type": "official_university",
+      "published_at": "2026-06-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "福井工業大学 就職実績（令和7年度）",
+      "url": "https://www.fukui-ut.ac.jp/career/results/",
+      "publisher": "学校法人金井学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src009",
+      "title": "福井工業大学 1級建築施工管理技士第1次試験実績",
+      "url": "https://www.fukui-ut.ac.jp/passion/faculty1/entry-11309.html",
+      "publisher": "学校法人金井学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学生数1,993名（学部1,940［うち留学生138］・大学院53、2026年5月1日現在）。学費は工・環境・経営情報学部1,710,000円（その他150,000円＝実験実習110,000＋厚生衛生40,000）、スポーツ健康科学部1,680,000円（別途委託徴収金43,160円）。"
+  }
+}

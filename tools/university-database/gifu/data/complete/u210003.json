@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u210003",
+  "id": "u210003",
+  "name": "岐阜薬科大学",
+  "name_kana": "ぎふやっかだいがく",
+  "name_en": "Gifu Pharmaceutical University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "岐阜県",
+  "municipality": "岐阜市",
+  "operator": "岐阜市公立大学法人",
+  "founded_year": 1932,
+  "opened_year": 1949,
+  "founder": "原英彰（理事長兼学長）",
+  "philosophy": "創薬と医療薬学の高度な研究・教育を通じて、人類の健康と福祉に貢献する。",
+  "mission": "臨床現場と創薬研究の双方で活躍する指導的薬剤師・薬学研究者を育成する。",
+  "history_summary": "1932年岐阜薬学専門学校創立、1949年岐阜薬科大学開学。2025年4月1日に岐阜市公立大学法人へ移行。",
+  "feature_summary": "日本有数の歴史を持つ公立薬学単科大学（6年制薬学科・大学院薬学研究科）。2025年4月に公立大学法人化。就職希望者の就職率はおよそ100%、第111回薬剤師国家試験新卒合格率93.14%を誇る。",
+  "official_url": "https://www.gifu-pu.ac.jp/",
+  "admissions_url": "https://www.gifu-pu.ac.jp/news/2026/07/post-486.html",
+  "application_guidelines_url": "https://www.gifu-pu.ac.jp/news/2026/07/post-486.html",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 748,
+    "graduate": 74,
+    "other": 0,
+    "total": 822,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f210008",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c210003",
+        "c210004"
+      ],
+      "departments": [
+        {
+          "department_id": "d210015",
+          "name": "薬学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src004"
+        }
+      ],
+      "source_id": "src004"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g210009",
+      "name": "薬学研究科",
+      "campus_ids": [
+        "c210003"
+      ],
+      "programs": [
+        {
+          "program_id": "gp210010",
+          "name": "薬科学専攻（博士前期・後期課程）",
+          "course_type": "master",
+          "source_id": "src004"
+        },
+        {
+          "program_id": "gp210011",
+          "name": "薬学専攻（博士課程）",
+          "course_type": "doctoral",
+          "source_id": "src004"
+        }
+      ],
+      "source_id": "src004"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c210003",
+      "name": "本部キャンパス",
+      "postal_code": "501-1196",
+      "prefecture": "岐阜県",
+      "municipality": "岐阜市",
+      "address": "岐阜県岐阜市大学西1-25-4",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "岐阜",
+          "line": "JR東海道本線・名鉄名古屋本線",
+          "access": "JR岐阜駅・名鉄岐阜駅より岐阜バス「柳戸橋」または「岐阜大学病院」下車徒歩4分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f210008"
+      ],
+      "official_url": "https://www.gifu-pu.ac.jp/access/honbu.html",
+      "source_id": "src002"
+    },
+    {
+      "campus_id": "c210004",
+      "name": "三田洞キャンパス",
+      "postal_code": "502-8585",
+      "prefecture": "岐阜県",
+      "municipality": "岐阜市",
+      "address": "岐阜県岐阜市三田洞東5-6-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "岐阜",
+          "line": "JR東海道本線・名鉄名古屋本線",
+          "access": "JR岐阜駅・名鉄岐阜駅より岐阜バス「三田洞自動車学校口」下車徒歩5分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f210008"
+      ],
+      "official_url": "https://www.gifu-pu.ac.jp/access/mitahora.html",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 504000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1039800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.gifu-pu.ac.jp/news/2026/07/post-486.html",
+    "application_guidelines_url": "https://www.gifu-pu.ac.jp/news/2026/07/post-486.html",
+    "admissions_url": "https://www.gifu-pu.ac.jp/news/2026/07/post-486.html",
+    "methods": [
+      {
+        "method_id": "a210006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（公立大学中期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.gifu-pu.ac.jp/news/2026/07/post-486.html",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a210007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜A（共通テスト不要）・B",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.gifu-pu.ac.jp/news/2026/07/post-486.html",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "薬剤師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src008"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": 8.7,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第111回薬剤師国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 93.14,
+        "source_id": "src008"
+      }
+    ],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "岐阜薬科大学 学長挨拶・沿革",
+      "url": "https://www.gifu-pu.ac.jp/info/president/",
+      "publisher": "岐阜市公立大学法人",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "岐阜薬科大学 本部アクセス",
+      "url": "https://www.gifu-pu.ac.jp/access/honbu.html",
+      "publisher": "岐阜市公立大学法人",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "岐阜薬科大学 三田洞アクセス",
+      "url": "https://www.gifu-pu.ac.jp/access/mitahora.html",
+      "publisher": "岐阜市公立大学法人",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "岐阜薬科大学 在籍学生数・進路（令和8年5月1日現在）",
+      "url": "https://www.gifu-pu.ac.jp/uploads/2026/09/Number-of-enrolled-students.pdf",
+      "publisher": "岐阜市公立大学法人",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "岐阜薬科大学 入学料・授業料等",
+      "url": "https://www.gifu-pu.ac.jp/campuslife/procedure/",
+      "publisher": "岐阜市公立大学法人",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "岐阜薬科大学 令和9年度入学者選抜要項",
+      "url": "https://www.gifu-pu.ac.jp/news/2026/07/post-486.html",
+      "publisher": "岐阜市公立大学法人",
+      "source_type": "official_university",
+      "published_at": "2026-07-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "岐阜薬科大学 就職・進路",
+      "url": "https://www.gifu-pu.ac.jp/campuslife/employment/",
+      "publisher": "岐阜市公立大学法人",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "岐阜薬科大学 第111回薬剤師国家試験結果",
+      "url": "https://www.gifu-pu.ac.jp/news/2026/04/7-111.html",
+      "publisher": "岐阜市公立大学法人",
+      "source_type": "official_university",
+      "published_at": "2026-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "2025年4月1日岐阜市公立大学法人化。学生数822名（学部748・大学院74、2026-05-01現在）。学費は岐阜市内生817,800円・市外生1,039,800円（別途諸会費あり）。R8.3卒103名中就職93・進学9（8.7%）。"
+  }
+}

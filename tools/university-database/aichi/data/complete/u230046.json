@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u230046",
+  "id": "u230046",
+  "name": "名古屋文理大学",
+  "name_kana": "なごやぶんりだいがく",
+  "name_en": "Nagoya Bunri University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "愛知県",
+  "municipality": "稲沢市",
+  "operator": "学校法人滝川学園",
+  "founded_year": 1956,
+  "opened_year": 1999,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "稲沢市に健康生活学部（健康栄養・フードビジネス）と情報メディア学部を擁する大学。令和7年度に大学院健康情報学研究科を開設。2026/5/1学生総計963名。",
+  "official_url": "https://www.nagoya-bunri.ac.jp/",
+  "admissions_url": "https://www.nagoya-bunri.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 954,
+    "graduate": 9,
+    "other": null,
+    "total": 963,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "理学・農学・環境・食",
+    "情報・AI・工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f230184",
+      "name": "健康生活学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c230073"
+      ],
+      "departments": [
+        {
+          "department_id": "d230314",
+          "name": "健康栄養学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230315",
+          "name": "フードビジネス学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f230185",
+      "name": "情報メディア学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c230073"
+      ],
+      "departments": [
+        {
+          "department_id": "d230316",
+          "name": "情報メディア学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g230078",
+      "name": "健康情報学研究科（令和7年度開設）",
+      "campus_ids": [
+        "c230073"
+      ],
+      "programs": [
+        {
+          "program_id": "gp230082",
+          "name": "健康情報学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c230073",
+      "name": "稲沢キャンパス",
+      "postal_code": "492-8520",
+      "prefecture": "愛知県",
+      "municipality": "稲沢市",
+      "address": "愛知県稲沢市稲沢町前田365",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "国府宮",
+          "line": "名鉄名古屋本線",
+          "access": "名鉄「国府宮」駅徒歩15分または名鉄バス5分「名古屋文理大学前」徒歩1分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f230184",
+        "f230185"
+      ],
+      "official_url": "https://www.nagoya-bunri.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.nagoya-bunri.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a230146",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nagoya-bunri.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230147",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nagoya-bunri.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230148",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nagoya-bunri.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士受験資格・栄養士",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "健康栄養学科",
+      "source_id": "src001"
+    },
+    {
+      "name": "教職課程・フードスペシャリスト・基本情報技術者",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "名古屋文理大学 交通アクセス",
+      "url": "https://www.nagoya-bunri.ac.jp/about/access/",
+      "publisher": "名古屋文理大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "名古屋文理大学 学生数PDF（令和8年5月1日）",
+      "url": "https://www.nagoya-bunri.ac.jp/wp/wp-content/uploads/2026/06/3_gakusei2026.pdf",
+      "publisher": "名古屋文理大学",
+      "source_type": "official_university",
+      "published_at": "2026-06-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "名古屋文理大学 資格取得状況",
+      "url": "https://www.nagoya-bunri.ac.jp/career/acquisition-of-a-qualification/",
+      "publisher": "名古屋文理大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "名古屋文理大学 主な就職先",
+      "url": "https://www.nagoya-bunri.ac.jp/career/workplace/",
+      "publisher": "名古屋文理大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "文部科学省 全国学校コード一覧（令和8年度）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "tuition",
+      "admissions",
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026/5/1 学部954+院9=963名。令和7年度に健康情報学研究科開設。4年制学費内訳・全入試区分・全体就職率%未抽出のためtuition・admissions・careers保留。"
+  }
+}

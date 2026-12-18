@@ -1,0 +1,342 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u170013",
+  "id": "u170013",
+  "name": "北陸学院大学",
+  "name_kana": "ほくりくがくいんだいがく",
+  "name_en": "HOKURIKU GAKUIN UNIVERSITY",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "石川県",
+  "municipality": "金沢市",
+  "operator": "学校法人北陸学院",
+  "founded_year": 1884,
+  "opened_year": 2008,
+  "founder": "メリー・K・ヘッセル（学校法人北陸学院）",
+  "philosophy": "主を畏れることは知恵の初め（キリスト教主義に基づく全人教育）",
+  "mission": "キリスト教の愛と奉仕の精神のもと、地域連携と少人数教育を通じて健康・社会マネジメント分野の専門人材を育成する。",
+  "history_summary": "1884年私塾開学（1885年金沢女学校認可）を源流とし、2008年北陸学院大学開学。2023年健康科学部栄養学科開設、2025年3月短期大学部閉学。2026年度社会学部社会マネジメント学科新設（教育学部は募集停止）。",
+  "feature_summary": "キリスト教精神に基づく少人数教育を展開。2026年度より健康科学部栄養学科と新設の社会学部社会マネジメント学科の2学部体制へ移行し、管理栄養士や地域ビジネス・福祉人材を養成する。",
+  "official_url": "https://www.hokurikugakuin.ac.jp/univ/",
+  "admissions_url": "https://www.hokurikugakuin.ac.jp/univ/exam/info/",
+  "application_guidelines_url": "https://www.hokurikugakuin.ac.jp/univ/exam/download/",
+  "brochure_request_url": "https://www.hokurikugakuin.ac.jp/univ/book/",
+  "open_campus_url": "https://www.hokurikugakuin.ac.jp/univ/cheer-oc/",
+  "student_counts": {
+    "undergraduate": 338,
+    "graduate": 0,
+    "other": 0,
+    "total": 338,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉",
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f170037",
+      "name": "健康科学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c170021"
+      ],
+      "departments": [
+        {
+          "department_id": "d170079",
+          "name": "栄養学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f170038",
+      "name": "社会学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉",
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c170021"
+      ],
+      "departments": [
+        {
+          "department_id": "d170080",
+          "name": "社会マネジメント学科（2026年度新設）",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src004"
+        }
+      ],
+      "source_id": "src004"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c170021",
+      "name": "三小牛キャンパス",
+      "postal_code": "920-1396",
+      "prefecture": "石川県",
+      "municipality": "金沢市",
+      "address": "石川県金沢市三小牛町イ11番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "金沢駅",
+          "line": "JR・IRいしかわ鉄道",
+          "access": "JR金沢駅兼六園口9番のりばより北鉄バス[21]「北陸学院大学行」約30分、「北陸学院大学前」下車徒歩3分",
+          "walk_minutes": 3
+        }
+      ],
+      "faculty_ids": [
+        "f170037",
+        "f170038"
+      ],
+      "official_url": "https://www.hokurikugakuin.ac.jp/univ/about/access/",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f170037",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1280000,
+      "facility_fee": 0,
+      "other_fees": 29000,
+      "first_year_total": 1509000,
+      "currency": "JPY",
+      "as_of": "2026-12-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f170038",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1060000,
+      "facility_fee": 0,
+      "other_fees": 29000,
+      "first_year_total": 1289000,
+      "currency": "JPY",
+      "as_of": "2026-12-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.hokurikugakuin.ac.jp/univ/exam/download/",
+    "application_guidelines_url": "https://www.hokurikugakuin.ac.jp/univ/exam/download/",
+    "admissions_url": "https://www.hokurikugakuin.ac.jp/univ/exam/info/",
+    "methods": [
+      {
+        "method_id": "a170040",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（OC参加型・課題型・ウェビナー視聴型）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hokurikugakuin.ac.jp/univ/exam/info/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a170041",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校制・公募制）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hokurikugakuin.ac.jp/univ/exam/info/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a170042",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（一般制Ⅰ・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hokurikugakuin.ac.jp/univ/exam/info/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a170043",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用制（A・B・C日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.hokurikugakuin.ac.jp/univ/exam/info/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士（国家試験受験資格）・栄養士免許",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "健康科学部栄養学科",
+      "source_id": "src001"
+    },
+    {
+      "name": "社会福祉士（国家試験受験資格）等",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "社会学部",
+      "source_id": "src005"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "社会福祉士国家試験（現役）",
+        "year": 2025,
+        "examinees": 13,
+        "passers": null,
+        "pass_rate": 77.0,
+        "source_id": "src005"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "大学基礎データ（2026年5月1日現在）",
+      "url": "https://www.hokurikugakuin.ac.jp/top/wp_top/wp-content/uploads/2026/06/33e972b33e7eb38cd851690cdfd59d40.pdf",
+      "publisher": "北陸学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "交通アクセス",
+      "url": "https://www.hokurikugakuin.ac.jp/univ/about/access/",
+      "publisher": "北陸学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "納付金（2027年度）",
+      "url": "https://www.hokurikugakuin.ac.jp/univ/exam/payment/",
+      "publisher": "北陸学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入学者選抜概要（2027年度）",
+      "url": "https://www.hokurikugakuin.ac.jp/univ/exam/info/",
+      "publisher": "北陸学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "データで見る北陸学院大学（2024年度実績）",
+      "url": "https://www.hokurikugakuin.ac.jp/univ/cheer/data/",
+      "publisher": "北陸学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "全国学校コード（令和8年5月20日更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "大学院なし。教育学部・人間総合学部・社会学科は募集停止中（在学生のみ）。栄養学科は2027年3月第1期生卒業予定のため管理栄養士国試実績は未発生。"
+  }
+}

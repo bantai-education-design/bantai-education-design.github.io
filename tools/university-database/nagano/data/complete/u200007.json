@@ -1,0 +1,383 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u200007",
+  "id": "u200007",
+  "name": "長野保健医療大学",
+  "name_kana": "ながのほけんいりょうだいがく",
+  "name_en": "Nagano University of Health and Medicine",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "長野県",
+  "municipality": "長野市",
+  "operator": "学校法人四徳学園",
+  "founded_year": 2000,
+  "opened_year": 2015,
+  "founder": "田中榮司（学長）",
+  "philosophy": "礼節・誠実・勤勉・奉仕の四徳の精神に基づき、地域医療に貢献する保健医療専門職を育成する。",
+  "mission": "リハビリテーションと看護の専門知識・実践力を備え、多職種連携を担う人材を輩出する。",
+  "history_summary": "2000年長野医療衛生専門学校開校を源流とし、2015年4月に長野保健医療大学開学。2019年看護学部、2023年大学院保健学研究科を開設。",
+  "feature_summary": "JR信越本線今井駅から徒歩2分の好立地にキャンパスを構える保健医療系大学。PT・OT・看護師・保健師を養成し、2026年3月卒就職率98.7%、理学療法士国試100.0%・作業療法士97.3%・看護師97.2%を達成。",
+  "official_url": "https://shitoku.ac.jp/",
+  "admissions_url": "https://shitoku.ac.jp/admissions/guidelines/",
+  "application_guidelines_url": "https://shitoku.ac.jp/admissions/guidelines/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 641,
+    "graduate": 7,
+    "other": 0,
+    "total": 648,
+    "as_of": "2025-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f208019",
+      "name": "保健科学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c208013"
+      ],
+      "departments": [
+        {
+          "department_id": "d208028",
+          "name": "リハビリテーション学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f208020",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c208013"
+      ],
+      "departments": [
+        {
+          "department_id": "d208029",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g208012",
+      "name": "保健学研究科",
+      "campus_ids": [
+        "c208013"
+      ],
+      "programs": [
+        {
+          "program_id": "gp208016",
+          "name": "保健学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c208013",
+      "name": "本学キャンパス",
+      "postal_code": "381-2227",
+      "prefecture": "長野県",
+      "municipality": "長野市",
+      "address": "長野県長野市川中島町今井原11-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "今井",
+          "line": "JR信越本線",
+          "access": "JR信越本線「今井」駅より徒歩2分",
+          "walk_minutes": 2
+        }
+      ],
+      "faculty_ids": [
+        "f208019",
+        "f208020"
+      ],
+      "official_url": "https://shitoku.ac.jp/about/campusmap/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 900000,
+      "facility_fee": 100000,
+      "other_fees": 400000,
+      "first_year_total": 1600000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://shitoku.ac.jp/admissions/guidelines/",
+    "application_guidelines_url": "https://shitoku.ac.jp/admissions/guidelines/",
+    "admissions_url": "https://shitoku.ac.jp/admissions/guidelines/",
+    "methods": [
+      {
+        "method_id": "a208023",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://shitoku.ac.jp/admissions/guidelines/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208024",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://shitoku.ac.jp/admissions/guidelines/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208025",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://shitoku.ac.jp/admissions/guidelines/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208026",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://shitoku.ac.jp/admissions/guidelines/",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "理学療法士・作業療法士国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src008"
+    },
+    {
+      "name": "看護師・保健師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src008"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.7,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": 1.3,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "理学療法士国家試験",
+        "year": 2026,
+        "examinees": 43,
+        "passers": 43,
+        "pass_rate": 100.0,
+        "source_id": "src008"
+      },
+      {
+        "name": "作業療法士国家試験",
+        "year": 2026,
+        "examinees": 37,
+        "passers": 36,
+        "pass_rate": 97.3,
+        "source_id": "src008"
+      },
+      {
+        "name": "看護師国家試験",
+        "year": 2026,
+        "examinees": 71,
+        "passers": 69,
+        "pass_rate": 97.2,
+        "source_id": "src008"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2026,
+        "examinees": 25,
+        "passers": 23,
+        "pass_rate": 92.0,
+        "source_id": "src008"
+      }
+    ],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "長野保健医療大学 公式サイト",
+      "url": "https://shitoku.ac.jp/",
+      "publisher": "学校法人四徳学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "長野保健医療大学 大学概要・学部構成",
+      "url": "https://shitoku.ac.jp/about/outlineetc/",
+      "publisher": "学校法人四徳学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "長野保健医療大学 キャンパスマップ・アクセス",
+      "url": "https://shitoku.ac.jp/about/campusmap/",
+      "publisher": "学校法人四徳学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "長野保健医療大学 学生数（2025年5月1日現在）",
+      "url": "https://shitoku.ac.jp/wp-shitoku-v2/wp-content/uploads/2025/04/25gakusei.pdf",
+      "publisher": "学校法人四徳学園",
+      "source_type": "official_university",
+      "published_at": "2025-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "長野保健医療大学 学費",
+      "url": "https://shitoku.ac.jp/support/tuition/",
+      "publisher": "学校法人四徳学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "長野保健医療大学 入試要項",
+      "url": "https://shitoku.ac.jp/admissions/guidelines/",
+      "publisher": "学校法人四徳学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "長野保健医療大学 2026年3月卒業生進路状況",
+      "url": "https://shitoku.ac.jp/wp-shitoku-v2/wp-content/uploads/2026/05/26sotugyou.pdf",
+      "publisher": "学校法人四徳学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "長野保健医療大学 国家試験合格率",
+      "url": "https://shitoku.ac.jp/career/passingrate/",
+      "publisher": "学校法人四徳学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学生数648名（学部641・大学院7、2025-05-01現在）。初年度納付金は保健科学・看護共通1,600,000円（その他400,000円＝実習費300,000円＋教材費100,000円）。保健師国試は公式頁表に96.0%表記も併存（23/25＝92.0%を計上）。"
+  }
+}

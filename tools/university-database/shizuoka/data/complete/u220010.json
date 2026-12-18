@@ -1,0 +1,354 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u220010",
+  "id": "u220010",
+  "name": "静岡理工科大学",
+  "name_kana": "しずおかりこうかだいがく",
+  "name_en": "Shizuoka Institute of Science and Technology",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "静岡県",
+  "municipality": "袋井市",
+  "operator": "学校法人静岡理工科大学",
+  "founded_year": 1991,
+  "opened_year": 1991,
+  "founder": "静岡県袋井市・学校法人静岡理工科大学（公私協力方式）",
+  "philosophy": "豊かな人間性を備え、創造力と実践力に富む科学技術者を育成する。",
+  "mission": "地域ものづくり産業と連携し、理工・建築都市デザイン・情報の先端課題に挑戦する人材を輩出する。",
+  "history_summary": "袋井市との公私協力方式で1991年4月に開学、1996年に大学院開設。2025年4月に静岡大学とマリンインフォマティクス研究機構を共同設置し、2026年4月に3学部3学科体制へ再編した。",
+  "feature_summary": "2026年4月より理工学部・建築・都市デザイン学部・情報学部の3学部3学科体制へ再編した理工系私立大学。2026年3月卒実就職率98.3%と充実した給費奨学生制度が強み。",
+  "official_url": "https://www.sist.ac.jp/",
+  "admissions_url": "https://navi.sist.ac.jp/",
+  "application_guidelines_url": "https://navi.sist.ac.jp/exam/support/scholarship-system/",
+  "brochure_request_url": "https://navi.sist.ac.jp/",
+  "open_campus_url": "https://navi.sist.ac.jp/",
+  "student_counts": {
+    "undergraduate": 1526,
+    "graduate": null,
+    "other": 0,
+    "total": 1526,
+    "as_of": "2026-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "理学・工学",
+    "情報・データ",
+    "芸術・デザイン"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f220023",
+      "name": "理工学部",
+      "academic_field_tags": [
+        "理学・工学"
+      ],
+      "campus_ids": [
+        "c220013"
+      ],
+      "departments": [
+        {
+          "department_id": "d220048",
+          "name": "理工学科",
+          "academic_field_tags": [
+            "理学・工学"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f220024",
+      "name": "建築・都市デザイン学部",
+      "academic_field_tags": [
+        "理学・工学",
+        "芸術・デザイン"
+      ],
+      "campus_ids": [
+        "c220013"
+      ],
+      "departments": [
+        {
+          "department_id": "d220049",
+          "name": "建築・都市デザイン学科",
+          "academic_field_tags": [
+            "理学・工学",
+            "芸術・デザイン"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f220025",
+      "name": "情報学部",
+      "academic_field_tags": [
+        "情報・データ"
+      ],
+      "campus_ids": [
+        "c220013"
+      ],
+      "departments": [
+        {
+          "department_id": "d220050",
+          "name": "情報学科",
+          "academic_field_tags": [
+            "情報・データ"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g220016",
+      "name": "理工学研究科",
+      "campus_ids": [
+        "c220013"
+      ],
+      "programs": [
+        {
+          "program_id": "gp220021",
+          "name": "システム工学専攻",
+          "course_type": "master",
+          "source_id": "src006"
+        },
+        {
+          "program_id": "gp220022",
+          "name": "材料科学専攻",
+          "course_type": "master",
+          "source_id": "src006"
+        }
+      ],
+      "source_id": "src006"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c220013",
+      "name": "本キャンパス",
+      "postal_code": "437-8555",
+      "prefecture": "静岡県",
+      "municipality": "袋井市",
+      "address": "静岡県袋井市豊沢2200-2",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "愛野",
+          "line": "JR東海道本線",
+          "access": "JR東海道本線「愛野」駅より無料スクールバス約5分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f220023",
+        "f220024",
+        "f220025"
+      ],
+      "official_url": "https://www.sist.ac.jp/about/history/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 220000,
+      "annual_tuition": 1407000,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1627000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://navi.sist.ac.jp/exam/support/scholarship-system/",
+    "application_guidelines_url": "https://navi.sist.ac.jp/exam/support/scholarship-system/",
+    "admissions_url": "https://navi.sist.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a220029",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（最早期・前期等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://navi.sist.ac.jp/exam/support/scholarship-system/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a220030",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（公募制給費・専門高校等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://navi.sist.ac.jp/exam/support/scholarship-system/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a220031",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期A・共通テストプラス等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://navi.sist.ac.jp/exam/support/scholarship-system/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a220032",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（S・A）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://navi.sist.ac.jp/exam/support/scholarship-system/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "一級・二級建築士受験資格、中学校・高等学校教諭一種免許状（数学・理科・情報・工業）",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.3,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": 13.5,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src003"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "静岡理工科大学 沿革",
+      "url": "https://www.sist.ac.jp/about/history/",
+      "publisher": "学校法人静岡理工科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "静岡理工科大学 学則（2026年4月施行）",
+      "url": "https://www.sist.ac.jp/media/gakusoku2026.pdf",
+      "publisher": "学校法人静岡理工科大学",
+      "source_type": "official_university",
+      "published_at": "2026-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "静岡理工科大学 データで見るSIST",
+      "url": "https://navi.sist.ac.jp/about/data/",
+      "publisher": "学校法人静岡理工科大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "静岡理工科大学 学費（2027年度予定）",
+      "url": "https://navi.sist.ac.jp/exam/support/tuition/",
+      "publisher": "学校法人静岡理工科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "静岡理工科大学 給費型奨学生制度",
+      "url": "https://navi.sist.ac.jp/exam/support/scholarship-system/",
+      "publisher": "学校法人静岡理工科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "静岡理工科大学 大学院一般入試",
+      "url": "https://navi.sist.ac.jp/exam/graduate-school/ippan/",
+      "publisher": "学校法人静岡理工科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "2026年4月より旧7学科から3学部3学科体制へ再編。2026-05-01在籍1,526名、学部専任教員91名。2027年度予定初年度納付金1,627,000円（施設費・実習費含む）。2026年3月卒実就職率98.3%（進学38/281=13.5%）。"
+  }
+}

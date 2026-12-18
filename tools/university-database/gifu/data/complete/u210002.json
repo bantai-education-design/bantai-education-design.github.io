@@ -1,0 +1,331 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u210002",
+  "id": "u210002",
+  "name": "岐阜県立看護大学",
+  "name_kana": "ぎふけんりつかんごだいがく",
+  "name_en": "Gifu College of Nursing",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "岐阜県",
+  "municipality": "羽島市",
+  "operator": "公立大学法人岐阜県立看護大学",
+  "founded_year": 2000,
+  "opened_year": 2000,
+  "founder": "松下光子（理事長兼学長）",
+  "philosophy": "地域の健康課題に応える主体的な看護実践能力と生涯学び続ける力を育む。",
+  "mission": "岐阜県内の保健・医療・福祉の現場を支える高度な看護専門職を育成する。",
+  "history_summary": "2000年4月岐阜県立看護大学開学。2010年4月公立大学法人岐阜県立看護大学へ移行。",
+  "feature_summary": "東海道新幹線岐阜羽島駅徒歩15分に位置する公立看護単科大学。全員が看護師・保健師受験資格を取得でき、令和7年度卒は就職74名（うち県内66.2%）・看護師国試96.2%・助産師100.0%を達成。",
+  "official_url": "https://www.gifu-cn.ac.jp/",
+  "admissions_url": "https://www.gifu-cn.ac.jp/admission/examination/requirements/",
+  "application_guidelines_url": "https://www.gifu-cn.ac.jp/admission/examination/requirements/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 325,
+    "graduate": 29,
+    "other": 0,
+    "total": 354,
+    "as_of": "2026-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f210007",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c210002"
+      ],
+      "departments": [
+        {
+          "department_id": "d210014",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g210008",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c210002"
+      ],
+      "programs": [
+        {
+          "program_id": "gp210008",
+          "name": "看護学専攻（博士前期課程）",
+          "course_type": "master",
+          "source_id": "src004"
+        },
+        {
+          "program_id": "gp210009",
+          "name": "看護学専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src004"
+        }
+      ],
+      "source_id": "src004"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c210002",
+      "name": "羽島キャンパス",
+      "postal_code": "501-6295",
+      "prefecture": "岐阜県",
+      "municipality": "羽島市",
+      "address": "岐阜県羽島市江吉良町3047番1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "岐阜羽島",
+          "line": "JR東海道新幹線・名鉄竹鼻線",
+          "access": "JR「岐阜羽島」駅南口・名鉄「新羽島」駅より徒歩15分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f210007"
+      ],
+      "official_url": "https://www.gifu-cn.ac.jp/access/navi/",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 226000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 76000,
+      "first_year_total": 837800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 338000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 76000,
+      "first_year_total": 949800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.gifu-cn.ac.jp/admission/examination/requirements/",
+    "application_guidelines_url": "https://www.gifu-cn.ac.jp/admission/examination/requirements/",
+    "admissions_url": "https://www.gifu-cn.ac.jp/admission/examination/requirements/",
+    "methods": [
+      {
+        "method_id": "a210004",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.gifu-cn.ac.jp/admission/examination/requirements/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a210005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜A（県内）・B（共通テスト課す）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.gifu-cn.ac.jp/admission/examination/requirements/",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師国家試験受験資格・助産師（選択制）・養護教諭一種（選択制）",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src008"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": 6.3,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（令和7年度・新卒）",
+        "year": 2026,
+        "examinees": 79,
+        "passers": 76,
+        "pass_rate": 96.2,
+        "source_id": "src008"
+      },
+      {
+        "name": "保健師国家試験（令和7年度・新卒）",
+        "year": 2026,
+        "examinees": 79,
+        "passers": 71,
+        "pass_rate": 89.9,
+        "source_id": "src008"
+      },
+      {
+        "name": "助産師国家試験（令和7年度・新卒）",
+        "year": 2026,
+        "examinees": 6,
+        "passers": 6,
+        "pass_rate": 100.0,
+        "source_id": "src008"
+      }
+    ],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "岐阜県立看護大学 法人概要",
+      "url": "https://www.gifu-cn.ac.jp/about/corp/overview/",
+      "publisher": "公立大学法人岐阜県立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "岐阜県立看護大学 アクセス",
+      "url": "https://www.gifu-cn.ac.jp/access/navi/",
+      "publisher": "公立大学法人岐阜県立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "岐阜県立看護大学 学部定員・在学生数",
+      "url": "https://www.gifu-cn.ac.jp/nursing/faculty/capacity/",
+      "publisher": "公立大学法人岐阜県立看護大学",
+      "source_type": "official_university",
+      "published_at": "2026-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "岐阜県立看護大学 大学院定員・在学生数",
+      "url": "https://www.gifu-cn.ac.jp/graduate/introduction/capacity/",
+      "publisher": "公立大学法人岐阜県立看護大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "岐阜県立看護大学 学部学費",
+      "url": "https://www.gifu-cn.ac.jp/admission/tuition/tuition/",
+      "publisher": "公立大学法人岐阜県立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "岐阜県立看護大学 学部募集要項",
+      "url": "https://www.gifu-cn.ac.jp/admission/examination/requirements/",
+      "publisher": "公立大学法人岐阜県立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "岐阜県立看護大学 就職・進学状況",
+      "url": "https://www.gifu-cn.ac.jp/nursing/employment/employment/",
+      "publisher": "公立大学法人岐阜県立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "岐阜県立看護大学 資格・国家試験合格率",
+      "url": "https://www.gifu-cn.ac.jp/nursing/employment/graduation/",
+      "publisher": "公立大学法人岐阜県立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学生数354名（学部325［R8.4.1］・大学院29［R8.5.1］）。学費は県内837,800円〜・県外949,800円〜（その他76,000円＝後援会費58,000円＋学生保険料18,000円〜36,000円）。R7卒79名中就職74・進学等5。"
+  }
+}

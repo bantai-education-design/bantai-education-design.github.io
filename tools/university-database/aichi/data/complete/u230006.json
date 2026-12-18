@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u230006",
+  "id": "u230006",
+  "name": "愛知県立芸術大学",
+  "name_kana": "あいちけんりつげいじゅつだいがく",
+  "name_en": "Aichi University of the Arts",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "愛知県",
+  "municipality": "長久手市",
+  "operator": "公立大学法人愛知県公立大学法人",
+  "founded_year": 1966,
+  "opened_year": 1966,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "美術学部と音楽学部の2学部2研究科を擁する公立芸術大学。長久手市の緑豊かなキャンパスで少人数徹底実技指導を行う。入学料は県内・県外区分なし（初年度817,800円）。",
+  "official_url": "https://www.aichi-fam-u.ac.jp/",
+  "admissions_url": "https://www.aichi-fam-u.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "芸術・デザイン・音楽"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f230020",
+      "name": "美術学部",
+      "academic_field_tags": [
+        "芸術・デザイン・音楽"
+      ],
+      "campus_ids": [
+        "c230011"
+      ],
+      "departments": [
+        {
+          "department_id": "d230053",
+          "name": "美術科",
+          "academic_field_tags": [
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230054",
+          "name": "デザイン・工芸科",
+          "academic_field_tags": [
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f230021",
+      "name": "音楽学部",
+      "academic_field_tags": [
+        "芸術・デザイン・音楽"
+      ],
+      "campus_ids": [
+        "c230011"
+      ],
+      "departments": [
+        {
+          "department_id": "d230055",
+          "name": "音楽科",
+          "academic_field_tags": [
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g230025",
+      "name": "美術研究科",
+      "campus_ids": [
+        "c230011"
+      ],
+      "programs": [
+        {
+          "program_id": "gp230028",
+          "name": "美術専攻（博士前期・博士後期）",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g230026",
+      "name": "音楽研究科",
+      "campus_ids": [
+        "c230011"
+      ],
+      "programs": [
+        {
+          "program_id": "gp230029",
+          "name": "音楽専攻（博士前期・博士後期）",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c230011",
+      "name": "長久手キャンパス",
+      "postal_code": "480-1194",
+      "prefecture": "愛知県",
+      "municipality": "長久手市",
+      "address": "愛知県長久手市岩作三ケ峯1-114",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "芸大通",
+          "line": "愛知高速交通東部丘陵線（リニモ）",
+          "access": "リニモ「芸大通」駅下車徒歩約10分",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [
+        "f230020",
+        "f230021"
+      ],
+      "official_url": "https://www.aichi-fam-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.aichi-fam-u.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a230014",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（実技・共通テスト）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.aichi-fam-u.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230015",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.aichi-fam-u.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校・高等学校教諭一種免許状（美術・音楽・工芸）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "学芸員",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "愛知県立芸術大学 概要・教員数・学費",
+      "url": "https://www.aichi-fam-u.ac.jp/guide/summary/12.html",
+      "publisher": "愛知県立芸術大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "文部科学省 全国学校コード一覧（令和8年度）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "basic",
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026/5/1専任教員87名。学生数は概要概数（学部約800・院約200）のみ確認のためbasic・careers保留。入学金は県内/県外区分なし。"
+  }
+}

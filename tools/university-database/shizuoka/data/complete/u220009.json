@@ -1,0 +1,353 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u220009",
+  "id": "u220009",
+  "name": "静岡福祉大学",
+  "name_kana": "しずおかふくしだいがく",
+  "name_en": "Shizuoka University of Welfare",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "静岡県",
+  "municipality": "焼津市",
+  "operator": "学校法人静岡精華学園",
+  "founded_year": 1903,
+  "opened_year": 2004,
+  "founder": "学校法人静岡精華学園",
+  "philosophy": "人類愛と奉仕の精神をもって、すべての人が安心して暮らせる共生社会を築く。",
+  "mission": "福祉・心理・健康・子ども教育の専門知識と実践力を兼ね備えた支援専門職を育成する。",
+  "history_summary": "1903年創立の静岡精華学園を母体に、2004年4月に焼津市に開学。2015年4月に子ども学部を開設した。",
+  "feature_summary": "社会福祉学部と子ども学部の2学部を擁する福祉・教育系私立大学。社会福祉士・精神保健福祉士・介護福祉士の国家試験で全国平均を上回る高い合格率と、焼津市連携の実践教育が強み。",
+  "official_url": "https://suw.ac.jp/",
+  "admissions_url": "https://suw.ac.jp/exam/about/",
+  "application_guidelines_url": "https://suw.ac.jp/media/2027_bosyuyoko.pdf",
+  "brochure_request_url": "https://suw.ac.jp/exam/about/",
+  "open_campus_url": "https://suw.ac.jp/exam/about/",
+  "student_counts": {
+    "undergraduate": 580,
+    "graduate": 0,
+    "other": 0,
+    "total": 580,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "人文・社会",
+    "教育・心理",
+    "医・歯・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f220021",
+      "name": "社会福祉学部",
+      "academic_field_tags": [
+        "人文・社会",
+        "教育・心理",
+        "医・歯・薬・保健"
+      ],
+      "campus_ids": [
+        "c220012"
+      ],
+      "departments": [
+        {
+          "department_id": "d220045",
+          "name": "福祉心理学科",
+          "academic_field_tags": [
+            "人文・社会",
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src004"
+        },
+        {
+          "department_id": "d220046",
+          "name": "健康福祉学科",
+          "academic_field_tags": [
+            "人文・社会",
+            "医・歯・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src004"
+        }
+      ],
+      "source_id": "src004"
+    },
+    {
+      "faculty_id": "f220022",
+      "name": "子ども学部",
+      "academic_field_tags": [
+        "教育・心理"
+      ],
+      "campus_ids": [
+        "c220012"
+      ],
+      "departments": [
+        {
+          "department_id": "d220047",
+          "name": "子ども学科",
+          "academic_field_tags": [
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src004"
+        }
+      ],
+      "source_id": "src004"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c220012",
+      "name": "本キャンパス",
+      "postal_code": "425-8611",
+      "prefecture": "静岡県",
+      "municipality": "焼津市",
+      "address": "静岡県焼津市本中根549-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "西焼津",
+          "line": "JR東海道本線",
+          "access": "JR西焼津駅南口より静鉄バス約13分「静岡福祉大学」下車（JR焼津駅南口より約20分）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f220021",
+        "f220022"
+      ],
+      "official_url": "https://suw.ac.jp/about/access/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 640000,
+      "facility_fee": 410000,
+      "other_fees": 67760,
+      "first_year_total": 1317760,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://suw.ac.jp/media/2027_bosyuyoko.pdf",
+    "application_guidelines_url": "https://suw.ac.jp/media/2027_bosyuyoko.pdf",
+    "admissions_url": "https://suw.ac.jp/exam/about/",
+    "methods": [
+      {
+        "method_id": "a220025",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（OC参加型・探究型・活動報告型・奨学生型）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://suw.ac.jp/media/2027_bosyuyoko.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a220026",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・公募・内部）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://suw.ac.jp/media/2027_bosyuyoko.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a220027",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://suw.ac.jp/media/2027_bosyuyoko.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a220028",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://suw.ac.jp/media/2027_bosyuyoko.pdf",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "社会福祉士・精神保健福祉士・介護福祉士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "公認心理師学部カリキュラム・保育士・幼稚園/小学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.7,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "社会福祉士国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": 59,
+        "pass_rate": 73.8,
+        "source_id": "src006"
+      },
+      {
+        "name": "精神保健福祉士国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": 12,
+        "pass_rate": 85.7,
+        "source_id": "src006"
+      },
+      {
+        "name": "介護福祉士国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": 14,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "静岡福祉大学 沿革",
+      "url": "https://suw.ac.jp/about/history/",
+      "publisher": "学校法人静岡精華学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "静岡福祉大学 収容定員及び在学生数（2026年5月1日）",
+      "url": "https://suw.ac.jp/media/R08-1-4-2-1shuyouteiin_zaigakuseisuu.pdf",
+      "publisher": "学校法人静岡精華学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "静岡福祉大学 交通アクセス",
+      "url": "https://suw.ac.jp/about/access/",
+      "publisher": "学校法人静岡精華学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "静岡福祉大学 2027年度学生募集要項",
+      "url": "https://suw.ac.jp/media/2027_bosyuyoko.pdf",
+      "publisher": "学校法人静岡精華学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "静岡福祉大学 令和7年度卒業者進路状況",
+      "url": "https://suw.ac.jp/media/R08-1-4-3sotugyousha_shuushokukibousha.pdf",
+      "publisher": "学校法人静岡精華学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "静岡福祉大学 2025年度国家試験合格結果",
+      "url": "https://suw.ac.jp/news/20260415/",
+      "publisher": "学校法人静岡精華学園",
+      "source_type": "official_university",
+      "published_at": "2026-04-15",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "在籍580名（2026-05-01）・専任教員39名。2027年度初年度納付金1,317,760円（諸会費・保険・プレユニバーシティ費67,760円含む）。2025年度卒業生就職率は社会福祉98.4%（122/124）・子ども100.0%（34/34）、計156/158（98.7%）。"
+  }
+}

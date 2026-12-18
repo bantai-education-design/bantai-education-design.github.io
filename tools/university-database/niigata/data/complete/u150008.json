@@ -1,0 +1,278 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150008",
+  "id": "u150008",
+  "name": "長岡大学",
+  "name_kana": "ながおかだいがく",
+  "name_en": "Nagaoka University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "長岡市",
+  "operator": "学校法人中越学園",
+  "founded_year": 2000,
+  "opened_year": 2001,
+  "founder": "学校法人中越学園",
+  "philosophy": "幅広い職業人としての人づくりと実学実践教育の推進",
+  "mission": "地域社会に貢献し得る人材の育成",
+  "history_summary": "1971年開学の長岡短期大学を前身とし、2001年4月開学。経済経営学部経済経営学科体制へ発展し2026年開学25周年。",
+  "feature_summary": "少人数ゼミナールと資格取得支援・実学実践教育を重視する長岡市の私立大学。令和7年度正規雇用就職率98.1%。",
+  "official_url": "https://www.nagaokauniv.ac.jp/",
+  "admissions_url": "https://www.nagaokauniv.ac.jp/entrance/admissions/",
+  "application_guidelines_url": "https://www.nagaokauniv.ac.jp/cms/wp-content/uploads/2026/07/Admission_Requirements_2027_02.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.nagaokauniv.ac.jp/entrance/event/open-campus/",
+  "student_counts": {
+    "undergraduate": 381,
+    "graduate": 0,
+    "other": 3,
+    "total": 384,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "情報・AI・工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f150801",
+      "name": "経済経営学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c150801"
+      ],
+      "departments": [
+        {
+          "department_id": "d150801",
+          "name": "経済経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c150801",
+      "name": "長岡キャンパス",
+      "postal_code": "940-0828",
+      "prefecture": "新潟県",
+      "municipality": "長岡市",
+      "address": "新潟県長岡市御山町80番地8",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "長岡駅",
+          "line": "JR上越新幹線・信越本線",
+          "access": "JR「長岡駅」東口 越後交通バス2番乗り場「悠久山」行き約14分、終点下車徒歩5分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f150801"
+      ],
+      "official_url": "https://www.nagaokauniv.ac.jp/guide/information/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f150801",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 180000,
+      "annual_tuition": 720000,
+      "facility_fee": 330000,
+      "other_fees": 0,
+      "first_year_total": 1230000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src002"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.nagaokauniv.ac.jp/entrance/admissions/",
+    "application_guidelines_url": "https://www.nagaokauniv.ac.jp/cms/wp-content/uploads/2026/07/Admission_Requirements_2027_02.pdf",
+    "admissions_url": "https://www.nagaokauniv.ac.jp/entrance/admissions/",
+    "methods": [
+      {
+        "method_id": "a150801",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nagaokauniv.ac.jp/entrance/admissions/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a150802",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nagaokauniv.ac.jp/entrance/admissions/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a150803",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nagaokauniv.ac.jp/entrance/admissions/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a150804",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.nagaokauniv.ac.jp/entrance/admissions/",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "日商簿記・販売士・経済学検定(ERE)・秘書検定等資格取得支援",
+      "type": "other",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.1,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 0.9,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "情報公開（2026年5月1日現在学生数） | 長岡大学",
+      "url": "https://www.nagaokauniv.ac.jp/guide/information/",
+      "publisher": "学校法人中越学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学納金・奨学金 | 長岡大学",
+      "url": "https://www.nagaokauniv.ac.jp/campuslife/fees/",
+      "publisher": "学校法人中越学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入学者選抜情報・2027学生募集要項 | 長岡大学",
+      "url": "https://www.nagaokauniv.ac.jp/entrance/admissions/",
+      "publisher": "学校法人中越学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "資格取得支援 | 長岡大学",
+      "url": "https://www.nagaokauniv.ac.jp/faculty/features/certification/",
+      "publisher": "学校法人中越学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "令和7年度 就職実績 | 長岡大学",
+      "url": "https://www.nagaokauniv.ac.jp/career/employment-status/",
+      "publisher": "学校法人中越学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115310105104。大学院なし（[]確認済）。other=3名は科目等履修生（正規学部生381名）。別途学友会費・後援会費・保険費等あり。"
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u200008",
+  "id": "u200008",
+  "name": "佐久大学",
+  "name_kana": "さくだいがく",
+  "name_en": "Saku University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "長野県",
+  "municipality": "佐久市",
+  "operator": "学校法人信学会",
+  "founded_year": 1988,
+  "opened_year": 2008,
+  "founder": "坂江千寿子（学長）",
+  "philosophy": "豊かな人間性と確かな専門性を培い、人々の健康と福祉に貢献する実践者を育成する。",
+  "mission": "地域医療・福祉の現場と連携し、看護・助産・福祉の専門職を地域社会へ輩出する。",
+  "history_summary": "1988年信州短期大学開学を源流とし、2008年4月佐久大学開学。2018年人間福祉学部設置。2026年6月1日に設置法人（旧学校法人佐久学園）が学校法人信学会と合併。",
+  "feature_summary": "北陸新幹線佐久平駅圏内に立地する看護・福祉系私立大学。看護学部・人間福祉学部・看護学研究科・助産学専攻科を擁し、保健師国家試験7年連続100.0%、人間福祉学部就職率100.0%・看護学部進路決定率98.7%を達成。",
+  "official_url": "https://www.saku.ac.jp/",
+  "admissions_url": "https://www.saku.ac.jp/exam_info/2027_youkou/",
+  "application_guidelines_url": "https://www.saku.ac.jp/exam_info/2027_youkou/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 429,
+    "graduate": 17,
+    "other": 10,
+    "total": 456,
+    "as_of": "2026-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "福祉・社会福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f208021",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c208014"
+      ],
+      "departments": [
+        {
+          "department_id": "d208030",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f208022",
+      "name": "人間福祉学部",
+      "academic_field_tags": [
+        "福祉・社会福祉"
+      ],
+      "campus_ids": [
+        "c208014"
+      ],
+      "departments": [
+        {
+          "department_id": "d208031",
+          "name": "人間福祉学科",
+          "academic_field_tags": [
+            "福祉・社会福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g208013",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c208014"
+      ],
+      "programs": [
+        {
+          "program_id": "gp208017",
+          "name": "看護学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c208014",
+      "name": "佐久キャンパス",
+      "postal_code": "385-0022",
+      "prefecture": "長野県",
+      "municipality": "佐久市",
+      "address": "長野県佐久市岩村田2384",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "佐久平",
+          "line": "JR北陸新幹線・小海線",
+          "access": "JR北陸新幹線「佐久平」駅より徒歩約15分／スクールバス約5分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f208021",
+        "f208022"
+      ],
+      "official_url": "https://www.saku.ac.jp/access/",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f208021",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 230000,
+      "annual_tuition": 900000,
+      "facility_fee": 500000,
+      "other_fees": 100000,
+      "first_year_total": 1730000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f208022",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 230000,
+      "annual_tuition": 700000,
+      "facility_fee": 300000,
+      "other_fees": 100000,
+      "first_year_total": 1330000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.saku.ac.jp/exam_info/2027_youkou/",
+    "application_guidelines_url": "https://www.saku.ac.jp/exam_info/2027_youkou/",
+    "admissions_url": "https://www.saku.ac.jp/exam_info/2027_youkou/",
+    "methods": [
+      {
+        "method_id": "a208027",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.saku.ac.jp/exam_info/2027_youkou/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208028",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.saku.ac.jp/exam_info/2027_youkou/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208029",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.saku.ac.jp/exam_info/2027_youkou/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208030",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.saku.ac.jp/exam_info/2027_youkou/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208031",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.saku.ac.jp/exam_info/2027_youkou/",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師国家試験受験資格・助産師（助産学専攻科）",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src007"
+    },
+    {
+      "name": "社会福祉士・精神保健福祉士国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src007"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.7,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 93.8,
+        "source_id": "src007"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src007"
+      },
+      {
+        "name": "社会福祉士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 50.0,
+        "source_id": "src007"
+      },
+      {
+        "name": "精神保健福祉士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 90.0,
+        "source_id": "src007"
+      }
+    ],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "佐久大学 公式サイト",
+      "url": "https://www.saku.ac.jp/",
+      "publisher": "学校法人信学会",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "佐久大学 アクセス",
+      "url": "https://www.saku.ac.jp/access/",
+      "publisher": "学校法人信学会",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "佐久大学 在学者数（2026年5月1日現在）",
+      "url": "https://www.saku.ac.jp/wp_saku/wp-content/uploads/2018/03/2-2_d_zaigakusyasuu2026.pdf",
+      "publisher": "学校法人信学会",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "佐久大学 看護学部 学費・奨学金",
+      "url": "https://www.saku.ac.jp/gakubu/gakubu_scholarship/",
+      "publisher": "学校法人信学会",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "佐久大学 人間福祉学部 学費・奨学金",
+      "url": "https://www.saku.ac.jp/human_welfare/scholarship/",
+      "publisher": "学校法人信学会",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "佐久大学 2027年度募集要項",
+      "url": "https://www.saku.ac.jp/exam_info/2027_youkou/",
+      "publisher": "学校法人信学会",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "佐久大学 就職・国家試験実績",
+      "url": "https://sakura.saku.ac.jp/special/",
+      "publisher": "学校法人信学会",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "2026年6月1日、学校法人佐久学園が学校法人信学会と合併。学生数456名（学部429・大学院17・助産学専攻科10、2026-05-01現在）。併設の信州短期大学部は2026年度募集停止。看護進路決定率98.7%・人間福祉就職率100.0%。"
+  }
+}

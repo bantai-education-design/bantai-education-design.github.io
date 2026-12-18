@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150022",
+  "id": "u150022",
+  "name": "長岡崇徳大学",
+  "name_kana": "ながおかすとくだいがく",
+  "name_en": "Nagaoka Sutoku University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "長岡市",
+  "operator": "学校法人悠久崇徳学園",
+  "founded_year": 2018,
+  "opened_year": 2019,
+  "founder": "学校法人悠久崇徳学園",
+  "philosophy": "米百俵の精神を受け継ぎ、弱者・病者・障がい者に寄り添う看護専門職の育成",
+  "mission": "中越地域の保健医療福祉を支える実践力豊かな看護師・保健師を養成する。",
+  "history_summary": "2018年8月設立認可、2019年4月中越地域唯一の4年制看護系大学として開学。",
+  "feature_summary": "1年次からのきめ細かな国家試験支援体制を敷く中越地域唯一の4年制看護単科大学。2025年度卒業生は看護師国家試験合格率100%を達成。",
+  "official_url": "https://sutoku-u.ac.jp/",
+  "admissions_url": "https://sutoku-u.ac.jp/entranceexam/",
+  "application_guidelines_url": "https://sutoku-u.ac.jp/entranceexam/essentialpoint/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 201,
+    "graduate": 0,
+    "other": 0,
+    "total": 201,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f152201",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c152201"
+      ],
+      "departments": [
+        {
+          "department_id": "d152201",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c152201",
+      "name": "深沢キャンパス",
+      "postal_code": "940-2135",
+      "prefecture": "新潟県",
+      "municipality": "長岡市",
+      "address": "新潟県長岡市深沢町2278番地8",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "長岡駅",
+          "line": "JR上越新幹線・信越本線",
+          "access": "JR「長岡駅」大手口7番線 越後交通バス「長岡崇徳大学前」下車徒歩1分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f152201"
+      ],
+      "official_url": "https://sutoku-u.ac.jp/access/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f152201",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 1100000,
+      "facility_fee": 300000,
+      "other_fees": 250000,
+      "first_year_total": 1950000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://sutoku-u.ac.jp/entranceexam/flow/",
+    "application_guidelines_url": "https://sutoku-u.ac.jp/entranceexam/essentialpoint/",
+    "admissions_url": "https://sutoku-u.ac.jp/entranceexam/",
+    "methods": [
+      {
+        "method_id": "a152201",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（専願・併願Ⅰ〜Ⅲ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://sutoku-u.ac.jp/entranceexam/flow/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a152202",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・公募）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://sutoku-u.ac.jp/entranceexam/flow/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a152203",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（Ⅰ期・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://sutoku-u.ac.jp/entranceexam/flow/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a152204",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://sutoku-u.ac.jp/entranceexam/flow/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師（選択制）国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "養護教諭二種免許状・第一種衛生管理者（保健師免許取得後申請）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（2025年度卒業生）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "長岡崇徳大学 公式サイト・看護学部",
+      "url": "https://sutoku-u.ac.jp/",
+      "publisher": "学校法人悠久崇徳学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "大学ポートレート 基本情報 | 長岡崇徳大学",
+      "url": "https://up-j.shigaku.go.jp/school/category08/00000006061001000.html",
+      "publisher": "日本私立学校振興・共済事業団",
+      "source_type": "official_organization",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "交通アクセス | 長岡崇徳大学",
+      "url": "https://sutoku-u.ac.jp/access/",
+      "publisher": "学校法人悠久崇徳学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "2027年度入学手続・学費 | 長岡崇徳大学",
+      "url": "https://sutoku-u.ac.jp/entranceexam/procedure/",
+      "publisher": "学校法人悠久崇徳学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "2027年度出願について | 長岡崇徳大学",
+      "url": "https://sutoku-u.ac.jp/entranceexam/flow/",
+      "publisher": "学校法人悠久崇徳学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "国家資格＆就職実績 | 長岡崇徳大学",
+      "url": "https://sutoku-u.ac.jp/faculty/qualification/",
+      "publisher": "学校法人悠久崇徳学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115310105248。大学院なし（[]確認済）。2025年度卒業生の保健師国試合格率・就職率最新数値PDF未展開のためpartial。other_fees=250,000円は実験実習費（保険・諸会費別途）。"
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u230053",
+  "id": "u230053",
+  "name": "名古屋国際工科専門職大学",
+  "name_kana": "なごやこくさいこうかせんもんしょくだいがく",
+  "name_en": "International Professional University of Technology in Nagoya",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "愛知県",
+  "municipality": "名古屋市中村区",
+  "operator": "学校法人日本教育財団",
+  "founded_year": 2021,
+  "opened_year": 2021,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "名古屋駅前スパイラルタワーズに拠点を置く私立専門職大学（工科学部2学科・国家資格別科、大学院なし）。2027年4月に東京・大阪・名古屋の3専門職大学統合により「国際工科専門職大学」へ再編予定。2026年3月卒就職率98.2%。",
+  "official_url": "https://www.iput.ac.jp/nagoya/",
+  "admissions_url": "https://www.iput.ac.jp/nagoya/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 494,
+    "graduate": 0,
+    "other": null,
+    "total": 494,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "情報・AI・工学",
+    "芸術・デザイン・音楽"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f230201",
+      "name": "工科学部",
+      "academic_field_tags": [
+        "情報・AI・工学",
+        "芸術・デザイン・音楽"
+      ],
+      "campus_ids": [
+        "c230082"
+      ],
+      "departments": [
+        {
+          "department_id": "d230336",
+          "name": "情報工学科",
+          "academic_field_tags": [
+            "情報・AI・工学",
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230337",
+          "name": "デジタルエンタテインメント学科",
+          "academic_field_tags": [
+            "情報・AI・工学",
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c230082",
+      "name": "名古屋キャンパス",
+      "postal_code": "450-0002",
+      "prefecture": "愛知県",
+      "municipality": "名古屋市中村区",
+      "address": "愛知県名古屋市中村区名駅4-27-1 総合校舎スパイラルタワーズ",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "名古屋",
+          "line": "JR・名鉄・近鉄・地下鉄",
+          "access": "名古屋駅前・徒歩3分",
+          "walk_minutes": 3
+        }
+      ],
+      "faculty_ids": [
+        "f230201"
+      ],
+      "official_url": "https://www.iput.ac.jp/nagoya/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 260000,
+      "annual_tuition": 1050000,
+      "facility_fee": 260000,
+      "other_fees": 200000,
+      "first_year_total": 1770000,
+      "currency": "JPY",
+      "as_of": "2026-12-18",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 260000,
+      "annual_tuition": 1080000,
+      "facility_fee": 310000,
+      "other_fees": 200000,
+      "first_year_total": 1850000,
+      "currency": "JPY",
+      "as_of": "2026-12-18",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.iput.ac.jp/nagoya/",
+    "methods": [
+      {
+        "method_id": "a230159",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.iput.ac.jp/admission/tuition/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230160",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.iput.ac.jp/admission/tuition/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230161",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・公募制）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.iput.ac.jp/admission/tuition/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230162",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "transfer",
+        "name": "編入学試験",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.iput.ac.jp/admission/tuition/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230163",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "international",
+        "name": "留学生選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.iput.ac.jp/admission/tuition/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "国家資格別科（1年制）関連資格",
+      "type": "other",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.2,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src002"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "名古屋国際工科専門職大学 公式",
+      "url": "https://www.iput.ac.jp/nagoya/",
+      "publisher": "名古屋国際工科専門職大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "名古屋国際工科専門職大学 教育情報の公開（2026/5/1）",
+      "url": "https://www.iput.ac.jp/nagoya/about/public_publication/",
+      "publisher": "名古屋国際工科専門職大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "国際工科専門職大学 学費・入学手続き（2027年度）",
+      "url": "https://www.iput.ac.jp/admission/tuition/",
+      "publisher": "学校法人日本教育財団",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "文部科学省 全国学校コード一覧（令和8年度）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026/5/1 学生494名・専任教員30名。2027年度初年度納付金算数検証済（情報工学1,770,000円/デジタルエンタテインメント1,850,000円）。2027年4月に東京・大阪・名古屋統合で「国際工科専門職大学」へ再編予定。"
+  }
+}

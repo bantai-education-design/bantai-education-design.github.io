@@ -1,0 +1,435 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u200006",
+  "id": "u200006",
+  "name": "清泉大学",
+  "name_kana": "せいせんだいがく",
+  "name_en": "Seisen University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "長野県",
+  "municipality": "長野市",
+  "operator": "学校法人清泉女学院",
+  "founded_year": 1981,
+  "opened_year": 2003,
+  "founder": "菅原裕二（学長）",
+  "philosophy": "キリスト教ヒューマニズムに基づき、まことの知・まことの愛を育み社会に奉仕する人材を育成する。",
+  "mission": "地域社会と国際社会の課題に向き合う人間力と専門性を備えた人材を輩出する。",
+  "history_summary": "1981年清泉女学院短期大学開学、2003年清泉女学院大学開学。2025年4月に男女共学化および「清泉大学」へ名称変更し人文社会科学部を新設。2027年4月に千曲キャンパスへ農学部（アグリデザイン学科）新設予定。",
+  "feature_summary": "長野市に2キャンパス（上野・長野駅東口）を構える私立大学。2025年の共学化・改称に続き2027年4月に農学部を開設予定。2025年度就職決定率は人間学部98.9%・看護学部100.0%、第115回看護師国試新卒94.9%。",
+  "official_url": "https://u-seisen.ac.jp/",
+  "admissions_url": "https://u-seisen.ac.jp/cms/wp-content/uploads/2026/10/summary_2027_v06.pdf.pdf",
+  "application_guidelines_url": "https://u-seisen.ac.jp/cms/wp-content/uploads/2026/10/summary_2027_v06.pdf.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": "https://u-seisen.ac.jp/opencampus/",
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "教育・心理",
+    "人文・社会",
+    "工学・情報・建築",
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f208016",
+      "name": "人間学部",
+      "academic_field_tags": [
+        "教育・心理",
+        "人文・社会"
+      ],
+      "campus_ids": [
+        "c208011"
+      ],
+      "departments": [
+        {
+          "department_id": "d208024",
+          "name": "心理コミュニケーション学科",
+          "academic_field_tags": [
+            "教育・心理",
+            "人文・社会"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f208017",
+      "name": "人文社会科学部",
+      "academic_field_tags": [
+        "人文・社会",
+        "工学・情報・建築"
+      ],
+      "campus_ids": [
+        "c208011"
+      ],
+      "departments": [
+        {
+          "department_id": "d208025",
+          "name": "情報コミュニケーション学科",
+          "academic_field_tags": [
+            "工学・情報・建築",
+            "人文・社会"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d208026",
+          "name": "文化芸術学科",
+          "academic_field_tags": [
+            "人文・社会"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f208018",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c208012"
+      ],
+      "departments": [
+        {
+          "department_id": "d208027",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g208011",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c208012"
+      ],
+      "programs": [
+        {
+          "program_id": "gp208015",
+          "name": "看護学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c208011",
+      "name": "上野キャンパス",
+      "postal_code": "381-0085",
+      "prefecture": "長野県",
+      "municipality": "長野市",
+      "address": "長野県長野市上野2-120-8",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "三才",
+          "line": "しなの鉄道北しなの線",
+          "access": "しなの鉄道北しなの線「三才」駅より徒歩約10分",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [
+        "f208016",
+        "f208017"
+      ],
+      "official_url": "https://u-seisen.ac.jp/opencampus/",
+      "source_id": "src003"
+    },
+    {
+      "campus_id": "c208012",
+      "name": "長野駅東口キャンパス",
+      "postal_code": "380-0921",
+      "prefecture": "長野県",
+      "municipality": "長野市",
+      "address": "長野県長野市栗田2277",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "長野",
+          "line": "JR北陸新幹線・信越本線",
+          "access": "JR長野駅東口より徒歩約1分",
+          "walk_minutes": 1
+        }
+      ],
+      "faculty_ids": [
+        "f208018"
+      ],
+      "official_url": "https://u-seisen.ac.jp/opencampus/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f208016",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 710000,
+      "facility_fee": 270000,
+      "other_fees": 40000,
+      "first_year_total": 1270000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f208017",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 710000,
+      "facility_fee": 270000,
+      "other_fees": 90000,
+      "first_year_total": 1320000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f208018",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 900000,
+      "facility_fee": 540000,
+      "other_fees": 60000,
+      "first_year_total": 1750000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://u-seisen.ac.jp/cms/wp-content/uploads/2026/10/summary_2027_v06.pdf.pdf",
+    "application_guidelines_url": "https://u-seisen.ac.jp/cms/wp-content/uploads/2026/10/summary_2027_v06.pdf.pdf",
+    "admissions_url": "https://u-seisen.ac.jp/cms/wp-content/uploads/2026/10/summary_2027_v06.pdf.pdf",
+    "methods": [
+      {
+        "method_id": "a208018",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://u-seisen.ac.jp/cms/wp-content/uploads/2026/10/summary_2027_v06.pdf.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a208019",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://u-seisen.ac.jp/cms/wp-content/uploads/2026/10/summary_2027_v06.pdf.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a208020",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://u-seisen.ac.jp/cms/wp-content/uploads/2026/10/summary_2027_v06.pdf.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a208021",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://u-seisen.ac.jp/cms/wp-content/uploads/2026/10/summary_2027_v06.pdf.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a208022",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別入試",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://u-seisen.ac.jp/cms/wp-content/uploads/2026/10/summary_2027_v06.pdf.pdf",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師国家試験受験資格・助産師（助産学専攻科）",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    },
+    {
+      "name": "公認心理師国家試験受験資格（学部カリキュラム対応）・認定心理士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.9,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第115回看護師国家試験（新卒）",
+        "year": 2026,
+        "examinees": 78,
+        "passers": 74,
+        "pass_rate": 94.9,
+        "source_id": "src005"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "清泉大学 公式サイト",
+      "url": "https://u-seisen.ac.jp/",
+      "publisher": "学校法人清泉女学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "清泉大学 学則（2025年4月1日）",
+      "url": "https://u-seisen.ac.jp/cms/wp-content/uploads/2025/05/20250401%E5%A4%A7%E5%AD%A6%E5%AD%A6%E5%89%87%E6%9C%AC%E6%96%87-.pdf",
+      "publisher": "学校法人清泉女学院",
+      "source_type": "official_university",
+      "published_at": "2025-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "清泉大学 オープンキャンパス・キャンパス案内",
+      "url": "https://u-seisen.ac.jp/opencampus/",
+      "publisher": "学校法人清泉女学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "清泉大学 2027年度入学者選抜要項・学費",
+      "url": "https://u-seisen.ac.jp/cms/wp-content/uploads/2026/10/summary_2027_v06.pdf.pdf",
+      "publisher": "学校法人清泉女学院",
+      "source_type": "official_university",
+      "published_at": "2026-10-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "清泉大学 就職実績・国家試験合格率",
+      "url": "https://u-seisen.ac.jp/career/placement.php",
+      "publisher": "学校法人清泉女学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "basic"
+    ],
+    "notes": "2025年4月共学化・名称変更（旧清泉女学院大学）。2027年4月千曲キャンパスに農学部（初年度納付金1,550,000円）新設予定。2025年度就職決定率は人間学部98.9%・看護学部100.0%。FY2025/2026実在籍数が一次未確認（収容定員784名）のためbasicを保留。"
+  }
+}

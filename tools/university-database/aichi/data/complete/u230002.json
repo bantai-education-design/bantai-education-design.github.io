@@ -1,0 +1,340 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u230002",
+  "id": "u230002",
+  "name": "名古屋工業大学",
+  "name_kana": "なごやこうぎょうだいがく",
+  "name_en": "Nagoya Institute of Technology",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "愛知県",
+  "municipality": "名古屋市昭和区",
+  "operator": "国立大学法人名古屋工業大学",
+  "founded_year": 1905,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "中部圏を代表する国立工業単科大学。工学部（高度工学・創造工学・基幹工学夜間主）と工学研究科を擁し、極めて高い就職実績を持つ。2026年度より授業料を年額642,960円へ改定。",
+  "official_url": "https://www.nitech.ac.jp/",
+  "admissions_url": "https://www.nitech.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "情報・AI・工学",
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f230010",
+      "name": "工学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c230004"
+      ],
+      "departments": [
+        {
+          "department_id": "d230026",
+          "name": "生命・応用化学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230027",
+          "name": "物理工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230028",
+          "name": "電気・機械工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230029",
+          "name": "情報工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230030",
+          "name": "社会工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230031",
+          "name": "創造工学教育課程",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230032",
+          "name": "基幹工学教育課程（夜間主）",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g230014",
+      "name": "工学研究科",
+      "campus_ids": [
+        "c230004"
+      ],
+      "programs": [
+        {
+          "program_id": "gp230015",
+          "name": "工学専攻（博士前期・博士後期）",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp230016",
+          "name": "共同ナノメディシン科学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c230004",
+      "name": "御器所キャンパス",
+      "postal_code": "466-8555",
+      "prefecture": "愛知県",
+      "municipality": "名古屋市昭和区",
+      "address": "愛知県名古屋市昭和区御器所町",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "鶴舞",
+          "line": "JR中央本線・地下鉄鶴舞線",
+          "access": "JR中央本線「鶴舞」駅名大病院口から徒歩7分",
+          "walk_minutes": 7
+        }
+      ],
+      "faculty_ids": [
+        "f230010"
+      ],
+      "official_url": "https://www.nitech.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 642960,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 924960,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 141000,
+      "annual_tuition": 321480,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 462480,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.nitech.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a230004",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.nitech.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.nitech.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nitech.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "一級・二級建築士受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "社会工学科建築・デザイン分野",
+      "source_id": "src001"
+    },
+    {
+      "name": "高等学校教諭一種免許状（工業・数学・理科・情報）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 97.4,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src002"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "名古屋工業大学 入学料・授業料（2026年度改定）",
+      "url": "https://www.nitech.ac.jp/intro/release/edu/fee.html",
+      "publisher": "名古屋工業大学",
+      "source_type": "official_university",
+      "published_at": "2026-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "名古屋工業大学 就職状況（2025年度卒）",
+      "url": "https://www.nitech.ac.jp/campus/employment/202651.html",
+      "publisher": "名古屋工業大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "文部科学省 全国学校コード一覧（令和8年度）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "basic",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026年度より学部第一部授業料を642,960円へ改定（初年度924,960円、夜間主462,480円）。2025年度卒就職率：第一部97.4%・博士前期99.9%。学生数は画像PDFのため未抽出（basic保留）。"
+  }
+}
