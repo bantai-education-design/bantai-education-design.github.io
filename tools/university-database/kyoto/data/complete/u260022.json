@@ -1,0 +1,966 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u260022",
+  "id": "u260022",
+  "name": "立命館大学",
+  "name_kana": "りつめいかんだいがく",
+  "name_en": "Ritsumeikan University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "京都府",
+  "municipality": "京都市中京区",
+  "operator": "学校法人立命館",
+  "founded_year": 1869,
+  "opened_year": 1922,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "衣笠（京都）・びわこ・くさつ（滋賀）・大阪いばらき（大阪）の3大拠点に17学部を擁する大規模総合大学。2026年4月にデザイン・アート学部・研究科を開設した。",
+  "official_url": "https://www.ritsumei.ac.jp/",
+  "admissions_url": "https://admission.ritsumei.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 34890,
+    "graduate": 4494,
+    "other": null,
+    "total": 39384,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "人文・心理・社会・福祉",
+    "情報・AI・工学",
+    "医療・看護・薬・保健",
+    "国際・語学",
+    "芸術・デザイン・音楽"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f260098",
+      "name": "法学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260206",
+          "name": "法学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260099",
+      "name": "産業社会学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260207",
+          "name": "現代社会学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260100",
+      "name": "国際関係学部",
+      "academic_field_tags": [
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260208",
+          "name": "国際関係学科",
+          "academic_field_tags": [
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260209",
+          "name": "アメリカン大学・立命館大学国際連携学科",
+          "academic_field_tags": [
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260101",
+      "name": "文学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260210",
+          "name": "人文学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260102",
+      "name": "デザイン・アート学部",
+      "academic_field_tags": [
+        "芸術・デザイン・音楽"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260211",
+          "name": "デザイン・アート学科（2026年4月開設）",
+          "academic_field_tags": [
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260103",
+      "name": "映像学部",
+      "academic_field_tags": [
+        "芸術・デザイン・音楽"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260212",
+          "name": "映像学科",
+          "academic_field_tags": [
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260104",
+      "name": "経営学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260213",
+          "name": "経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260214",
+          "name": "国際経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260105",
+      "name": "政策科学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260215",
+          "name": "政策科学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260106",
+      "name": "総合心理学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260216",
+          "name": "総合心理学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260107",
+      "name": "グローバル教養学部",
+      "academic_field_tags": [
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260217",
+          "name": "グローバル教養学科",
+          "academic_field_tags": [
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260108",
+      "name": "情報理工学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260218",
+          "name": "情報理工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260109",
+      "name": "経済学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260219",
+          "name": "経済学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260110",
+      "name": "スポーツ健康科学部",
+      "academic_field_tags": [
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260220",
+          "name": "スポーツ健康科学科",
+          "academic_field_tags": [
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260111",
+      "name": "食マネジメント学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260221",
+          "name": "食マネジメント学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260112",
+      "name": "理工学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260222",
+          "name": "数理科学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260223",
+          "name": "物理科学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260224",
+          "name": "電気電子工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260225",
+          "name": "電子情報工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260226",
+          "name": "機械工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260227",
+          "name": "ロボティクス学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260228",
+          "name": "環境都市工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260229",
+          "name": "建築都市デザイン学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260113",
+      "name": "生命科学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260230",
+          "name": "応用化学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260231",
+          "name": "生物工学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260232",
+          "name": "生命情報学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260233",
+          "name": "生命医科学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260114",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c260031"
+      ],
+      "departments": [
+        {
+          "department_id": "d260234",
+          "name": "薬学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260235",
+          "name": "創薬科学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g260052",
+      "name": "法学・経済学・経営学・社会学・文学・理工学・国際関係・政策科学・言語教育情報・テクノロジー・マネジメント・スポーツ健康科学・映像・情報理工学・薬学・生命科学・人間科学・食マネジメント・デザイン・アート学の各研究科",
+      "campus_ids": [
+        "c260031"
+      ],
+      "programs": [
+        {
+          "program_id": "gp260071",
+          "name": "博士前期・修士課程",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp260072",
+          "name": "博士後期課程",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g260053",
+      "name": "先端総合学術研究科",
+      "campus_ids": [
+        "c260031"
+      ],
+      "programs": [
+        {
+          "program_id": "gp260073",
+          "name": "先端総合学術専攻（5年一貫制博士）",
+          "course_type": "integrated",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g260054",
+      "name": "法務研究科・経営管理研究科・教職研究科",
+      "campus_ids": [
+        "c260031"
+      ],
+      "programs": [
+        {
+          "program_id": "gp260074",
+          "name": "専門職学位課程",
+          "course_type": "professional",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c260031",
+      "name": "朱雀キャンパス（本部）",
+      "postal_code": "604-8520",
+      "prefecture": "京都府",
+      "municipality": "京都市中京区",
+      "address": "京都府京都市中京区西ノ京朱雀町1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "二条",
+          "line": "JR嵯峨野線・地下鉄東西線",
+          "access": "二条駅から徒歩約2分",
+          "walk_minutes": 2
+        }
+      ],
+      "faculty_ids": [
+        "f260098",
+        "f260099",
+        "f260100",
+        "f260101",
+        "f260102",
+        "f260103",
+        "f260104",
+        "f260105",
+        "f260106",
+        "f260107",
+        "f260108",
+        "f260109",
+        "f260110",
+        "f260111",
+        "f260112",
+        "f260113",
+        "f260114"
+      ],
+      "official_url": "https://www.ritsumei.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c260032",
+      "name": "衣笠キャンパス",
+      "postal_code": "603-8577",
+      "prefecture": "京都府",
+      "municipality": "京都市北区",
+      "address": "京都府京都市北区等持院北町56-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "等持院・立命館大学衣笠キャンパス前",
+          "line": "嵐電北野線",
+          "access": "駅から徒歩約10分（JR円町駅からバス約10分）",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.ritsumei.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c260033",
+      "name": "びわこ・くさつキャンパス（BKC）",
+      "postal_code": "525-8577",
+      "prefecture": "滋賀県",
+      "municipality": "草津市",
+      "address": "滋賀県草津市野路東1-1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "南草津",
+          "line": "JR琵琶湖線",
+          "access": "南草津駅から近江鉄道バス約20分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.ritsumei.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c260034",
+      "name": "大阪いばらきキャンパス（OIC）",
+      "postal_code": "567-8570",
+      "prefecture": "大阪府",
+      "municipality": "茨木市",
+      "address": "大阪府茨木市岩倉町2-150",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "茨木",
+          "line": "JR京都線",
+          "access": "JR茨木駅から徒歩約5分",
+          "walk_minutes": 5
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.ritsumei.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1118200,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1318200,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1279400,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1479400,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1700000,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1900000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1771600,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1971600,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 2196800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 2396800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://admission.ritsumei.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a260066",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（全学統一・学部個別・理系型・薬学・後期分割）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admission.ritsumei.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260067",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "共通テスト方式・共通テスト併用方式",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://admission.ritsumei.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260068",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（AO選抜）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admission.ritsumei.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260069",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admission.ritsumei.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "薬剤師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "薬学部薬学科",
+      "source_id": "src001"
+    },
+    {
+      "name": "公認心理師受験資格（学部カリキュラム）",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "総合心理学部",
+      "source_id": "src001"
+    },
+    {
+      "name": "一級建築士受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "理工学部建築都市デザイン学科",
+      "source_id": "src001"
+    },
+    {
+      "name": "中学校・高等学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "各学部所定単位",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 96.3,
+    "employment_rate_as_of": "2025-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "立命館大学 公式サイト",
+      "url": "https://www.ritsumei.ac.jp/",
+      "publisher": "立命館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学校法人立命館 学生・生徒・児童数（2026年5月1日現在）",
+      "url": "https://en.ritsumei.ac.jp/file.jsp?id=234245&f=.pdf",
+      "publisher": "学校法人立命館",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "立命館大学 2026年度入学者学費一覧",
+      "url": "https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/58-61.pdf",
+      "publisher": "立命館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "立命館大学 就職実績",
+      "url": "https://admission.ritsumei.ac.jp/about/career/detail.html",
+      "publisher": "立命館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "文部科学省 全国学校コード（2026/5/20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026年4月「デザイン・アート学部」「デザイン・アート学研究科」開設。2026-05-01学生数39,384名（学部34,890+院4,494）。学費は入学金+授業料（諸会費23,000〜31,000円別途）。就職決定率96.3%（2024年度卒）。"
+  }
+}

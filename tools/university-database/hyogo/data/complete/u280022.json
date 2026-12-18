@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u280022",
+  "id": "u280022",
+  "name": "甲子園大学",
+  "name_kana": "こうしえんだいがく",
+  "name_en": "Koshien University",
+  "establishment_type": "private",
+  "status": "admissions_stopped",
+  "prefecture": "兵庫県",
+  "municipality": "宝塚市",
+  "operator": "学校法人甲子園学院",
+  "founded_year": 1967,
+  "opened_year": 1967,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "栄養学部・心理学部と2研究科を設置。2026年7月23日に2027年度以降の学生募集停止を発表。",
+  "official_url": "https://www.koshien.ac.jp/",
+  "admissions_url": "https://www.koshien.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "環境・生活",
+    "教育・心理"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f280097",
+      "name": "栄養学部",
+      "academic_field_tags": [
+        "環境・生活"
+      ],
+      "campus_ids": [
+        "c280033"
+      ],
+      "departments": [
+        {
+          "department_id": "d280164",
+          "name": "栄養学科",
+          "academic_field_tags": [
+            "環境・生活"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d280165",
+          "name": "食創造学科",
+          "academic_field_tags": [
+            "環境・生活"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f280098",
+      "name": "心理学部",
+      "academic_field_tags": [
+        "教育・心理"
+      ],
+      "campus_ids": [
+        "c280033"
+      ],
+      "departments": [
+        {
+          "department_id": "d280166",
+          "name": "現代応用心理学科",
+          "academic_field_tags": [
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g280018",
+      "name": "2研究科",
+      "campus_ids": [
+        "c280033"
+      ],
+      "programs": [
+        {
+          "program_id": "gp280018",
+          "name": "修士・博士課程",
+          "course_type": "other",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c280033",
+      "name": "本部キャンパス",
+      "postal_code": "665-0006",
+      "prefecture": "兵庫県",
+      "municipality": "宝塚市",
+      "address": "紅葉ガ丘10-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "宝塚",
+          "line": "JR・阪急",
+          "access": "バス利用",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f280097",
+        "f280098"
+      ],
+      "official_url": "https://www.koshien.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1422990,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": null,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.koshien.ac.jp/",
+    "methods": []
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "甲子園大学公式サイト",
+      "url": "https://www.koshien.ac.jp/",
+      "publisher": "甲子園大学",
+      "source_type": "official_university",
+      "published_at": "2026-07-23",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "文部科学省 学校コード一覧（2026-05-20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition"
+    ],
+    "pending_sections": [
+      "admissions",
+      "careers",
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026年7月23日発表：2027年度以降募集停止（status=admissions_stopped）。参考学費（2026、入学金250,000円込）：心理1,422,990円、食創造1,462,990円、栄養1,725,490円。"
+  }
+}

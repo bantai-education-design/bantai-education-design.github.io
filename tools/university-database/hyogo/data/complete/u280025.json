@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u280025",
+  "id": "u280025",
+  "name": "武庫川女子大学",
+  "name_kana": "むこがわじょしだいがく",
+  "name_en": "Mukogawa Women's University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "兵庫県",
+  "municipality": "西宮市",
+  "operator": "学校法人武庫川学院",
+  "founded_year": 1949,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "13学部21学科8研究科を擁する全国有数の規模を持つ女子総合大学。2025年7月29日に、2027年4月から全13学部21学科を共学化し「武庫川大学」へ改称予定と発表（附属中高は女子校維持）。",
+  "official_url": "https://www.mukogawa-u.ac.jp/",
+  "admissions_url": "https://www.mukogawa-u.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 9717,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "人文・国際",
+    "法・政治・経済・経営",
+    "教育・心理",
+    "医・歯・薬・看護・医療",
+    "芸術・デザイン・建築",
+    "環境・生活"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f280108",
+      "name": "13学部21学科（文・教育・心理社会福祉・健康スポーツ・生活環境・食物栄養・環境共生・建築・音楽・薬・看護・経営・情報等）",
+      "academic_field_tags": [
+        "人文・国際",
+        "医・歯・薬・看護・医療"
+      ],
+      "campus_ids": [
+        "c280036"
+      ],
+      "departments": [
+        {
+          "department_id": "d280180",
+          "name": "21学科（公式一覧参照）",
+          "academic_field_tags": [
+            "人文・国際",
+            "医・歯・薬・看護・医療"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g280020",
+      "name": "8研究科",
+      "campus_ids": [
+        "c280036"
+      ],
+      "programs": [
+        {
+          "program_id": "gp280020",
+          "name": "修士・博士課程",
+          "course_type": "other",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c280036",
+      "name": "中央キャンパス（本部）",
+      "postal_code": "663-8558",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "address": "池開町6-46",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "鳴尾・武庫川女子大前",
+          "line": "阪神本線",
+          "access": "徒歩",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f280108"
+      ],
+      "official_url": "https://www.mukogawa-u.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c280037",
+      "name": "浜甲子園キャンパス",
+      "postal_code": null,
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "address": "甲子園九番町11-68",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "鳴尾・武庫川女子大前",
+          "line": "阪神本線",
+          "access": "徒歩",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.mukogawa-u.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c280038",
+      "name": "上甲子園キャンパス",
+      "postal_code": null,
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "address": "戸崎町1-13",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "甲子園口",
+          "line": "JR神戸線",
+          "access": "徒歩",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.mukogawa-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2025,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1021000,
+      "currency": "JPY",
+      "as_of": "2025-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.mukogawa-u.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a280046",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mukogawa-u.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a280047",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mukogawa-u.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "武庫川女子大学公式サイト",
+      "url": "https://www.mukogawa-u.ac.jp/",
+      "publisher": "武庫川女子大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "文部科学省 学校コード一覧（2026-05-20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions"
+    ],
+    "pending_sections": [
+      "careers",
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2025-07-29発表：2027年4月全13学部21学科共学化・「武庫川大学」改称予定。2025年次学費（入学申込金除く）：経営1,021,000円〜薬学科1,901,000円。学部9,717名（院数未確認）。"
+  }
+}

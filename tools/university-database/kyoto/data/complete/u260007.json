@@ -1,0 +1,328 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u260007",
+  "id": "u260007",
+  "name": "福知山公立大学",
+  "name_kana": "ふくちやまこうりつだいがく",
+  "name_en": "The University of Fukuchiyama",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "京都府",
+  "municipality": "福知山市",
+  "operator": "公立大学法人福知山公立大学",
+  "founded_year": 2000,
+  "opened_year": 2016,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "京都府北部の中核公立大学。地域経営学部と情報学部・地域情報学研究科を擁し、地域課題解決型教育とデジタル人材育成を推進する。",
+  "official_url": "https://www.fukuchiyama.ac.jp/",
+  "admissions_url": "https://www.fukuchiyama.ac.jp/wp-content/uploads/2027_informatics_outline.pdf",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 898,
+    "graduate": 27,
+    "other": null,
+    "total": 925,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "情報・AI・工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f260021",
+      "name": "地域経営学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c260011"
+      ],
+      "departments": [
+        {
+          "department_id": "d260049",
+          "name": "地域経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d260050",
+          "name": "医療福祉経営学科（募集停止・学年進行中）",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f260022",
+      "name": "情報学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c260011"
+      ],
+      "departments": [
+        {
+          "department_id": "d260051",
+          "name": "情報学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g260029",
+      "name": "地域情報学研究科",
+      "campus_ids": [
+        "c260011"
+      ],
+      "programs": [
+        {
+          "program_id": "gp260036",
+          "name": "地域情報学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c260011",
+      "name": "福知山キャンパス",
+      "postal_code": "620-0886",
+      "prefecture": "京都府",
+      "municipality": "福知山市",
+      "address": "京都府福知山市字堀3370",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "福知山",
+          "line": "JR山陰本線・福知山線・京都丹後鉄道",
+          "access": "福知山駅北口から京都交通バス「福知山公立大学前」下車",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f260021",
+        "f260022"
+      ],
+      "official_url": "https://www.fukuchiyama.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 40000,
+      "first_year_total": 857800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.fukuchiyama.ac.jp/wp-content/uploads/2027_informatics_outline.pdf",
+    "methods": [
+      {
+        "method_id": "a260013",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.fukuchiyama.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260014",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（Ⅰ・Ⅱ）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fukuchiyama.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260015",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（全国枠・地域枠・専門学科枠）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fukuchiyama.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校・高等学校教諭一種免許状（数学・情報）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "情報学部所定単位",
+      "source_id": "src001"
+    },
+    {
+      "name": "社会調査士・初級地域公共政策士",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "地域経営学部所定単位",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.1,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "福知山公立大学 公式サイト",
+      "url": "https://www.fukuchiyama.ac.jp/",
+      "publisher": "福知山公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "福知山公立大学 アクセス",
+      "url": "https://www.fukuchiyama.ac.jp/access/",
+      "publisher": "福知山公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "福知山公立大学 学納金",
+      "url": "https://www.fukuchiyama.ac.jp/student-life/financial-aid/tuition/",
+      "publisher": "福知山公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "福知山公立大学 学生数",
+      "url": "https://www.fukuchiyama.ac.jp/about/outline/number-student/",
+      "publisher": "福知山公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "福知山公立大学 進路状況",
+      "url": "https://www.fukuchiyama.ac.jp/about/outline/number-graduate/",
+      "publisher": "福知山公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "文部科学省 全国学校コード（2026/5/20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費は府内外同一（実践教育実習費40,000円含む計857,800円）。医療福祉経営学科は募集停止・学年進行中。就職内定率98.1%（158/161）。"
+  }
+}

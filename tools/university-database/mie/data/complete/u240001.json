@@ -1,0 +1,661 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u240001",
+  "id": "u240001",
+  "name": "三重大学",
+  "name_kana": "ミエダイガク",
+  "name_en": "Mie University",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "三重県",
+  "municipality": "津市",
+  "operator": "国立大学法人三重大学",
+  "founded_year": 1949,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "人文・教育・医・工・生物資源の5学部を津市の上浜キャンパスに集約する国立総合大学。紀伊・黒潮生命地域フィールドサイエンスセンターなど地域資源と連携した教育研究を展開。",
+  "official_url": "https://www.mie-u.ac.jp/",
+  "admissions_url": "https://www.mie-u.ac.jp/exam/faculty/guidelines/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 6081,
+    "graduate": 1245,
+    "other": 0,
+    "total": 7326,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども",
+    "医療・看護・薬・保健",
+    "情報・AI・工学",
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f240001",
+      "name": "人文学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉",
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c240001"
+      ],
+      "departments": [
+        {
+          "department_id": "d240001",
+          "name": "文化学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉",
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d240002",
+          "name": "法律経済学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉",
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f240002",
+      "name": "教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c240001"
+      ],
+      "departments": [
+        {
+          "department_id": "d240003",
+          "name": "学校教育教員養成課程",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f240003",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c240001"
+      ],
+      "departments": [
+        {
+          "department_id": "d240004",
+          "name": "医学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d240005",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f240004",
+      "name": "工学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c240001"
+      ],
+      "departments": [
+        {
+          "department_id": "d240006",
+          "name": "総合工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f240005",
+      "name": "生物資源学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c240001"
+      ],
+      "departments": [
+        {
+          "department_id": "d240007",
+          "name": "生物資源学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g240001",
+      "name": "人文社会科学研究科",
+      "campus_ids": [
+        "c240001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp240001",
+          "name": "地域文化論専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240002",
+          "name": "社会科学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g240002",
+      "name": "教育学研究科",
+      "campus_ids": [
+        "c240001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp240003",
+          "name": "教職実践高度化専攻",
+          "course_type": "professional",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g240003",
+      "name": "医学系研究科",
+      "campus_ids": [
+        "c240001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp240004",
+          "name": "医科学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240005",
+          "name": "看護学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240006",
+          "name": "看護学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240007",
+          "name": "生命医科学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g240004",
+      "name": "工学研究科",
+      "campus_ids": [
+        "c240001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp240008",
+          "name": "機械工学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240009",
+          "name": "電気電子工学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240010",
+          "name": "電子情報工学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240011",
+          "name": "応用化学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240012",
+          "name": "建築学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240013",
+          "name": "情報工学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240014",
+          "name": "システム工学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240015",
+          "name": "材料科学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g240005",
+      "name": "生物資源学研究科",
+      "campus_ids": [
+        "c240001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp240016",
+          "name": "資源循環学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240017",
+          "name": "資源循環学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240018",
+          "name": "共生環境学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240019",
+          "name": "共生環境学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240020",
+          "name": "生物圏生命科学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240021",
+          "name": "生物圏生命科学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g240006",
+      "name": "地域イノベーション学研究科",
+      "campus_ids": [
+        "c240001"
+      ],
+      "programs": [
+        {
+          "program_id": "gp240022",
+          "name": "地域イノベーション学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240023",
+          "name": "地域イノベーション学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c240001",
+      "name": "上浜キャンパス",
+      "postal_code": "514-8507",
+      "prefecture": "三重県",
+      "municipality": "津市",
+      "address": "三重県津市栗真町屋町1577",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "江戸橋駅（三重大学前）",
+          "line": "近鉄名古屋線",
+          "access": "徒歩約15分。津駅東口4番乗り場から三重交通バス約15分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f240001",
+        "f240002",
+        "f240003",
+        "f240004",
+        "f240005"
+      ],
+      "official_url": "https://www.mie-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.mie-u.ac.jp/exam/faculty/guidelines/",
+    "methods": [
+      {
+        "method_id": "a240001",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.mie-u.ac.jp/exam/faculty/guidelines/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240002",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（地域枠・女子枠等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.mie-u.ac.jp/exam/faculty/guidelines/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240003",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（令和9年度入試より全学部実施）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.mie-u.ac.jp/exam/faculty/guidelines/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240004",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "帰国生徒・社会人・私費外国人留学生特別選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mie-u.ac.jp/exam/faculty/guidelines/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "transfer",
+        "name": "3年次編入学",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mie-u.ac.jp/exam/faculty/guidelines/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "幼稚園・小学校・中学校・高等学校・特別支援学校教諭免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "教育学部等所定課程履修",
+      "source_id": "src001"
+    },
+    {
+      "name": "医師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "医学部医学科",
+      "source_id": "src001"
+    },
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "医学部看護学科",
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師・助産師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "医学部看護学科選択履修",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 94.1,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "医師国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "看護師国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "三重大学 大学概要",
+      "url": "https://www.mie-u.ac.jp/about/overview/basics.html",
+      "publisher": "三重大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "三重大学 交通アクセス",
+      "url": "https://www.mie-u.ac.jp/about/overview/access/",
+      "publisher": "三重大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "三重大学 授業料等",
+      "url": "https://www.mie-u.ac.jp/students/rules/jugyoryo-tou.html",
+      "publisher": "三重大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "三重大学 環境・SDGs報告書2026",
+      "url": "https://emr.gecer.mie-u.ac.jp/2026/1-2/",
+      "publisher": "三重大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "三重大学 2026年実就職率ランキング結果",
+      "url": "https://www.mie-u.ac.jp/news/topics/2026/07/post-4210.html",
+      "publisher": "三重大学",
+      "source_type": "official_university",
+      "published_at": "2026-07-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "三重大学医学部 News No.196",
+      "url": "https://www.med.mie-u.ac.jp/common/dl/igakubu_news/196.pdf",
+      "publisher": "三重大学医学部",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "専任教員806名（2026-05-01現在、附属学校教員除く）。R6.4生物資源学部4学科を生物資源学科（4コース）へ改組、R7.4工学研究科電子情報工学専攻（修士）新設、R9.4医学系研究科デジタルヘルス専攻（修士）設置計画。2026年実施（第120回医師・第115回看護師）の大学公式発表ページは未確認のため、公式掲載済みの2025年新卒100%を収録。"
+  }
+}

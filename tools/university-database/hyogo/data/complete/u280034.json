@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u280034",
+  "id": "u280034",
+  "name": "関西看護医療大学",
+  "name_kana": "かんさいかんごいりょうだいがく",
+  "name_en": "Kansai University of Nursing and Health Sciences",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "兵庫県",
+  "municipality": "淡路市",
+  "operator": "学校法人順心広尾学園",
+  "founded_year": 2006,
+  "opened_year": 2006,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "淡路島に位置する看護単科大学（大学院修士課程併設）。令和7年度国家試験合格率は看護師94.3%、保健師85.0%。",
+  "official_url": "https://www.kki.ac.jp/",
+  "admissions_url": "https://www.kki.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "医・歯・薬・看護・医療"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f280131",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医・歯・薬・看護・医療"
+      ],
+      "campus_ids": [
+        "c280050"
+      ],
+      "departments": [
+        {
+          "department_id": "d280219",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医・歯・薬・看護・医療"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g280028",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c280050"
+      ],
+      "programs": [
+        {
+          "program_id": "gp280028",
+          "name": "修士課程",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c280050",
+      "name": "本部キャンパス",
+      "postal_code": "656-2131",
+      "prefecture": "兵庫県",
+      "municipality": "淡路市",
+      "address": "志筑1456-4",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "最寄駅（公式案内参照）",
+          "line": null,
+          "access": "高速バス等利用（津名港・志筑）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f280131"
+      ],
+      "official_url": "https://www.kki.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 1200000,
+      "facility_fee": 200000,
+      "other_fees": 200000,
+      "first_year_total": 1900000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.kki.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a280063",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kki.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a280064",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kki.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "必要単位修得",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 94.3,
+        "source_id": "src001"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 85.0,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "関西看護医療大学公式サイト",
+      "url": "https://www.kki.ac.jp/",
+      "publisher": "関西看護医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "文部科学省 学校コード一覧（2026-05-20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費300,000＋1,200,000＋200,000＋200,000＝1,900,000円。学生数未確認。"
+  }
+}

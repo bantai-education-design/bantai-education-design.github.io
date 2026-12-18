@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u260013",
+  "id": "u260013",
+  "name": "京都薬科大学",
+  "name_kana": "きょうとやっかだいがく",
+  "name_en": "Kyoto Pharmaceutical University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "京都府",
+  "municipality": "京都市山科区",
+  "operator": "学校法人京都薬科大学",
+  "founded_year": 1884,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1884年創立の伝統ある私立薬科単科大学。薬学部薬学科（6年制）と薬学研究科を擁し、高い就職率と薬剤師国家試験合格実績を誇る。",
+  "official_url": "https://www.kyoto-phu.ac.jp/",
+  "admissions_url": "https://www.kyoto-phu.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 2338,
+    "graduate": 33,
+    "other": null,
+    "total": 2371,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f260049",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c260019"
+      ],
+      "departments": [
+        {
+          "department_id": "d260105",
+          "name": "薬学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g260035",
+      "name": "薬学研究科",
+      "campus_ids": [
+        "c260019"
+      ],
+      "programs": [
+        {
+          "program_id": "gp260046",
+          "name": "薬学専攻（4年制博士課程）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c260019",
+      "name": "山科キャンパス",
+      "postal_code": "607-8414",
+      "prefecture": "京都府",
+      "municipality": "京都市山科区",
+      "address": "京都府京都市山科区御陵中内町5",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "山科",
+          "line": "JR琵琶湖線・京阪京津線・地下鉄東西線",
+          "access": "山科駅から徒歩約10分",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [
+        "f260049"
+      ],
+      "official_url": "https://www.kyoto-phu.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 400000,
+      "annual_tuition": 1800000,
+      "facility_fee": 0,
+      "other_fees": 65000,
+      "first_year_total": 2265000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src002"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.kyoto-phu.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a260036",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kyoto-phu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260037",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.kyoto-phu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a260038",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（公募・指定校）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kyoto-phu.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "薬剤師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "薬学部薬学科",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.7,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第111回薬剤師国家試験（新卒）",
+        "year": 2026,
+        "examinees": 337,
+        "passers": 302,
+        "pass_rate": 89.61,
+        "source_id": "src002"
+      }
+    ],
+    "source_ids": [
+      "src002"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "京都薬科大学 公式サイト",
+      "url": "https://www.kyoto-phu.ac.jp/",
+      "publisher": "京都薬科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "京都薬科大学 教育情報の公表",
+      "url": "https://www.kyoto-phu.ac.jp/about/disclosure/education/",
+      "publisher": "京都薬科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "文部科学省 全国学校コード（2026/5/20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026年5月1日現在：学部2,338・院33・計2,371名、専任教員97名。就職率99.7%(298/299)、第111回薬剤師国試新卒89.61%(302/337)。"
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u240003",
+  "id": "u240003",
+  "name": "四日市大学",
+  "name_kana": "よっかいちだいがく",
+  "name_en": "Yokkaichi University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "三重県",
+  "municipality": "四日市市",
+  "operator": "学校法人暁学園",
+  "founded_year": 1946,
+  "opened_year": 1988,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "総合政策学部と環境情報学部の2学部を擁する地域密着型の私立大学。経営・公共政策・環境科学・メディア情報分野で実践教育を展開。",
+  "official_url": "https://www.yokkaichi-u.ac.jp/",
+  "admissions_url": "https://www.yokkaichi-u.ac.jp/admission/entrance/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 658,
+    "graduate": 0,
+    "other": 0,
+    "total": 658,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "人文・心理・社会・福祉",
+    "情報・AI・工学",
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f240007",
+      "name": "総合政策学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c240003"
+      ],
+      "departments": [
+        {
+          "department_id": "d240009",
+          "name": "総合政策学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f240008",
+      "name": "環境情報学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食",
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c240003"
+      ],
+      "departments": [
+        {
+          "department_id": "d240010",
+          "name": "環境情報学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食",
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c240003",
+      "name": "四日市キャンパス",
+      "postal_code": "512-8512",
+      "prefecture": "三重県",
+      "municipality": "四日市市",
+      "address": "三重県四日市市萱生町1200",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "近鉄富田駅",
+          "line": "近鉄名古屋線",
+          "access": "三岐バス約15分（JR富田駅約19分、近鉄四日市駅約30分、名古屋高速バス約35分）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f240007",
+        "f240008"
+      ],
+      "official_url": "https://www.yokkaichi-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 680000,
+      "facility_fee": 365000,
+      "other_fees": 0,
+      "first_year_total": 1245000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.yokkaichi-u.ac.jp/admission/entrance/",
+    "methods": [
+      {
+        "method_id": "a240009",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（一般・共通テストプラス）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.yokkaichi-u.ac.jp/admission/entrance/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240010",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.yokkaichi-u.ac.jp/admission/entrance/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240011",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（公募制・指定校制・併設校・クラブ）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.yokkaichi-u.ac.jp/admission/entrance/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240012",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（AO・スポーツ特別・過疎地離島・外国ルーツ）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.yokkaichi-u.ac.jp/admission/entrance/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240013",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "international",
+        "name": "外国人留学生入試",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.yokkaichi-u.ac.jp/admission/entrance/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "社会調査士・社会福祉主事任用資格",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "所定科目履修",
+      "source_id": "src001"
+    },
+    {
+      "name": "公害防止管理者・環境計量士・基本情報技術者等",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "資格取得支援・受験対応",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.3,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "四日市大学 公式トップ",
+      "url": "https://www.yokkaichi-u.ac.jp/",
+      "publisher": "四日市大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "四日市大学 アクセスマップ",
+      "url": "https://www.yokkaichi-u.ac.jp/information/access.html",
+      "publisher": "四日市大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "四日市大学 授業料について",
+      "url": "https://www.yokkaichi-u.ac.jp/life/tuition.html",
+      "publisher": "四日市大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "四日市大学 在籍学生数",
+      "url": "https://www.yokkaichi-u.ac.jp/guidance/data/data_1_4.php",
+      "publisher": "四日市大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "四日市大学 就職情報",
+      "url": "https://www.yokkaichi-u.ac.jp/yokkaichi-info/career",
+      "publisher": "四日市大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "大学院なし。専任教員34名（2026-05-01現在）。学費は2026・2027年度両学部共通1,245,000円（別途代理徴収金33,660円）。"
+  }
+}

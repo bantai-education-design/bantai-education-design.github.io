@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u280004",
+  "id": "u280004",
+  "name": "神戸市看護大学",
+  "name_kana": "こうべしかんごだいがく",
+  "name_en": "Kobe City College of Nursing",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "兵庫県",
+  "municipality": "神戸市西区",
+  "operator": "公立大学法人神戸市看護大学",
+  "founded_year": 1996,
+  "opened_year": 1996,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "神戸市が設立した公立看護単科大学。2025年度国家試験（看護師・保健師・助産師）で全員合格100%を達成。神戸市内就職奨励金制度あり。",
+  "official_url": "https://www.kobe-ccn.ac.jp/",
+  "admissions_url": "https://www.kobe-ccn.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 399,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": "2026-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "医・歯・薬・看護・医療"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f280015",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医・歯・薬・看護・医療"
+      ],
+      "campus_ids": [
+        "c280008"
+      ],
+      "departments": [
+        {
+          "department_id": "d280034",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医・歯・薬・看護・医療"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g280005",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c280008"
+      ],
+      "programs": [
+        {
+          "program_id": "gp280005",
+          "name": "修士・博士課程",
+          "course_type": "other",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c280008",
+      "name": "本部キャンパス",
+      "postal_code": "651-2103",
+      "prefecture": "兵庫県",
+      "municipality": "神戸市西区",
+      "address": "学園西町3-4",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "学園都市",
+          "line": "神戸市営地下鉄西神・山手線",
+          "access": "徒歩",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f280015"
+      ],
+      "official_url": "https://www.kobe-ccn.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 141000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 676800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src002"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.kobe-ccn.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a280008",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.kobe-ccn.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a280009",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kobe-ccn.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師・助産師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "必要単位修得・選抜制",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "助産師国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "神戸市看護大学公式サイト",
+      "url": "https://www.kobe-ccn.ac.jp/",
+      "publisher": "神戸市看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "入学料・授業料",
+      "url": "https://www.kobe-ccn.ac.jp/department/fee/",
+      "publisher": "神戸市看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "収容定員・在籍学生数",
+      "url": "https://www.kobe-ccn.ac.jp/entrance_examination/department_capacity/",
+      "publisher": "神戸市看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "文部科学省 学校コード一覧（2026-05-20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "市内入学料141,000円（市外282,000円・計817,800円）。後援会費60,000円別。市内就職奨励金あり（総額141,000円）。院学生数未確認。"
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u240007",
+  "id": "u240007",
+  "name": "四日市看護医療大学",
+  "name_kana": "よっかいちかんごいりょうだいがく",
+  "name_en": "Yokkaichi Nursing and Medical Care University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "三重県",
+  "municipality": "四日市市",
+  "operator": "学校法人暁学園",
+  "founded_year": 1946,
+  "opened_year": 2007,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "四日市市・市立四日市病院・学校法人暁学園の公私協力方式により2007年開学。看護学科・臨床検査学科と修士課程を擁し、高い国家試験合格率と就職実績を維持。",
+  "official_url": "https://www.y-nm.ac.jp/",
+  "admissions_url": "https://www.y-nm.ac.jp/jyukensei/nursing/examination/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 571,
+    "graduate": 6,
+    "other": 0,
+    "total": 577,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f240018",
+      "name": "看護医療学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c240008"
+      ],
+      "departments": [
+        {
+          "department_id": "d240030",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d240031",
+          "name": "臨床検査学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g240013",
+      "name": "看護医療学研究科",
+      "campus_ids": [
+        "c240008"
+      ],
+      "programs": [
+        {
+          "program_id": "gp240036",
+          "name": "看護学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp240037",
+          "name": "臨床検査学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c240008",
+      "name": "四日市キャンパス",
+      "postal_code": "512-8045",
+      "prefecture": "三重県",
+      "municipality": "四日市市",
+      "address": "三重県四日市市萱生町1200",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "近鉄富田駅",
+          "line": "近鉄名古屋線",
+          "access": "三岐バス約15分（JR富田駅約19分、近鉄四日市駅約37分、名鉄バスセンター高速バス約35分）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f240018"
+      ],
+      "official_url": "https://www.y-nm.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1060000,
+      "facility_fee": 530000,
+      "other_fees": 25500,
+      "first_year_total": 1815500,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 960000,
+      "facility_fee": 530000,
+      "other_fees": 25500,
+      "first_year_total": 1715500,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.y-nm.ac.jp/jyukensei/nursing/examination/",
+    "methods": [
+      {
+        "method_id": "a240029",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜・育成会奨学生選抜・あかつき特待生選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.y-nm.ac.jp/jyukensei/nursing/examination/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240030",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（臨床検査学科Ⅰ期・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.y-nm.ac.jp/jyukensei/clinical/scholarship/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240031",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期・プラス共通テスト）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.y-nm.ac.jp/jyukensei/nursing/examination/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240032",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.y-nm.ac.jp/jyukensei/nursing/examination/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a240033",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人等特別選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.y-nm.ac.jp/jyukensei/nursing/examination/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "看護学科",
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師・助産師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "看護学科選択制",
+      "source_id": "src001"
+    },
+    {
+      "name": "養護教諭二種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "保健師資格取得後申請",
+      "source_id": "src001"
+    },
+    {
+      "name": "臨床検査技師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "臨床検査学科",
+      "source_id": "src001"
+    },
+    {
+      "name": "細胞検査士受験資格",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "臨床検査学科コース履修",
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.2,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 99.1,
+        "source_id": "src006"
+      },
+      {
+        "name": "保健師国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 86.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "助産師国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "臨床検査技師国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 92.3,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "四日市看護医療大学 公式トップ",
+      "url": "https://www.y-nm.ac.jp/",
+      "publisher": "四日市看護医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "四日市看護医療大学 交通アクセス",
+      "url": "https://www.y-nm.ac.jp/access/",
+      "publisher": "四日市看護医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "四日市看護医療大学 学費・奨学金（看護学科）",
+      "url": "https://www.y-nm.ac.jp/jyukensei/nursing/scholarship/",
+      "publisher": "四日市看護医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "四日市看護医療大学 大学について",
+      "url": "https://www.y-nm.ac.jp/guide/about/",
+      "publisher": "四日市看護医療大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "四日市看護医療大学 令和7年度就職・進路状況PDF",
+      "url": "https://www.y-nm.ac.jp/main/wp-content/themes/y-nm/assets/pdf/guide/disclosure/sinro2025.pdf",
+      "publisher": "四日市看護医療大学",
+      "source_type": "official_university",
+      "published_at": "2026-03-31",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "四日市看護医療大学 就職・資格",
+      "url": "https://www.y-nm.ac.jp/job/",
+      "publisher": "四日市看護医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "専任教員55名（看護37・臨床検査18、2026-05-01現在）。学費のother_fees 25,500円は代理徴収金（教育後援会15,000＋学友会6,000＋学生傷害保険4,500）。就職率は希望者ベース（看護学科98.2%、臨床検査学科100.0%）。"
+  }
+}

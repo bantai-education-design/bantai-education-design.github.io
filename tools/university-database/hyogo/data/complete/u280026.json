@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u280026",
+  "id": "u280026",
+  "name": "兵庫医科大学",
+  "name_kana": "ひょうごいかだいがく",
+  "name_en": "Hyogo Medical University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "兵庫県",
+  "municipality": "西宮市",
+  "operator": "学校法人兵庫医科大学",
+  "founded_year": 1972,
+  "opened_year": 1972,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2022年に旧兵庫医療大学を統合し、医・薬・看護・リハビリテーションの4学部4研究科を擁する医療系総合大学へ発展。2025年度卒就職率は医96.7%、薬・看護・PT・OT 100%。",
+  "official_url": "https://www.hyo-med.ac.jp/",
+  "admissions_url": "https://www.hyo-med.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 2165,
+    "graduate": 265,
+    "other": null,
+    "total": 2430,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医・歯・薬・看護・医療"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f280109",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医・歯・薬・看護・医療"
+      ],
+      "campus_ids": [
+        "c280039"
+      ],
+      "departments": [
+        {
+          "department_id": "d280181",
+          "name": "医学科",
+          "academic_field_tags": [
+            "医・歯・薬・看護・医療"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f280110",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "医・歯・薬・看護・医療"
+      ],
+      "campus_ids": [
+        "c280039"
+      ],
+      "departments": [
+        {
+          "department_id": "d280182",
+          "name": "薬学科",
+          "academic_field_tags": [
+            "医・歯・薬・看護・医療"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f280111",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医・歯・薬・看護・医療"
+      ],
+      "campus_ids": [
+        "c280039"
+      ],
+      "departments": [
+        {
+          "department_id": "d280183",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医・歯・薬・看護・医療"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f280112",
+      "name": "リハビリテーション学部",
+      "academic_field_tags": [
+        "医・歯・薬・看護・医療"
+      ],
+      "campus_ids": [
+        "c280039"
+      ],
+      "departments": [
+        {
+          "department_id": "d280184",
+          "name": "理学療法学科",
+          "academic_field_tags": [
+            "医・歯・薬・看護・医療"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d280185",
+          "name": "作業療法学科",
+          "academic_field_tags": [
+            "医・歯・薬・看護・医療"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g280021",
+      "name": "4研究科",
+      "campus_ids": [
+        "c280039"
+      ],
+      "programs": [
+        {
+          "program_id": "gp280021",
+          "name": "修士・博士課程",
+          "course_type": "other",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c280039",
+      "name": "西宮キャンパス（本部）",
+      "postal_code": "663-8501",
+      "prefecture": "兵庫県",
+      "municipality": "西宮市",
+      "address": "武庫川町1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "武庫川",
+          "line": "阪神本線",
+          "access": "徒歩",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f280109",
+        "f280110",
+        "f280111",
+        "f280112"
+      ],
+      "official_url": "https://www.hyo-med.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c280040",
+      "name": "神戸キャンパス",
+      "postal_code": "650-8530",
+      "prefecture": "兵庫県",
+      "municipality": "神戸市中央区",
+      "address": "港島1-3-6",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "みなとじま",
+          "line": "ポートライナー",
+          "access": "徒歩",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.hyo-med.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 8500000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.hyo-med.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a280048",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hyo-med.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a280049",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hyo-med.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": 96.7,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "兵庫医科大学公式サイト",
+      "url": "https://www.hyo-med.ac.jp/",
+      "publisher": "兵庫医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "文部科学省 学校コード一覧（2026-05-20更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2022年旧兵庫医療大統合。1年次学費：医8,500,000円（委託525,000円別）、薬2,100,000円、看護1,850,000円、リハ1,750,000円。"
+  }
+}
