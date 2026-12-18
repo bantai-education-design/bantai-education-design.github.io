@@ -33,8 +33,8 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
 .uni-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
 .uni-cta-primary{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;background:#f5b942;color:#0c1e35;font-size:.9rem;font-weight:800;text-decoration:none;box-shadow:0 6px 18px rgba(245,185,66,.28);transition:transform .15s ease,background .15s ease}
 .uni-cta-primary:hover{background:#fcd34d;transform:translateY(-1px)}
-.uni-cta-ghost{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:.84rem;font-weight:700;text-decoration:none;transition:background .15s ease}
-.uni-cta-ghost:hover{background:rgba(255,255,255,.18)}
+.uni-cta-ghost,.uni-cta-north{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:.84rem;font-weight:700;text-decoration:none;transition:background .15s ease}
+.uni-cta-ghost:hover,.uni-cta-north:hover{background:rgba(255,255,255,.18)}
 
 .uni-pref-pills{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:.78rem}
 .uni-pref-pills-label{color:rgba(226,232,240,.78);font-weight:700;margin-right:2px}
@@ -95,12 +95,19 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
 .uni-roadmap a{color:#0369a1;font-weight:800;text-decoration:none;white-space:nowrap}
 .uni-roadmap a:hover{text-decoration:underline}
 
+.uni-north-panel{background:linear-gradient(135deg,#0c1e35 0%,#153456 100%);color:#fff;border-radius:18px;padding:22px 24px;box-shadow:0 10px 26px rgba(12,30,53,.12)}
+.uni-north-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid rgba(255,255,255,.14)}
+.uni-north-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+.uni-north-title h2{margin:0;color:#fff;font-family:"Noto Serif JP",serif;font-size:1.3rem}
+.uni-north-title span{font-size:.82rem;color:rgba(226,232,240,.86)}
+.uni-north-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 @media(max-width:960px){
   .uni-hero{grid-template-columns:1fr;padding:24px 22px}
   .door-grid{grid-template-columns:repeat(2,1fr)}
+  .uni-north-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:640px){
-  .door-grid,.uni-features{grid-template-columns:1fr}
+  .door-grid,.uni-features,.uni-north-grid{grid-template-columns:1fr}
   .uni-mini-stats{grid-template-columns:1fr}
   .uni-total-row{flex-direction:column;gap:6px}
   .uni-total-meta{text-align:left}
@@ -157,7 +164,8 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
     <nav id="global-menu" class="menu" aria-label="サイトメニュー">
       <a href="/">ホーム</a>
       <a class="active" href="/tools/university-database/">大学DBトップ</a>
-      <a href="/tools/university-database/tokyo/">大学を探す</a>
+      <a href="/tools/university-database/tokyo/">関東（272校）</a>
+      <a href="/tools/university-database/north/">北海道・東北（92校）</a>
       <a href="/tools/university-database/awards/">全国大会実績</a>
       <a href="/tools/university-database/guide/">大会出場ガイド</a>
       <a href="/tools/university-database/ekiden/">大学駅伝</a>
@@ -172,7 +180,7 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
       <span class="uni-kicker">UNIVERSITY DATABASE</span>
       <h1>全国大学データベース</h1>
       <p class="uni-lead">北海道・東北92校、関東272校、大阪府の23校、計387校を掲載。地域ごとに学部・学科や所在地を比較できます。全国の大学の運動・武道、文化・演劇・音楽の大会実績と出場ガイドも調べられます。</p>
-      <div class="uni-cta-row"><a class="uni-cta-primary" href="/tools/university-database/tokyo/">関東272校を検索・比較 →</a><a class="uni-cta-ghost" href="/tools/university-database/osaka/">大阪府23校を比較 →</a></div>
+      <div class="uni-cta-row"><a class="uni-cta-primary" href="/tools/university-database/tokyo/">関東272校を検索・比較 →</a><a class="uni-cta-north" href="/tools/university-database/north/">北海道・東北92校を検索・比較 →</a><a class="uni-cta-ghost" href="/tools/university-database/osaka/">大阪府23校を比較 →</a></div>
       
     </div>
 
@@ -207,18 +215,24 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
     </div>
   </section>
 
-  <section class="db-entry-nav" aria-label="北海道・東北の地域一覧">
-<h2>北海道・東北の大学</h2>
-<p><a href="/tools/university-database/north/">7道県の92校を検索・比較 →</a></p>
-<div class="uni-mini-stats" style="background:#123453;padding:12px;border-radius:12px"><a class="uni-mini-stat" href="/tools/university-database/hokkaido/"><span>北海道</span><strong>38校</strong></a>
-<a class="uni-mini-stat" href="/tools/university-database/aomori/"><span>青森県</span><strong>10校</strong></a>
-<a class="uni-mini-stat" href="/tools/university-database/iwate/"><span>岩手県</span><strong>6校</strong></a>
-<a class="uni-mini-stat" href="/tools/university-database/miyagi/"><span>宮城県</span><strong>15校</strong></a>
-<a class="uni-mini-stat" href="/tools/university-database/akita/"><span>秋田県</span><strong>7校</strong></a>
-<a class="uni-mini-stat" href="/tools/university-database/yamagata/"><span>山形県</span><strong>8校</strong></a>
-<a class="uni-mini-stat" href="/tools/university-database/fukushima/"><span>福島県</span><strong>8校</strong></a>
-</div>
-</section>
+  <section class="uni-north-panel" aria-label="北海道・東北の地域一覧" style="margin-top:16px">
+    <div class="uni-north-head">
+      <div class="uni-north-title">
+        <h2>北海道・東北の大学</h2>
+        <span data-north-total-meta>北海道・東北7道県の収録大学の合計 92校（国立14・公立20・私立58）</span>
+      </div>
+      <a class="uni-cta-primary" href="/tools/university-database/north/">北海道・東北92校を検索・比較 →</a>
+    </div>
+    <div class="uni-north-grid">
+      <a class="uni-mini-stat" href="/tools/university-database/north/?pref=hokkaido" data-north-pref="北海道"><span>北海道の大学（国立7・公立7・私立24）</span><strong>38</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/north/?pref=aomori" data-north-pref="青森県"><span>青森県の大学（国立1・公立2・私立7）</span><strong>10</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/north/?pref=iwate" data-north-pref="岩手県"><span>岩手県の大学（国立1・公立1・私立4）</span><strong>6</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/north/?pref=miyagi" data-north-pref="宮城県"><span>宮城県の大学（国立2・公立1・私立12）</span><strong>15</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/north/?pref=akita" data-north-pref="秋田県"><span>秋田県の大学（国立1・公立3・私立3）</span><strong>7</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/north/?pref=yamagata" data-north-pref="山形県"><span>山形県の大学（国立1・公立4・私立3）</span><strong>8</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/north/?pref=fukushima" data-north-pref="福島県"><span>福島県の大学（国立1・公立2・私立5）</span><strong>8</strong></a>
+    </div>
+  </section>
   <!-- 受験生・保護者が大学検索の使い方を理解するための特集記事。コラム一覧と同じ正本記事を参照します。 -->
   <section class="db-entry-nav" aria-labelledby="university-applicants-heading">
     <h2 id="university-applicants-heading">受験生・保護者の方へ｜大学選びの読みもの</h2>
@@ -284,7 +298,7 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
   </section>
 
   <section class="uni-roadmap">
-    <div><strong>全国へ順次拡張中：</strong><span>関東1都6県に続き、大阪府の国公立3校と私立20校を掲載しました。大阪の残り33校は調査中です。</span></div>
+    <div><strong>全国へ順次拡張中：</strong><span>関東1都6県（272校）・北海道・東北7道県（92校）を統一インターフェースで公開中。大阪府（23校・残り33校調査中）に続き全国へ拡張しています。</span></div>
     <a href="/databases/">← DB・情報検索へ戻る</a>
   </section>
 <section class="db-entry-nav" aria-label="伝統文化への入口"><h2>日本の伝統文化・国際交流</h2><div class="db-entry-grid"><article class="db-entry-panel"><h3>和太鼓・箏曲・邦楽</h3><p>全国大会や演奏活動、海外公演の紹介。</p><a href="/tools/university-database/music/#traditional-music">大学の和太鼓・箏曲・邦楽 →</a><a href="/databases/">教育情報DB総合入口 →</a></article></div></section>
@@ -330,6 +344,22 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
     if(tot){
       tot.querySelector('strong').textContent=String(rows.length);
       tot.querySelector('span').textContent='関東1都6県の収録大学の合計（国立'+count(rows,'national')+'・公立'+count(rows,'public')+'・私立'+count(rows,'private')+'）';
+    }
+  });
+  get('north/profiles.json').then(function(northRows){
+    if(!Array.isArray(northRows)||!northRows.length)return;
+    var count=function(arr,t){return arr.filter(function(r){return r.establishment_type===t;}).length;};
+    ['北海道','青森県','岩手県','宮城県','秋田県','山形県','福島県'].forEach(function(p){
+      var sub=northRows.filter(function(r){return r.prefecture===p;});
+      var box=document.querySelector('[data-north-pref="'+p+'"]');
+      if(box&&sub.length){
+        box.querySelector('strong').textContent=String(sub.length);
+        box.querySelector('span').textContent=p+'の大学（国立'+count(sub,'national')+'・公立'+count(sub,'public')+'・私立'+count(sub,'private')+'）';
+      }
+    });
+    var meta=document.querySelector('[data-north-total-meta]');
+    if(meta){
+      meta.textContent='北海道・東北7道県の収録大学の合計 '+northRows.length+'校（国立'+count(northRows,'national')+'・公立'+count(northRows,'public')+'・私立'+count(northRows,'private')+'）';
     }
   });
 })();

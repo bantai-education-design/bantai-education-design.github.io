@@ -1,0 +1,161 @@
+/* Unified Hokkaido & Tohoku University Database Theme (Ban.Tai Navy / Gold / Ivory) */
+html,body{overflow-x:clip}
+main{overflow-x:clip}
+
+/* Eliminate protruding carousel arrows from reference-rebuild.css that cause horizontal overflow at 1280px */
+.discovery-grid:before,.discovery-grid:after{display:none!important}
+.discover-section .section-heading:after{display:none!important}
+
+/* Tasteful Ban.Tai editorial hero without external image failure risk */
+.north-hero .hero-main-v2{
+  position:relative;
+  background-color:#f8f9fb!important;
+  background-image:
+    radial-gradient(circle at 86% 24%,rgba(212,165,31,.20),transparent 36%),
+    radial-gradient(circle at 72% 82%,rgba(11,53,87,.12),transparent 42%),
+    linear-gradient(108deg,#ffffff 0%,#ffffff 44%,#eef3f8 76%,#e2ebf4 100%)!important;
+  border-bottom:1px solid #e1e8f0!important;
+}
+.north-hero .hero-copy:before{
+  content:'UNIVERSITY DATABASE · HOKKAIDO & TOHOKU'!important;
+}
+.north-hero .hero-copy:after{
+  max-width:100%;
+  white-space:normal;
+  line-height:1.45!important;
+}
+
+/* Interactive prefecture rows in overview summary panel */
+.ref-area-list .ref-area-row{
+  width:100%;
+  display:grid;
+  grid-template-columns:6.8em 3.2em 1fr;
+  align-items:baseline;
+  gap:8px;
+  padding:5px 8px;
+  margin:0 -8px;
+  border:0;
+  border-radius:8px;
+  background:transparent;
+  font:inherit;
+  color:inherit;
+  text-align:left;
+  cursor:pointer;
+  transition:background-color .15s ease,transform .12s ease;
+}
+.ref-area-list .ref-area-row:hover,.ref-area-list .ref-area-row:focus-visible{
+  background:rgba(8,40,68,.07);
+  outline:2px solid rgba(184,140,0,.45);
+  outline-offset:1px;
+}
+.ref-area-list .ref-area-row.is-active{
+  background:rgba(8,40,68,.11);
+  box-shadow:inset 3px 0 0 #b88c00;
+}
+
+/* Card tuition + facts grid refinement (2-col top: 学生数 + 初年度学費, full-width bottom: 教育組織) */
+.finished-facts.has-tuition{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+.finished-facts.has-tuition>div:nth-child(2){
+  grid-column:1 / -1;
+  order:3;
+  padding-top:6px;
+  border-top:1px dashed #e2e8f0;
+}
+.finished-facts.has-tuition>div:nth-child(3){
+  order:2;
+}
+.north-access-station{
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+}
+
+/* Ensure dbnav pills wrap nicely when viewport is narrow */
+.dbnav-region-tag{
+  flex:none;
+  color:#f0c85b;
+  font:900 .72rem/1 system-ui,-apple-system,"Noto Sans JP",sans-serif;
+  letter-spacing:.04em;
+  margin-right:2px;
+  white-space:nowrap;
+}
+
+/* Detail page multi-tuition list */
+.north-tuition-stack{
+  display:grid;
+  gap:12px;
+}
+.north-tuition-item{
+  border:1px solid #dce5ee;
+  border-radius:14px;
+  padding:14px 16px;
+  background:#fff;
+}
+.north-tuition-head{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-bottom:10px;
+}
+.north-tuition-scope{
+  font-weight:800;
+  color:#0c2842;
+  font-size:.92rem;
+}
+
+@media(max-width:760px){
+  .finished-facts.has-tuition{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+@media(max-width:620px){
+  .ref-summary.ref-summary-two{
+    grid-template-columns:1fr!important;
+  }
+  .north-hero .hero-main-v2{
+    min-height:0!important;
+    padding-top:0!important;
+    background-image:linear-gradient(180deg,#0c2842 0%,#153c61 100%)!important;
+  }
+  .north-hero .hero-main-v2:before{
+    content:''!important;
+    display:block!important;
+    height:10px;
+    background:linear-gradient(90deg,#b88c00,#f0c85b,#b88c00);
+  }
+  .north-hero .hero-copy{
+    padding:20px 16px 22px!important;
+    background:#fff!important;
+  }
+  .ref-area-list .ref-area-row{
+    grid-template-columns:6em 2.8em 1fr;
+    gap:6px;
+    margin:0;
+    padding:6px 4px;
+  }
+  .dbnav-region-tag{
+    display:none;
+  }
+  #search .filter-group{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    gap:7px!important;
+    margin-right:0!important;
+    width:100%!important;
+  }
+  #search .filter-row{
+    display:flex!important;
+    flex-wrap:wrap!important;
+    gap:6px!important;
+    overflow:visible!important;
+  }
+  #search .filter-chip{
+    white-space:nowrap!important;
+    flex:0 0 auto!important;
+  }
+}
