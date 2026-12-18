@@ -1,0 +1,440 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u340017",
+  "id": "u340017",
+  "name": "広島文化学園大学",
+  "name_kana": "ひろしまぶんかがくえんだいがく",
+  "name_en": "Hiroshima Bunka Gakuen University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "広島県",
+  "municipality": "呉市",
+  "operator": "学校法人広島文化学園",
+  "founded_year": 1995,
+  "opened_year": 1995,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "看護・学芸・人間健康の3学部を呉・広島坂等の複数キャンパスで展開。",
+  "official_url": "https://www.hbg.ac.jp/",
+  "admissions_url": "https://www.hbg.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": 1509,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "教育・保育・子ども",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f340062",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c340021"
+      ],
+      "departments": [
+        {
+          "department_id": "d340126",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f340063",
+      "name": "学芸学部",
+      "academic_field_tags": [
+        "教育・保育・子ども",
+        "人文・心理・社会・福祉",
+        "芸術・デザイン・音楽"
+      ],
+      "campus_ids": [
+        "c340021"
+      ],
+      "departments": [
+        {
+          "department_id": "d340127",
+          "name": "子ども教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども",
+            "人文・心理・社会・福祉",
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d340128",
+          "name": "音楽学科",
+          "academic_field_tags": [
+            "教育・保育・子ども",
+            "人文・心理・社会・福祉",
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f340064",
+      "name": "人間健康学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "人文・心理・社会・福祉",
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c340021"
+      ],
+      "departments": [
+        {
+          "department_id": "d340129",
+          "name": "スポーツ健康福祉学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "人文・心理・社会・福祉",
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g340039",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c340021"
+      ],
+      "programs": [
+        {
+          "program_id": "gp340039",
+          "name": "看護学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g340040",
+      "name": "教育学研究科",
+      "campus_ids": [
+        "c340021"
+      ],
+      "programs": [
+        {
+          "program_id": "gp340040",
+          "name": "教育学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g340041",
+      "name": "人間健康学研究科",
+      "campus_ids": [
+        "c340021"
+      ],
+      "programs": [
+        {
+          "program_id": "gp340041",
+          "name": "人間健康学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c340021",
+      "name": "呉郷原キャンパス",
+      "postal_code": "737-0112",
+      "prefecture": "広島県",
+      "municipality": "呉市",
+      "address": "呉市郷原学びの丘1-1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f340062",
+        "f340063",
+        "f340064"
+      ],
+      "official_url": "https://www.hbg.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c340022",
+      "name": "呉阿賀キャンパス",
+      "postal_code": "737-0004",
+      "prefecture": "広島県",
+      "municipality": "呉市",
+      "address": "呉市阿賀南2-10-3",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.hbg.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c340023",
+      "name": "広島坂キャンパス",
+      "postal_code": "731-4312",
+      "prefecture": "広島県",
+      "municipality": "坂町",
+      "address": "安芸郡坂町平成ヶ浜3-3-20",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.hbg.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1280000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1770000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.hbg.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a340063",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hbg.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340064",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hbg.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340065",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.hbg.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340066",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.hbg.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "社会福祉士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "精神保健福祉士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "教員免許（幼・小・中・高）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.3,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "情報公表",
+      "url": "https://www.hbg.ac.jp/info/information_discolosure.html",
+      "publisher": "広島文化学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "授業料等",
+      "url": "https://www.hbg.ac.jp/admissions/tuition.html",
+      "publisher": "広島文化学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "tuition",
+      "careers"
+    ],
+    "notes": "一次情報に基づき収録。未確認項目はnull/[]。"
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u340019",
+  "id": "u340019",
+  "name": "日本赤十字広島看護大学",
+  "name_kana": "にほんせきじゅうじひろしまかんごだいがく",
+  "name_en": "Japanese Red Cross Hiroshima College of Nursing",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "広島県",
+  "municipality": "廿日市市",
+  "operator": "学校法人日本赤十字学園",
+  "founded_year": 2000,
+  "opened_year": 2000,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "赤十字理念に基づく看護単科大学。2027年度より入学金を30万→10万円へ減額・授業料を120万円へ改定。",
+  "official_url": "https://www.jrchcn.ac.jp/",
+  "admissions_url": "https://www.jrchcn.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 550,
+    "graduate": 31,
+    "other": null,
+    "total": 581,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f340071",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c340026"
+      ],
+      "departments": [
+        {
+          "department_id": "d340141",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g340046",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c340026"
+      ],
+      "programs": [
+        {
+          "program_id": "gp340046",
+          "name": "看護学研究科",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c340026",
+      "name": "廿日市キャンパス",
+      "postal_code": "738-0052",
+      "prefecture": "広島県",
+      "municipality": "廿日市市",
+      "address": "廿日市市阿品台東1-2",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f340071"
+      ],
+      "official_url": "https://www.jrchcn.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 1050000,
+      "facility_fee": 315000,
+      "other_fees": 0,
+      "first_year_total": 1665000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.jrchcn.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a340071",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.jrchcn.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340072",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.jrchcn.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340073",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.jrchcn.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340074",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.jrchcn.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340075",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（社会人・帰国生・留学生等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.jrchcn.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "助産師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "養護教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 95.3,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2026,
+        "examinees": 130,
+        "passers": 128,
+        "pass_rate": 98.5,
+        "source_id": "src001"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2026,
+        "examinees": 31,
+        "passers": 28,
+        "pass_rate": 90.3,
+        "source_id": "src001"
+      },
+      {
+        "name": "助産師国家試験",
+        "year": 2026,
+        "examinees": 11,
+        "passers": 11,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "2027学費改定",
+      "url": "https://www.jrchcn.ac.jp/soshiki/5/13537.html",
+      "publisher": "日本赤十字広島看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "在籍者数PDF",
+      "url": "https://www.jrchcn.ac.jp/uploaded/attachment/4003.pdf",
+      "publisher": "日本赤十字広島看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "就職状況",
+      "url": "https://www.jrchcn.ac.jp/site/course/55.html",
+      "publisher": "日本赤十字広島看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "国試状況",
+      "url": "https://www.jrchcn.ac.jp/site/course/54.html",
+      "publisher": "日本赤十字広島看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "tuition"
+    ],
+    "notes": "2027年度より入学金10万円・授業料120万円へ改定（施設費等未確認）。"
+  }
+}

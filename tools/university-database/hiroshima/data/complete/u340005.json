@@ -1,0 +1,330 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u340005",
+  "id": "u340005",
+  "name": "福山市立大学",
+  "name_kana": "ふくやましりつだいがく",
+  "name_en": "Fukuyama City University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "広島県",
+  "municipality": "福山市",
+  "operator": "公立大学法人福山市立大学",
+  "founded_year": 2011,
+  "opened_year": 2011,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "教育・都市経営の2学部体制。2027年4月に情報工学部情報工学科（定員80名）新設届出。",
+  "official_url": "https://www.fcu.ac.jp/",
+  "admissions_url": "https://www.fcu.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1077,
+    "graduate": 12,
+    "other": null,
+    "total": 1089,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "情報・AI・工学",
+    "教育・保育・子ども",
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f340021",
+      "name": "教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c340009"
+      ],
+      "departments": [
+        {
+          "department_id": "d340035",
+          "name": "児童教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f340022",
+      "name": "都市経営学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c340009"
+      ],
+      "departments": [
+        {
+          "department_id": "d340036",
+          "name": "都市経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f340023",
+      "name": "情報工学部（2027年4月新設届出）",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c340009"
+      ],
+      "departments": [
+        {
+          "department_id": "d340037",
+          "name": "情報工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g340015",
+      "name": "教育学研究科",
+      "campus_ids": [
+        "c340009"
+      ],
+      "programs": [
+        {
+          "program_id": "gp340015",
+          "name": "教育学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g340016",
+      "name": "都市経営学研究科",
+      "campus_ids": [
+        "c340009"
+      ],
+      "programs": [
+        {
+          "program_id": "gp340016",
+          "name": "都市経営学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c340009",
+      "name": "港町キャンパス",
+      "postal_code": "721-0964",
+      "prefecture": "広島県",
+      "municipality": "福山市",
+      "address": "福山市港町2-19-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f340021",
+        "f340022",
+        "f340023"
+      ],
+      "official_url": "https://www.fcu.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 253800,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 789600,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 423000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 958800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.fcu.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a340014",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fcu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340015",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fcu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340016",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.fcu.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "小学校教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "幼稚園教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "特別支援学校教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.6,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "広島県大学ポータル",
+      "url": "https://www.pref.hiroshima.lg.jp/site/daigakuportal/nyuugakukin.html",
+      "publisher": "広島県",
+      "source_type": "government",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "一次情報に基づき収録。未確認項目はnull/[]。"
+  }
+}

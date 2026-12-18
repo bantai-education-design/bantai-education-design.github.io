@@ -1,0 +1,512 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u320002",
+  "id": "u320002",
+  "name": "島根県立大学",
+  "name_kana": "しまねけんりつだいがく",
+  "name_en": "The University of Shimane",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "島根県",
+  "municipality": "浜田市",
+  "operator": "公立大学法人島根県立大学",
+  "founded_year": 2000,
+  "opened_year": 2000,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "浜田・出雲・松江の3キャンパス体制。旧総合政策学部を地域政策学部へ改組。",
+  "official_url": "https://www.u-shimane.ac.jp/",
+  "admissions_url": "https://www.u-shimane.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1983,
+    "graduate": 48,
+    "other": 21,
+    "total": 2052,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "経済・経営・法・政治",
+    "国際・語学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f320008",
+      "name": "国際関係学部",
+      "academic_field_tags": [
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c320003"
+      ],
+      "departments": [
+        {
+          "department_id": "d320019",
+          "name": "国際関係学科",
+          "academic_field_tags": [
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f320009",
+      "name": "地域政策学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c320003"
+      ],
+      "departments": [
+        {
+          "department_id": "d320020",
+          "name": "地域政策学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f320010",
+      "name": "看護栄養学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c320003"
+      ],
+      "departments": [
+        {
+          "department_id": "d320021",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d320022",
+          "name": "健康栄養学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f320011",
+      "name": "人間文化学部",
+      "academic_field_tags": [
+        "教育・保育・子ども",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c320003"
+      ],
+      "departments": [
+        {
+          "department_id": "d320023",
+          "name": "保育教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d320024",
+          "name": "地域文化学科",
+          "academic_field_tags": [
+            "教育・保育・子ども",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g320006",
+      "name": "北東アジア開発研究科",
+      "campus_ids": [
+        "c320003"
+      ],
+      "programs": [
+        {
+          "program_id": "gp320006",
+          "name": "北東アジア開発研究科",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g320007",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c320003"
+      ],
+      "programs": [
+        {
+          "program_id": "gp320007",
+          "name": "看護学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c320003",
+      "name": "浜田キャンパス",
+      "postal_code": "697-0016",
+      "prefecture": "島根県",
+      "municipality": "浜田市",
+      "address": "浜田市野原町2433-2",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f320008",
+        "f320009",
+        "f320010",
+        "f320011"
+      ],
+      "official_url": "https://www.u-shimane.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c320004",
+      "name": "出雲キャンパス",
+      "postal_code": "693-8550",
+      "prefecture": "島根県",
+      "municipality": "出雲市",
+      "address": "出雲市西林木町151",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.u-shimane.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c320005",
+      "name": "松江キャンパス",
+      "postal_code": "690-0044",
+      "prefecture": "島根県",
+      "municipality": "松江市",
+      "address": "松江市浜乃木7-24-2",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.u-shimane.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 188000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 723800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.u-shimane.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a320005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u-shimane.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a320006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u-shimane.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a320007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.u-shimane.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a320008",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（社会人・帰国生・留学生等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u-shimane.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "助産師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "管理栄養士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "社会福祉士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "教員免許（幼・小・中・高・特支・養護）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "保健師国家試験（第112回）",
+        "year": 2026,
+        "examinees": 30,
+        "passers": 28,
+        "pass_rate": 93.3,
+        "source_id": "src001"
+      },
+      {
+        "name": "助産師国家試験（第109回）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "看護師国家試験（第115回）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 98.8,
+        "source_id": "src001"
+      },
+      {
+        "name": "管理栄養士国家試験（第40回）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 70.0,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "入学者選抜要項",
+      "url": "https://www.u-shimane.ac.jp/admission/boshuyoko.html",
+      "publisher": "島根県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "大学ポートレート 島根県立大学",
+      "url": "https://portraits.niad.ac.jp/univ/outline/1277/1277.html",
+      "publisher": "NIAD-QE",
+      "source_type": "official_organization",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "キャリア支援",
+      "url": "https://www.u-shimane.ac.jp/career/",
+      "publisher": "島根県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "2026年国家試験結果",
+      "url": "https://www.u-shimane.ac.jp/campus/izumo/izumo_news/archives/117.html",
+      "publisher": "島根県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers"
+    ],
+    "notes": "県内生723,800円・県外生817,800円（諸会費別）。短期大学部合算就職率98.2%はあるが4年制大学単体確定値未確認。"
+  }
+}

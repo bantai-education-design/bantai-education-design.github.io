@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u310003",
+  "id": "u310003",
+  "name": "鳥取看護大学",
+  "name_kana": "とっとりかんごだいがく",
+  "name_en": "Tottori College of Nursing",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "鳥取県",
+  "municipality": "倉吉市",
+  "operator": "学校法人藤田学院",
+  "founded_year": 2015,
+  "opened_year": 2015,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "鳥取県中部（倉吉市）に立地する看護系単科大学。地域医療を担う看護師・保健師を養成。",
+  "official_url": "https://www.tcn.ac.jp/",
+  "admissions_url": "https://www.tcn.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": 305,
+    "as_of": null,
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f310007",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c310004"
+      ],
+      "departments": [
+        {
+          "department_id": "d310013",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g310007",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c310004"
+      ],
+      "programs": [
+        {
+          "program_id": "gp310007",
+          "name": "看護学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c310004",
+      "name": "本部キャンパス",
+      "postal_code": "682-8555",
+      "prefecture": "鳥取県",
+      "municipality": "倉吉市",
+      "address": "倉吉市福庭854",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f310007"
+      ],
+      "official_url": "https://www.tcn.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 800000,
+      "facility_fee": 350000,
+      "other_fees": 300000,
+      "first_year_total": 1750000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.tcn.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a310009",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.tcn.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a310010",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.tcn.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a310011",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.tcn.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a310012",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.tcn.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "養護教諭二種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 94.0,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（第115回・新卒）",
+        "year": 2026,
+        "examinees": 87,
+        "passers": 84,
+        "pass_rate": 96.6,
+        "source_id": "src001"
+      },
+      {
+        "name": "保健師国家試験（第112回・新卒）",
+        "year": 2026,
+        "examinees": 34,
+        "passers": 31,
+        "pass_rate": 91.2,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "鳥取看護大学 学費",
+      "url": "https://www.tcn.ac.jp/index.php?view=6718",
+      "publisher": "鳥取看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "令和8年度機関要件確認情報",
+      "url": "https://www.tcn.ac.jp/userfiles/images/disclosure/kikanyoken_2026_tcn.pdf",
+      "publisher": "鳥取看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "就職状況",
+      "url": "https://www.tcn.ac.jp/syusyoku/index.php?view=6956",
+      "publisher": "鳥取看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "令和9年度入学者選抜要項",
+      "url": "https://www.tcn.ac.jp/userfiles/images/nyushi/youkou/r9/03.pdf",
+      "publisher": "鳥取看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers"
+    ],
+    "notes": "学費内訳は入学金30万・授業料80万・教育設備充実費35万・実習費30万＝1,750,000円（諸会費別）。就職94%は卒業者87名基準（82/87）。"
+  }
+}

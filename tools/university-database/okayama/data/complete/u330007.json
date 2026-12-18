@@ -1,0 +1,435 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u330007",
+  "id": "u330007",
+  "name": "くらしき作陽大学",
+  "name_kana": "くらしきさくようだいがく",
+  "name_en": "Kurashiki Sakuyo University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岡山県",
+  "municipality": "倉敷市",
+  "operator": "学校法人作陽学園",
+  "founded_year": 1966,
+  "opened_year": 1966,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "音楽・食文化・子ども教育・健康スポーツ教育の4学部を擁する大学。",
+  "official_url": "https://www.ksu.ac.jp/",
+  "admissions_url": "https://www.ksu.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 860,
+    "graduate": 7,
+    "other": null,
+    "total": 867,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども",
+    "人文・心理・社会・福祉",
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f330033",
+      "name": "音楽学部",
+      "academic_field_tags": [
+        "芸術・デザイン・音楽"
+      ],
+      "campus_ids": [
+        "c330011"
+      ],
+      "departments": [
+        {
+          "department_id": "d330065",
+          "name": "音楽学科",
+          "academic_field_tags": [
+            "芸術・デザイン・音楽"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f330034",
+      "name": "食文化学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "人文・心理・社会・福祉",
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c330011"
+      ],
+      "departments": [
+        {
+          "department_id": "d330066",
+          "name": "食マネジメント学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "人文・心理・社会・福祉",
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d330067",
+          "name": "栄養学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "人文・心理・社会・福祉",
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f330035",
+      "name": "子ども教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c330011"
+      ],
+      "departments": [
+        {
+          "department_id": "d330068",
+          "name": "子ども教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f330036",
+      "name": "健康スポーツ教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども",
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c330011"
+      ],
+      "departments": [
+        {
+          "department_id": "d330069",
+          "name": "健康スポーツ教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども",
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g330022",
+      "name": "音楽研究科",
+      "campus_ids": [
+        "c330011"
+      ],
+      "programs": [
+        {
+          "program_id": "gp330022",
+          "name": "音楽研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c330011",
+      "name": "倉敷キャンパス",
+      "postal_code": "710-0292",
+      "prefecture": "岡山県",
+      "municipality": "倉敷市",
+      "address": "倉敷市玉島長尾3515",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f330033",
+        "f330034",
+        "f330035",
+        "f330036"
+      ],
+      "official_url": "https://www.ksu.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 700000,
+      "facility_fee": 300000,
+      "other_fees": 0,
+      "first_year_total": 1250000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 1200000,
+      "facility_fee": 620000,
+      "other_fees": 0,
+      "first_year_total": 2070000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.ksu.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a330024",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ksu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330025",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ksu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330026",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.ksu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330027",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.ksu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330028",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（社会人・帰国生・留学生等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ksu.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "栄養士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "栄養教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "小学校・幼稚園教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "中学・高校教諭一種（音楽・保健体育）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.0,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "沿革",
+      "url": "https://www.ksu.ac.jp/about/history",
+      "publisher": "くらしき作陽大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "教育情報の公開",
+      "url": "https://www.ksu.ac.jp/about/disclosure/publishing",
+      "publisher": "くらしき作陽大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "2025年度進路状況",
+      "url": "https://www.ksu.ac.jp/wp-content/uploads/2026/09/2026shinro_ce.pdf",
+      "publisher": "くらしき作陽大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "栄養学科",
+      "url": "https://www.ksu.ac.jp/food_culture/dietetics",
+      "publisher": "くらしき作陽大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers"
+    ],
+    "notes": "子ども教育学科就職率98.0%（99/101）、全学合算未確認。"
+  }
+}

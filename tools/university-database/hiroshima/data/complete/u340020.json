@@ -1,0 +1,406 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u340020",
+  "id": "u340020",
+  "name": "広島都市学園大学",
+  "name_kana": "ひろしまとしがくえんだいがく",
+  "name_en": "Hiroshima Cosmopolitan University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "広島県",
+  "municipality": "広島市南区",
+  "operator": "学校法人古沢学園",
+  "founded_year": 2009,
+  "opened_year": 2009,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "健康科学（看護・リハ）・子ども教育の2学部体制。第61回作業療法士国家試験100%。",
+  "official_url": "https://www.hcu.ac.jp/",
+  "admissions_url": "https://www.hcu.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども",
+    "スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f340072",
+      "name": "健康科学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c340027"
+      ],
+      "departments": [
+        {
+          "department_id": "d340142",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d340143",
+          "name": "リハビリテーション学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f340073",
+      "name": "子ども教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c340027"
+      ],
+      "departments": [
+        {
+          "department_id": "d340144",
+          "name": "子ども教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g340047",
+      "name": "保健学研究科",
+      "campus_ids": [
+        "c340027"
+      ],
+      "programs": [
+        {
+          "program_id": "gp340047",
+          "name": "保健学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c340027",
+      "name": "宇品キャンパス",
+      "postal_code": "734-0014",
+      "prefecture": "広島県",
+      "municipality": "広島市南区",
+      "address": "広島市南区宇品西5-13-18",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f340072",
+        "f340073"
+      ],
+      "official_url": "https://www.hcu.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c340028",
+      "name": "西風新都キャンパス",
+      "postal_code": "731-3166",
+      "prefecture": "広島県",
+      "municipality": "広島市安佐南区",
+      "address": "広島市安佐南区大塚東3-2-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.hcu.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 1400000,
+      "facility_fee": 200000,
+      "other_fees": 0,
+      "first_year_total": 1850000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1240000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.hcu.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a340076",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hcu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340077",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hcu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340078",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.hcu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340079",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.hcu.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "理学療法士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "作業療法士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "言語聴覚士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "小学校教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "幼稚園教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 95.4,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "理学療法士国家試験（第61回）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 98.1,
+        "source_id": "src001"
+      },
+      {
+        "name": "作業療法士国家試験（第61回）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "看護学科学納金",
+      "url": "https://www.hcu.ac.jp/subjects/kango/",
+      "publisher": "広島都市学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "卒業者状況PDF",
+      "url": "https://www.hcu.ac.jp/guide/education/sotugyosya.pdf",
+      "publisher": "広島都市学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "第61回国試",
+      "url": "https://www.hcu.ac.jp/8486/",
+      "publisher": "広島都市学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "academics",
+      "campuses",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "basic",
+      "tuition",
+      "careers"
+    ],
+    "notes": "一次情報に基づき収録。未確認項目はnull/[]。"
+  }
+}

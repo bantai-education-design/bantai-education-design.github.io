@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u330017",
+  "id": "u330017",
+  "name": "岡山医療専門職大学",
+  "name_kana": "おかやまいりょうせんもんしょくだいがく",
+  "name_en": "Okayama Healthcare Professional University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岡山県",
+  "municipality": "岡山市北区",
+  "operator": "学校法人本山学園",
+  "founded_year": 2020,
+  "opened_year": 2020,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2020年開学の医療系専門職大学。理学療法・作業療法の2学科を設置。",
+  "official_url": "https://opu.ac.jp/",
+  "admissions_url": "https://opu.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 215,
+    "graduate": 0,
+    "other": 0,
+    "total": 215,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f330066",
+      "name": "健康科学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "経済・経営・法・政治",
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c330021"
+      ],
+      "departments": [
+        {
+          "department_id": "d330124",
+          "name": "理学療法学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "経済・経営・法・政治",
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d330125",
+          "name": "作業療法学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "経済・経営・法・政治",
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c330021",
+      "name": "岡山キャンパス",
+      "postal_code": "700-0913",
+      "prefecture": "岡山県",
+      "municipality": "岡山市北区",
+      "address": "岡山市北区大供3-2-18",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f330066"
+      ],
+      "official_url": "https://opu.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2025,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 900000,
+      "facility_fee": 300000,
+      "other_fees": 0,
+      "first_year_total": 1400000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://opu.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a330065",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://opu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330066",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://opu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330067",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://opu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330068",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://opu.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "理学療法士受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "作業療法士受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.3,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "理学療法士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 95.2,
+        "source_id": "src001"
+      },
+      {
+        "name": "作業療法士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 90.9,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "入試情報（2027年度）",
+      "url": "https://opu.ac.jp/admission/",
+      "publisher": "岡山医療専門職大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "令和7年度卒は卒業59名中就職58名（PT 48/48、OT 10/11）。"
+  }
+}

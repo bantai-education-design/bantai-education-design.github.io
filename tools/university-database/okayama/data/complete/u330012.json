@@ -1,0 +1,391 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u330012",
+  "id": "u330012",
+  "name": "山陽学園大学",
+  "name_kana": "さんようがくえんだいがく",
+  "name_en": "Sanyo Gakuen University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岡山県",
+  "municipality": "岡山市中区",
+  "operator": "学校法人山陽学園",
+  "founded_year": 1994,
+  "opened_year": 1994,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "総合人間・地域経営（2027年度名称変更予定）・看護の3学部。令和7年度学部就職率100.0%（142/142名）。",
+  "official_url": "https://www.sguc.ac.jp/",
+  "admissions_url": "https://www.sguc.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "経済・経営・法・政治",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f330052",
+      "name": "総合人間学部",
+      "academic_field_tags": [
+        "国際・語学",
+        "人文・心理・社会・福祉",
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c330016"
+      ],
+      "departments": [
+        {
+          "department_id": "d330102",
+          "name": "言語文化学科",
+          "academic_field_tags": [
+            "国際・語学",
+            "人文・心理・社会・福祉",
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d330103",
+          "name": "ビジネス心理学科",
+          "academic_field_tags": [
+            "国際・語学",
+            "人文・心理・社会・福祉",
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f330053",
+      "name": "地域経営学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c330016"
+      ],
+      "departments": [
+        {
+          "department_id": "d330104",
+          "name": "地域経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f330054",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c330016"
+      ],
+      "departments": [
+        {
+          "department_id": "d330105",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g330032",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c330016"
+      ],
+      "programs": [
+        {
+          "program_id": "gp330032",
+          "name": "看護学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c330016",
+      "name": "岡山キャンパス",
+      "postal_code": "703-8501",
+      "prefecture": "岡山県",
+      "municipality": "岡山市中区",
+      "address": "岡山市中区平井1-14-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f330052",
+        "f330053",
+        "f330054"
+      ],
+      "official_url": "https://www.sguc.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1280000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1780000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.sguc.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a330044",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sguc.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330045",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sguc.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330046",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.sguc.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330047",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.sguc.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330048",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（社会人・帰国生・留学生等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sguc.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "養護教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "中学・高校教員免許",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "認定心理士",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "2027年度入学試験概要",
+      "url": "https://www.sguc.ac.jp/admission/exam/",
+      "publisher": "山陽学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "就職実績",
+      "url": "https://www.sguc.ac.jp/career/record/",
+      "publisher": "山陽学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "看護学科",
+      "url": "https://www.sguc.ac.jp/education/faculty/nursing/",
+      "publisher": "山陽学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "academics",
+      "campuses",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "basic",
+      "tuition",
+      "careers"
+    ],
+    "notes": "助産学専攻科は2026-03-31廃止。2027年度より地域マネジメント学部→地域経営学部へ名称変更予定。"
+  }
+}
