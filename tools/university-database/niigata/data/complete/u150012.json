@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150012",
+  "id": "u150012",
+  "name": "新潟経営大学",
+  "name_kana": "にいがたけいえいだいがく",
+  "name_en": "Niigata University of Management",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "加茂市",
+  "operator": "学校法人加茂暁星学園",
+  "founded_year": 1920,
+  "opened_year": 1994,
+  "founder": "学校法人加茂暁星学園",
+  "philosophy": "業学一如",
+  "mission": "地域経済とスポーツ・ビジネスを支える実践的人材を育成する。",
+  "history_summary": "1920年加茂朝学校創立を源流とし、1994年4月公私協力方式で開学。旧観光経営学部は2025年4月廃止。",
+  "feature_summary": "経営情報学科とスポーツマネジメント学科の2学科体制で公認会計士・税理士やスポーツ指導者を養成。令和7年度就職率99.0%。",
+  "official_url": "https://www.niigataum.ac.jp/",
+  "admissions_url": "https://www.niigataum.ac.jp/examinee/admission/",
+  "application_guidelines_url": "https://www.niigataum.ac.jp/examinee/admission/",
+  "brochure_request_url": "https://www.niigataum.ac.jp/request/",
+  "open_campus_url": "https://www.niigataum.ac.jp/examinee/opencampus/",
+  "student_counts": {
+    "undergraduate": 717,
+    "graduate": 0,
+    "other": 0,
+    "total": 717,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "スポーツ・健康",
+    "情報・AI・工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f151201",
+      "name": "経営情報学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c151201"
+      ],
+      "departments": [
+        {
+          "department_id": "d151201",
+          "name": "経営情報学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d151202",
+          "name": "スポーツマネジメント学科",
+          "academic_field_tags": [
+            "スポーツ・健康",
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c151201",
+      "name": "加茂キャンパス",
+      "postal_code": "959-1321",
+      "prefecture": "新潟県",
+      "municipality": "加茂市",
+      "address": "新潟県加茂市希望ヶ丘2909-2",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "加茂駅",
+          "line": "JR信越本線",
+          "access": "JR加茂駅よりスクールバス約8分（徒歩30分）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f151201"
+      ],
+      "official_url": "https://www.niigataum.ac.jp/access/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2025,
+      "faculty_id": "f151201",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 670000,
+      "facility_fee": 250000,
+      "other_fees": 144660,
+      "first_year_total": 1264660,
+      "currency": "JPY",
+      "as_of": "2025-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.niigataum.ac.jp/examinee/admission/",
+    "application_guidelines_url": "https://www.niigataum.ac.jp/examinee/admission/",
+    "admissions_url": "https://www.niigataum.ac.jp/examinee/admission/",
+    "methods": [
+      {
+        "method_id": "a151201",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.niigataum.ac.jp/examinee/admission/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151202",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（公募・スポーツ）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.niigataum.ac.jp/examinee/admission/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151203",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（学力総合）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.niigataum.ac.jp/examinee/admission/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151204",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "一般選抜（共通テスト利用）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.niigataum.ac.jp/examinee/admission/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "高等学校教諭一種免許状（商業・情報）ほか星槎大学併修による各種教員免許",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.0,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 1.8,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "情報公開・教職課程 | 新潟経営大学",
+      "url": "https://www.niigataum.ac.jp/guidance/disclosure/",
+      "publisher": "学校法人加茂暁星学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数（2026年5月1日現在PDF） | 新潟経営大学",
+      "url": "https://www.niigataum.ac.jp/wp-content/uploads/2026/06/disclosure2-2-3.pdf",
+      "publisher": "学校法人加茂暁星学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "交通アクセス | 新潟経営大学",
+      "url": "https://www.niigataum.ac.jp/access/",
+      "publisher": "学校法人加茂暁星学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "学費・奨学金 | 新潟経営大学",
+      "url": "https://www.niigataum.ac.jp/examinee/expenses/",
+      "publisher": "学校法人加茂暁星学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "2027年度入試情報 | 新潟経営大学",
+      "url": "https://www.niigataum.ac.jp/examinee/admission/",
+      "publisher": "学校法人加茂暁星学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "令和7年度 進路状況PDF | 新潟経営大学",
+      "url": "https://www.niigataum.ac.jp/wp-content/uploads/2026/05/8678dfb3bf6fc63c1b4f18b256748f16.pdf",
+      "publisher": "学校法人加茂暁星学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115310105140。大学院なし（[]確認済）。other_fees=144,660円は維持費70,000円＋実験実習費50,000円＋諸経費24,660円。"
+  }
+}

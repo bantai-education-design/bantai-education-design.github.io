@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中部8県の139大学 | Ban.Tai 全国大学データベース</title>
+<meta name="description" content="新潟県・富山県・石川県・福井県・長野県・岐阜県・静岡県・愛知県の139大学を、興味・分野・地域・設置区分・取得可能資格・学費から探せるBan.Tai全国大学データベース。特色、学部構成、学生数、最寄り駅、入試情報、Google Mapsを比較できます。">
+<link rel="icon" type="image/png" href="/assets/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tokyo/assets/prototype.css">
+<link rel="stylesheet" href="../tokyo/assets/tokyo.css">
+<link rel="stylesheet" href="../tokyo/assets/tokyo-v2.css">
+<link rel="stylesheet" href="../tokyo/assets/favorites.css">
+<link rel="stylesheet" href="../tokyo/assets/ai-card-images.css">
+<link rel="stylesheet" href="../tokyo/assets/tokyo-gui-stage2.css">
+<link rel="stylesheet" href="../tokyo/assets/tokyo-card-themes.css">
+<link rel="stylesheet" href="../tokyo/assets/reference-rebuild.css">
+<link rel="stylesheet" href="../tokyo/assets/mobile-hero-fix.css">
+<link rel="stylesheet" href="../tokyo/assets/search-type-filter.css">
+<link rel="stylesheet" href="../tokyo/assets/card-finish.css">
+<link rel="stylesheet" href="../tokyo/assets/mobile-search-visibility.css">
+<link rel="stylesheet" href="../assets/db-nav.css?v=20261108">
+<link rel="stylesheet" href="../north/assets/north-theme.css">
+<link rel="stylesheet" href="assets/chubu-theme.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
+  <script>
+    (function() {
+      try {
+        var url = new URL(window.location.href);
+        var adminParam = url.searchParams.get('bantai_admin');
+        if (adminParam === 'true') {
+          localStorage.setItem('bantai_admin', 'true');
+        } else if (adminParam === 'clear') {
+          localStorage.removeItem('bantai_admin');
+        }
+        if (adminParam !== null) {
+          url.searchParams.delete('bantai_admin');
+          var cleanSearch = url.searchParams.toString();
+          var newUrl = url.pathname + (cleanSearch ? '?' + cleanSearch : '') + url.hash;
+          window.history.replaceState(null, '', newUrl);
+        }
+      } catch (e) {}
+
+      var isLocal = window.location.hostname === 'localhost' ||
+                    window.location.hostname === '127.0.0.1' ||
+                    window.location.protocol === 'file:';
+      var isExcluded = false;
+      try {
+        isExcluded = localStorage.getItem('bantai_admin') === 'true';
+      } catch (e) {}
+
+      if (isLocal || isExcluded) {
+        window['ga-disable-G-KPGJ0R2KXR'] = true;
+      }
+    })();
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KPGJ0R2KXR');
+  </script>
+  <script src="/assets/js/analytics-events.js" defer></script>
+</head>
+<body>
+<header class="site-header dbnav-host">
+  <div class="header-inner">
+    <a class="brand" href="/"><span class="brand-title">Ban.Tai Education Design</span></a>
+    <button class="header-fav" type="button" aria-label="お気に入り大学 0校">♡ お気に入り <span class="fav-count">0</span></button>
+  </div>
+</header>
+<nav class="dbnav" aria-label="全国大学データベースのメニュー">
+  <div class="dbnav-inner">
+    <a class="dbnav-home" href="/">⌂ ホーム</a>
+    <a href="/tools/university-database/">大学DBトップ</a>
+    <a href="/tools/university-database/tokyo/">関東（272校）</a>
+    <a href="/tools/university-database/north/">北海道・東北（92校）</a>
+    <a href="/tools/university-database/chubu/" aria-current="page">中部（139校）</a>
+    <a href="/tools/university-database/osaka/">大阪府（23校）</a>
+    <a href="/tools/university-database/ekiden/">大学駅伝</a>
+    <a class="dbnav-sub" href="#fairness">掲載方針</a>
+  </div>
+</nav>
+
+<main>
+  <section class="hero tokyo-hero north-hero chubu-hero">
+    <div class="tokyo-hero-grid">
+      <div class="hero-main-v2">
+        <div class="hero-copy" data-hero-badge="🏫 新潟・富山・石川・福井・長野・岐阜・静岡・愛知 139大学収録（新潟22・富山5・石川14・福井6・長野11・岐阜14・静岡14・愛知53）">
+          <h1>未来の自分に出会える<br><em>大学を探す。</em></h1>
+          <p>新潟県・富山県・石川県・福井県・長野県・岐阜県・静岡県・愛知県の139大学を、学びたいこと・地域・設置区分・学費・資格・最寄り駅から探せるデータベースです。<br>大学公式情報や公的資料を優先し、関東版・北海道・東北版と同じ基準で比較しやすい形に整理しています。</p>
+        </div>
+      </div>
+      <aside class="hero-side-v2"></aside>
+    </div>
+  </section>
+
+  <nav class="ref-journey" aria-label="大学の探し方">
+    <a class="ref-step" href="#discover"><span class="ref-num">1</span><span class="ref-icon" aria-hidden="true">🔎</span><span><strong>興味から探す</strong><small>学問分野やキーワードから大学を見つける</small></span></a>
+    <a class="ref-step" href="#search"><span class="ref-num">2</span><span class="ref-icon" aria-hidden="true">▽</span><span><strong>条件で絞る</strong><small>県・設置区分・分野・資格で絞り込む</small></span></a>
+    <a class="ref-step" href="#tokyo-grid"><span class="ref-num">3</span><span class="ref-icon" aria-hidden="true">🏫</span><span><strong>大学を詳しく見る</strong><small>特色や学部・学費・入試情報など詳細をチェック</small></span></a>
+    <a class="ref-step" href="#compare"><span class="ref-num">4</span><span class="ref-icon" aria-hidden="true">⚖</span><span><strong>候補を比較する</strong><small>気になる大学を比較して自分に合う大学を選ぶ</small></span></a>
+  </nav>
+
+  <section id="discover" class="section discover-section">
+    <div class="section-heading">
+      <div>
+        <span class="section-kicker">DISCOVER</span>
+        <h2>興味のある分野から探す</h2>
+        <p>大学名が決まっていなくても、気になる分野を入口にできます。</p>
+      </div>
+    </div>
+    <div class="discovery-grid">
+      <button class="discovery-card discovery-card-ai" type="button" data-field="tech"><span class="discovery-icon" aria-hidden="true">⌘</span><small>TECH &amp; AI</small><strong>情報・AI・工学</strong></button>
+      <button class="discovery-card discovery-card-life" type="button" data-field="health"><span class="discovery-icon" aria-hidden="true">♡</span><small>LIFE</small><strong>医療・看護・薬・保健</strong></button>
+      <button class="discovery-card discovery-card-human" type="button" data-field="human_soc"><span class="discovery-icon" aria-hidden="true">▣</span><small>HUMAN</small><strong>人文・心理・社会・福祉</strong></button>
+      <button class="discovery-card discovery-card-teach" type="button" data-field="edu"><span class="discovery-icon" aria-hidden="true">♙</span><small>EDUCATION</small><strong>教育・保育・子ども</strong></button>
+      <button class="discovery-card discovery-card-create" type="button" data-field="arts"><span class="discovery-icon" aria-hidden="true">✦</span><small>CREATE</small><strong>芸術・デザイン・音楽</strong></button>
+      <button class="discovery-card discovery-card-global" type="button" data-field="global"><span class="discovery-icon" aria-hidden="true">◎</span><small>GLOBAL</small><strong>国際・語学</strong></button>
+    </div>
+  </section>
+
+  <section class="ref-summary ref-summary-two" aria-label="大学データベース概要">
+    <div class="ref-panel">
+      <h3>データの特徴</h3>
+      <div class="ref-feature-list">
+        <span>公的資料・大学公式情報を優先し、一次資料の出典を明記</span>
+        <span>関東版・北海道・東北版と統一されたフォーマットで学部・学費・入試・資格を比較</span>
+        <span>未確認項目を推測で補完せず、確認状況を明確に表示</span>
+      </div>
+    </div>
+    <div class="ref-panel">
+      <h3>収録エリア：新潟・富山・石川・福井・長野・岐阜・静岡・愛知</h3>
+      <div class="ref-area">
+        <div class="ref-area-list" id="ref-area-list">
+          <button type="button" class="ref-area-row" data-area-pref="新潟県"><span class="ref-area-name">📍 新潟県</span><b class="ref-area-num">22</b><small class="ref-area-breakdown">国立3・公立4・私立15</small></button>
+          <button type="button" class="ref-area-row" data-area-pref="富山県"><span class="ref-area-name">📍 富山県</span><b class="ref-area-num">5</b><small class="ref-area-breakdown">国立1・公立1・私立3</small></button>
+          <button type="button" class="ref-area-row" data-area-pref="石川県"><span class="ref-area-name">📍 石川県</span><b class="ref-area-num">14</b><small class="ref-area-breakdown">国立2・公立4・私立8</small></button>
+          <button type="button" class="ref-area-row" data-area-pref="福井県"><span class="ref-area-name">📍 福井県</span><b class="ref-area-num">6</b><small class="ref-area-breakdown">国立1・公立2・私立3</small></button>
+          <button type="button" class="ref-area-row" data-area-pref="長野県"><span class="ref-area-name">📍 長野県</span><b class="ref-area-num">11</b><small class="ref-area-breakdown">国立1・公立4・私立6</small></button>
+          <button type="button" class="ref-area-row" data-area-pref="岐阜県"><span class="ref-area-name">📍 岐阜県</span><b class="ref-area-num">14</b><small class="ref-area-breakdown">国立1・公立3・私立10</small></button>
+          <button type="button" class="ref-area-row" data-area-pref="静岡県"><span class="ref-area-name">📍 静岡県</span><b class="ref-area-num">14</b><small class="ref-area-breakdown">国立2・公立4・私立8</small></button>
+          <button type="button" class="ref-area-row" data-area-pref="愛知県"><span class="ref-area-name">📍 愛知県</span><b class="ref-area-num">53</b><small class="ref-area-breakdown">国立4・公立3・私立46</small></button>
+        </div>
+        <div class="ref-area-total">合計 <strong id="ref-area-total-num">139</strong> 大学</div>
+      </div>
+      <a class="ref-area-button" href="#search">大学を検索・絞り込む ›</a>
+    </div>
+  </section>
+
+  <div class="ref-notice">ⓘ 新潟県・富山県・石川県・福井県・長野県・岐阜県・静岡県・愛知県の139大学を公開中です。大学情報は更新される場合があります。出願・入試の最新情報は各大学の公式情報もご確認ください。</div>
+
+  <section id="guided-discovery" class="section guided-section" aria-label="5つの質問から大学を探す案内">
+    <div class="guided-shell">
+      <div class="guided-head">
+        <div>
+          <span class="section-kicker">GUIDED DISCOVERY</span>
+          <h2>大学名が決まっていない方へ：5つの質問から探す</h2>
+          <p>学びたい分野・取りたい資格・通える地域・設置区分や公式導線・大学規模を選ぶと、登録済みの事実データだけで候補を案内します。</p>
+        </div>
+        <button type="button" id="guided-toggle-btn" class="guided-toggle-btn" aria-expanded="false" aria-controls="guided-body">案内フォームを開く</button>
+      </div>
+      <div id="guided-body" class="guided-body" hidden>
+        <div class="guided-grid">
+          <div class="guided-q">
+            <span class="guided-q-no">Q1</span>
+            <label class="guided-q-title" for="guided-field">何を学びたいですか？</label>
+            <select id="guided-field" class="guided-select">
+              <option value="all">まだ決まっていない（すべて）</option>
+              <option value="tech">情報・AI・工学</option>
+              <option value="health">医療・看護・薬・保健</option>
+              <option value="law_econ">経済・経営・法・政治</option>
+              <option value="human_soc">人文・心理・社会・福祉</option>
+              <option value="edu">教育・保育・子ども</option>
+              <option value="global">国際・語学</option>
+              <option value="arts">芸術・デザイン・音楽</option>
+              <option value="sci_agri">理学・農学・環境・食</option>
+              <option value="sports">スポーツ・健康</option>
+            </select>
+          </div>
+          <div class="guided-q">
+            <span class="guided-q-no">Q2</span>
+            <label class="guided-q-title" for="guided-qual">取りたい資格・免許はありますか？</label>
+            <select id="guided-qual" class="guided-select">
+              <option value="">指定しない</option>
+            </select>
+          </div>
+          <div class="guided-q">
+            <span class="guided-q-no">Q3</span>
+            <label class="guided-q-title" for="guided-pref">通える地域はどこですか？</label>
+            <select id="guided-pref" class="guided-select">
+              <option value="all">指定しない（8県すべて）</option>
+              <option value="新潟県">新潟県</option>
+              <option value="富山県">富山県</option>
+              <option value="石川県">石川県</option>
+              <option value="福井県">福井県</option>
+              <option value="長野県">長野県</option>
+              <option value="岐阜県">岐阜県</option>
+              <option value="静岡県">静岡県</option>
+              <option value="愛知県">愛知県</option>
+            </select>
+            <label class="guided-check"><input type="checkbox" id="guided-campus" disabled><span>他県本部でも、その県にキャンパスがある大学を含める</span></label>
+          </div>
+          <div class="guided-q">
+            <span class="guided-q-no">Q4</span>
+            <label class="guided-q-title" for="guided-type">設置区分・確認済み公式導線</label>
+            <div class="guided-pair">
+              <select id="guided-type" class="guided-select" aria-label="設置区分">
+                <option value="all">国公私立すべて</option>
+                <option value="national">国立</option>
+                <option value="public">公立</option>
+                <option value="private">私立</option>
+              </select>
+              <select id="guided-adm" class="guided-select" aria-label="入試・イベント導線">
+                <option value="all">導線条件なし</option>
+                <option value="guidelines">募集要項URL確認済み</option>
+                <option value="web">Web出願URL確認済み</option>
+                <option value="opencampus">オープンキャンパスURL確認済み</option>
+              </select>
+            </div>
+          </div>
+          <div class="guided-q">
+            <span class="guided-q-no">Q5</span>
+            <label class="guided-q-title" for="guided-scale">希望する大学規模（在籍学生数）</label>
+            <select id="guided-scale" class="guided-select">
+              <option value="all">こだわらない</option>
+              <option value="small">小規模（1,500人未満）</option>
+              <option value="medium">中規模（1,500〜4,999人）</option>
+              <option value="large">大規模（5,000人以上）</option>
+            </select>
+          </div>
+        </div>
+        <div class="guided-result-panel">
+          <div class="guided-result-head">
+            <strong id="guided-match-count" role="status" aria-live="polite">条件を選ぶと候補大学数が表示されます</strong>
+            <div class="guided-result-actions">
+              <button type="button" id="guided-reset-btn" class="btn">回答をリセット</button>
+              <button type="button" id="guided-apply-btn" class="btn primary">この条件で一覧を見る</button>
+            </div>
+          </div>
+          <div id="guided-preview-list" class="guided-preview-list"></div>
+          <p class="guided-policy-note">※ 登録済みの客観事実（分野・資格・所在地・学生数・公式導線）のみを使って候補を抽出します。適性の推測や独自の大学ランキングは行いません。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="search" class="section search-section">
+    <div class="section-heading">
+      <div>
+        <span class="section-kicker">SEARCH &amp; FILTER</span>
+        <h2>大学を検索・条件で絞り込む</h2>
+        <p>キーワード・県・設置区分・学びたい分野からすぐに絞り込めます。資格や学部・学科、キャンパス所在地は「詳しい条件」から指定できます。</p>
+      </div>
+      <div class="result-count-wrap">
+        <span class="result-count-label">該当大学数</span>
+        <strong id="tokyo-result-count" class="result-count" role="status" aria-live="polite" aria-atomic="true">読み込み中</strong>
+      </div>
+    </div>
+
+    <div class="filter-panel">
+      <div class="filter-group filter-group-keyword">
+        <label class="filter-label" for="tokyo-search-input">キーワード</label>
+        <div class="keyword-search-col">
+          <form id="tokyo-search" class="search-shell unified-search-shell" role="search">
+            <input id="tokyo-search-input" type="search" placeholder="大学名・分野・地域・最寄り駅・特色などキーワードを入力" autocomplete="off">
+            <button id="clear-query-btn" class="clear-query-btn" type="button" hidden aria-label="キーワードを消去">×</button>
+            <button type="submit">検索</button>
+          </form>
+          <div class="quick-search-row" aria-label="よく使われるキーワード">
+            <span>よく使われる語：</span>
+            <button type="button" data-query="看護">看護</button>
+            <button type="button" data-query="工学">工学</button>
+            <button type="button" data-query="教育">教育</button>
+            <button type="button" data-query="情報">情報</button>
+            <button type="button" data-query="薬学">薬学</button>
+            <button type="button" data-query="国際">国際</button>
+            <button type="button" data-query="名古屋">名古屋</button>
+            <button type="button" data-query="金沢">金沢</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label" id="pref-filter-label">県</span>
+        <div class="filter-row" id="pref-filters" role="group" aria-labelledby="pref-filter-label">
+          <button class="filter-chip active" type="button" data-pref="all">すべて</button>
+          <button class="filter-chip" type="button" data-pref="新潟県">新潟県</button>
+          <button class="filter-chip" type="button" data-pref="富山県">富山県</button>
+          <button class="filter-chip" type="button" data-pref="石川県">石川県</button>
+          <button class="filter-chip" type="button" data-pref="福井県">福井県</button>
+          <button class="filter-chip" type="button" data-pref="長野県">長野県</button>
+          <button class="filter-chip" type="button" data-pref="岐阜県">岐阜県</button>
+          <button class="filter-chip" type="button" data-pref="静岡県">静岡県</button>
+          <button class="filter-chip" type="button" data-pref="愛知県">愛知県</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label" id="type-filter-label">国立・公立・私立</span>
+        <div class="filter-row" id="type-filters" role="group" aria-labelledby="type-filter-label">
+          <button class="filter-chip active" type="button" data-type="all">すべて</button>
+          <button class="filter-chip" type="button" data-type="national">国立</button>
+          <button class="filter-chip" type="button" data-type="public">公立</button>
+          <button class="filter-chip" type="button" data-type="private">私立</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label" id="field-filter-label">学びたい分野</span>
+        <div class="filter-row" id="field-filters" role="group" aria-labelledby="field-filter-label">
+          <button class="filter-chip active" type="button" data-field-chip="all">すべて</button>
+          <button class="filter-chip" type="button" data-field-chip="tech">情報・AI・工学</button>
+          <button class="filter-chip" type="button" data-field-chip="health">医療・看護・薬・保健</button>
+          <button class="filter-chip" type="button" data-field-chip="law_econ">経済・経営・法・政治</button>
+          <button class="filter-chip" type="button" data-field-chip="human_soc">人文・心理・社会・福祉</button>
+          <button class="filter-chip" type="button" data-field-chip="edu">教育・保育・子ども</button>
+          <button class="filter-chip" type="button" data-field-chip="global">国際・語学</button>
+          <button class="filter-chip" type="button" data-field-chip="arts">芸術・デザイン・音楽</button>
+          <button class="filter-chip" type="button" data-field-chip="sci_agri">理学・農学・環境・食</button>
+          <button class="filter-chip" type="button" data-field-chip="sports">スポーツ・健康</button>
+        </div>
+      </div>
+
+      <details id="advanced-filters" class="advanced-filters">
+        <summary class="advanced-filters-summary">
+          <span>詳しい条件で絞り込む（資格・学部学科・キャンパス・募集状態）</span>
+          <span id="advanced-active-count" class="advanced-active-count" hidden>0件選択中</span>
+        </summary>
+        <div class="advanced-filters-body">
+          <div class="filter-group qual-filter-group" id="qual-filter-slot">
+            <label class="filter-label" for="qual-select">取れる資格</label>
+            <select id="qual-select" class="qual-select">
+              <option value="">指定しない</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label class="filter-label" for="dept-search-input">学部・学科・研究科</label>
+            <div class="dept-input-wrap">
+              <input id="dept-search-input" class="dept-search-input" type="search" placeholder="例：工学部、看護学科、教育学部、薬学部など組織名で絞り込む" autocomplete="off">
+            </div>
+          </div>
+          <div class="filter-group" id="campus-filter-group">
+            <span class="filter-label">キャンパス所在地</span>
+            <div id="campus-filter-slot" class="campus-filter-slot">
+              <label class="campus-toggle campus-toggle-list">
+                <input type="checkbox" id="campus-toggle-input" disabled>
+                <span class="campus-toggle-text">県を選ぶと、他県本部でその県にキャンパスがある大学も含めて検索できます</span>
+                <small class="campus-toggle-count"></small>
+              </label>
+            </div>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label" id="status-filter-label">募集状態</span>
+            <div class="filter-row" id="status-filters" role="group" aria-labelledby="status-filter-label">
+              <button class="filter-chip active" type="button" data-status="all">すべて</button>
+              <button class="filter-chip" type="button" data-status="active">募集継続</button>
+              <button class="filter-chip" type="button" data-status="stopped">募集停止</button>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <div class="active-filters-bar" id="active-filters-bar" aria-label="選択中の検索条件と表示設定">
+        <div class="active-filters-list" id="active-filters-list">
+          <span class="no-active-filters">選択中の条件：なし（全139校を表示中）</span>
+        </div>
+        <div class="sort-row">
+          <div class="view-mode-switch" id="view-mode-switch" role="group" aria-label="一覧の表示形式">
+            <span class="view-mode-label">表示</span>
+            <button type="button" class="view-mode-btn active" data-view-mode="card" aria-pressed="true">詳細カード</button>
+            <button type="button" class="view-mode-btn" data-view-mode="compact" aria-pressed="false">簡潔一覧</button>
+          </div>
+          <label for="sort-select">並べ替え</label>
+          <select id="sort-select">
+            <option value="name">大学名（五十音順）</option>
+            <option value="municipality">所在地（県・市区町村順）</option>
+            <option value="type">国立・公立・私立順</option>
+            <option value="students-desc">学生数が多い順</option>
+            <option value="students-asc">学生数が少ない順</option>
+          </select>
+          <button id="clear-filters" class="btn clear-all-btn" type="button" disabled>すべての条件を解除</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="tokyo-grid" class="university-grid" aria-busy="true"></div>
+    <div id="pagination-bar" class="pagination-bar" aria-label="一覧の表示件数制御" hidden></div>
+  </section>
+
+  <section id="compare" class="section compare-section-v2">
+    <div class="compare-shell-v2">
+      <div class="compare-head-v2">
+        <div>
+          <span class="section-kicker">COMPARE</span>
+          <h2>最大4校を、同じ条件で比較。</h2>
+          <p>学びの特色・学生数・学費・所在地・学部構成・入試情報を横並びで確認します。</p>
+        </div>
+        <div class="compare-count-v2"><strong id="compare-count">0</strong> / 4校</div>
+      </div>
+      <div id="compare-items" class="compare-slots-v2">
+        <div class="compare-slot-v2">＋ 大学を追加</div>
+        <div class="compare-slot-v2">＋ 大学を追加</div>
+        <div class="compare-slot-v2">＋ 大学を追加</div>
+        <div class="compare-slot-v2">＋ 大学を追加</div>
+      </div>
+      <div class="compare-actions-v2">
+        <button id="clear-compare" class="compare-clear" type="button">すべて外す</button>
+        <button id="open-compare" class="compare-open" type="button" disabled>選んだ大学を比較する</button>
+      </div>
+      <div class="compare-guidance">⚖ 比較はランキングではありません。同じ情報項目を並べ、自分に合う大学を考えるための機能です。</div>
+    </div>
+  </section>
+
+  <section id="fairness" class="section">
+    <div class="fairness-shell">
+      <div class="fairness-icon" aria-hidden="true">⚖</div>
+      <div class="fairness-copy">
+        <span class="fairness-kicker">FAIRNESS &amp; EDITORIAL POLICY</span>
+        <h2>公平な掲載方針</h2>
+        <p>すべての大学を同一基準で掲載します。広告・提携・知名度によって通常の検索順位や掲載内容を優遇しません。</p>
+        <div class="fairness-points">
+          <span>✓ 国立・公立・私立を同一基準で掲載</span>
+          <span>✓ 独自の総合ランキングは作成しない</span>
+          <span>✓ 大学公式・公的資料など一次情報を優先</span>
+          <span>✓ 未確認情報を推測で補完しない</span>
+        </div>
+      </div>
+      <button class="policy-button" type="button" onclick="document.querySelector('#policy-dialog').showModal()">掲載規則を見る</button>
+    </div>
+  </section>
+
+  <section id="quality" class="section quality-section">
+    <div class="quality-shell">
+      <div class="quality-copy">
+        <span class="section-kicker">TRUST</span>
+        <h2>信頼できる情報を、確認できる形で。</h2>
+        <p>確認できた情報だけを掲載し、大学の公式ページへ直接つなぎます。</p>
+      </div>
+      <div class="trust-strip">
+        <div class="trust-item"><span>01</span><strong>公式根拠 <b id="quality-official">139/139</b></strong></div>
+        <div class="trust-item"><span>02</span><strong>所在地 <b id="quality-location">139/139</b></strong><small id="quality-address">本部所在地を確認 139/139校。</small></div>
+        <div class="trust-item"><span>03</span><strong>入試導線 <b id="quality-admissions">139/139</b></strong></div>
+        <div class="trust-item"><span>04</span><strong>公開完成 <b id="quality-complete">139/139</b></strong></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="compare-dialog" class="compare-dialog">
+  <div class="compare-dialog-inner">
+    <button class="compare-dialog-close" type="button" aria-label="比較ウィンドウを閉じる" onclick="this.closest('dialog').close()">×</button>
+    <h2>選んだ大学を比較</h2>
+    <div id="compare-table-wrap" class="compare-table-wrap"></div>
+  </div>
+</dialog>
+
+<dialog id="policy-dialog" class="policy-dialog">
+  <div class="policy-inner">
+    <button class="policy-close" type="button" aria-label="掲載規則を閉じる" onclick="this.closest('dialog').close()">×</button>
+    <h2>掲載規則・編集方針</h2>
+    <ol class="policy-list">
+      <li><strong>同一基準で掲載</strong><span>国立・公立・私立を同じ情報項目と確認基準で扱います。</span></li>
+      <li><strong>ランキング化しない</strong><span>Ban.Tai独自の総合順位や優劣評価は作成しません。</span></li>
+      <li><strong>一次情報優先</strong><span>大学公式サイト・公的資料などを優先します。</span></li>
+      <li><strong>推測で補完しない</strong><span>確認できない項目を推測で埋めません。</span></li>
+    </ol>
+  </div>
+</dialog>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <strong>Ban.Tai Education Design</strong>
+    <span>中部8県の139大学 · 全国大学データベース</span>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+<script src="/assets/js/external-links.js?v=20261130" defer></script>
+</body>
+</html>

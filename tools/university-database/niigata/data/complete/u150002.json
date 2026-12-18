@@ -1,0 +1,300 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150002",
+  "id": "u150002",
+  "name": "長岡技術科学大学",
+  "name_kana": "ながおかぎじゅつかがくだいがく",
+  "name_en": "Nagaoka University of Technology",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "長岡市",
+  "operator": "国立大学法人長岡技術科学大学",
+  "founded_year": 1976,
+  "opened_year": 1976,
+  "founder": "国",
+  "philosophy": "VOS（Vitality・Originality・Services）",
+  "mission": "実践的・創造的能力を備えた指導的技術者を育成する。",
+  "history_summary": "1976年10月1日開学（1978年4月第1回学部入学式）。高専卒業生等の第3年次編入学と大学院一貫教育を軸に発展。",
+  "feature_summary": "高等専門学校からの第3年次編入学を主軸とし、学部4年次の約5ヶ月間の実務訓練（長期インターンシップ）と高い大学院進学率を誇る国立工科系大学。",
+  "official_url": "https://www.nagaokaut.ac.jp/",
+  "admissions_url": "https://www.nagaokaut.ac.jp/admissions/exam/index.html",
+  "application_guidelines_url": "https://www.nagaokaut.ac.jp/admissions/exam/index.html",
+  "brochure_request_url": "https://www.nagaokaut.ac.jp/admissions/request-information/index.html",
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1151,
+    "graduate": 1120,
+    "other": 0,
+    "total": 2271,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "情報・AI・工学",
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f150201",
+      "name": "工学部",
+      "academic_field_tags": [
+        "情報・AI・工学",
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c150201"
+      ],
+      "departments": [
+        {
+          "department_id": "d150201",
+          "name": "工学課程（機械・電気電子情報・情報経営・物質生物・環境社会基盤・量子原子力・システム安全）",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g150201",
+      "name": "工学研究科",
+      "campus_ids": [
+        "c150201"
+      ],
+      "programs": [
+        {
+          "program_id": "gp150201",
+          "name": "工学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp150202",
+          "name": "技術科学イノベーション専攻（5年一貫制博士課程）",
+          "course_type": "integrated",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp150203",
+          "name": "先端工学専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c150201",
+      "name": "長岡キャンパス",
+      "postal_code": "940-2188",
+      "prefecture": "新潟県",
+      "municipality": "長岡市",
+      "address": "新潟県長岡市上富岡町1603-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "長岡駅",
+          "line": "JR上越新幹線・信越本線",
+          "access": "JR長岡駅大手（西）口7番線からバス「技大前」行き約30分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f150201"
+      ],
+      "official_url": "https://www.nagaokaut.ac.jp/access/index.html",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.nagaokaut.ac.jp/admissions/exam/index.html",
+    "admissions_url": "https://www.nagaokaut.ac.jp/admissions/exam/index.html",
+    "methods": [
+      {
+        "method_id": "a150201",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（学部1年・共通テスト利用等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.nagaokaut.ac.jp/admissions/exam/index.html",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a150202",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜・高専等第3年次編入学推薦",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nagaokaut.ac.jp/admissions/exam/index.html",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a150203",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "第3年次編入学学力選抜・大学院入試",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nagaokaut.ac.jp/admissions/exam/index.html",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "高等学校教諭一種免許状（工業・数学・理科・情報等）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 88.3,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "入学試験情報・学部大学院構成 | 長岡技術科学大学",
+      "url": "https://www.nagaokaut.ac.jp/admissions/exam/index.html",
+      "publisher": "国立大学法人長岡技術科学大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数（2026年5月1日現在） | 長岡技術科学大学",
+      "url": "https://www.nagaokaut.ac.jp/outline/info/number/index.html",
+      "publisher": "国立大学法人長岡技術科学大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "交通アクセス | 長岡技術科学大学",
+      "url": "https://www.nagaokaut.ac.jp/access/index.html",
+      "publisher": "国立大学法人長岡技術科学大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入学料・授業料等 | 長岡技術科学大学",
+      "url": "https://www.nagaokaut.ac.jp/admissions/tuition/index.html",
+      "publisher": "国立大学法人長岡技術科学大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "令和7年度 進路・就職状況 | 長岡技術科学大学",
+      "url": "https://www.nagaokaut.ac.jp/student/career/status/index.html",
+      "publisher": "国立大学法人長岡技術科学大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "歴史・沿革 | 長岡技術科学大学",
+      "url": "https://www.nagaokaut.ac.jp/outline/info/history/index.html",
+      "publisher": "国立大学法人長岡技術科学大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115110105055。令和7年度学部卒業者471名中416名（88.3%）が大学院進学、修士修了者373名中327名が就職。就職希望者ベースの学部就職率%表記は未公表のためemployment_rate=null。"
+  }
+}

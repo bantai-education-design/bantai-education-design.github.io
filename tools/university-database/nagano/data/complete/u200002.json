@@ -1,0 +1,395 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u200002",
+  "id": "u200002",
+  "name": "長野県立大学",
+  "name_kana": "ながのけんりつだいがく",
+  "name_en": "The University of Nagano",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "長野県",
+  "municipality": "長野市",
+  "operator": "公立大学法人長野県立大学",
+  "founded_year": 1929,
+  "opened_year": 2018,
+  "founder": "三隅隆司（学長）",
+  "philosophy": "信州から世界へ、未来を切り拓くグローバルリーダーと地域イノベーターを育成する。",
+  "mission": "全寮制と海外プログラム・徹底した少人数教育により、課題解決力と実践的英語力を備えた人材を輩出する。",
+  "history_summary": "1929年設立の長野県女子専門学校、1950年開学の長野県短期大学を前身とし、2018年4月に4年制公立大学として開学。2022年以降大学院2研究科を設置。",
+  "feature_summary": "1年次全寮制（後町キャンパス・象山寮）や2年次全員海外プログラムを特色とする公立大学。2学部3学科・2研究科を擁し、就職決定率99.6%、管理栄養士国家試験合格率86.2%を誇る。",
+  "official_url": "https://www.u-nagano.ac.jp/",
+  "admissions_url": "https://www.u-nagano.ac.jp/admissions/overview/ad_schedule/",
+  "application_guidelines_url": "https://www.u-nagano.ac.jp/admissions/overview/ad_schedule/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1040,
+    "graduate": 36,
+    "other": 6,
+    "total": 1082,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "国際・外国語",
+    "法・政治・経済・経営",
+    "生活・栄養・家政",
+    "教育・心理"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f208009",
+      "name": "グローバルマネジメント学部",
+      "academic_field_tags": [
+        "国際・外国語",
+        "法・政治・経済・経営"
+      ],
+      "campus_ids": [
+        "c208006"
+      ],
+      "departments": [
+        {
+          "department_id": "d208015",
+          "name": "グローバルマネジメント学科",
+          "academic_field_tags": [
+            "国際・外国語",
+            "法・政治・経済・経営"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f208010",
+      "name": "健康発達学部",
+      "academic_field_tags": [
+        "生活・栄養・家政",
+        "教育・心理"
+      ],
+      "campus_ids": [
+        "c208006"
+      ],
+      "departments": [
+        {
+          "department_id": "d208016",
+          "name": "食健康学科",
+          "academic_field_tags": [
+            "生活・栄養・家政"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d208017",
+          "name": "こども学科",
+          "academic_field_tags": [
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g208006",
+      "name": "ソーシャル・イノベーション研究科",
+      "campus_ids": [
+        "c208006"
+      ],
+      "programs": [
+        {
+          "program_id": "gp208006",
+          "name": "ソーシャル・イノベーション専攻（専門職学位課程）",
+          "course_type": "professional",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g208007",
+      "name": "健康栄養科学研究科",
+      "campus_ids": [
+        "c208006"
+      ],
+      "programs": [
+        {
+          "program_id": "gp208007",
+          "name": "健康栄養科学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c208006",
+      "name": "三輪キャンパス",
+      "postal_code": "380-8525",
+      "prefecture": "長野県",
+      "municipality": "長野市",
+      "address": "長野県長野市三輪8-49-7",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "本郷",
+          "line": "長野電鉄長野線",
+          "access": "長野電鉄「本郷」駅より徒歩約10分",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [
+        "f208009",
+        "f208010"
+      ],
+      "official_url": "https://www.u-nagano.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c208007",
+      "name": "後町キャンパス（象山寮）",
+      "postal_code": "380-0845",
+      "prefecture": "長野県",
+      "municipality": "長野市",
+      "address": "長野県長野市南長野西後町614-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "権堂",
+          "line": "長野電鉄長野線",
+          "access": "長野電鉄「権堂」駅より徒歩約8分（1年次全寮制拠点）",
+          "walk_minutes": 8
+        }
+      ],
+      "faculty_ids": [],
+      "official_url": "https://www.u-nagano.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 141000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 676800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 423000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 958800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.u-nagano.ac.jp/admissions/overview/ad_schedule/",
+    "application_guidelines_url": "https://www.u-nagano.ac.jp/admissions/overview/ad_schedule/",
+    "admissions_url": "https://www.u-nagano.ac.jp/admissions/overview/ad_schedule/",
+    "methods": [
+      {
+        "method_id": "a208005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・中期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.u-nagano.ac.jp/admissions/overview/ad_schedule/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a208006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u-nagano.ac.jp/admissions/overview/ad_schedule/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a208007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u-nagano.ac.jp/admissions/overview/ad_schedule/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a208008",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（社会人・帰国生徒・外国人留学生）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u-nagano.ac.jp/admissions/overview/ad_schedule/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士国家試験受験資格・栄養士免許",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "小学校教諭一種・幼稚園教諭一種免許状・保育士資格",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.6,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "管理栄養士国家試験",
+        "year": 2026,
+        "examinees": 29,
+        "passers": 25,
+        "pass_rate": 86.2,
+        "source_id": "src005"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "長野県立大学 公式サイト",
+      "url": "https://www.u-nagano.ac.jp/",
+      "publisher": "公立大学法人長野県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "長野県立大学 教員数・学生数（2026年5月1日現在）",
+      "url": "https://www.u-nagano.ac.jp/media/20261008_kyouinsu_gakuseisu.pdf",
+      "publisher": "公立大学法人長野県立大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "長野県立大学 学費・奨学金",
+      "url": "https://www.u-nagano.ac.jp/campuslife/tuition/",
+      "publisher": "公立大学法人長野県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "長野県立大学 入試日程・概要",
+      "url": "https://www.u-nagano.ac.jp/admissions/overview/ad_schedule/",
+      "publisher": "公立大学法人長野県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "長野県立大学 令和7年度進捗報告書（就職・国家試験）",
+      "url": "https://www.u-nagano.ac.jp/media/r7_shinchoku_houkokusho.pdf",
+      "publisher": "公立大学法人長野県立大学",
+      "source_type": "official_university",
+      "published_at": "2026-06-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学生数1,082名（学部1,040・大学院36・科目等履修生6、2026-05-01現在）。学費は県内676,800円・県外958,800円の2区分を収録。"
+  }
+}

@@ -1,0 +1,678 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u180002",
+  "id": "u180002",
+  "name": "福井県立大学",
+  "name_kana": "ふくいけんりつだいがく",
+  "name_en": "Fukui Prefectural University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "福井県",
+  "municipality": "吉田郡永平寺町",
+  "operator": "公立大学法人福井県立大学",
+  "founded_year": 1992,
+  "opened_year": 1992,
+  "founder": "福井県",
+  "philosophy": "地域の知的拠点として、学術研究と実践的な専門教育を通じて地域社会と世界に貢献する人材を育成する。",
+  "mission": "福井県の自然・産業・文化の特性を活かした特色ある教育研究を展開する。",
+  "history_summary": "1992年開学（前身は1975年設置の福井県立短期大学）。2007年公立大学法人化。2025年4月に日本初の恐竜学部、2026年4月に地域政策学部を開設。",
+  "feature_summary": "日本初の恐竜学部（2026年勝山キャンパス開設）や地域政策学部（2027年福井まちなかキャンパス開設予定）、小浜の海洋生物資源学部など6学部10学科・6キャンパス体制の公立総合大学。就職率99.8%、社会福祉士・精神保健福祉士新卒100%。",
+  "official_url": "https://www.fpu.ac.jp/",
+  "admissions_url": "https://www.fpu.ac.jp/admission/d000000.html",
+  "application_guidelines_url": "https://www.fpu.ac.jp/admission/d000000.html",
+  "brochure_request_url": "https://www.fpu.ac.jp/about/daigakuannai2027.pdf",
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 2054,
+    "graduate": 155,
+    "other": 0,
+    "total": 2209,
+    "as_of": "2026-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "理学・農学・環境・食",
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f180005",
+      "name": "経済学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c180004"
+      ],
+      "departments": [
+        {
+          "department_id": "d180010",
+          "name": "経済学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        },
+        {
+          "department_id": "d180011",
+          "name": "経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "faculty_id": "f180006",
+      "name": "生物資源学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c180004",
+        "c180007"
+      ],
+      "departments": [
+        {
+          "department_id": "d180012",
+          "name": "生物資源学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        },
+        {
+          "department_id": "d180013",
+          "name": "創造農学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "faculty_id": "f180007",
+      "name": "海洋生物資源学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c180005",
+        "c180006"
+      ],
+      "departments": [
+        {
+          "department_id": "d180014",
+          "name": "海洋生物資源学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        },
+        {
+          "department_id": "d180015",
+          "name": "先端増養殖科学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "faculty_id": "f180008",
+      "name": "看護福祉学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c180004"
+      ],
+      "departments": [
+        {
+          "department_id": "d180016",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        },
+        {
+          "department_id": "d180017",
+          "name": "社会福祉学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "faculty_id": "f180009",
+      "name": "恐竜学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c180004",
+        "c180008"
+      ],
+      "departments": [
+        {
+          "department_id": "d180018",
+          "name": "恐竜・地質学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "faculty_id": "f180010",
+      "name": "地域政策学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c180004"
+      ],
+      "departments": [
+        {
+          "department_id": "d180019",
+          "name": "地域イノベーション学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g180005",
+      "name": "経済・経営学研究科",
+      "campus_ids": [
+        "c180004"
+      ],
+      "programs": [
+        {
+          "program_id": "gp180007",
+          "name": "地域・国際経済政策専攻・経営学専攻（博士前期）",
+          "course_type": "master",
+          "source_id": "src003"
+        },
+        {
+          "program_id": "gp180008",
+          "name": "経済研究専攻（博士後期）",
+          "course_type": "doctoral",
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "graduate_school_id": "g180006",
+      "name": "生物資源学研究科",
+      "campus_ids": [
+        "c180004",
+        "c180005"
+      ],
+      "programs": [
+        {
+          "program_id": "gp180009",
+          "name": "生物資源学専攻・海洋生物資源学専攻（博士前期・後期）",
+          "course_type": "master",
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "graduate_school_id": "g180007",
+      "name": "看護福祉学研究科",
+      "campus_ids": [
+        "c180004"
+      ],
+      "programs": [
+        {
+          "program_id": "gp180010",
+          "name": "看護学専攻・社会福祉学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "graduate_school_id": "g180008",
+      "name": "健康生活科学研究科",
+      "campus_ids": [
+        "c180004"
+      ],
+      "programs": [
+        {
+          "program_id": "gp180011",
+          "name": "健康生活科学専攻（博士後期）",
+          "course_type": "doctoral",
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c180004",
+      "name": "永平寺キャンパス",
+      "postal_code": "910-1195",
+      "prefecture": "福井県",
+      "municipality": "吉田郡永平寺町",
+      "address": "福井県吉田郡永平寺町松岡兼定島4-1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "福井",
+          "line": "JR北陸新幹線・ハピラインふくい線",
+          "access": "福井駅西口より京福バス「県立大学」約40分／福井北ICより車約10分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f180005",
+        "f180006",
+        "f180008",
+        "f180009",
+        "f180010"
+      ],
+      "official_url": "https://www.fpu.ac.jp/about/daigakuannai2027.pdf",
+      "source_id": "src004"
+    },
+    {
+      "campus_id": "c180005",
+      "name": "小浜キャンパス",
+      "postal_code": "917-0003",
+      "prefecture": "福井県",
+      "municipality": "小浜市",
+      "address": "福井県小浜市学園町1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "小浜",
+          "line": "JR小浜線",
+          "access": "小浜駅よりあいあいバス約10分「西津公民館前」徒歩15分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f180007"
+      ],
+      "official_url": "https://www.fpu.ac.jp/about/daigakuannai2027.pdf",
+      "source_id": "src004"
+    },
+    {
+      "campus_id": "c180006",
+      "name": "かつみキャンパス",
+      "postal_code": "917-0116",
+      "prefecture": "福井県",
+      "municipality": "小浜市",
+      "address": "福井県小浜市堅海49-8-2",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "小浜",
+          "line": "JR小浜線",
+          "access": "小浜駅よりあいあいバス約20分「堅海」下車",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f180007"
+      ],
+      "official_url": "https://www.fpu.ac.jp/about/daigakuannai2027.pdf",
+      "source_id": "src004"
+    },
+    {
+      "campus_id": "c180007",
+      "name": "あわらキャンパス",
+      "postal_code": "910-4103",
+      "prefecture": "福井県",
+      "municipality": "あわら市",
+      "address": "福井県あわら市二面88-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "芦原温泉",
+          "line": "JR北陸新幹線・ハピラインふくい線",
+          "access": "芦原温泉駅より車約15分／金津ICより車約15分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f180006"
+      ],
+      "official_url": "https://www.fpu.ac.jp/about/daigakuannai2027.pdf",
+      "source_id": "src004"
+    },
+    {
+      "campus_id": "c180008",
+      "name": "勝山キャンパス",
+      "postal_code": "911-0025",
+      "prefecture": "福井県",
+      "municipality": "勝山市",
+      "address": "福井県勝山市村岡町五本寺17-15",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "勝山",
+          "line": "えちぜん鉄道勝山永平寺線",
+          "access": "勝山駅よりバス約15分「恐竜博物館」下車（2026年4月開設）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f180009"
+      ],
+      "official_url": "https://www.fpu.ac.jp/about/daigakuannai2027.pdf",
+      "source_id": "src004"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 188000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 55000,
+      "first_year_total": 778800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 55000,
+      "first_year_total": 872800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.fpu.ac.jp/admission/d000000.html",
+    "application_guidelines_url": "https://www.fpu.ac.jp/admission/d000000.html",
+    "admissions_url": "https://www.fpu.ac.jp/admission/d000000.html",
+    "methods": [
+      {
+        "method_id": "a180005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・後期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.fpu.ac.jp/admission/d000000.html",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a180006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fpu.ac.jp/admission/d000000.html",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a180007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fpu.ac.jp/admission/d000000.html",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a180008",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（帰国生徒・社会人・私費外国人留学生）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fpu.ac.jp/admission/d000000.html",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "社会福祉士・精神保健福祉士国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "学芸員・食品衛生管理者任用資格",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.8,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 98.3,
+        "source_id": "src004"
+      },
+      {
+        "name": "保健師国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 94.1,
+        "source_id": "src004"
+      },
+      {
+        "name": "社会福祉士国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src004"
+      },
+      {
+        "name": "精神保健福祉士国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src004"
+      }
+    ],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "福井県立大学 公式サイト",
+      "url": "https://www.fpu.ac.jp/",
+      "publisher": "公立大学法人福井県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "福井県立大学 学長からのメッセージ",
+      "url": "https://www.fpu.ac.jp/about/d152312.html",
+      "publisher": "公立大学法人福井県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "福井県立大学 学生数（令和8年5月1日現在）",
+      "url": "https://www.fpu.ac.jp/about/students.html",
+      "publisher": "公立大学法人福井県立大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "福井県立大学 大学案内2027",
+      "url": "https://www.fpu.ac.jp/about/daigakuannai2027.pdf",
+      "publisher": "公立大学法人福井県立大学",
+      "source_type": "official_university",
+      "published_at": "2026-06-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "福井県立大学 入試情報",
+      "url": "https://www.fpu.ac.jp/admission/d000000.html",
+      "publisher": "公立大学法人福井県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "福井県立大学 就職・進学データ",
+      "url": "https://www.fpu.ac.jp/career/students/job_results.html",
+      "publisher": "公立大学法人福井県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "福井県立大学 授業料案内",
+      "url": "https://www.fpu.ac.jp/kokusai/inbound/d153238.html",
+      "publisher": "公立大学法人福井県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学費は県内者（入学料188,000円・初年度778,800円）と県外者（入学料282,000円・初年度872,800円、その他学生保険等約55,000円含む）の2区分を収録。2027年4月に福井駅東口AOSSA内に福井まちなかキャンパス開設予定。"
+  }
+}

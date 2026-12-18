@@ -1,0 +1,421 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u210010",
+  "id": "u210010",
+  "name": "東海学院大学",
+  "name_kana": "とうかいがくいんだいがく",
+  "name_en": "Tokai Gakuin University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岐阜県",
+  "municipality": "各務原市",
+  "operator": "学校法人神谷学園",
+  "founded_year": 1945,
+  "opened_year": 1981,
+  "founder": "神谷眞弓子（学長）",
+  "philosophy": "人間愛と実学の精神に基づき、地域社会と医療・福祉・心理・教育を支える専門職業人を育成する。",
+  "mission": "多様な国家資格・教職課程の取得支援と地域連携教育を通じて即戦力人材を輩出する。",
+  "history_summary": "1945年岐阜高等服飾女学校創設、1981年東海女子大学開学、2007年共学化・東海学院大学へ改称。2025年医療栄養学科改称、2027年4月健康科学部・地方創成学科の新設改組を構想。",
+  "feature_summary": "各務原市にキャンパスを構える医療・福祉・心理・教育系大学。管理栄養士88%・精神保健福祉士80%・救急救命士78%・臨床工学技士71%・言語聴覚士71%など幅広い国家資格養成を実施。",
+  "official_url": "https://tokaigakuin-u.ac.jp/",
+  "admissions_url": "https://www.tokaigakuin-u.ac.jp/digital/nyuushiyoukou2027/index.html",
+  "application_guidelines_url": "https://www.tokaigakuin-u.ac.jp/digital/nyuushiyoukou2027/index.html",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1215,
+    "graduate": 19,
+    "other": 0,
+    "total": 1234,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "福祉・社会福祉",
+    "生活・栄養・家政",
+    "医療・看護・薬・保健",
+    "教育・心理"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f210025",
+      "name": "健康福祉学部",
+      "academic_field_tags": [
+        "福祉・社会福祉",
+        "生活・栄養・家政",
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c210014"
+      ],
+      "departments": [
+        {
+          "department_id": "d210038",
+          "name": "総合福祉学科",
+          "academic_field_tags": [
+            "福祉・社会福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d210039",
+          "name": "医療栄養学科",
+          "academic_field_tags": [
+            "生活・栄養・家政",
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f210026",
+      "name": "人間関係学部",
+      "academic_field_tags": [
+        "教育・心理"
+      ],
+      "campus_ids": [
+        "c210014"
+      ],
+      "departments": [
+        {
+          "department_id": "d210040",
+          "name": "心理学科",
+          "academic_field_tags": [
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d210041",
+          "name": "子ども発達学科",
+          "academic_field_tags": [
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g210020",
+      "name": "人間関係学研究科",
+      "campus_ids": [
+        "c210014"
+      ],
+      "programs": [
+        {
+          "program_id": "gp210023",
+          "name": "臨床心理学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c210014",
+      "name": "各務原キャンパス",
+      "postal_code": "504-8511",
+      "prefecture": "岐阜県",
+      "municipality": "各務原市",
+      "address": "岐阜県各務原市那加桐野町5-68",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "岐阜",
+          "line": "JR東海道本線・高山本線",
+          "access": "JR岐阜駅北口・那加駅・犬山駅・新鵜沼駅等より大学送迎バス約20分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f210025",
+        "f210026"
+      ],
+      "official_url": "https://tokaigakuin-u.ac.jp/wp-content/uploads/eff6f10a334e4eab592b76762554f2f2.pdf",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 700000,
+      "facility_fee": 0,
+      "other_fees": 470000,
+      "first_year_total": 1370000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.tokaigakuin-u.ac.jp/digital/nyuushiyoukou2027/index.html",
+    "application_guidelines_url": "https://www.tokaigakuin-u.ac.jp/digital/nyuushiyoukou2027/index.html",
+    "admissions_url": "https://www.tokaigakuin-u.ac.jp/digital/nyuushiyoukou2027/index.html",
+    "methods": [
+      {
+        "method_id": "a210033",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（ファミリー・AO・幼児教育実践力）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.tokaigakuin-u.ac.jp/digital/nyuushiyoukou2027/index.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a210034",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・公募制・スポーツ）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.tokaigakuin-u.ac.jp/digital/nyuushiyoukou2027/index.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a210035",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.tokaigakuin-u.ac.jp/digital/nyuushiyoukou2027/index.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a210036",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用・利用プラス入試",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.tokaigakuin-u.ac.jp/digital/nyuushiyoukou2027/index.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a210037",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人・外国人留学生・帰国生徒・特待生入試",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.tokaigakuin-u.ac.jp/digital/nyuushiyoukou2027/index.html",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士・社会福祉士・精神保健福祉士・臨床検査技師・臨床工学技士・救急救命士・言語聴覚士・公認心理師受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "幼稚園・小学校・中学校・高等学校・特別支援学校教諭一種免許状・保育士",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 93.9,
+    "employment_rate_as_of": "2024-05-01",
+    "graduate_school_rate": 3.8,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "管理栄養士国家試験",
+        "year": 2026,
+        "examinees": 16,
+        "passers": 14,
+        "pass_rate": 88.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "精神保健福祉士国家試験",
+        "year": 2026,
+        "examinees": 5,
+        "passers": 4,
+        "pass_rate": 80.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "救急救命士国家試験",
+        "year": 2026,
+        "examinees": 46,
+        "passers": 36,
+        "pass_rate": 78.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "臨床工学技士国家試験",
+        "year": 2026,
+        "examinees": 7,
+        "passers": 5,
+        "pass_rate": 71.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "言語聴覚士国家試験",
+        "year": 2026,
+        "examinees": 7,
+        "passers": 5,
+        "pass_rate": 71.0,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "東海学院大学 令和8年6月自己点検・評価報告書（学生数・沿革）",
+      "url": "https://www.tokaigakuin-u.ac.jp/wp-content/themes/daigaku/pdf/public_info/evaluation_report_u/r8daigaku-jikotenken01.pdf",
+      "publisher": "学校法人神谷学園",
+      "source_type": "official_university",
+      "published_at": "2026-06-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "東海学院大学 2026年度送迎バス・アクセス",
+      "url": "https://tokaigakuin-u.ac.jp/wp-content/uploads/eff6f10a334e4eab592b76762554f2f2.pdf",
+      "publisher": "学校法人神谷学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "東海学院大学 2026年度学納金（人間関係学部）",
+      "url": "https://www.tokaigakuin-u.ac.jp/wp-content/themes/daigaku/pdf/public_info/jouhou/6-9-3ningenkankei2026.pdf",
+      "publisher": "学校法人神谷学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "東海学院大学 2027年度入学試験要項",
+      "url": "https://www.tokaigakuin-u.ac.jp/digital/nyuushiyoukou2027/index.html",
+      "publisher": "学校法人神谷学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "東海学院大学 令和5年度進路決定状況",
+      "url": "https://www.tokaigakuin-u.ac.jp/wp-content/themes/daigaku/pdf/public_info/2024dai_shinro.pdf",
+      "publisher": "学校法人神谷学園",
+      "source_type": "official_university",
+      "published_at": "2024-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "東海学院大学 令和7年度国家試験合格状況",
+      "url": "https://www.tokaigakuin-u.ac.jp/wp-content/themes/daigaku/pdf/public_info/2026_shikengoukaku_dai.pdf",
+      "publisher": "学校法人神谷学園",
+      "source_type": "official_university",
+      "published_at": "2026-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "東海学院大学 2027年新学科設置構想",
+      "url": "https://tokaigakuin-u.ac.jp/news/28044/post-28044/",
+      "publisher": "学校法人神谷学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学生数1,234名（学部1,215・大学院19、2026-05-01現在）。2027年4月健康科学部および人間関係学部地方創成学科の新設改組を構想。初年度納付金は全学部共通1,370,000円。"
+  }
+}

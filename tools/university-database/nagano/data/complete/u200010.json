@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u200010",
+  "id": "u200010",
+  "name": "松本看護大学",
+  "name_kana": "まつもとかんごだいがく",
+  "name_en": "Matsumoto College of Nursing",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "長野県",
+  "municipality": "松本市",
+  "operator": "学校法人松本学園",
+  "founded_year": 1972,
+  "opened_year": 2021,
+  "founder": "原寛美（学長）",
+  "philosophy": "人間愛と倫理観を基盤に、地域包括ケアを支える高度な看護実践力を育む。",
+  "mission": "長野県中信地域をはじめとする地域医療・保健・福祉に貢献する看護師・保健師を育成する。",
+  "history_summary": "1972年松本看護専門学校創設を母体とし、2021年4月に4年制の松本看護大学を開学。2025年3月に第1期生を輩出。",
+  "feature_summary": "2021年開学の私立看護単科大学（大学院なし）。少人数制の個別指導と充実した実習体制により、第1期生（2025年3月卒）就職率100.0%（70/70名）、2026年3月発表の看護師国試93.0%・保健師85.0%を達成。",
+  "official_url": "https://www.mcon.ac.jp/",
+  "admissions_url": "https://www.mcon.ac.jp/admissions/",
+  "application_guidelines_url": "https://www.mcon.ac.jp/admissions/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 275,
+    "graduate": 0,
+    "other": 0,
+    "total": 275,
+    "as_of": "2025-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f208026",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c208016"
+      ],
+      "departments": [
+        {
+          "department_id": "d208037",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c208016",
+      "name": "本部キャンパス",
+      "postal_code": "399-0033",
+      "prefecture": "長野県",
+      "municipality": "松本市",
+      "address": "長野県松本市笹賀3118",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "村井",
+          "line": "JR篠ノ井線",
+          "access": "JR篠ノ井線「村井」駅よりスクールバス約10分／松本駅よりバス約25分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f208026"
+      ],
+      "official_url": "https://www.mcon.ac.jp/about/access/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 880000,
+      "facility_fee": 110000,
+      "other_fees": 400000,
+      "first_year_total": 1590000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.mcon.ac.jp/admissions/",
+    "application_guidelines_url": "https://www.mcon.ac.jp/admissions/",
+    "admissions_url": "https://www.mcon.ac.jp/admissions/",
+    "methods": [
+      {
+        "method_id": "a208037",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mcon.ac.jp/admissions/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208038",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mcon.ac.jp/admissions/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208039",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mcon.ac.jp/admissions/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208040",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mcon.ac.jp/admissions/",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src007"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 93.0,
+        "source_id": "src007"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 85.0,
+        "source_id": "src007"
+      }
+    ],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "松本看護大学 公式サイト",
+      "url": "https://www.mcon.ac.jp/",
+      "publisher": "学校法人松本学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "松本看護大学 大学概要",
+      "url": "https://www.mcon.ac.jp/about/",
+      "publisher": "学校法人松本学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "松本看護大学 アクセス",
+      "url": "https://www.mcon.ac.jp/about/access/",
+      "publisher": "学校法人松本学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "パスナビ 松本看護大学（在学生数）",
+      "url": "https://passnavi.obunsha.co.jp/univ/3438/top/",
+      "publisher": "旺文社パスナビ",
+      "source_type": "secondary",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "松本看護大学 学費",
+      "url": "https://www.mcon.ac.jp/campus-life/tuition/",
+      "publisher": "学校法人松本学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "松本看護大学 入試情報",
+      "url": "https://www.mcon.ac.jp/admissions/",
+      "publisher": "学校法人松本学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "松本看護大学 就職・進路・国家試験実績",
+      "url": "https://www.mcon.ac.jp/nursing/career-paths/",
+      "publisher": "学校法人松本学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "2021年開学・大学院なし。学生数275名（2025年）。初年度納付金1,590,000円（その他400,000円＝教育充実費100,000円＋演習実習費300,000円）。大学入学共通テスト利用選抜なし。"
+  }
+}

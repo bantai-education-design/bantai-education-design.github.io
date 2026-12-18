@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u170004",
+  "id": "u170004",
+  "name": "石川県立大学",
+  "name_kana": "いしかわけんりつだいがく",
+  "name_en": "Ishikawa Prefectural University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "石川県",
+  "municipality": "野々市市",
+  "operator": "石川県公立大学法人",
+  "founded_year": 1971,
+  "opened_year": 2005,
+  "founder": "石川県（石川県公立大学法人）",
+  "philosophy": "地域に根ざし、地球規模で考える",
+  "mission": "農・環境・食・バイオの分野における少人数実践教育と研究を通じて、持続可能な地域社会と地球環境の形成に貢献する。",
+  "history_summary": "1971年石川県農業短期大学開学を前身とし、2005年4月4年制の石川県立大学を開学。2011年4月石川県公立大学法人設立。",
+  "feature_summary": "生物資源環境学部（生産科学・環境科学・食品科学の3学科）と同大学院を擁する農学・環境・食品系公立大学。2026年5月1日現在589名が在籍し、大学院進学率20%と研究志向も高い。",
+  "official_url": "https://www.ishikawa-pu.ac.jp/",
+  "admissions_url": "https://www.ishikawa-pu.ac.jp/admission/",
+  "application_guidelines_url": "https://www.ishikawa-pu.ac.jp/wp-content/uploads/2025/06/R8ippan-gaiyou.pdf",
+  "brochure_request_url": "https://www.ishikawa-pu.ac.jp/information/public/universityguide/",
+  "open_campus_url": "https://www.ishikawa-pu.ac.jp/admission/opencampus/opencampus_r08/",
+  "student_counts": {
+    "undergraduate": 535,
+    "graduate": 54,
+    "other": 0,
+    "total": 589,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f170008",
+      "name": "生物資源環境学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c170008"
+      ],
+      "departments": [
+        {
+          "department_id": "d170025",
+          "name": "生産科学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d170026",
+          "name": "環境科学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d170027",
+          "name": "食品科学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g170010",
+      "name": "生物資源環境学研究科",
+      "campus_ids": [
+        "c170008"
+      ],
+      "programs": [
+        {
+          "program_id": "gp170016",
+          "name": "生産科学・環境科学・食品科学・応用生命科学専攻（博士前期課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp170017",
+          "name": "自然人間共生科学・生物機能開発科学専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c170008",
+      "name": "本部キャンパス",
+      "postal_code": "921-8836",
+      "prefecture": "石川県",
+      "municipality": "野々市市",
+      "address": "石川県野々市市末松1丁目308番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "野々市駅",
+          "line": "IRいしかわ鉄道",
+          "access": "IRいしかわ鉄道野々市駅よりシャトルバス「のんキー」乗車「県立大学」下車／JR金沢駅より北鉄バス[30]石川県立大学行き終点下車",
+          "walk_minutes": 3
+        }
+      ],
+      "faculty_ids": [
+        "f170008"
+      ],
+      "official_url": "https://www.ishikawa-pu.ac.jp/access/",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 70000,
+      "first_year_total": 887800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 423000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 70000,
+      "first_year_total": 1028800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2026,
+    "web_application_url": "https://www.ishikawa-pu.ac.jp/admission/",
+    "application_guidelines_url": "https://www.ishikawa-pu.ac.jp/wp-content/uploads/2025/06/R8ippan-gaiyou.pdf",
+    "admissions_url": "https://www.ishikawa-pu.ac.jp/admission/",
+    "methods": [
+      {
+        "method_id": "a170009",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.ishikawa-pu.ac.jp/wp-content/uploads/2025/06/R8ippan-gaiyou.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a170010",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ishikawa-pu.ac.jp/admission/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a170011",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "私費外国人留学生特別選抜・編入学",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ishikawa-pu.ac.jp/admission/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "高等学校教諭一種免許状（理科・農業）・中学校教諭一種免許状（理科）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "生物資源環境学部",
+      "source_id": "src005"
+    },
+    {
+      "name": "食品衛生監視員・食品衛生管理者任用資格・測量士補・家畜人工授精師（一部免除）",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "学科により異なる",
+      "source_id": "src005"
+    }
+  ],
+  "careers": {
+    "employment_rate": 78.0,
+    "employment_rate_as_of": "2025-03-31",
+    "graduate_school_rate": 20.0,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "学生数（令和8年5月1日現在）",
+      "url": "https://www.ishikawa-pu.ac.jp/information/outline/number-2/",
+      "publisher": "石川県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "交通アクセス",
+      "url": "https://www.ishikawa-pu.ac.jp/access/",
+      "publisher": "石川県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "授業料・入学金・奨学金",
+      "url": "https://www.ishikawa-pu.ac.jp/campus/fee/",
+      "publisher": "石川県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "令和8年度入学試験概要",
+      "url": "https://www.ishikawa-pu.ac.jp/wp-content/uploads/2025/06/R8ippan-gaiyou.pdf",
+      "publisher": "石川県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "取得可能な資格",
+      "url": "https://www.ishikawa-pu.ac.jp/career/license/",
+      "publisher": "石川県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "令和6年度卒業生の進路状況",
+      "url": "https://www.ishikawa-pu.ac.jp/career/course_data/course_archives/course_r06/",
+      "publisher": "石川県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "全国学校コード（令和8年5月20日更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学費2件は石川県内者（887,800円）と県外者（1,028,800円、諸会費70,000円含む）。進路実績78%は令和6年度卒業生全体に占める就職者割合（進学者20%）。"
+  }
+}

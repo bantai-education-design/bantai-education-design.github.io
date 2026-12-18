@@ -1,0 +1,406 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150005",
+  "id": "u150005",
+  "name": "新潟県立大学",
+  "name_kana": "にいがたけんりつだいがく",
+  "name_en": "University of Niigata Prefecture",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "新潟市",
+  "operator": "公立大学法人新潟県立大学",
+  "founded_year": 1963,
+  "opened_year": 2009,
+  "founder": "新潟県",
+  "philosophy": "国際性の涵養・地域性の重視・人間性の涵養",
+  "mission": "国際社会と地域社会の発展に寄与する実践的人材を育成する。",
+  "history_summary": "1963年開学の県立新潟女子短期大学を前身とし、2009年4月に4年制公立大学として開学。",
+  "feature_summary": "国際地域学部・人間生活学部・国際経済学部の3学部と2大学院研究科を擁する公立大学。管理栄養士国家試験で全国トップ水準の合格率を誇る。",
+  "official_url": "https://www.unii.ac.jp/",
+  "admissions_url": "https://www.unii.ac.jp/admissions/",
+  "application_guidelines_url": "https://www.unii.ac.jp/admissions/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1566,
+    "graduate": 29,
+    "other": 7,
+    "total": 1602,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "国際・語学",
+    "経済・経営・法・政治",
+    "教育・保育・子ども",
+    "理学・農学・環境・食",
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f150501",
+      "name": "国際地域学部",
+      "academic_field_tags": [
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c150501"
+      ],
+      "departments": [
+        {
+          "department_id": "d150501",
+          "name": "国際地域学科",
+          "academic_field_tags": [
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f150502",
+      "name": "人間生活学部",
+      "academic_field_tags": [
+        "教育・保育・子ども",
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c150501"
+      ],
+      "departments": [
+        {
+          "department_id": "d150502",
+          "name": "子ども学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d150503",
+          "name": "健康栄養学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f150503",
+      "name": "国際経済学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c150501"
+      ],
+      "departments": [
+        {
+          "department_id": "d150504",
+          "name": "国際経済学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g150501",
+      "name": "国際地域学研究科",
+      "campus_ids": [
+        "c150501"
+      ],
+      "programs": [
+        {
+          "program_id": "gp150501",
+          "name": "国際地域学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g150502",
+      "name": "健康栄養学研究科",
+      "campus_ids": [
+        "c150501"
+      ],
+      "programs": [
+        {
+          "program_id": "gp150502",
+          "name": "健康栄養学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c150501",
+      "name": "海老ケ瀬キャンパス",
+      "postal_code": "950-8680",
+      "prefecture": "新潟県",
+      "municipality": "新潟市東区",
+      "address": "新潟県新潟市東区海老ケ瀬471番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "大形駅",
+          "line": "JR白新線",
+          "access": "JR白新線「大形駅」徒歩約15分、新潟駅万代口から新潟交通バス「県立大学前」下車徒歩3分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f150501",
+        "f150502",
+        "f150503"
+      ],
+      "official_url": "https://www.unii.ac.jp/access/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 4660,
+      "first_year_total": 822460,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 564000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 4660,
+      "first_year_total": 1104460,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.unii.ac.jp/admissions/",
+    "application_guidelines_url": "https://www.unii.ac.jp/admissions/",
+    "admissions_url": "https://www.unii.ac.jp/admissions/",
+    "methods": [
+      {
+        "method_id": "a150501",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（A・B・C日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.unii.ac.jp/admissions/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a150502",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.unii.ac.jp/admissions/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a150503",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.unii.ac.jp/admissions/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士国家試験受験資格・栄養士免許",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src007"
+    },
+    {
+      "name": "保育士・幼稚園教諭一種・小学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.9,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 2.9,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第40回管理栄養士国家試験（令和7年度）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 97.7,
+        "source_id": "src007"
+      }
+    ],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "開学へのあゆみ | 新潟県立大学",
+      "url": "https://www.unii.ac.jp/overview/history/",
+      "publisher": "公立大学法人新潟県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数（2026年5月1日現在） | 新潟県立大学",
+      "url": "https://www.unii.ac.jp/overview/educational-information/course/number/",
+      "publisher": "公立大学法人新潟県立大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "交通アクセス | 新潟県立大学",
+      "url": "https://www.unii.ac.jp/access/",
+      "publisher": "公立大学法人新潟県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "授業料、入学料、経済的支援制度 | 新潟県立大学",
+      "url": "https://www.unii.ac.jp/college-life/keizaishien/",
+      "publisher": "公立大学法人新潟県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "入試情報 | 新潟県立大学",
+      "url": "https://www.unii.ac.jp/admissions/",
+      "publisher": "公立大学法人新潟県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "令和7年度 卒業後の進路状況 | 新潟県立大学",
+      "url": "https://www.unii.ac.jp/career-center/after-graduation-course/",
+      "publisher": "公立大学法人新潟県立大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "健康栄養学科（管理栄養士国試実績） | 新潟県立大学",
+      "url": "https://www.unii.ac.jp/faculties-departments/faculty-human/health-nutrition/",
+      "publisher": "公立大学法人新潟県立大学",
+      "source_type": "official_university",
+      "published_at": "2026-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115210105080。入学料は新潟県民282,000円（初年度822,460円）・県外者564,000円（初年度1,104,460円、いずれも保険料4,660円含む）。other=7名は特別聴講学生。"
+  }
+}

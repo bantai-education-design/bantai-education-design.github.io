@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u200005",
+  "id": "u200005",
+  "name": "公立諏訪東京理科大学",
+  "name_kana": "こうりつすわとうきょうりかだいがく",
+  "name_en": "Suwa University of Science",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "長野県",
+  "municipality": "茅野市",
+  "operator": "公立大学法人公立諏訪東京理科大学",
+  "founded_year": 1990,
+  "opened_year": 2002,
+  "founder": "天野良彦（学長）",
+  "philosophy": "工学とマネジメントの融合による実学教育を通じて、ものづくりと地域産業を牽引する技術者を育成する。",
+  "mission": "諏訪地域の精密機械産業をはじめ国内外の産業界に貢献する実践的エンジニアを輩出する。",
+  "history_summary": "1990年東京理科大学諏訪短期大学として開学、2002年4年制の諏訪東京理科大学へ改組。2018年4月に諏訪広域6市町村による公立大学法人化。",
+  "feature_summary": "精密工業の集積地・諏訪地域（茅野市）に立地する工学系公立大学。工学部2学科（情報応用工学・機械電気工学）と大学院工学・マネジメント研究科を擁し、県内・県外一律の入学料を設定。",
+  "official_url": "https://www.sus.ac.jp/",
+  "admissions_url": "https://www.sus.ac.jp/admissions/zennen/",
+  "application_guidelines_url": "https://www.sus.ac.jp/admissions/under_graduate/bosyuu_jinin/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1269,
+    "graduate": 101,
+    "other": 1,
+    "total": 1371,
+    "as_of": "2026-05-01",
+    "source_id": "src004"
+  },
+  "academic_field_tags": [
+    "工学・情報・建築",
+    "法・政治・経済・経営"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f208015",
+      "name": "工学部",
+      "academic_field_tags": [
+        "工学・情報・建築"
+      ],
+      "campus_ids": [
+        "c208010"
+      ],
+      "departments": [
+        {
+          "department_id": "d208022",
+          "name": "情報応用工学科",
+          "academic_field_tags": [
+            "工学・情報・建築"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d208023",
+          "name": "機械電気工学科",
+          "academic_field_tags": [
+            "工学・情報・建築"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g208010",
+      "name": "工学・マネジメント研究科",
+      "campus_ids": [
+        "c208010"
+      ],
+      "programs": [
+        {
+          "program_id": "gp208013",
+          "name": "工学・マネジメント専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp208014",
+          "name": "工学・マネジメント専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c208010",
+      "name": "茅野キャンパス",
+      "postal_code": "391-0292",
+      "prefecture": "長野県",
+      "municipality": "茅野市",
+      "address": "長野県茅野市豊平5000-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "茅野",
+          "line": "JR中央本線",
+          "access": "JR中央本線「茅野」駅より路線バス約10分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f208015"
+      ],
+      "official_url": "https://www.sus.ac.jp/about/access/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.sus.ac.jp/admissions/under_graduate/bosyuu_jinin/",
+    "application_guidelines_url": "https://www.sus.ac.jp/admissions/under_graduate/bosyuu_jinin/",
+    "admissions_url": "https://www.sus.ac.jp/admissions/zennen/",
+    "methods": [
+      {
+        "method_id": "a208015",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・中期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.sus.ac.jp/admissions/zennen/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208016",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sus.ac.jp/admissions/zennen/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a208017",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sus.ac.jp/admissions/zennen/",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "高等学校教諭一種免許状（数学・情報・工業）・中学校教諭一種免許状（数学）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "公立諏訪東京理科大学 公式サイト",
+      "url": "https://www.sus.ac.jp/",
+      "publisher": "公立大学法人公立諏訪東京理科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "公立諏訪東京理科大学 募集人員・学部構成",
+      "url": "https://www.sus.ac.jp/admissions/under_graduate/bosyuu_jinin/",
+      "publisher": "公立大学法人公立諏訪東京理科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "公立諏訪東京理科大学 アクセス",
+      "url": "https://www.sus.ac.jp/about/access/",
+      "publisher": "公立大学法人公立諏訪東京理科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "大学ポートレート 公立諏訪東京理科大学（学生数）",
+      "url": "https://portraits.niad.ac.jp/univ/outline/1179/1179.html",
+      "publisher": "大学改革支援・学位授与機構",
+      "source_type": "government",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "公立諏訪東京理科大学 学費",
+      "url": "https://www.sus.ac.jp/campuslife/gakuhi/",
+      "publisher": "公立大学法人公立諏訪東京理科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "公立諏訪東京理科大学 入試結果・方式",
+      "url": "https://www.sus.ac.jp/admissions/zennen/",
+      "publisher": "公立大学法人公立諏訪東京理科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "公立諏訪東京理科大学 主な就職先",
+      "url": "https://www.sus.ac.jp/career/densi_syuusyoku/",
+      "publisher": "公立大学法人公立諏訪東京理科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers"
+    ],
+    "notes": "学生数1,371名（学部1,269・大学院101・その他1、2026-05-01現在、大学ポートレート確認）。学費は県内県外一律817,800円。就職率の最新一次数値のみ未取得のためcareersを保留。"
+  }
+}

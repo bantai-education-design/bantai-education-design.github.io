@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150018",
+  "id": "u150018",
+  "name": "開志創造大学",
+  "name_kana": "かいしそうぞうだいがく",
+  "name_en": "Kaishi Innovation University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "新潟市",
+  "operator": "学校法人新潟総合学園",
+  "founded_year": 2005,
+  "opened_year": 2006,
+  "founder": "学校法人新潟総合学園",
+  "philosophy": "情報技術とデザイン思考を活用し、情報社会における課題解決と価値創造を実践できる人材の育成",
+  "mission": "完全オンラインの情報デザイン教育と実務家によるMBA・起業家育成を推進する。",
+  "history_summary": "2006年4月「事業創造大学院大学」として開学。2026年4月1日、通信制「情報デザイン学部」および博士後期課程開設に伴い「開志創造大学」へ名称変更。",
+  "feature_summary": "2026年4月に事業創造大学院大学から改称し、完全オンラインの通信制「情報デザイン学部」とMBA・博士課程を併設するイノベーション大学。",
+  "official_url": "https://kaishi.ac.jp/",
+  "admissions_url": "https://kaishi.ac.jp/graduate-school/admission/",
+  "application_guidelines_url": "https://kaishi.ac.jp/graduate-school/admission/",
+  "brochure_request_url": "https://kaishi.ac.jp/info-d/disclosure/",
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 249,
+    "graduate": null,
+    "other": null,
+    "total": 249,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "情報・AI・工学",
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f151801",
+      "name": "情報デザイン学部（通信教育課程・2026年4月開設）",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c151801"
+      ],
+      "departments": [
+        {
+          "department_id": "d151801",
+          "name": "情報デザイン学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g151801",
+      "name": "事業創造研究科（事業創造大学院）",
+      "campus_ids": [
+        "c151801"
+      ],
+      "programs": [
+        {
+          "program_id": "gp151801",
+          "name": "事業創造専攻（専門職学位課程・MBA）",
+          "course_type": "professional",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp151802",
+          "name": "経営科学専攻（博士後期課程・2026年4月開設）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c151801",
+      "name": "新潟キャンパス（米山校舎）",
+      "postal_code": "950-0916",
+      "prefecture": "新潟県",
+      "municipality": "新潟市中央区",
+      "address": "新潟県新潟市中央区米山3-1-46",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "新潟駅",
+          "line": "JR各線",
+          "access": "JR「新潟駅」南口から徒歩約7分",
+          "walk_minutes": 7
+        }
+      ],
+      "faculty_ids": [
+        "f151801"
+      ],
+      "official_url": "https://kaishi.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f151801",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 30000,
+      "annual_tuition": 250000,
+      "facility_fee": 0,
+      "other_fees": 56000,
+      "first_year_total": 336000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1250000,
+      "facility_fee": 0,
+      "other_fees": 250000,
+      "first_year_total": 1700000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://kaishi.ac.jp/graduate-school/admission/",
+    "application_guidelines_url": "https://kaishi.ac.jp/graduate-school/admission/",
+    "admissions_url": "https://kaishi.ac.jp/graduate-school/admission/",
+    "methods": [
+      {
+        "method_id": "a151801",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "情報デザイン学部 一般選抜・指定校選抜等",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://kaishi.ac.jp/info-d/disclosure/",
+        "source_id": "src002"
+      },
+      {
+        "method_id": "a151802",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "事業創造研究科 入学試験（国内・海外）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://kaishi.ac.jp/graduate-school/admission/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "大学案内・名称変更・大学院概要 | 開志創造大学",
+      "url": "https://kaishi.ac.jp/info-d/about/",
+      "publisher": "学校法人新潟総合学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "教育情報の公開（2026年5月1日現在学部学生数） | 開志創造大学",
+      "url": "https://kaishi.ac.jp/info-d/disclosure/",
+      "publisher": "学校法人新潟総合学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "情報デザイン学部 学費 | 開志創造大学",
+      "url": "https://kaishi.ac.jp/info-d/tuiton/",
+      "publisher": "学校法人新潟総合学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "事業創造研究科 学費サポート | 開志創造大学",
+      "url": "https://kaishi.ac.jp/graduate-school/strength/convenient/various/",
+      "publisher": "学校法人新潟総合学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "事業創造研究科 入試情報 | 開志創造大学",
+      "url": "https://kaishi.ac.jp/graduate-school/admission/",
+      "publisher": "学校法人新潟総合学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115310105202（旧・事業創造大学院大学より継承、2026年4月1日「開志創造大学」へ改称）。情報デザイン学部は2026年4月新設のため卒業実績未輩出。大学院2026-05-01在籍数未確認のため学部249名のみ計上しpartial。"
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150017",
+  "id": "u150017",
+  "name": "新潟産業大学",
+  "name_kana": "にいがたさんぎょうだいがく",
+  "name_en": "Niigata Sangyo University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "柏崎市",
+  "operator": "学校法人柏専学院",
+  "founded_year": 1947,
+  "opened_year": 1988,
+  "founder": "下條恭兵",
+  "philosophy": "主体性・創造性・地域貢献を重んじる実学教育",
+  "mission": "経済・経営の実践知で地域と社会を牽引する人材を育成する。",
+  "history_summary": "1947年柏崎専門学校設立を源流とし、1988年開学。通学制に加え完全オンライン通信教育課程「ネットの大学 managara」を展開。文化経済学科は2027年度募集停止。",
+  "feature_summary": "柏崎市の通学制キャンパスと全国から学べる通信教育課程「ネットの大学 managara」を併設する経済系大学。2026年3月卒就職率98.4%。",
+  "official_url": "https://www.nsu.ac.jp/",
+  "admissions_url": "https://www.nsu.ac.jp/admissions/admissionsination/",
+  "application_guidelines_url": "https://www.nsu.ac.jp/admissions/admissionsination/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1697,
+    "graduate": 3,
+    "other": 0,
+    "total": 1700,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "情報・AI・工学",
+    "スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f151701",
+      "name": "経済学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c151701"
+      ],
+      "departments": [
+        {
+          "department_id": "d151701",
+          "name": "経済経営学科（通学制・通信教育課程managara）",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d151702",
+          "name": "文化経済学科（2027年度より募集停止）",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g151701",
+      "name": "経済学研究科",
+      "campus_ids": [
+        "c151701"
+      ],
+      "programs": [
+        {
+          "program_id": "gp151701",
+          "name": "経済分析・ビジネス専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c151701",
+      "name": "柏崎キャンパス",
+      "postal_code": "945-1393",
+      "prefecture": "新潟県",
+      "municipality": "柏崎市",
+      "address": "新潟県柏崎市軽井川4730番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "柏崎駅",
+          "line": "JR信越本線・越後線",
+          "access": "JR柏崎駅南口より路線バス「新潟産業大学行き」約20分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f151701"
+      ],
+      "official_url": "https://www.nsu.ac.jp/career/enterprise/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f151701",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 210000,
+      "annual_tuition": 700000,
+      "facility_fee": 170000,
+      "other_fees": 170000,
+      "first_year_total": 1250000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f151701",
+      "department_id": "d151701",
+      "program_id": null,
+      "admission_fee": 50000,
+      "annual_tuition": 300000,
+      "facility_fee": 0,
+      "other_fees": 30000,
+      "first_year_total": 380000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.nsu.ac.jp/admissions/admissionsination/",
+    "application_guidelines_url": "https://www.nsu.ac.jp/admissions/admissionsination/",
+    "admissions_url": "https://www.nsu.ac.jp/admissions/admissionsination/",
+    "methods": [
+      {
+        "method_id": "a151701",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（1〜6期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nsu.ac.jp/admissions/admissionsination/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a151702",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・スポーツ）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nsu.ac.jp/admissions/admissionsination/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a151703",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nsu.ac.jp/admissions/admissionsination/",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a151704",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（1〜3期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.nsu.ac.jp/admissions/admissionsination/",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "教員免許状・博物館学芸員資格",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.4,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 5.3,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "建学の理念・大学概要 | 新潟産業大学",
+      "url": "https://www.nsu.ac.jp/about/university/philosophy/",
+      "publisher": "学校法人柏専学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "通学制学生数（2026年5月1日現在） | 新潟産業大学",
+      "url": "https://www.nsu.ac.jp/about/university/disclosure/educational-information/number-of-students/",
+      "publisher": "学校法人柏専学院",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "通信教育課程学生数（2026年5月1日現在） | 新潟産業大学",
+      "url": "https://www.nsu.ac.jp/about/university/disclosure/educational-information_tsushin/numberofstudents/",
+      "publisher": "学校法人柏専学院",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "通学制学納金 | 新潟産業大学",
+      "url": "https://www.nsu.ac.jp/admissions/society/s-schoolexpenses/",
+      "publisher": "学校法人柏専学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "通信制managara学費 | 新潟産業大学",
+      "url": "https://managara.nsu.ac.jp/tuition/",
+      "publisher": "学校法人柏専学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "2027年度入試概要・日程 | 新潟産業大学",
+      "url": "https://www.nsu.ac.jp/admissions/admissionsination/",
+      "publisher": "学校法人柏専学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "就職データ（2026年3月卒） | 新潟産業大学",
+      "url": "https://www.nsu.ac.jp/career/data/",
+      "publisher": "学校法人柏専学院",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115310105195。学生数1,700名は通学制311名（学部308・院3）＋通信制managara1,389名の合算。文化経済学科は2027年度より募集停止。通学制は別途校友会・学友会費45,000円。"
+  }
+}

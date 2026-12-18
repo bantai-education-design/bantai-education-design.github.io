@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u230040",
+  "id": "u230040",
+  "name": "修文大学",
+  "name_kana": "しゅうぶんだいがく",
+  "name_en": "Shubun University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "愛知県",
+  "municipality": "一宮市",
+  "operator": "学校法人修文学院",
+  "founded_year": 1941,
+  "opened_year": 2008,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "一宮市に健康栄養・看護・医療科学（臨床検査）の3学部を擁する医療・栄養系大学（大学院なし）。2026年3月卒就職率：看護100%・健康栄養100%・医療科学92.6%。",
+  "official_url": "https://www.shubun.ac.jp/",
+  "admissions_url": "https://www.shubun.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": 0,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f230171",
+      "name": "健康栄養学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c230064"
+      ],
+      "departments": [
+        {
+          "department_id": "d230297",
+          "name": "管理栄養学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f230172",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c230064"
+      ],
+      "departments": [
+        {
+          "department_id": "d230298",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f230173",
+      "name": "医療科学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c230064"
+      ],
+      "departments": [
+        {
+          "department_id": "d230299",
+          "name": "臨床検査学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c230064",
+      "name": "一宮キャンパス",
+      "postal_code": "491-0938",
+      "prefecture": "愛知県",
+      "municipality": "一宮市",
+      "address": "愛知県一宮市日光町6",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "尾張一宮",
+          "line": "JR東海道本線",
+          "access": null,
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f230171",
+        "f230172",
+        "f230173"
+      ],
+      "official_url": "https://www.shubun.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.shubun.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a230131",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shubun.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230132",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shubun.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230133",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shubun.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士・看護師・臨床検査技師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "修文大学 公式サイト",
+      "url": "https://www.shubun.ac.jp/",
+      "publisher": "修文大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "文部科学省 全国学校コード一覧（令和8年度）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "academics",
+      "campuses",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "basic",
+      "tuition",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "初年度納付金レンジ1,380,000〜1,750,000円（内訳未抽出のためtuition保留）。2026/5/1学生数未抽出のためbasic保留。2026.3卒就職率：看護100%・健康栄養100%・医療科学92.6%（代表値100%記載）。"
+  }
+}

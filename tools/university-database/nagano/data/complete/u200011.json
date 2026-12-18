@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u200011",
+  "id": "u200011",
+  "name": "松本歯科大学",
+  "name_kana": "まつもとしかだいがく",
+  "name_en": "Matsumoto Dental University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "長野県",
+  "municipality": "塩尻市",
+  "operator": "学校法人松本歯科大学",
+  "founded_year": 1972,
+  "opened_year": 1972,
+  "founder": "宇田川信之（学長）",
+  "philosophy": "豊かな人間性と高い倫理観を備え、良質な歯科医療を提供できる歯科医師を育成する。",
+  "mission": "口腔の健康から全身の健康を支える臨床力と研究力を培い、地域および国際社会に貢献する。",
+  "history_summary": "1972年4月、長野県塩尻市に開学。1998年大学院歯学独立研究科を設置。附属病院を併設し一貫した臨床教育を実施。",
+  "feature_summary": "塩尻市に広大なキャンパスと附属病院を擁する私立歯科単科大学（6年制歯学部・4年制博士課程）。初年度納付金3,380,000円（6年間総額20,080,000円）、歯学部就職率93.2%、第119回歯科医師国家試験新卒合格率80.6%。",
+  "official_url": "https://www.mdu.ac.jp/",
+  "admissions_url": "https://www.mdu.ac.jp/faculty/docs/6f4094bf8c6a87196f0845b718c7914b8994f6ae.pdf",
+  "application_guidelines_url": "https://www.mdu.ac.jp/faculty/docs/6f4094bf8c6a87196f0845b718c7914b8994f6ae.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 461,
+    "graduate": 42,
+    "other": 0,
+    "total": 503,
+    "as_of": "2026-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f208027",
+      "name": "歯学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c208017"
+      ],
+      "departments": [
+        {
+          "department_id": "d208038",
+          "name": "歯学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g208016",
+      "name": "歯学独立研究科",
+      "campus_ids": [
+        "c208017"
+      ],
+      "programs": [
+        {
+          "program_id": "gp208021",
+          "name": "口腔疾患制御再建学専攻（博士課程・4年制）",
+          "course_type": "doctoral",
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c208017",
+      "name": "本部キャンパス",
+      "postal_code": "399-0781",
+      "prefecture": "長野県",
+      "municipality": "塩尻市",
+      "address": "長野県塩尻市広丘郷原1780",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "塩尻",
+          "line": "JR中央本線・篠ノ井線",
+          "access": "JR「塩尻」駅より車約5分（無料シャトルバス運行）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f208027"
+      ],
+      "official_url": "https://www.mdu.ac.jp/access/",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 500000,
+      "annual_tuition": 2500000,
+      "facility_fee": 0,
+      "other_fees": 380000,
+      "first_year_total": 3380000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.mdu.ac.jp/faculty/docs/6f4094bf8c6a87196f0845b718c7914b8994f6ae.pdf",
+    "application_guidelines_url": "https://www.mdu.ac.jp/faculty/docs/6f4094bf8c6a87196f0845b718c7914b8994f6ae.pdf",
+    "admissions_url": "https://www.mdu.ac.jp/faculty/docs/6f4094bf8c6a87196f0845b718c7914b8994f6ae.pdf",
+    "methods": [
+      {
+        "method_id": "a208041",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mdu.ac.jp/faculty/docs/6f4094bf8c6a87196f0845b718c7914b8994f6ae.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a208042",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mdu.ac.jp/faculty/docs/6f4094bf8c6a87196f0845b718c7914b8994f6ae.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a208043",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mdu.ac.jp/faculty/docs/6f4094bf8c6a87196f0845b718c7914b8994f6ae.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a208044",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.mdu.ac.jp/faculty/docs/6f4094bf8c6a87196f0845b718c7914b8994f6ae.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a208045",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "外国人留学生選抜・編入学試験",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.mdu.ac.jp/faculty/docs/6f4094bf8c6a87196f0845b718c7914b8994f6ae.pdf",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "歯科医師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    }
+  ],
+  "careers": {
+    "employment_rate": 93.2,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第119回歯科医師国家試験（新卒）",
+        "year": 2026,
+        "examinees": 62,
+        "passers": 50,
+        "pass_rate": 80.6,
+        "source_id": "src005"
+      }
+    ],
+    "source_ids": [
+      "src003"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "松本歯科大学 公式サイト",
+      "url": "https://www.mdu.ac.jp/",
+      "publisher": "学校法人松本歯科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "松本歯科大学 アクセス",
+      "url": "https://www.mdu.ac.jp/access/",
+      "publisher": "学校法人松本歯科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "松本歯科大学 情報公開（学生数・学部大学院・就職率）",
+      "url": "https://www.mdu.ac.jp/outline/docs/20260619.pdf",
+      "publisher": "学校法人松本歯科大学",
+      "source_type": "official_university",
+      "published_at": "2026-06-19",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "松本歯科大学 2027年度学費・募集要項",
+      "url": "https://www.mdu.ac.jp/faculty/docs/6f4094bf8c6a87196f0845b718c7914b8994f6ae.pdf",
+      "publisher": "学校法人松本歯科大学",
+      "source_type": "official_university",
+      "published_at": "2026-07-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "厚生労働省 第119回歯科医師国家試験学校別合格者状況",
+      "url": "https://www.mhlw.go.jp/content/10803000/001674238.pdf",
+      "publisher": "厚生労働省",
+      "source_type": "government",
+      "published_at": "2026-03-16",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学生数503名（学部461・大学院42、2026-05-01現在）。初年度納付金3,380,000円（その他380,000円＝学生共済230,000円＋委託会費150,000円、6年総額20,080,000円）。第119回歯科医師国試は新卒80.6%（50/62）・全体67.9%（55/81）。"
+  }
+}

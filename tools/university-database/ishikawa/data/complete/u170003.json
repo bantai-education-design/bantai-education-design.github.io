@@ -1,0 +1,436 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u170003",
+  "id": "u170003",
+  "name": "公立小松大学",
+  "name_kana": "こうりつこまつだいがく",
+  "name_en": "Komatsu University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "石川県",
+  "municipality": "小松市",
+  "operator": "公立大学法人公立小松大学",
+  "founded_year": 2018,
+  "opened_year": 2018,
+  "founder": "小松市（公立大学法人公立小松大学）",
+  "philosophy": "地域に根ざし、世界へ羽ばたくグローカル人材の育成",
+  "mission": "ものづくり・保健医療・国際文化交流の3領域を軸に、地域産業と社会の持続可能な発展を支える実践的人材を育成する。",
+  "history_summary": "2018年4月小松短期大学を母体として4年制公立大学を開学。2022年4月大学院サステイナブルシステム科学研究科（博士前期課程）、2024年4月博士後期課程を開設。",
+  "feature_summary": "生産システム科学・保健医療・国際文化交流の3学部4学科を小松市内の4キャンパスに展開。開学以来5年連続で全学部・大学院の就職内定率100%を達成し、看護師・保健師国試合格率100%を誇る。",
+  "official_url": "https://www.komatsu-u.ac.jp/",
+  "admissions_url": "https://www.komatsu-u.ac.jp/common/images/admission_ippan.pdf",
+  "application_guidelines_url": "https://www.komatsu-u.ac.jp/common/images/admission_ippan.pdf",
+  "brochure_request_url": "https://www.komatsu-u.ac.jp/common/images/guidebook2027.pdf",
+  "open_campus_url": "https://www.komatsu-u.ac.jp/admission/session/",
+  "student_counts": {
+    "undergraduate": 1005,
+    "graduate": 90,
+    "other": 0,
+    "total": 1095,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "情報・AI・工学",
+    "医療・看護・薬・保健",
+    "国際・語学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f170005",
+      "name": "生産システム科学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c170005"
+      ],
+      "departments": [
+        {
+          "department_id": "d170021",
+          "name": "生産システム科学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f170006",
+      "name": "保健医療学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c170006"
+      ],
+      "departments": [
+        {
+          "department_id": "d170022",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d170023",
+          "name": "臨床工学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健",
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f170007",
+      "name": "国際文化交流学部",
+      "academic_field_tags": [
+        "国際・語学",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c170007"
+      ],
+      "departments": [
+        {
+          "department_id": "d170024",
+          "name": "国際文化交流学科",
+          "academic_field_tags": [
+            "国際・語学",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g170009",
+      "name": "サステイナブルシステム科学研究科",
+      "campus_ids": [
+        "c170005",
+        "c170006",
+        "c170007"
+      ],
+      "programs": [
+        {
+          "program_id": "gp170014",
+          "name": "生産システム科学・ヘルスケアシステム科学・グローカル文化学専攻（博士前期課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp170015",
+          "name": "生産システム科学・ヘルスケアシステム科学・グローカル文化学専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c170005",
+      "name": "粟津キャンパス（本部）",
+      "postal_code": "923-8511",
+      "prefecture": "石川県",
+      "municipality": "小松市",
+      "address": "石川県小松市四丁町ヌ1番地3",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "粟津駅",
+          "line": "IRいしかわ鉄道",
+          "access": "粟津駅より徒歩約12分／中央キャンパス発着無料シャトルバスあり",
+          "walk_minutes": 12
+        }
+      ],
+      "faculty_ids": [
+        "f170005"
+      ],
+      "official_url": "https://www.komatsu-u.ac.jp/campusguide/access/",
+      "source_id": "src002"
+    },
+    {
+      "campus_id": "c170006",
+      "name": "末広キャンパス",
+      "postal_code": "923-0961",
+      "prefecture": "石川県",
+      "municipality": "小松市",
+      "address": "石川県小松市向本折町ヘ14番地1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "小松駅",
+          "line": "JR・IRいしかわ鉄道",
+          "access": "小松駅より徒歩約25分、または路線バス「市民病院」下車徒歩約5分",
+          "walk_minutes": 25
+        }
+      ],
+      "faculty_ids": [
+        "f170006"
+      ],
+      "official_url": "https://www.komatsu-u.ac.jp/campusguide/campus-map/",
+      "source_id": "src002"
+    },
+    {
+      "campus_id": "c170007",
+      "name": "中央キャンパス・中央第2キャンパス",
+      "postal_code": "923-0921",
+      "prefecture": "石川県",
+      "municipality": "小松市",
+      "address": "石川県小松市土居原町10番地10 こまつアズスクエア2・3階（第2：日の出町1-100）",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "小松駅",
+          "line": "JR・IRいしかわ鉄道",
+          "access": "JR小松駅より徒歩約1分",
+          "walk_minutes": 1
+        }
+      ],
+      "faculty_ids": [
+        "f170007"
+      ],
+      "official_url": "https://www.komatsu-u.ac.jp/campusguide/access/",
+      "source_id": "src002"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 423000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 958800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2026,
+    "web_application_url": "https://www.komatsu-u.ac.jp/common/images/admission_ippan.pdf",
+    "application_guidelines_url": "https://www.komatsu-u.ac.jp/common/images/admission_ippan.pdf",
+    "admissions_url": "https://www.komatsu-u.ac.jp/common/images/admission_ippan.pdf",
+    "methods": [
+      {
+        "method_id": "a170007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.komatsu-u.ac.jp/common/images/admission_ippan.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a170008",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.komatsu-u.ac.jp/common/images/guidebook2027.pdf",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師（国家試験受験資格）",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "保健医療学部看護学科",
+      "source_id": "src006"
+    },
+    {
+      "name": "臨床工学技士（国家試験受験資格）",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "保健医療学部臨床工学科",
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-01-15",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "臨床工学技士国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 96.8,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "学生の定員・現員（令和8年5月1日現在）",
+      "url": "https://www.komatsu-u.ac.jp/about/outline/statistics/gakusei.html",
+      "publisher": "公立小松大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "交通・アクセス・キャンパスマップ",
+      "url": "https://www.komatsu-u.ac.jp/campusguide/access/",
+      "publisher": "公立小松大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学生の確保の見通し等（入学料 市内/市外）",
+      "url": "https://www.komatsu-u.ac.jp/common/images/disclosure_other_ninka_sy_05.pdf",
+      "publisher": "公立小松大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "一般選抜募集要項・大学案内2027",
+      "url": "https://www.komatsu-u.ac.jp/common/images/admission_ippan.pdf",
+      "publisher": "公立小松大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "就職内定率が開学から5年連続で100%になりました",
+      "url": "https://www.komatsu-u.ac.jp/whatsnew/news/2026/01/100-4.html",
+      "publisher": "公立小松大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "令和6年度 中期計画進捗状況報告書（国試合格率）",
+      "url": "https://www.komatsu-u.ac.jp/common/images/midterm-target_sinchokuR6.pdf",
+      "publisher": "公立小松大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "全国学校コード（令和8年5月20日更新）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学費2件は小松市内者（入学料282,000円・初年度817,800円）と市外者（入学料423,000円・初年度958,800円）。令和8年3月卒・修了者就職内定率100%（開学から5年連続）。"
+  }
+}

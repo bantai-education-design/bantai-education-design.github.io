@@ -1,0 +1,298 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150014",
+  "id": "u150014",
+  "name": "敬和学園大学",
+  "name_kana": "けいわがくえんだいがく",
+  "name_en": "Keiwa College",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "新発田市",
+  "operator": "学校法人敬和学園",
+  "founded_year": 1990,
+  "opened_year": 1991,
+  "founder": "学校法人敬和学園",
+  "philosophy": "神を敬い、人に仕える",
+  "mission": "キリスト教精神に基づくリベラルアーツ教育と国際的教養豊かな良心的人材の育成。",
+  "history_summary": "1991年4月開学。2026年4月に人文学部国際教養学科（6コース・定員170名）を新設し、旧3学科を統合改組。",
+  "feature_summary": "少人数リベラルアーツ教育と地域実践（サービスラーニング）を特色とする新発田市の私立大学。",
+  "official_url": "https://www.keiwa-c.ac.jp/",
+  "admissions_url": "https://www.keiwa-c.ac.jp/admission/",
+  "application_guidelines_url": "https://www.keiwa-c.ac.jp/wp2021/wp-content/uploads/2026/06/2027_examination_guidebook.pdf",
+  "brochure_request_url": "https://www.keiwa-c.ac.jp/pamphlet/",
+  "open_campus_url": "https://www.keiwa-c.ac.jp/opencampus/",
+  "student_counts": {
+    "undergraduate": 550,
+    "graduate": 0,
+    "other": 0,
+    "total": 550,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "国際・語学",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f151401",
+      "name": "人文学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉",
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c151401"
+      ],
+      "departments": [
+        {
+          "department_id": "d151401",
+          "name": "国際教養学科（2026年4月開設・6コース制）",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉",
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c151401",
+      "name": "新発田キャンパス",
+      "postal_code": "957-8585",
+      "prefecture": "新潟県",
+      "municipality": "新発田市",
+      "address": "新潟県新発田市富塚1270",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "佐々木駅",
+          "line": "JR白新線",
+          "access": "JR白新線「佐々木駅」下車無料バス約10分、JR「新発田駅」下車無料バス約15分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f151401"
+      ],
+      "official_url": "https://www.keiwa-c.ac.jp/access/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f151401",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 230000,
+      "annual_tuition": 690000,
+      "facility_fee": 320000,
+      "other_fees": 0,
+      "first_year_total": 1240000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.keiwa-c.ac.jp/admission/",
+    "application_guidelines_url": "https://www.keiwa-c.ac.jp/wp2021/wp-content/uploads/2026/06/2027_examination_guidebook.pdf",
+    "admissions_url": "https://www.keiwa-c.ac.jp/admission/",
+    "methods": [
+      {
+        "method_id": "a151401",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.keiwa-c.ac.jp/wp2021/wp-content/uploads/2026/06/2027_examination_guidebook.pdf",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151402",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・公募・スポーツ）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.keiwa-c.ac.jp/wp2021/wp-content/uploads/2026/06/2027_examination_guidebook.pdf",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151403",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（A・B・C日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.keiwa-c.ac.jp/wp2021/wp-content/uploads/2026/06/2027_examination_guidebook.pdf",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a151404",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（第1〜3期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.keiwa-c.ac.jp/wp2021/wp-content/uploads/2026/06/2027_examination_guidebook.pdf",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校・高等学校教諭一種免許状（英語・社会・地歴・公民）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "社会福祉士国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 96.7,
+    "employment_rate_as_of": "2025-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "教育情報・教育プログラム | 敬和学園大学",
+      "url": "https://www.keiwa-c.ac.jp/about/info/educationlaw/",
+      "publisher": "学校法人敬和学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "大学ポートレート 学生情報（2026年5月1日現在） | 敬和学園大学",
+      "url": "https://up-j.shigaku.go.jp/school/category06/00000000370301000.html",
+      "publisher": "日本私立学校振興・共済事業団",
+      "source_type": "official_organization",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "交通アクセス | 敬和学園大学",
+      "url": "https://www.keiwa-c.ac.jp/access/",
+      "publisher": "学校法人敬和学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "2027年度学費・特待生 | 敬和学園大学",
+      "url": "https://www.keiwa-c.ac.jp/admission/scholarship/",
+      "publisher": "学校法人敬和学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "2027年度入学者選抜要項PDF | 敬和学園大学",
+      "url": "https://www.keiwa-c.ac.jp/wp2021/wp-content/uploads/2026/06/2027_examination_guidebook.pdf",
+      "publisher": "学校法人敬和学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "2024年度事業報告書PDF（就職内定率96.7%） | 敬和学園大学",
+      "url": "https://www.keiwa-c.ac.jp/wp2021/wp-content/uploads/2025/06/hokoku2024.pdf",
+      "publisher": "学校法人敬和学園",
+      "source_type": "official_university",
+      "published_at": "2025-06-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115310105168。大学院なし（[]確認済）。2026年4月人文学部国際教養学科新設（旧3学科は募集停止・在学生移行中）。employment_rate=96.7%は2024年度事業報告書の就職内定率。"
+  }
+}

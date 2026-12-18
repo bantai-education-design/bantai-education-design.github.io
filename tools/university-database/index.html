@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>全国大学データベース | Ban.Tai Education Design</title>
-<meta name="description" content="北海道・東北92大学、関東272大学、大阪府の23大学、計387大学を公開中。大学検索・比較、大学駅伝、大学音楽コンクール、写真投稿へ進めるBan.Tai全国大学データベースの入口です。">
+<meta name="description" content="北海道・東北92大学、関東272大学、中部139大学、大阪府の23大学、計526大学を公開中。大学検索・比較、大学駅伝、大学音楽コンクール、写真投稿へ進めるBan.Tai全国大学データベースの入口です。">
 <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,8 +33,8 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
 .uni-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
 .uni-cta-primary{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;background:#f5b942;color:#0c1e35;font-size:.9rem;font-weight:800;text-decoration:none;box-shadow:0 6px 18px rgba(245,185,66,.28);transition:transform .15s ease,background .15s ease}
 .uni-cta-primary:hover{background:#fcd34d;transform:translateY(-1px)}
-.uni-cta-ghost,.uni-cta-north{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:.84rem;font-weight:700;text-decoration:none;transition:background .15s ease}
-.uni-cta-ghost:hover,.uni-cta-north:hover{background:rgba(255,255,255,.18)}
+.uni-cta-ghost,.uni-cta-north,.uni-cta-chubu{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:.84rem;font-weight:700;text-decoration:none;transition:background .15s ease}
+.uni-cta-ghost:hover,.uni-cta-north:hover,.uni-cta-chubu:hover{background:rgba(255,255,255,.18)}
 
 .uni-pref-pills{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:.78rem}
 .uni-pref-pills-label{color:rgba(226,232,240,.78);font-weight:700;margin-right:2px}
@@ -166,6 +166,7 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
       <a class="active" href="/tools/university-database/">大学DBトップ</a>
       <a href="/tools/university-database/tokyo/">関東（272校）</a>
       <a href="/tools/university-database/north/">北海道・東北（92校）</a>
+      <a href="/tools/university-database/chubu/">中部（139校）</a>
       <a href="/tools/university-database/awards/">全国大会実績</a>
       <a href="/tools/university-database/guide/">大会出場ガイド</a>
       <a href="/tools/university-database/ekiden/">大学駅伝</a>
@@ -179,8 +180,8 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
     <div>
       <span class="uni-kicker">UNIVERSITY DATABASE</span>
       <h1>全国大学データベース</h1>
-      <p class="uni-lead">北海道・東北92校、関東272校、大阪府の23校、計387校を掲載。地域ごとに学部・学科や所在地を比較できます。全国の大学の運動・武道、文化・演劇・音楽の大会実績と出場ガイドも調べられます。</p>
-      <div class="uni-cta-row"><a class="uni-cta-primary" href="/tools/university-database/tokyo/">関東272校を検索・比較 →</a><a class="uni-cta-north" href="/tools/university-database/north/">北海道・東北92校を検索・比較 →</a><a class="uni-cta-ghost" href="/tools/university-database/osaka/">大阪府23校を比較 →</a></div>
+      <p class="uni-lead">北海道・東北92校、関東272校、中部139校、大阪府の23校、計526校を掲載。地域ごとに学部・学科や所在地を比較できます。全国の大学の運動・武道、文化・演劇・音楽の大会実績と出場ガイドも調べられます。</p>
+      <div class="uni-cta-row"><a class="uni-cta-primary" href="/tools/university-database/tokyo/">関東272校を検索・比較 →</a><a class="uni-cta-north" href="/tools/university-database/north/">北海道・東北92校を検索・比較 →</a><a class="uni-cta-chubu" href="/tools/university-database/chubu/">中部139校を検索・比較 →</a><a class="uni-cta-ghost" href="/tools/university-database/osaka/">大阪府23校を比較 →</a></div>
       
     </div>
 
@@ -231,6 +232,26 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
       <a class="uni-mini-stat" href="/tools/university-database/north/?pref=akita" data-north-pref="秋田県"><span>秋田県の大学（国立1・公立3・私立3）</span><strong>7</strong></a>
       <a class="uni-mini-stat" href="/tools/university-database/north/?pref=yamagata" data-north-pref="山形県"><span>山形県の大学（国立1・公立4・私立3）</span><strong>8</strong></a>
       <a class="uni-mini-stat" href="/tools/university-database/north/?pref=fukushima" data-north-pref="福島県"><span>福島県の大学（国立1・公立2・私立5）</span><strong>8</strong></a>
+    </div>
+  </section>
+
+  <section class="uni-north-panel uni-chubu-panel" aria-label="中部の地域一覧" style="margin-top:16px">
+    <div class="uni-north-head">
+      <div class="uni-north-title">
+        <h2>中部地方の大学</h2>
+        <span data-chubu-total-meta>中部8県の収録大学の合計 139校（国立15・公立25・私立99）※山梨県は関東登録枠</span>
+      </div>
+      <a class="uni-cta-primary" href="/tools/university-database/chubu/">中部139校を検索・比較 →</a>
+    </div>
+    <div class="uni-north-grid">
+      <a class="uni-mini-stat" href="/tools/university-database/chubu/?pref=niigata" data-chubu-pref="新潟県"><span>新潟県の大学（国立3・公立4・私立15）</span><strong>22</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/chubu/?pref=toyama" data-chubu-pref="富山県"><span>富山県の大学（国立1・公立1・私立3）</span><strong>5</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/chubu/?pref=ishikawa" data-chubu-pref="石川県"><span>石川県の大学（国立2・公立4・私立8）</span><strong>14</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/chubu/?pref=fukui" data-chubu-pref="福井県"><span>福井県の大学（国立1・公立2・私立3）</span><strong>6</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/chubu/?pref=nagano" data-chubu-pref="長野県"><span>長野県の大学（国立1・公立4・私立6）</span><strong>11</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/chubu/?pref=gifu" data-chubu-pref="岐阜県"><span>岐阜県の大学（国立1・公立3・私立10）</span><strong>14</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/chubu/?pref=shizuoka" data-chubu-pref="静岡県"><span>静岡県の大学（国立2・公立4・私立8）</span><strong>14</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/chubu/?pref=aichi" data-chubu-pref="愛知県"><span>愛知県の大学（国立4・公立3・私立46）</span><strong>53</strong></a>
     </div>
   </section>
   <!-- 受験生・保護者が大学検索の使い方を理解するための特集記事。コラム一覧と同じ正本記事を参照します。 -->
@@ -298,7 +319,7 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
   </section>
 
   <section class="uni-roadmap">
-    <div><strong>全国へ順次拡張中：</strong><span>関東1都6県（272校）・北海道・東北7道県（92校）を統一インターフェースで公開中。大阪府（23校・残り33校調査中）に続き全国へ拡張しています。</span></div>
+    <div><strong>全国へ順次拡張中：</strong><span>関東1都6県（272校）・北海道・東北7道県（92校）・中部8県（139校）を統一インターフェースで公開中。大阪府（23校・残り33校調査中）に続き全国へ拡張しています。</span></div>
     <a href="/databases/">← DB・情報検索へ戻る</a>
   </section>
 <section class="db-entry-nav" aria-label="伝統文化への入口"><h2>日本の伝統文化・国際交流</h2><div class="db-entry-grid"><article class="db-entry-panel"><h3>和太鼓・箏曲・邦楽</h3><p>全国大会や演奏活動、海外公演の紹介。</p><a href="/tools/university-database/music/#traditional-music">大学の和太鼓・箏曲・邦楽 →</a><a href="/databases/">教育情報DB総合入口 →</a></article></div></section>
@@ -360,6 +381,22 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
     var meta=document.querySelector('[data-north-total-meta]');
     if(meta){
       meta.textContent='北海道・東北7道県の収録大学の合計 '+northRows.length+'校（国立'+count(northRows,'national')+'・公立'+count(northRows,'public')+'・私立'+count(northRows,'private')+'）';
+    }
+  });
+  get('chubu/profiles.json').then(function(chubuRows){
+    if(!Array.isArray(chubuRows)||!chubuRows.length)return;
+    var count=function(arr,t){return arr.filter(function(r){return r.establishment_type===t;}).length;};
+    ['新潟県','富山県','石川県','福井県','長野県','岐阜県','静岡県','愛知県'].forEach(function(p){
+      var sub=chubuRows.filter(function(r){return r.prefecture===p;});
+      var box=document.querySelector('[data-chubu-pref="'+p+'"]');
+      if(box&&sub.length){
+        box.querySelector('strong').textContent=String(sub.length);
+        box.querySelector('span').textContent=p+'の大学（国立'+count(sub,'national')+'・公立'+count(sub,'public')+'・私立'+count(sub,'private')+'）';
+      }
+    });
+    var meta=document.querySelector('[data-chubu-total-meta]');
+    if(meta){
+      meta.textContent='中部8県の収録大学の合計 '+chubuRows.length+'校（国立'+count(chubuRows,'national')+'・公立'+count(chubuRows,'public')+'・私立'+count(chubuRows,'private')+'）※山梨県は関東登録枠';
     }
   });
 })();

@@ -1,0 +1,625 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u150001",
+  "id": "u150001",
+  "name": "新潟大学",
+  "name_kana": "にいがただいがく",
+  "name_en": "Niigata University",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "新潟県",
+  "municipality": "新潟市",
+  "operator": "国立大学法人新潟大学",
+  "founded_year": 1870,
+  "opened_year": 1949,
+  "founder": "国",
+  "philosophy": "自律と創生",
+  "mission": "ライフ・イノベーションのフロントランナーとして地域と世界に貢献する人材を育成する。",
+  "history_summary": "1870年創基、1949年5月に新制国立大学として発足。2026年4月に大学院を総合学術研究科・医歯保健学研究科へ改組。",
+  "feature_summary": "10学部と大学院を擁する本州日本海側有数の総合国立大学。医歯学から人文・理工・農学・創生学まで幅広い教育研究を展開する。",
+  "official_url": "https://www.niigata-u.ac.jp/",
+  "admissions_url": "https://www.niigata-u.ac.jp/examinee/",
+  "application_guidelines_url": "https://www.niigata-u.ac.jp/admissions/faculty/selection/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 10062,
+    "graduate": 2237,
+    "other": 47,
+    "total": 12346,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども",
+    "経済・経営・法・政治",
+    "理学・農学・環境・食",
+    "医療・看護・薬・保健",
+    "情報・AI・工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f150101",
+      "name": "人文学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c150101"
+      ],
+      "departments": [
+        {
+          "department_id": "d150101",
+          "name": "人文学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f150102",
+      "name": "教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c150101"
+      ],
+      "departments": [
+        {
+          "department_id": "d150102",
+          "name": "学校教員養成課程",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f150103",
+      "name": "法学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c150101"
+      ],
+      "departments": [
+        {
+          "department_id": "d150103",
+          "name": "法学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f150104",
+      "name": "経済科学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c150101"
+      ],
+      "departments": [
+        {
+          "department_id": "d150104",
+          "name": "総合経済学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f150105",
+      "name": "理学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c150101"
+      ],
+      "departments": [
+        {
+          "department_id": "d150105",
+          "name": "理学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f150106",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c150102"
+      ],
+      "departments": [
+        {
+          "department_id": "d150106",
+          "name": "医学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d150107",
+          "name": "保健学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f150107",
+      "name": "歯学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c150102"
+      ],
+      "departments": [
+        {
+          "department_id": "d150108",
+          "name": "歯学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f150108",
+      "name": "工学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c150101"
+      ],
+      "departments": [
+        {
+          "department_id": "d150109",
+          "name": "工学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f150109",
+      "name": "農学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c150101"
+      ],
+      "departments": [
+        {
+          "department_id": "d150110",
+          "name": "農学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f150110",
+      "name": "創生学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c150101"
+      ],
+      "departments": [
+        {
+          "department_id": "d150111",
+          "name": "創生学修課程",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g150101",
+      "name": "総合学術研究科",
+      "campus_ids": [
+        "c150101"
+      ],
+      "programs": [
+        {
+          "program_id": "gp150101",
+          "name": "博士前期・博士後期課程",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g150102",
+      "name": "医歯保健学研究科",
+      "campus_ids": [
+        "c150102"
+      ],
+      "programs": [
+        {
+          "program_id": "gp150102",
+          "name": "修士・博士課程",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g150103",
+      "name": "教育実践学研究科",
+      "campus_ids": [
+        "c150101"
+      ],
+      "programs": [
+        {
+          "program_id": "gp150103",
+          "name": "教職大学院（専門職学位課程）",
+          "course_type": "professional",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c150101",
+      "name": "五十嵐キャンパス",
+      "postal_code": "950-2181",
+      "prefecture": "新潟県",
+      "municipality": "新潟市西区",
+      "address": "新潟県新潟市西区五十嵐2の町8050番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "新潟大学前駅",
+          "line": "JR越後線",
+          "access": "JR越後線「新潟大学前駅」から徒歩約15分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f150101",
+        "f150102",
+        "f150103",
+        "f150104",
+        "f150105",
+        "f150108",
+        "f150109",
+        "f150110"
+      ],
+      "official_url": "https://www.niigata-u.ac.jp/university/access/",
+      "source_id": "src003"
+    },
+    {
+      "campus_id": "c150102",
+      "name": "旭町キャンパス",
+      "postal_code": "951-8510",
+      "prefecture": "新潟県",
+      "municipality": "新潟市中央区",
+      "address": "新潟県新潟市中央区旭町通1番町757番地（歯学部は学校町通2番町5274番地）",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "新潟駅",
+          "line": "JR各線",
+          "access": "新潟交通バス「市役所前」バス停より徒歩3分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f150106",
+        "f150107"
+      ],
+      "official_url": "https://www.niigata-u.ac.jp/university/access/",
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.niigata-u.ac.jp/admissions/faculty/selection/",
+    "admissions_url": "https://www.niigata-u.ac.jp/examinee/",
+    "methods": [
+      {
+        "method_id": "a150101",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・後期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.niigata-u.ac.jp/admissions/faculty/selection/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a150102",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.niigata-u.ac.jp/admissions/faculty/selection/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a150103",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.niigata-u.ac.jp/admissions/faculty/selection/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "医師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "歯科医師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "看護師・診療放射線技師・臨床検査技師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "幼稚園・小学校・中学校・高等学校・特別支援学校教諭免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.7,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 29.0,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第120回医師国家試験",
+        "year": 2026,
+        "examinees": 126,
+        "passers": 122,
+        "pass_rate": 96.8,
+        "source_id": "src007"
+      },
+      {
+        "name": "歯科医師国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 89.1,
+        "source_id": "src008"
+      }
+    ],
+    "source_ids": [
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "新潟大学 公式サイト・学部・大学院",
+      "url": "https://www.niigata-u.ac.jp/university/",
+      "publisher": "国立大学法人新潟大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数（2026年5月1日現在） | 新潟大学",
+      "url": "https://www.niigata-u.ac.jp/university/about/data/student/",
+      "publisher": "国立大学法人新潟大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "交通アクセス | 新潟大学",
+      "url": "https://www.niigata-u.ac.jp/university/access/",
+      "publisher": "国立大学法人新潟大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "授業料・入学料 | 新潟大学",
+      "url": "https://www.niigata-u.ac.jp/international/study-japan/fee/",
+      "publisher": "国立大学法人新潟大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "入学者選抜要項 | 新潟大学",
+      "url": "https://www.niigata-u.ac.jp/admissions/faculty/selection/",
+      "publisher": "国立大学法人新潟大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "令和7年度 卒業者進路状況 | 新潟大学キャリアセンター",
+      "url": "https://www.career-center.niigata-u.ac.jp/situation2.html",
+      "publisher": "国立大学法人新潟大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "第120回医師国家試験 大学別合格率",
+      "url": "https://resident.mynavi.jp/magazines/special/detail/17718",
+      "publisher": "マイナビRESIDENT",
+      "source_type": "secondary",
+      "published_at": "2026-03-16",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "情報公開・国家試験実績 | 新潟大学歯学部",
+      "url": "https://www.dent.niigata-u.ac.jp/faculty/expose/",
+      "publisher": "国立大学法人新潟大学",
+      "source_type": "official_university",
+      "published_at": "2026-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F115110105046。2026年4月大学院改組（総合学術研究科・医歯保健学研究科開設）を反映済み。学生数計12,346名に養護教諭特別別科47名を含む（附属学校園1,573名除外）。"
+  }
+}

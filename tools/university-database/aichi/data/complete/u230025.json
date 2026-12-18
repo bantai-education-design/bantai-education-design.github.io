@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u230025",
+  "id": "u230025",
+  "name": "愛知学泉大学",
+  "name_kana": "あいちがくせんだいがく",
+  "name_en": "Aichi Gakusen University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "愛知県",
+  "municipality": "岡崎市",
+  "operator": "学校法人安城学園",
+  "founded_year": 1912,
+  "opened_year": 1966,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "岡崎キャンパスに家政学部3学科（管理栄養・こどもの生活・ライフスタイル）を擁し、管理栄養士・保育士・教員・衣食住分野の実践教育を行う。",
+  "official_url": "https://www.gakusen.ac.jp/u/",
+  "admissions_url": "https://www.gakusen.ac.jp/u/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "理学・農学・環境・食",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f230125",
+      "name": "家政学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食",
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c230044"
+      ],
+      "departments": [
+        {
+          "department_id": "d230233",
+          "name": "管理栄養学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食",
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230234",
+          "name": "こどもの生活学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食",
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230235",
+          "name": "ライフスタイル学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食",
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c230044",
+      "name": "岡崎キャンパス",
+      "postal_code": "444-8520",
+      "prefecture": "愛知県",
+      "municipality": "岡崎市",
+      "address": "愛知県岡崎市舳越町上川成28",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "北岡崎",
+          "line": "愛知環状鉄道",
+          "access": null,
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f230125"
+      ],
+      "official_url": "https://www.gakusen.ac.jp/u/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.gakusen.ac.jp/u/",
+    "methods": [
+      {
+        "method_id": "a230079",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.gakusen.ac.jp/u/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230080",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.gakusen.ac.jp/u/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230081",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.gakusen.ac.jp/u/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士受験資格・栄養士",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士・幼稚園・小学校・中学校・高等学校教諭免許状",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "愛知学泉大学 公式サイト",
+      "url": "https://www.gakusen.ac.jp/u/",
+      "publisher": "愛知学泉大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "文部科学省 全国学校コード一覧（令和8年度）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "academics",
+      "campuses",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "basic",
+      "tuition",
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "初年度納付金レンジ1,343,160〜1,368,160円（項目別内訳未抽出のためtuition保留）。学生数・最新就職率未抽出のためbasic・careers保留。"
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u220008",
+  "id": "u220008",
+  "name": "静岡産業大学",
+  "name_kana": "しずおかさんぎょうだいがく",
+  "name_en": "Shizuoka Sangyo University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "静岡県",
+  "municipality": "藤枝市",
+  "operator": "学校法人新静岡学園",
+  "founded_year": 1965,
+  "opened_year": 1994,
+  "founder": "学校法人新静岡学園（旧・第二静岡学園）",
+  "philosophy": "実学教育と人間形成を通じて、地域産業とスポーツ文化の発展に貢献する人材を育成する。",
+  "mission": "経営・心理経営とスポーツ科学の2領域で実践力を備えた職業人を育てる。",
+  "history_summary": "1965年法人認可、1988年静岡学園短期大学開学を経て1994年4月に静岡産業大学を開学。2021年4月にスポーツ科学部を開設し、2026年4月に小泉祐一郎氏が学長に就任した。",
+  "feature_summary": "藤枝・磐田の2キャンパスと藤枝駅前BiViキャンに経営学部とスポーツ科学部を擁する私立大学。高い就職決定率（2026年3月日本人卒98.8%）と公務員・教員養成、強化スポーツ活動で知られる。",
+  "official_url": "https://www.ssu.ac.jp/",
+  "admissions_url": "https://www.ssu.ac.jp/for-applicants/",
+  "application_guidelines_url": "https://www.ssu.ac.jp/media/nyushiyoukou2027.pdf",
+  "brochure_request_url": "https://www.ssu.ac.jp/for-applicants/",
+  "open_campus_url": "https://www.ssu.ac.jp/for-applicants/",
+  "student_counts": {
+    "undergraduate": 1607,
+    "graduate": 0,
+    "other": 0,
+    "total": 1607,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "法・政治・経済・経営",
+    "教育・心理",
+    "体育・スポーツ"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f220019",
+      "name": "経営学部",
+      "academic_field_tags": [
+        "法・政治・経済・経営",
+        "教育・心理"
+      ],
+      "campus_ids": [
+        "c220010",
+        "c220011"
+      ],
+      "departments": [
+        {
+          "department_id": "d220042",
+          "name": "経営学科",
+          "academic_field_tags": [
+            "法・政治・経済・経営"
+          ],
+          "programs": [],
+          "source_id": "src006"
+        },
+        {
+          "department_id": "d220043",
+          "name": "心理経営学科",
+          "academic_field_tags": [
+            "法・政治・経済・経営",
+            "教育・心理"
+          ],
+          "programs": [],
+          "source_id": "src006"
+        }
+      ],
+      "source_id": "src006"
+    },
+    {
+      "faculty_id": "f220020",
+      "name": "スポーツ科学部",
+      "academic_field_tags": [
+        "体育・スポーツ"
+      ],
+      "campus_ids": [
+        "c220011"
+      ],
+      "departments": [
+        {
+          "department_id": "d220044",
+          "name": "スポーツ科学科",
+          "academic_field_tags": [
+            "体育・スポーツ"
+          ],
+          "programs": [],
+          "source_id": "src006"
+        }
+      ],
+      "source_id": "src006"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c220010",
+      "name": "藤枝キャンパス",
+      "postal_code": "426-8668",
+      "prefecture": "静岡県",
+      "municipality": "藤枝市",
+      "address": "静岡県藤枝市駿河台4丁目1番1号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "藤枝",
+          "line": "JR東海道本線",
+          "access": "JR藤枝駅北口よりしずてつジャストラインバス約10分「静岡産業大学」下車",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f220019"
+      ],
+      "official_url": "https://www.ssu.ac.jp/guide/access/",
+      "source_id": "src004"
+    },
+    {
+      "campus_id": "c220011",
+      "name": "磐田キャンパス",
+      "postal_code": "438-0043",
+      "prefecture": "静岡県",
+      "municipality": "磐田市",
+      "address": "静岡県磐田市大原1572番地1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "磐田",
+          "line": "JR東海道本線",
+          "access": "JR磐田駅南口より徒歩約20分、または遠州鉄道バス5〜7分「静岡産業大学」下車",
+          "walk_minutes": 20
+        }
+      ],
+      "faculty_ids": [
+        "f220019",
+        "f220020"
+      ],
+      "official_url": "https://www.ssu.ac.jp/guide/access/",
+      "source_id": "src004"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 733000,
+      "facility_fee": 300000,
+      "other_fees": 43660,
+      "first_year_total": 1276660,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.ssu.ac.jp/media/nyushiyoukou2027.pdf",
+    "application_guidelines_url": "https://www.ssu.ac.jp/media/nyushiyoukou2027.pdf",
+    "admissions_url": "https://www.ssu.ac.jp/for-applicants/",
+    "methods": [
+      {
+        "method_id": "a220021",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（OC参加・動画視聴・自己推薦・探究活用等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ssu.ac.jp/media/nyushiyoukou2027.pdf",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a220022",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・強化スポーツ等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ssu.ac.jp/media/nyushiyoukou2027.pdf",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a220023",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（特待生・一般）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.ssu.ac.jp/media/nyushiyoukou2027.pdf",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a220024",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.ssu.ac.jp/media/nyushiyoukou2027.pdf",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校・高等学校教諭一種免許状（社会・地理歴史・公民・商業・保健体育）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "認定心理士・日商簿記・健康運動実践指導者等",
+      "type": "other",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.8,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "静岡産業大学 沿革",
+      "url": "https://www.ssu.ac.jp/guide/outline/history/",
+      "publisher": "学校法人新静岡学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "静岡産業大学 学生数",
+      "url": "https://www.ssu.ac.jp/guide/information-disclosure/number/",
+      "publisher": "学校法人新静岡学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "静岡産業大学 教員組織",
+      "url": "https://www.ssu.ac.jp/guide/information-disclosure/teacher-organization/",
+      "publisher": "学校法人新静岡学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "静岡産業大学 アクセス",
+      "url": "https://www.ssu.ac.jp/guide/access/",
+      "publisher": "学校法人新静岡学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "静岡産業大学 学費",
+      "url": "https://www.ssu.ac.jp/campuslife/tuition/",
+      "publisher": "学校法人新静岡学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "静岡産業大学 2027年度入学試験要項",
+      "url": "https://www.ssu.ac.jp/media/nyushiyoukou2027.pdf",
+      "publisher": "学校法人新静岡学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "静岡産業大学 進路実績",
+      "url": "https://www.ssu.ac.jp/career-support/course/",
+      "publisher": "学校法人新静岡学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "2026-05-01現在在籍1,607名（専任教員57名）。初年度納付金1,276,660円（2026年度実績、諸会費・保険43,660円含む）。2026年3月日本人卒業生就職決定率98.8%。"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u230004",
+  "id": "u230004",
+  "name": "豊橋技術科学大学",
+  "name_kana": "とよはしぎじゅつかがくだいがく",
+  "name_en": "Toyohashi University of Technology",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "愛知県",
+  "municipality": "豊橋市",
+  "operator": "国立大学法人豊橋技術科学大学",
+  "founded_year": 1976,
+  "opened_year": 1976,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "高等専門学校卒業生の3年次編入を主軸とする国立工学系大学。工学部5課程・工学研究科5専攻を擁し、学部卒業者の8割超が大学院へ進学、修士修了者のほぼ全員が大手技術系企業へ就職。",
+  "official_url": "https://www.tut.ac.jp/",
+  "admissions_url": "https://www.tut.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1243,
+    "graduate": 980,
+    "other": null,
+    "total": 2223,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "情報・AI・工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f230012",
+      "name": "工学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c230006"
+      ],
+      "departments": [
+        {
+          "department_id": "d230035",
+          "name": "機械工学課程",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230036",
+          "name": "電気・電子情報工学課程",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230037",
+          "name": "情報・知能工学課程",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230038",
+          "name": "応用化学・生命工学課程",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d230039",
+          "name": "建築・都市システム学課程",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g230016",
+      "name": "工学研究科",
+      "campus_ids": [
+        "c230006"
+      ],
+      "programs": [
+        {
+          "program_id": "gp230019",
+          "name": "機械工学専攻ほか5専攻（博士前期・博士後期）",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c230006",
+      "name": "豊橋キャンパス",
+      "postal_code": "441-8580",
+      "prefecture": "愛知県",
+      "municipality": "豊橋市",
+      "address": "愛知県豊橋市天伯町雲雀ヶ丘1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "豊橋",
+          "line": "JR東海道新幹線・東海道本線・名鉄",
+          "access": "豊橋駅から豊鉄バス「技科大前」約30分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f230012"
+      ],
+      "official_url": "https://www.tut.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.tut.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a230009",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（1年次）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.tut.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230010",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "transfer",
+        "name": "3年次編入学（高専推薦・学力）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.tut.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230011",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.tut.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "一級・二級建築士受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "建築・都市システム学課程",
+      "source_id": "src001"
+    },
+    {
+      "name": "高等学校教諭一種免許状（工業・数学・情報等）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": 83.9,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src002"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "豊橋技術科学大学 収容定員・在籍学生数",
+      "url": "https://www.tut.ac.jp/about/overview/capacity.html",
+      "publisher": "豊橋技術科学大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "豊橋技術科学大学 令和7年度進路状況（PDF）",
+      "url": "https://www.tut.ac.jp/student/career/docs/R07shinro.pdf",
+      "publisher": "豊橋技術科学大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "文部科学省 全国学校コード一覧（令和8年度）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026/5/1 学部1,243+院980=2,223名・常勤教員192名。R7卒：学部479名中進学402（83.9%）・就職47、博士前期408名中就職372。"
+  }
+}

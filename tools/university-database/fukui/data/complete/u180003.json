@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u180003",
+  "id": "u180003",
+  "name": "敦賀市立看護大学",
+  "name_kana": "つるがしりつかんごだいがく",
+  "name_en": "Tsuruga Nursing University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "福井県",
+  "municipality": "敦賀市",
+  "operator": "公立大学法人敦賀市立看護大学",
+  "founded_year": 2014,
+  "opened_year": 2014,
+  "founder": "敦賀市",
+  "philosophy": "豊かな人間性と高い倫理観を備え、地域の保健・医療・福祉の向上に寄与できる看護専門職を育成する。",
+  "mission": "嶺南地域を中心とした地域看護・母子保健および看護学の発展に貢献する。",
+  "history_summary": "2014年4月開学。看護学部に加え、大学院看護学研究科および助産学専攻科を併設。2025年度より保健師課程（地域看護学専攻コース）を15名から20名へ拡充。",
+  "feature_summary": "福井県嶺南地域（敦賀市）唯一の看護系公立単科大学。助産学専攻科・大学院看護学研究科を併設し、2025年度国家試験は看護師98.2%・保健師100%・助産師100%の高い実績を誇る。",
+  "official_url": "https://tsuruga-nu.ac.jp/",
+  "admissions_url": "https://tsuruga-nu.ac.jp/pages/51/",
+  "application_guidelines_url": "https://tsuruga-nu.ac.jp/pages/51/",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 222,
+    "graduate": 7,
+    "other": 8,
+    "total": 237,
+    "as_of": "2026-04-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f180011",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c180009"
+      ],
+      "departments": [
+        {
+          "department_id": "d180020",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g180009",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c180009"
+      ],
+      "programs": [
+        {
+          "program_id": "gp180012",
+          "name": "看護学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c180009",
+      "name": "敦賀キャンパス",
+      "postal_code": "914-0814",
+      "prefecture": "福井県",
+      "municipality": "敦賀市",
+      "address": "福井県敦賀市木崎78号2番地-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "敦賀",
+          "line": "JR北陸新幹線・ハピラインふくい線",
+          "access": "「敦賀」駅より敦賀市コミュニティバス約14分／敦賀ICより車約12分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f180011"
+      ],
+      "official_url": "https://tsuruga-nu.ac.jp/pages/82/",
+      "source_id": "src008"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 166000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 97500,
+      "first_year_total": 799300,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 332000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 97500,
+      "first_year_total": 965300,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://tsuruga-nu.ac.jp/pages/51/",
+    "application_guidelines_url": "https://tsuruga-nu.ac.jp/pages/51/",
+    "admissions_url": "https://tsuruga-nu.ac.jp/pages/51/",
+    "methods": [
+      {
+        "method_id": "a180009",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・後期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://tsuruga-nu.ac.jp/pages/51/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a180010",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://tsuruga-nu.ac.jp/pages/51/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a180011",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://tsuruga-nu.ac.jp/pages/51/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "保健師国家試験受験資格（選択制・定員20名）",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "助産師国家試験受験資格（助産学専攻科）",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": 90.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": 10.0,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（新卒）",
+        "year": 2026,
+        "examinees": 54,
+        "passers": 53,
+        "pass_rate": 98.2,
+        "source_id": "src007"
+      },
+      {
+        "name": "保健師国家試験（新卒）",
+        "year": 2026,
+        "examinees": 15,
+        "passers": 15,
+        "pass_rate": 100.0,
+        "source_id": "src007"
+      },
+      {
+        "name": "助産師国家試験（新卒）",
+        "year": 2026,
+        "examinees": 7,
+        "passers": 7,
+        "pass_rate": 100.0,
+        "source_id": "src007"
+      }
+    ],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "敦賀市立看護大学 公式サイト",
+      "url": "https://tsuruga-nu.ac.jp/",
+      "publisher": "公立大学法人敦賀市立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "敦賀市立看護大学 大学概要・組織",
+      "url": "https://tsuruga-nu.ac.jp/pages/56/",
+      "publisher": "公立大学法人敦賀市立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "敦賀市立看護大学 定員・学生数（令和8年4月1日現在）",
+      "url": "https://tsuruga-nu.ac.jp/pages/39/",
+      "publisher": "公立大学法人敦賀市立看護大学",
+      "source_type": "official_university",
+      "published_at": "2026-04-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "敦賀市立看護大学 学費（看護学部）",
+      "url": "https://tsuruga-nu.ac.jp/pages/65/",
+      "publisher": "公立大学法人敦賀市立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "敦賀市立看護大学 看護学部入試情報",
+      "url": "https://tsuruga-nu.ac.jp/pages/51/",
+      "publisher": "公立大学法人敦賀市立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "敦賀市立看護大学 就職・進学・国家試験合格率",
+      "url": "https://tsuruga-nu.ac.jp/pages/184/",
+      "publisher": "公立大学法人敦賀市立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "敦賀市立看護大学 2025年度国家試験受験状況・進路状況PDF",
+      "url": "https://tsuruga-nu.ac.jp/files/libs/4802/202604061826343645.pdf",
+      "publisher": "公立大学法人敦賀市立看護大学",
+      "source_type": "official_university",
+      "published_at": "2026-04-06",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "敦賀市立看護大学 アクセス",
+      "url": "https://tsuruga-nu.ac.jp/pages/82/",
+      "publisher": "公立大学法人敦賀市立看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "学生数237名（看護学部222・看護学研究科7・助産学専攻科8、2026年4月1日現在）。学費は敦賀市内者（入学料166,000円・初年度799,300円）と市外者（入学料332,000円・初年度965,300円、その他97,500円＝保険4,500＋実習25,000＋後援会58,000＋自治会10,000）の2区分を収録。"
+  }
+}

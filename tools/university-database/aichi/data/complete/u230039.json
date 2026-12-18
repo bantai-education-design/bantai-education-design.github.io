@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u230039",
+  "id": "u230039",
+  "name": "日本赤十字豊田看護大学",
+  "name_kana": "にほんせきじゅうじとよたかんごだいがく",
+  "name_en": "Japanese Red Cross Toyota College of Nursing",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "愛知県",
+  "municipality": "豊田市",
+  "operator": "学校法人日本赤十字学園",
+  "founded_year": 2004,
+  "opened_year": 2004,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "赤十字の理念に基づく看護単科大学（看護学部・看護学研究科）。2026/5/1学部生537名・教員46名、看護師国試95.3%・保健師100%。2027年度より初年度納付金を1,750,000円へ改定。",
+  "official_url": "https://www.rctoyota.ac.jp/",
+  "admissions_url": "https://www.rctoyota.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 537,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f230170",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c230063"
+      ],
+      "departments": [
+        {
+          "department_id": "d230296",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g230073",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c230063"
+      ],
+      "programs": [
+        {
+          "program_id": "gp230077",
+          "name": "看護学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c230063",
+      "name": "豊田キャンパス",
+      "postal_code": "471-8565",
+      "prefecture": "愛知県",
+      "municipality": "豊田市",
+      "address": "愛知県豊田市白山町七曲12-33",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f230170"
+      ],
+      "official_url": "https://www.rctoyota.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.rctoyota.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a230127",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.rctoyota.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230128",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.rctoyota.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230129",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.rctoyota.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a230130",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.rctoyota.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師・助産師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 95.3,
+        "source_id": "src001"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "日本赤十字豊田看護大学 公式サイト",
+      "url": "https://www.rctoyota.ac.jp/",
+      "publisher": "日本赤十字豊田看護大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "文部科学省 全国学校コード一覧（令和8年度）",
+      "url": "https://www.mext.go.jp/content/20260825-mxt_chousa01-000011635_6.csv",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2026-05-20",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "academics",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "basic",
+      "campuses",
+      "tuition",
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026/5/1学部537名・教員46名（院生数未確認のためbasic保留）。2027年度初年度1,750,000円（2026年度1,900,000円、内訳未抽出のためtuition保留）。就職率%・アクセス詳細未確認のためcareers・campuses保留。"
+  }
+}

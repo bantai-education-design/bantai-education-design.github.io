@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u210014",
+  "id": "u210014",
+  "name": "コー・イノベーション大学",
+  "name_kana": "こーいのべーしょんだいがく",
+  "name_en": "Co-Innovation University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岐阜県",
+  "municipality": "飛騨市",
+  "operator": "学校法人CoIU",
+  "founded_year": 2026,
+  "opened_year": 2026,
+  "founder": "髙木朗義（学長）",
+  "philosophy": "多様な人々が対話し共創する知を育み、地域から未来社会をデザインする。",
+  "mission": "理論・対話・実践（ボンディングシップ）を往還する学びで、地域共創を牽引する人材を育成する。",
+  "history_summary": "2025年8月文部科学省より設置認可を受け、2026年4月に岐阜県飛騨市で開学（略称CoIU）。",
+  "feature_summary": "2026年4月に飛騨市古川町に開学した4年制私立大学（共創学部地域共創学科・大学院なし）。1年次は飛騨まちなかキャンパスで学び、2年次以降は全国連携地域での実践活動とメディア授業を組み合わせる。",
+  "official_url": "https://coiu.ac.jp/",
+  "admissions_url": "https://coiu.ac.jp/disclosure/",
+  "application_guidelines_url": "https://www.dsecchi.mext.go.jp/2508nsecchi/pdf/Co-Innovation_2508nsecchi_syushi1.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 50,
+    "graduate": 0,
+    "other": 0,
+    "total": 50,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "法・政治・経済・経営",
+    "人文・社会"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f210035",
+      "name": "共創学部",
+      "academic_field_tags": [
+        "法・政治・経済・経営",
+        "人文・社会"
+      ],
+      "campus_ids": [
+        "c210020"
+      ],
+      "departments": [
+        {
+          "department_id": "d210052",
+          "name": "地域共創学科",
+          "academic_field_tags": [
+            "法・政治・経済・経営",
+            "人文・社会"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c210020",
+      "name": "飛騨キャンパス（まちなかキャンパス）",
+      "postal_code": "509-4225",
+      "prefecture": "岐阜県",
+      "municipality": "飛騨市",
+      "address": "岐阜県飛騨市古川町金森町11番地15",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "飛騨古川",
+          "line": "JR高山本線",
+          "access": "JR高山本線「飛騨古川」駅より徒歩1〜3分",
+          "walk_minutes": 3
+        }
+      ],
+      "faculty_ids": [
+        "f210035"
+      ],
+      "official_url": "https://coiu.ac.jp/disclosure/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 1080000,
+      "facility_fee": 350000,
+      "other_fees": 0,
+      "first_year_total": 1630000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://coiu.ac.jp/disclosure/",
+    "application_guidelines_url": "https://www.dsecchi.mext.go.jp/2508nsecchi/pdf/Co-Innovation_2508nsecchi_syushi1.pdf",
+    "admissions_url": "https://coiu.ac.jp/disclosure/",
+    "methods": [
+      {
+        "method_id": "a210053",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（Ⅰ〜Ⅷ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.dsecchi.mext.go.jp/2508nsecchi/pdf/Co-Innovation_2508nsecchi_syushi1.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a210054",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型入試",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.dsecchi.mext.go.jp/2508nsecchi/pdf/Co-Innovation_2508nsecchi_syushi1.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a210055",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用入試（前・中・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.dsecchi.mext.go.jp/2508nsecchi/pdf/Co-Innovation_2508nsecchi_syushi1.pdf",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "コー・イノベーション大学（CoIU）情報公開",
+      "url": "https://coiu.ac.jp/disclosure/",
+      "publisher": "学校法人CoIU",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "コー・イノベーション大学 CoIUの想い・学長",
+      "url": "https://coiu.ac.jp/about/",
+      "publisher": "学校法人CoIU",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "コー・イノベーション大学 設置認可のお知らせ",
+      "url": "https://coiu.ac.jp/news/20250829/",
+      "publisher": "学校法人CoIU",
+      "source_type": "official_university",
+      "published_at": "2025-08-29",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "文部科学省 Co-Innovation University 設置の趣旨PDF",
+      "url": "https://www.dsecchi.mext.go.jp/2508nsecchi/pdf/Co-Innovation_2508nsecchi_syushi1.pdf",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": "2025-08-29",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "2026年4月開学（MEXTコードF121310106105、2026-05-01設定）。1年次在籍50名（入学定員120・収容定員480、大学院なし）。開学初年度のため卒業生・就職実績は未発生（該当なし）。"
+  }
+}
