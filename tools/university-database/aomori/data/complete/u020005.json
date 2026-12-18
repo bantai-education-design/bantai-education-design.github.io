@@ -1,0 +1,408 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u020005",
+  "id": "u020005",
+  "name": "青森中央学院大学",
+  "name_kana": "あおもりちゅうおうがくいんだいがく",
+  "name_en": "Aomori Chuo Gakuin University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "青森県",
+  "municipality": "青森市",
+  "operator": "学校法人青森田中学園",
+  "founded_year": 1946,
+  "opened_year": 1998,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "青森市に本部を置き、経営法学部・看護学部・別科助産専攻および大学院地域マネジメント研究科を擁する私立大学。経営・法学と看護・保健の専門教育を通じ、地域課題解決と国際交流を担う実践的人材を育成する。",
+  "official_url": "https://www.aomoricgu.ac.jp/",
+  "admissions_url": "https://www.aomoricgu.ac.jp/download_file/view/7103/887",
+  "application_guidelines_url": "https://www.aomoricgu.ac.jp/download_file/view/7103/887",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.aomoricgu.ac.jp/admissions/exam_event/opencampus",
+  "student_counts": {
+    "undergraduate": 930,
+    "graduate": 18,
+    "other": null,
+    "total": 948,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f020501",
+      "name": "経営法学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c020501"
+      ],
+      "departments": [
+        {
+          "department_id": "d020501",
+          "name": "経営法学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f020502",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c020501"
+      ],
+      "departments": [
+        {
+          "department_id": "d020502",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f020503",
+      "name": "別科助産専攻",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c020501"
+      ],
+      "departments": [
+        {
+          "department_id": "d020503",
+          "name": "助産専攻",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src005"
+        }
+      ],
+      "source_id": "src005"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g020501",
+      "name": "地域マネジメント研究科",
+      "campus_ids": [
+        "c020501"
+      ],
+      "programs": [
+        {
+          "program_id": "gp020501",
+          "name": "地域マネジメント専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c020501",
+      "name": "本部キャンパス",
+      "postal_code": "030-0132",
+      "prefecture": "青森県",
+      "municipality": "青森市",
+      "address": "青森県青森市大字横内字神田12番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "青森駅",
+          "line": "JR奥羽本線・青い森鉄道",
+          "access": "青森市営バス「青森公立大学・モヤヒルズ線」等で約35分「青森中央学院大学前」下車（無料スクールバス運行あり）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f020501",
+        "f020502",
+        "f020503"
+      ],
+      "official_url": "https://www.aomoricgu.ac.jp/college_information/access_map",
+      "source_id": "src004"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f020501",
+      "department_id": "d020501",
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 700000,
+      "facility_fee": 350000,
+      "other_fees": 0,
+      "first_year_total": 1250000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f020502",
+      "department_id": "d020502",
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 850000,
+      "facility_fee": 350000,
+      "other_fees": 0,
+      "first_year_total": 1450000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f020503",
+      "department_id": "d020503",
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 800000,
+      "facility_fee": 350000,
+      "other_fees": 0,
+      "first_year_total": 1400000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src005"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.aomoricgu.ac.jp/download_file/view/7103/887",
+    "admissions_url": "https://www.aomoricgu.ac.jp/download_file/view/7103/887",
+    "methods": [
+      {
+        "method_id": "a020501",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（第1〜3期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.aomoricgu.ac.jp/download_file/view/7103/887",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a020502",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（第1〜2期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.aomoricgu.ac.jp/download_file/view/7103/887",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a020503",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（第1〜2期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.aomoricgu.ac.jp/download_file/view/7103/887",
+        "source_id": "src006"
+      },
+      {
+        "method_id": "a020504",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（第1〜2期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.aomoricgu.ac.jp/download_file/view/7103/887",
+        "source_id": "src006"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020502",
+      "department_id": "d020502",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src007"
+    },
+    {
+      "name": "保健師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020502",
+      "department_id": "d020502",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src007"
+    },
+    {
+      "name": "助産師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020503",
+      "department_id": "d020503",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src007"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [
+      "青森県立中央病院",
+      "弘前大学医学部附属病院"
+    ],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "青森中央学院大学 公式サイト",
+      "url": "https://www.aomoricgu.ac.jp/",
+      "publisher": "学校法人青森田中学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "青森中央学院大学 学生数PDF",
+      "url": "https://www.aomoricgu.ac.jp/download_file/view/7695/227",
+      "publisher": "学校法人青森田中学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入学手続・学費 | 青森中央学院大学",
+      "url": "https://www.aomoricgu.ac.jp/admissions/procedure/exam_fee",
+      "publisher": "学校法人青森田中学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "交通アクセス | 青森中央学院大学",
+      "url": "https://www.aomoricgu.ac.jp/college_information/access_map",
+      "publisher": "学校法人青森田中学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "別科助産専攻 入試Q&A | 青森中央学院大学",
+      "url": "https://www.aomoricgu.ac.jp/admissions/exam_midwife/faq",
+      "publisher": "学校法人青森田中学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "入試ガイド2027 | 青森中央学院大学",
+      "url": "https://www.aomoricgu.ac.jp/download_file/view/7103/887",
+      "publisher": "学校法人青森田中学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "学校法人の概要 | 青森田中学園",
+      "url": "https://www.aomoricgu.ac.jp/gakuen/application/files/4217/3010/6102/R05_gaiyo_01-4.pdf",
+      "publisher": "学校法人青森田中学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学生数は正規生（学部930＋院18＝948名）。2025年度卒の全学就職率・最新国家試験合格率は未確認。"
+  }
+}

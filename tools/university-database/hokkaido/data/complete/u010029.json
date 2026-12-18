@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010029",
+  "id": "u010029",
+  "name": "北洋大学",
+  "name_kana": "ほくようだいがく",
+  "name_en": "Hokuyo University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "苫小牧市",
+  "operator": "学校法人京都育英館",
+  "founded_year": 1997,
+  "opened_year": 1998,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "苫小牧市に本部を置く私立大学。国際文化学部キャリア創造学科および留学生別科（苫小牧・京都キャンパス）を展開している。",
+  "official_url": "https://hokuyo.ac.jp/",
+  "admissions_url": "https://hokuyo.ac.jp/applicants/",
+  "application_guidelines_url": "https://hokuyo.ac.jp/applicants/exam/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://hokuyo.ac.jp/applicants/opencampus/",
+  "student_counts": {
+    "undergraduate": 147,
+    "graduate": 0,
+    "other": null,
+    "total": 147,
+    "as_of": "2026-05-01",
+    "source_id": "src003"
+  },
+  "academic_field_tags": [
+    "国際・語学",
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010073",
+      "name": "国際文化学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010040"
+      ],
+      "departments": [
+        {
+          "department_id": "d010151",
+          "name": "キャリア創造学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c010040",
+      "name": "苫小牧キャンパス",
+      "postal_code": "059-1266",
+      "prefecture": "北海道",
+      "municipality": "苫小牧市",
+      "address": "北海道苫小牧市錦西町3-2-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "苫小牧",
+          "line": "JR室蘭本線・日高本線",
+          "access": "JR苫小牧駅よりバス約35分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010073"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c010041",
+      "name": "京都キャンパス（留学生別科）",
+      "postal_code": null,
+      "prefecture": "京都府",
+      "municipality": "京都市",
+      "address": "京都府京都市（留学生別科拠点）",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010073",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 680000,
+      "facility_fee": 170000,
+      "other_fees": 85000,
+      "first_year_total": 1135000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src002"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://hokuyo.ac.jp/applicants/exam/",
+    "admissions_url": "https://hokuyo.ac.jp/applicants/",
+    "methods": [
+      {
+        "method_id": "a010104",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://hokuyo.ac.jp/applicants/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010105",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://hokuyo.ac.jp/applicants/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010106",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://hokuyo.ac.jp/applicants/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010107",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://hokuyo.ac.jp/applicants/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010108",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人・留学生特別選抜・3年次編入学",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://hokuyo.ac.jp/applicants/",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": 86.7,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "苫小牧市役所",
+      "北海道警察",
+      "ANA新千歳空港",
+      "北海道旅客鉄道"
+    ],
+    "main_career_fields": [
+      "公務員・警察",
+      "航空・運輸",
+      "地域企業"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src003",
+      "src004",
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "北洋大学公式サイト",
+      "url": "https://hokuyo.ac.jp/",
+      "publisher": "北洋大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学費 | 北洋大学",
+      "url": "https://hokuyo.ac.jp/applicants/tuition/",
+      "publisher": "北洋大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "情報公開（在学生数・進路実績） | 北洋大学",
+      "url": "https://hokuyo.ac.jp/guide/release/",
+      "publisher": "北洋大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入試情報 | 北洋大学",
+      "url": "https://hokuyo.ac.jp/applicants/",
+      "publisher": "北洋大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "就職支援・実績 | 北洋大学",
+      "url": "https://hokuyo.ac.jp/career/achievement/",
+      "publisher": "北洋大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026年最新在籍学生数および大学院の有無は一次未確認のためnull/空配列。学費は学友会費5,000円込1,135,000円（学納金小計1,130,000円）。 2026-05-01在籍学生数147名および2026年3月卒就職率86.7%（13/15名）・入試方式を一次確認済。"
+  }
+}

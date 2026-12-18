@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010015",
+  "id": "u010015",
+  "name": "札幌大学",
+  "name_kana": "さっぽろだいがく",
+  "name_en": "Sapporo University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "札幌市豊平区",
+  "operator": "学校法人札幌大学",
+  "founded_year": 1967,
+  "opened_year": 1967,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1967年開学。地域共創学群（8専攻）による学群制を採用し、人文・社会・語学・スポーツ・経営を横断的に学ぶ総合私立大学。",
+  "official_url": "https://www.sapporo-u.ac.jp/",
+  "admissions_url": "https://www.sapporo-u.ac.jp/prospect/admission/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.sapporo-u.ac.jp/prospect/event/opencampus.html",
+  "student_counts": {
+    "undergraduate": 2867,
+    "graduate": 4,
+    "other": null,
+    "total": 2871,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "人文・心理・社会・福祉",
+    "国際・語学",
+    "スポーツ・健康",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010030",
+      "name": "地域共創学群",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010021"
+      ],
+      "departments": [
+        {
+          "department_id": "d010067",
+          "name": "地域共創学群（8専攻：歴史文化・日本語日本文化・英語・リベラルアーツ・法学・経済学・経営学・スポーツ文化 ※ロシア語専攻は令和6年度募集停止）",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010015",
+      "name": "地域・文化学研究科",
+      "campus_ids": [
+        "c010021"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010021",
+          "name": "地域・文化学専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010021",
+      "name": "本部キャンパス",
+      "postal_code": "062-8520",
+      "prefecture": "北海道",
+      "municipality": "札幌市豊平区",
+      "address": "北海道札幌市豊平区西岡3条7-3-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "澄川",
+          "line": "札幌市営地下鉄南北線",
+          "access": "澄川駅より中央バス約6分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010030"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010030",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 770000,
+      "facility_fee": 120000,
+      "other_fees": 10000,
+      "first_year_total": 1100000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.sapporo-u.ac.jp/prospect/admission/",
+    "methods": [
+      {
+        "method_id": "a010042",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（A・B日程／特待生）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sapporo-u.ac.jp/prospect/admission/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010043",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.sapporo-u.ac.jp/prospect/admission/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010044",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・公募・課外活動）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sapporo-u.ac.jp/prospect/admission/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010045",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（自己推薦・ウレㇱパ選抜・ダイアローグ等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sapporo-u.ac.jp/prospect/admission/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010046",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "転入学・編入学・社会人入学",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sapporo-u.ac.jp/prospect/admission/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": 98.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "ニトリ",
+      "イオン北海道",
+      "北海道旅客鉄道（JR北海道）"
+    ],
+    "main_career_fields": [
+      "小売・卸売",
+      "サービス業",
+      "公務員（令和7年度合格99名）"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src004",
+      "src005",
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "札幌大学公式サイト",
+      "url": "https://www.sapporo-u.ac.jp/",
+      "publisher": "札幌大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "2026年度入学者数・在学者数（PDF）",
+      "url": "https://www.sapporo-u.ac.jp/img/2026_nyugaku_zaigakusya.pdf",
+      "publisher": "札幌大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費 | 札幌大学",
+      "url": "https://www.sapporo-u.ac.jp/campuslife/tuition/",
+      "publisher": "札幌大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入試情報 | 札幌大学",
+      "url": "https://www.sapporo-u.ac.jp/prospect/admission/",
+      "publisher": "札幌大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "令和7年度卒業生就職率（2026-08-26） | 札幌大学",
+      "url": "https://www.sapporo-u.ac.jp/news/employment/2026/08262442.html",
+      "publisher": "札幌大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "進路データ | 札幌大学",
+      "url": "https://www.sapporo-u.ac.jp/career/data.html",
+      "publisher": "札幌大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費計1,100,000円は学納金合計（別途諸費42,500円）。2027年度より入学金160,000円へ改定予定。 令和7年度卒業生就職率98.0%および2027年度入試方式を確認済。"
+  }
+}

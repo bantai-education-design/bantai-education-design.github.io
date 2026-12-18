@@ -1,0 +1,431 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u070001",
+  "id": "u070001",
+  "name": "福島大学",
+  "name_kana": "ふくしまだいがく",
+  "name_en": "Fukushima University",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "福島県",
+  "municipality": "福島市",
+  "operator": "国立大学法人福島大学",
+  "founded_year": 1949,
+  "opened_year": 1949,
+  "founder": "福島師範学校・福島青年師範学校・福島経済専門学校を包括して設置",
+  "philosophy": "地域とともに21世紀の課題に挑む総合国立大学",
+  "mission": "人文社会・理工・食農の学際教育と環境放射能・復興研究を通じて地域と国際社会に貢献する。",
+  "history_summary": "1949年5月新制国立大学として設置。2004年に学群・学類制へ移行、2013年環境放射能研究所設立、2019年食農学類開設。2027年4月より3学群5学類から4学部（教育・政経・理工・食農）へ改組予定。",
+  "feature_summary": "福島市の金谷川キャンパスに3学群5学類・4研究科・約4,600名を擁する福島県唯一の国立総合大学。環境放射能研究所や発酵醸造研究など地域課題に根差した研究力を持ち、学部就職率97.2%（2025年度卒）。2027年4月に4学部体制へ改組予定。",
+  "official_url": "https://www.fukushima-u.ac.jp/",
+  "admissions_url": "https://nyushi.adb.fukushima-u.ac.jp/",
+  "application_guidelines_url": "https://nyushi.adb.fukushima-u.ac.jp/yoko.html",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.fukushima-u.ac.jp/opencampus/list.html",
+  "student_counts": {
+    "undergraduate": 4290,
+    "graduate": 318,
+    "other": 13,
+    "total": 4621,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども",
+    "経済・経営・法・政治",
+    "工学・建築・情報・データ",
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f070101",
+      "name": "人文社会学群",
+      "academic_field_tags": [
+        "教育・保育・子ども",
+        "人文・心理・社会・福祉",
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c070101"
+      ],
+      "departments": [
+        {
+          "department_id": "d070101",
+          "name": "人間発達文化学類",
+          "academic_field_tags": [
+            "教育・保育・子ども",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d070102",
+          "name": "行政政策学類（昼間主・夜間主）",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d070103",
+          "name": "経済経営学類",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f070102",
+      "name": "理工学群",
+      "academic_field_tags": [
+        "工学・建築・情報・データ",
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c070101"
+      ],
+      "departments": [
+        {
+          "department_id": "d070104",
+          "name": "共生システム理工学類",
+          "academic_field_tags": [
+            "工学・建築・情報・データ",
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f070103",
+      "name": "農学群",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c070101"
+      ],
+      "departments": [
+        {
+          "department_id": "d070105",
+          "name": "食農学類",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g070101",
+      "name": "地域デザイン科学研究科",
+      "campus_ids": [
+        "c070101"
+      ],
+      "programs": [
+        {
+          "program_id": "gp070101",
+          "name": "人間文化・地域政策科学・経済経営専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g070102",
+      "name": "共生システム理工学研究科",
+      "campus_ids": [
+        "c070101"
+      ],
+      "programs": [
+        {
+          "program_id": "gp070102",
+          "name": "共生システム理工学・環境放射能学専攻（博士前期・博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g070103",
+      "name": "食農科学研究科",
+      "campus_ids": [
+        "c070101"
+      ],
+      "programs": [
+        {
+          "program_id": "gp070103",
+          "name": "食農科学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g070104",
+      "name": "教職実践研究科（教職大学院）",
+      "campus_ids": [
+        "c070101"
+      ],
+      "programs": [
+        {
+          "program_id": "gp070104",
+          "name": "教職高度化専攻（専門職学位課程）",
+          "course_type": "professional",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c070101",
+      "name": "金谷川キャンパス（本部）",
+      "postal_code": "960-1296",
+      "prefecture": "福島県",
+      "municipality": "福島市",
+      "address": "福島県福島市金谷川1番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "金谷川駅",
+          "line": "JR東北本線",
+          "access": "JR金谷川駅から徒歩約10分（JR福島駅東口から路線バス約30分）",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [
+        "f070101",
+        "f070102",
+        "f070103"
+      ],
+      "official_url": "https://www.fukushima-u.ac.jp/access/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://nyushi.adb.fukushima-u.ac.jp/yoko.html",
+    "admissions_url": "https://nyushi.adb.fukushima-u.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a070101",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・後期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://nyushi.adb.fukushima-u.ac.jp/",
+        "source_id": "src002"
+      },
+      {
+        "method_id": "a070102",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜・学校推薦型選抜・特別選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://nyushi.adb.fukushima-u.ac.jp/",
+        "source_id": "src002"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "幼・小・中・高・特別支援学校教諭一種免許状、保育士、公認心理師受験資格（要院進学等）、学芸員、社会福祉主事、食品衛生管理者・監視員、危険物取扱者甲種受験資格、測量士補",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    }
+  ],
+  "careers": {
+    "employment_rate": 97.2,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "福島県",
+      "宮城県",
+      "東京都",
+      "東京電力HD",
+      "東北電力",
+      "NTT東日本",
+      "東邦銀行",
+      "七十七銀行",
+      "アイリスオーヤマ",
+      "キーエンス"
+    ],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [
+      {
+        "title": "環境放射能研究所（IER）",
+        "summary": "2013年設立。原発事故後の放射性物質の環境動態・影響を研究する国際拠点と大学院専攻を設置。",
+        "field_tags": [
+          "理学・農学・環境・食"
+        ],
+        "source_id": "src006"
+      },
+      {
+        "title": "水素エネルギー総合研究所・発酵醸造研究",
+        "summary": "バイオマス由来水素社会システム構築や地域食品の発酵醸造研究・被災地域支援（富岡・浪江サテライト）を推進。",
+        "field_tags": [
+          "工学・建築・情報・データ",
+          "理学・農学・環境・食"
+        ],
+        "source_id": "src007"
+      }
+    ],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "福島大学 交通アクセス・教育情報公表",
+      "url": "https://www.fukushima-u.ac.jp/access/",
+      "publisher": "国立大学法人福島大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "福島大学 2026年度大学概要（学生数・学部・大学院）",
+      "url": "https://www.fukushima-u.ac.jp/university/public-relations/Files/2026/07/26gaiyo21-22.pdf",
+      "publisher": "国立大学法人福島大学",
+      "source_type": "official_university",
+      "published_at": "2026-07-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "福島大学 検定料・入学料・授業料",
+      "url": "https://gakusei.adb.fukushima-u.ac.jp/d_money-01.html",
+      "publisher": "国立大学法人福島大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "福島大学 取得可能な資格",
+      "url": "https://www.fukushima-u.ac.jp/university/know/qualification.html",
+      "publisher": "国立大学法人福島大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "福島大学 令和7年度卒業者 進路状況",
+      "url": "https://syushoku.adb.fukushima-u.ac.jp/Files/2026/07/R7shinrojokyo.pdf",
+      "publisher": "国立大学法人福島大学",
+      "source_type": "official_university",
+      "published_at": "2026-07-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "福島大学 環境放射能研究所（IER）",
+      "url": "https://www.ier.fukushima-u.ac.jp/",
+      "publisher": "国立大学法人福島大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "福島大学 グランドデザイン2040（2027年4学部再編計画）",
+      "url": "https://www.fukushima-u.ac.jp/2040/granddesign2040.html",
+      "publisher": "国立大学法人福島大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers",
+      "research"
+    ],
+    "pending_sections": [
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード F107110101273。学生数other=13名は岩手大学大学院連合農学研究科所属現員（学部4,290・院318・合計4,621）。2027年4月に4学部（教育・政経・理工・食農）へ改組予定。"
+  }
+}

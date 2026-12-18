@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u040006",
+  "id": "u040006",
+  "name": "仙台大学",
+  "name_kana": "せんだいだいがく",
+  "name_en": "SENDAI UNIVERSITY",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "宮城県",
+  "municipality": "柴田郡柴田町",
+  "operator": "学校法人朴沢学園",
+  "founded_year": 1879,
+  "opened_year": 1967,
+  "founder": "学校法人朴沢学園",
+  "philosophy": "実学と実践によるスポーツ・健康・福祉の専門人材育成",
+  "mission": "体育・スポーツ科学を核に、教育・福祉・栄養・メディア分野で社会に貢献する人材を育成する。",
+  "history_summary": "1879年松操私塾創立。1967年東北唯一の体育系単科大学として仙台大学を開学。2001年大学院スポーツ科学研究科設置。",
+  "feature_summary": "柴田町の船岡キャンパスに体育学部6学科と大学院を擁する東北唯一の体育系単科大学。2025年度卒就職率99.3%、介護福祉士・社会福祉士国家試験100%（第37回）の高い実績を誇る。",
+  "official_url": "https://www.sendaidaigaku.jp/",
+  "admissions_url": "https://www.sendaidaigaku.jp/nyugaku.html?post=88",
+  "application_guidelines_url": "https://www.sendaidaigaku.jp/nyugaku.html?post=88",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.sendaidaigaku.jp/",
+  "student_counts": {
+    "undergraduate": 2403,
+    "graduate": 29,
+    "other": 0,
+    "total": 2432,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "芸術・デザイン・スポーツ",
+    "教育・保育・子ども",
+    "人文・心理・社会・福祉",
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f040601",
+      "name": "体育学部",
+      "academic_field_tags": [
+        "芸術・デザイン・スポーツ",
+        "教育・保育・子ども",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c040601"
+      ],
+      "departments": [
+        {
+          "department_id": "d040601",
+          "name": "体育学科",
+          "academic_field_tags": [
+            "芸術・デザイン・スポーツ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d040602",
+          "name": "健康福祉学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d040603",
+          "name": "スポーツ栄養学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食",
+            "芸術・デザイン・スポーツ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d040604",
+          "name": "スポーツ情報マスメディア学科",
+          "academic_field_tags": [
+            "芸術・デザイン・スポーツ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d040605",
+          "name": "現代武道学科",
+          "academic_field_tags": [
+            "芸術・デザイン・スポーツ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d040606",
+          "name": "子ども運動教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども",
+            "芸術・デザイン・スポーツ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g040601",
+      "name": "スポーツ科学研究科",
+      "campus_ids": [
+        "c040601"
+      ],
+      "programs": [
+        {
+          "program_id": "gp040601",
+          "name": "修士課程・博士後期課程",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c040601",
+      "name": "船岡キャンパス（本部）",
+      "postal_code": "989-1693",
+      "prefecture": "宮城県",
+      "municipality": "柴田郡柴田町",
+      "address": "宮城県柴田郡柴田町船岡南2-2-18",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "船岡駅",
+          "line": "JR東北本線",
+          "access": "JR船岡駅から徒歩約10分",
+          "walk_minutes": 10
+        }
+      ],
+      "faculty_ids": [
+        "f040601"
+      ],
+      "official_url": "https://www.sendaidaigaku.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f040601",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 810000,
+      "facility_fee": 360000,
+      "other_fees": 80000,
+      "first_year_total": 1500000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.sendaidaigaku.jp/nyugaku.html?post=88",
+    "admissions_url": "https://www.sendaidaigaku.jp/nyugaku.html?post=88",
+    "methods": [
+      {
+        "method_id": "a040601",
+        "faculty_id": "f040601",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜・共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sendaidaigaku.jp/nyugaku.html?post=88",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a040602",
+        "faculty_id": "f040601",
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜・学校推薦型選抜（スポーツ推薦含む）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sendaidaigaku.jp/nyugaku.html?post=88",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校・高等学校教諭一種免許状（保健体育等）、社会福祉士・介護福祉士・管理栄養士受験資格",
+      "type": "national_license",
+      "faculty_id": "f040601",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.3,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第37回介護福祉士国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src004"
+      },
+      {
+        "name": "第37回社会福祉士国家試験",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src004"
+      }
+    ],
+    "source_ids": [
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "仙台大学 公式サイト",
+      "url": "https://www.sendaidaigaku.jp/",
+      "publisher": "学校法人朴沢学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "情報公開（学生数2026年5月1日） | 仙台大学",
+      "url": "https://www.sendaidaigaku.jp/joho.html?post=3648",
+      "publisher": "学校法人朴沢学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費・納付金 | 仙台大学",
+      "url": "https://www.sendaidaigaku.jp/gakubu-gakusei.html?name=gakuhi",
+      "publisher": "学校法人朴沢学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "進路・就職実績 | 仙台大学",
+      "url": "https://www.sendaidaigaku.jp/gakubu-shushoku.html?name=shinro",
+      "publisher": "学校法人朴沢学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F104310100889。"
+  }
+}

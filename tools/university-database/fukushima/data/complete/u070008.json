@@ -1,0 +1,377 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u070008",
+  "id": "u070008",
+  "name": "福島学院大学",
+  "name_kana": "ふくしまがくいんだいがく",
+  "name_en": "Fukushima College",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "福島県",
+  "municipality": "福島市",
+  "operator": "学校法人福島学院",
+  "founded_year": 1941,
+  "opened_year": 2003,
+  "founder": "1941年福島高等洋裁学院開校、1966年短期大学開学、2003年4月大学設置",
+  "philosophy": "真心・自立・創造（地域に根ざし人の心と暮らしを支える実践教育）",
+  "mission": "福祉・心理・こども・地域マネジメントの4領域で、地域課題の解決と心のケアを担う専門人材を養成する。",
+  "history_summary": "1941年福島高等洋裁学院を源流とし2003年4月福祉学部開設、2007年大学院心理学研究科設置。2023年マネジメント学部地域マネジメント学科開設（2026年度に第1期生卒業予定）。",
+  "feature_summary": "福島市の宮代・福島駅前2キャンパスに福祉学部・マネジメント学部と大学院心理学研究科を設置。福祉学部就職率98.0%（こども学科100%）、令和7年度社会福祉士・精神保健福祉士国試ともに70%を達成。",
+  "official_url": "https://www.fukushima-college.ac.jp/",
+  "admissions_url": "https://www.fukushima-college.ac.jp/jukensei-tuition/",
+  "application_guidelines_url": "https://www.fukushima-college.ac.jp/jukensei-tuition/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.fukushima-college.ac.jp/opencampus_web/",
+  "student_counts": {
+    "undergraduate": 545,
+    "graduate": 20,
+    "other": 0,
+    "total": 565,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども",
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f070801",
+      "name": "福祉学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉",
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c070801",
+        "c070802"
+      ],
+      "departments": [
+        {
+          "department_id": "d070801",
+          "name": "福祉心理学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d070802",
+          "name": "こども学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f070802",
+      "name": "マネジメント学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c070801"
+      ],
+      "departments": [
+        {
+          "department_id": "d070803",
+          "name": "地域マネジメント学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g070801",
+      "name": "心理学研究科",
+      "campus_ids": [
+        "c070802"
+      ],
+      "programs": [
+        {
+          "program_id": "gp070801",
+          "name": "臨床心理学専攻（修士課程・臨床心理士第1種指定校）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c070801",
+      "name": "宮代キャンパス（本部）",
+      "postal_code": "960-0181",
+      "prefecture": "福島県",
+      "municipality": "福島市",
+      "address": "福島県福島市宮代乳児池1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "福島学院前駅",
+          "line": "阿武隈急行線",
+          "access": "阿武隈急行「福島学院前」駅すぐ（JR東福島駅から徒歩約10分）",
+          "walk_minutes": 1
+        }
+      ],
+      "faculty_ids": [
+        "f070801",
+        "f070802"
+      ],
+      "official_url": "https://www.fukushima-college.ac.jp/access/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c070802",
+      "name": "福島駅前キャンパス",
+      "postal_code": "960-8505",
+      "prefecture": "福島県",
+      "municipality": "福島市",
+      "address": "福島県福島市本町2-10",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "福島駅",
+          "line": "JR東北新幹線・東北本線",
+          "access": "JR福島駅東口より徒歩約5分",
+          "walk_minutes": 5
+        }
+      ],
+      "faculty_ids": [
+        "f070801"
+      ],
+      "official_url": "https://www.fukushima-college.ac.jp/access/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 150000,
+      "annual_tuition": 800000,
+      "facility_fee": 280000,
+      "other_fees": 0,
+      "first_year_total": 1230000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.fukushima-college.ac.jp/jukensei-tuition/",
+    "admissions_url": "https://www.fukushima-college.ac.jp/jukensei-tuition/",
+    "methods": [
+      {
+        "method_id": "a070801",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜・大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fukushima-college.ac.jp/jukensei-tuition/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a070802",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜・学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fukushima-college.ac.jp/jukensei-tuition/",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "社会福祉士・精神保健福祉士受験資格、公認心理師受験資格（要院進学等）、認定心理士、幼稚園教諭一種、保育士、小学校教諭一種・二種（提携通信併用）",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "福島県（心理職）",
+      "福島市",
+      "本宮市",
+      "二本松市",
+      "太田綜合病院",
+      "星総合病院",
+      "桜ヶ丘病院",
+      "あさかホスピタル",
+      "ヨークベニマル"
+    ],
+    "main_career_fields": [
+      "公務員・保育/幼児教育・病院/福祉施設・地域企業"
+    ],
+    "national_exam_results": [
+      {
+        "name": "社会福祉士国家試験（令和7年度）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 70.0,
+        "source_id": "src005"
+      },
+      {
+        "name": "精神保健福祉士国家試験（令和7年度）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 70.0,
+        "source_id": "src005"
+      }
+    ],
+    "source_ids": [
+      "src004",
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [
+      {
+        "title": "心理臨床相談センター・福島子どもと親のメンタルヘルス情報・支援センター",
+        "summary": "福島駅前キャンパスに設置。F-REI採択の子どもと親のメンタルヘルス研究と市民向け心理相談を展開。",
+        "field_tags": [
+          "人文・心理・社会・福祉"
+        ],
+        "source_id": "src006"
+      },
+      {
+        "title": "福島学院大学認定こども園・19機関との包括連携協定",
+        "summary": "宮代キャンパス併設の認定こども園・子育て支援センターと地域19機関との連携で実践教育を推進。",
+        "field_tags": [
+          "教育・保育・子ども",
+          "経済・経営・法・政治"
+        ],
+        "source_id": "src006"
+      }
+    ],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "福島学院大学 定員・学生数（2026年5月1日現在）",
+      "url": "https://www.fukushima-college.ac.jp/capacity/",
+      "publisher": "学校法人福島学院",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "福島学院大学 資格・大学院臨床心理学専攻",
+      "url": "https://www.fukushima-college.ac.jp/admission_gs_clinical/",
+      "publisher": "学校法人福島学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "福島学院大学 学費・奨学金",
+      "url": "https://www.fukushima-college.ac.jp/jukensei-tuition/",
+      "publisher": "学校法人福島学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "福島学院大学 卒業生数・就職者数（令和7年度）",
+      "url": "https://www.fukushima-college.ac.jp/data_course/",
+      "publisher": "学校法人福島学院",
+      "source_type": "official_university",
+      "published_at": "2026-03-31",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "福島学院大学 WEBオープンキャンパス（国家試験合格実績）",
+      "url": "https://www.fukushima-college.ac.jp/opencampus_web/",
+      "publisher": "学校法人福島学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "福島学院大学 キャンパスのご紹介・特色",
+      "url": "https://www.fukushima-college.ac.jp/campus_index/",
+      "publisher": "学校法人福島学院",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers",
+      "research"
+    ],
+    "pending_sections": [
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード F107310101340。学生数は大学545名＋院20名＝565名（短大139名除く）。就職率98.0%は福祉学部（地域マネジメント学科は2026年度に第1期生卒業予定）。"
+  }
+}

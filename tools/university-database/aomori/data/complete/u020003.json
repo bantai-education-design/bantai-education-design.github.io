@@ -1,0 +1,504 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u020003",
+  "id": "u020003",
+  "name": "青森県立保健大学",
+  "name_kana": "あおもりけんりつほけんだいがく",
+  "name_en": "Aomori University of Health and Welfare",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "青森県",
+  "municipality": "青森市",
+  "operator": "公立大学法人青森県立保健大学",
+  "founded_year": 1999,
+  "opened_year": 1999,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "看護・理学療法・社会福祉・栄養の4学科から成る健康科学部と大学院健康科学研究科を置く公立の保健・医療・福祉系大学。多職種連携教育と地域の保健医療福祉向上に資する実践的研究を推進している。",
+  "official_url": "https://www.auhw.ac.jp/",
+  "admissions_url": "https://www.auhw.ac.jp/boshu/exam/shiryou.html",
+  "application_guidelines_url": "https://www.auhw.ac.jp/boshu/exam/shiryou.html",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.auhw.ac.jp/boshu/event/",
+  "student_counts": {
+    "undergraduate": 912,
+    "graduate": 99,
+    "other": 0,
+    "total": 1011,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉",
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f020301",
+      "name": "健康科学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "人文・心理・社会・福祉",
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c020301"
+      ],
+      "departments": [
+        {
+          "department_id": "d020301",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d020302",
+          "name": "理学療法学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d020303",
+          "name": "社会福祉学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d020304",
+          "name": "栄養学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食",
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g020301",
+      "name": "健康科学研究科",
+      "campus_ids": [
+        "c020301"
+      ],
+      "programs": [
+        {
+          "program_id": "gp020301",
+          "name": "健康科学専攻（博士前期課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        },
+        {
+          "program_id": "gp020302",
+          "name": "健康科学専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c020301",
+      "name": "本部キャンパス",
+      "postal_code": "030-8505",
+      "prefecture": "青森県",
+      "municipality": "青森市",
+      "address": "青森県青森市大字浜館字間瀬58-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "東青森駅",
+          "line": "青い森鉄道",
+          "access": "徒歩約10分",
+          "walk_minutes": 10
+        },
+        {
+          "station": "小柳駅",
+          "line": "青い森鉄道",
+          "access": "徒歩約10分",
+          "walk_minutes": 10
+        },
+        {
+          "station": "青森駅",
+          "line": "JR奥羽本線・青い森鉄道",
+          "access": "青森市営バス「県立保健大学前」下車約20分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f020301"
+      ],
+      "official_url": "https://www.auhw.ac.jp/about/enkaku/access.html",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f020301",
+      "department_id": "d020301",
+      "program_id": null,
+      "admission_fee": 338400,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 31000,
+      "first_year_total": 905200,
+      "currency": "JPY",
+      "as_of": "2026-07-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f020301",
+      "department_id": "d020302",
+      "program_id": null,
+      "admission_fee": 338400,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 32000,
+      "first_year_total": 906200,
+      "currency": "JPY",
+      "as_of": "2026-07-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f020301",
+      "department_id": "d020303",
+      "program_id": null,
+      "admission_fee": 338400,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 14000,
+      "first_year_total": 888200,
+      "currency": "JPY",
+      "as_of": "2026-07-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f020301",
+      "department_id": "d020304",
+      "program_id": null,
+      "admission_fee": 338400,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 6000,
+      "first_year_total": 880200,
+      "currency": "JPY",
+      "as_of": "2026-07-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.auhw.ac.jp/boshu/exam/shiryou.html",
+    "admissions_url": "https://www.auhw.ac.jp/boshu/exam/shiryou.html",
+    "methods": [
+      {
+        "method_id": "a020301",
+        "faculty_id": "f020301",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・後期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.auhw.ac.jp/boshu/exam/files/R9_boshuyoko_suisen.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020302",
+        "faculty_id": "f020301",
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（県内人材育成枠・看護学科キャリア形成支援枠）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.auhw.ac.jp/boshu/exam/files/R9_boshuyoko_suisen.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020303",
+        "faculty_id": "f020301",
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人・学士選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.auhw.ac.jp/boshu/exam/files/R9_boshuyoko_suisen.pdf",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020304",
+        "faculty_id": "f020301",
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "編入学者選抜（社会福祉学科・栄養学科）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.auhw.ac.jp/boshu/exam/files/R9_boshuyoko_suisen.pdf",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020301",
+      "department_id": "d020301",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "保健師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020301",
+      "department_id": "d020301",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "助産師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020301",
+      "department_id": "d020301",
+      "program_id": null,
+      "condition": "選択制",
+      "source_id": "src004"
+    },
+    {
+      "name": "理学療法士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020301",
+      "department_id": "d020302",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "社会福祉士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020301",
+      "department_id": "d020303",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "精神保健福祉士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020301",
+      "department_id": "d020303",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "管理栄養士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020301",
+      "department_id": "d020304",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "栄養教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": "f020301",
+      "department_id": "d020304",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    }
+  ],
+  "careers": {
+    "employment_rate": 97.7,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 99.1,
+        "source_id": "src005"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 93.1,
+        "source_id": "src005"
+      },
+      {
+        "name": "助産師国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src005"
+      },
+      {
+        "name": "理学療法士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src005"
+      },
+      {
+        "name": "社会福祉士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 92.0,
+        "source_id": "src005"
+      },
+      {
+        "name": "精神保健福祉士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src005"
+      },
+      {
+        "name": "管理栄養士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 78.1,
+        "source_id": "src005"
+      }
+    ],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "青森県立保健大学 公式サイト",
+      "url": "https://www.auhw.ac.jp/",
+      "publisher": "公立大学法人青森県立保健大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "令和8年度入学生・在学生・留学生数",
+      "url": "https://www.auhw.ac.jp/about/kouhyou/files/R8_nyugakusei_zaigakusei.ryugakusei.pdf",
+      "publisher": "公立大学法人青森県立保健大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "納付金 | 青森県立保健大学",
+      "url": "https://www.auhw.ac.jp/boshu/exam/nouhukin.html",
+      "publisher": "公立大学法人青森県立保健大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "令和9年度学校推薦型選抜募集要項",
+      "url": "https://www.auhw.ac.jp/boshu/exam/files/R9_boshuyoko_suisen.pdf",
+      "publisher": "公立大学法人青森県立保健大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "進路状況 | 青森県立保健大学",
+      "url": "https://www.auhw.ac.jp/carrier/gakusei/shinro.html",
+      "publisher": "公立大学法人青森県立保健大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費は県外者入学料(338,400円)基準＋学外実習負担金で掲載（県内者入学料は225,600円。別途後援会費・同窓会費・保険料計78,000円あり）。"
+  }
+}

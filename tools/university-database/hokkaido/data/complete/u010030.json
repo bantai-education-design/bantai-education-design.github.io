@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010030",
+  "id": "u010030",
+  "name": "日本赤十字北海道看護大学",
+  "name_kana": "にほんせきじゅうじほっかいどうかんごだいがく",
+  "name_en": "Japanese Red Cross Hokkaido College of Nursing",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "北見市",
+  "operator": "学校法人日本赤十字学園",
+  "founded_year": 1877,
+  "opened_year": 1999,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1999年開学。北見市を拠点に看護学部看護学科および大学院看護学研究科を擁し、赤十字の人道理念に基づく看護専門職を育成している。",
+  "official_url": "https://www.rchokkaido-cn.ac.jp/",
+  "admissions_url": "https://www.rchokkaido-cn.ac.jp/admissions/faculty.html",
+  "application_guidelines_url": "https://www.rchokkaido-cn.ac.jp/admissions/pdf/faculty/faculty_R9_sougou.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.rchokkaido-cn.ac.jp/opencampus/",
+  "student_counts": {
+    "undergraduate": 317,
+    "graduate": 26,
+    "other": null,
+    "total": 343,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010074",
+      "name": "看護学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010042"
+      ],
+      "departments": [
+        {
+          "department_id": "d010152",
+          "name": "看護学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010046",
+      "name": "看護学研究科",
+      "campus_ids": [
+        "c010042"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010052",
+          "name": "看護学専攻",
+          "course_type": "other",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010042",
+      "name": "本部キャンパス",
+      "postal_code": "090-0011",
+      "prefecture": "北海道",
+      "municipality": "北見市",
+      "address": "北海道北見市曙町664-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "柏陽",
+          "line": "JR石北本線",
+          "access": "JR柏陽駅より徒歩8分",
+          "walk_minutes": 8
+        }
+      ],
+      "faculty_ids": [
+        "f010074"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010074",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 1250000,
+      "facility_fee": 150000,
+      "other_fees": 150000,
+      "first_year_total": 1800000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.rchokkaido-cn.ac.jp/admissions/pdf/faculty/faculty_R9_sougou.pdf",
+    "admissions_url": "https://www.rchokkaido-cn.ac.jp/admissions/faculty.html",
+    "methods": [
+      {
+        "method_id": "a010109",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（Ⅰ〜Ⅲ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.rchokkaido-cn.ac.jp/admissions/faculty.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010110",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.rchokkaido-cn.ac.jp/admissions/faculty.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010111",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般型選抜（A・B日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.rchokkaido-cn.ac.jp/admissions/faculty.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010112",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（前期・後期・赤十字6看護大連携併願）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.rchokkaido-cn.ac.jp/admissions/faculty.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010113",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人学士等選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.rchokkaido-cn.ac.jp/admissions/faculty.html",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010074",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 97.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": 5.0,
+    "main_employers": [
+      "北見赤十字病院",
+      "釧路赤十字病院",
+      "伊達赤十字病院",
+      "札幌東徳洲会病院"
+    ],
+    "main_career_fields": [
+      "赤十字病院・道内医療機関",
+      "保健師・助産師"
+    ],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（令和7年度・新卒）",
+        "year": 2026,
+        "examinees": 110,
+        "passers": 104,
+        "pass_rate": 94.5,
+        "source_id": "src006"
+      },
+      {
+        "name": "保健師国家試験（令和7年度・新卒）",
+        "year": 2026,
+        "examinees": 19,
+        "passers": 19,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src004",
+      "src005",
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "日本赤十字北海道看護大学公式サイト",
+      "url": "https://www.rchokkaido-cn.ac.jp/",
+      "publisher": "日本赤十字北海道看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "在学生数データ | 日本赤十字北海道看護大学",
+      "url": "https://www.rchokkaido-cn.ac.jp/information/data.html",
+      "publisher": "日本赤十字北海道看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費 | 日本赤十字北海道看護大学",
+      "url": "https://www.rchokkaido-cn.ac.jp/admissions/payment.html",
+      "publisher": "日本赤十字北海道看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入試情報 | 日本赤十字北海道看護大学",
+      "url": "https://www.rchokkaido-cn.ac.jp/admissions/faculty.html",
+      "publisher": "日本赤十字北海道看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "取得資格・国家試験合格率 | 日本赤十字北海道看護大学",
+      "url": "https://www.rchokkaido-cn.ac.jp/faculty/shikaku.html",
+      "publisher": "日本赤十字北海道看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "進路状況 | 日本赤十字北海道看護大学",
+      "url": "https://www.rchokkaido-cn.ac.jp/faculty/shinro.html",
+      "publisher": "日本赤十字北海道看護大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2026-05-01学生数343人・初年度学費1,800,000円を確認済。 令和7年度就職率97%・進学率5%・看護師94.5%・保健師100%および令和9年度入試方式を確認済。"
+  }
+}

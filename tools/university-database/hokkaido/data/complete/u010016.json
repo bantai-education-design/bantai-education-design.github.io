@@ -1,0 +1,403 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010016",
+  "id": "u010016",
+  "name": "札幌学院大学",
+  "name_kana": "さっぽろがくいんだいがく",
+  "name_en": "Sapporo Gakuin University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "江別市",
+  "operator": "学校法人札幌学院大学",
+  "founded_year": 1946,
+  "opened_year": 1968,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1946年創立・1968年開学。経済経営・人文・心理・法の4学部と大学院2研究科を江別キャンパスおよび新札幌キャンパスの2拠点で展開している。",
+  "official_url": "https://www.sgu.ac.jp/",
+  "admissions_url": "https://www.sgu.ac.jp/entrance/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.sgu.ac.jp/opencampus/",
+  "student_counts": {
+    "undergraduate": 2865,
+    "graduate": 23,
+    "other": null,
+    "total": 2888,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010031",
+      "name": "経済経営学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010023"
+      ],
+      "departments": [
+        {
+          "department_id": "d010068",
+          "name": "経済学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010069",
+          "name": "経営学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010032",
+      "name": "人文学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010022"
+      ],
+      "departments": [
+        {
+          "department_id": "d010070",
+          "name": "人間科学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010071",
+          "name": "英語英米文学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010072",
+          "name": "こども発達学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010033",
+      "name": "心理学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010023"
+      ],
+      "departments": [
+        {
+          "department_id": "d010073",
+          "name": "臨床心理学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f010034",
+      "name": "法学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010022"
+      ],
+      "departments": [
+        {
+          "department_id": "d010074",
+          "name": "法律学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010016",
+      "name": "法学研究科",
+      "campus_ids": [
+        "c010022"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010022",
+          "name": "法学専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g010017",
+      "name": "臨床心理学研究科",
+      "campus_ids": [
+        "c010023"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010023",
+          "name": "臨床心理学専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010022",
+      "name": "江別キャンパス",
+      "postal_code": "069-8555",
+      "prefecture": "北海道",
+      "municipality": "江別市",
+      "address": "北海道江別市文京台11",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "大麻",
+          "line": "JR函館本線",
+          "access": "JR大麻駅より徒歩9分",
+          "walk_minutes": 9
+        }
+      ],
+      "faculty_ids": [
+        "f010032",
+        "f010034"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c010023",
+      "name": "新札幌キャンパス",
+      "postal_code": "004-8666",
+      "prefecture": "北海道",
+      "municipality": "札幌市厚別区",
+      "address": "北海道札幌市厚別区厚別中央1条5-1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "新さっぽろ",
+          "line": "札幌市営地下鉄東西線",
+          "access": "新さっぽろ駅より徒歩1分",
+          "walk_minutes": 1
+        },
+        {
+          "station": "新札幌",
+          "line": "JR千歳線",
+          "access": "JR新札幌駅より徒歩1分",
+          "walk_minutes": 1
+        }
+      ],
+      "faculty_ids": [
+        "f010031",
+        "f010033"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 150000,
+      "annual_tuition": 780000,
+      "facility_fee": null,
+      "other_fees": 270000,
+      "first_year_total": 1200000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.sgu.ac.jp/entrance/",
+    "methods": [
+      {
+        "method_id": "a010047",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（A・B日程等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sgu.ac.jp/entrance/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010048",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（リフレクション入学試験）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sgu.ac.jp/entrance/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010049",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sgu.ac.jp/entrance/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a010050",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜・編入学",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.sgu.ac.jp/entrance/",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [
+      "北海道警察",
+      "札幌市",
+      "北海道旅客鉄道",
+      "イオン北海道",
+      "アインホールディングス"
+    ],
+    "main_career_fields": [
+      "福祉・医療",
+      "流通",
+      "公務員"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src003",
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "札幌学院大学公式サイト",
+      "url": "https://www.sgu.ac.jp/",
+      "publisher": "札幌学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "2026年度在学生数（PDF）",
+      "url": "https://www.sgu.ac.jp/information/j09tjo000001je2h-att/j09tjo000001jhy8.pdf",
+      "publisher": "札幌学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入試情報 | 札幌学院大学",
+      "url": "https://www.sgu.ac.jp/entrance/",
+      "publisher": "札幌学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "進路・就職状況 | 札幌学院大学",
+      "url": "https://www.sgu.ac.jp/recruit/data2.html",
+      "publisher": "札幌学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費計1,200,000円は2027年度学納金合計（委託徴収金込1,230,000〜1,233,000円）。 入試方式および主な就職先を確認済（全体就職率%は表データ未取得のためnull）。"
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u040004",
+  "id": "u040004",
+  "name": "石巻専修大学",
+  "name_kana": "いしのまきせんしゅうだいがく",
+  "name_en": "Ishinomaki Senshu University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "宮城県",
+  "municipality": "石巻市",
+  "operator": "学校法人専修大学",
+  "founded_year": 1988,
+  "opened_year": 1989,
+  "founder": "学校法人専修大学",
+  "philosophy": "社会知性の開発",
+  "mission": "地域に根ざした実学教育を通じ、三陸・東北の産業と社会を支える人材を育成する。",
+  "history_summary": "1989年専修大学の姉妹校として石巻市に開学。理工・経営・人間の3学部体制を展開し、2027年4月に理工学部創造工学科を新設予定。",
+  "feature_summary": "石巻市にキャンパスを構える理工・経営・人間の3学部2研究科の総合大学。2026年3月卒の就職決定率は100.0%（東北電力・トヨタ自動車東日本・七十七銀行等）を達成し、2027年4月には理工学部創造工学科を新設予定。",
+  "official_url": "https://www.senshu-u.ac.jp/ishinomaki/",
+  "admissions_url": "https://www.senshu-u.ac.jp/ishinomaki/admission/senbatsu/",
+  "application_guidelines_url": "https://www.senshu-u.ac.jp/ishinomaki/admission/senbatsu/",
+  "brochure_request_url": "https://www.senshu-u.ac.jp/ishinomaki/data.html",
+  "open_campus_url": "https://www.senshu-u.ac.jp/ishinomaki/",
+  "student_counts": {
+    "undergraduate": 1128,
+    "graduate": 13,
+    "other": 0,
+    "total": 1141,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "工学・建築・情報・データ",
+    "理学・農学・環境・食",
+    "経済・経営・法・政治",
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f040401",
+      "name": "理工学部",
+      "academic_field_tags": [
+        "工学・建築・情報・データ",
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c040401"
+      ],
+      "departments": [
+        {
+          "department_id": "d040401",
+          "name": "生物科学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d040402",
+          "name": "機械工学科",
+          "academic_field_tags": [
+            "工学・建築・情報・データ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d040403",
+          "name": "情報電子工学科",
+          "academic_field_tags": [
+            "工学・建築・情報・データ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f040402",
+      "name": "経営学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "工学・建築・情報・データ"
+      ],
+      "campus_ids": [
+        "c040401"
+      ],
+      "departments": [
+        {
+          "department_id": "d040404",
+          "name": "経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d040405",
+          "name": "情報マネジメント学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "工学・建築・情報・データ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f040403",
+      "name": "人間学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉",
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c040401"
+      ],
+      "departments": [
+        {
+          "department_id": "d040406",
+          "name": "人間文化学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d040407",
+          "name": "人間教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g040401",
+      "name": "理工学研究科",
+      "campus_ids": [
+        "c040401"
+      ],
+      "programs": [
+        {
+          "program_id": "gp040401",
+          "name": "博士前期課程・博士後期課程",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g040402",
+      "name": "経営学研究科",
+      "campus_ids": [
+        "c040401"
+      ],
+      "programs": [
+        {
+          "program_id": "gp040402",
+          "name": "博士前期課程・博士後期課程",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c040401",
+      "name": "石巻キャンパス（本部）",
+      "postal_code": "986-8580",
+      "prefecture": "宮城県",
+      "municipality": "石巻市",
+      "address": "宮城県石巻市南境新水戸1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "石巻駅",
+          "line": "JR仙石線・石巻線",
+          "access": "JR石巻駅からバス約20分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f040401",
+        "f040402",
+        "f040403"
+      ],
+      "official_url": "https://www.senshu-u.ac.jp/ishinomaki/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f040401",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 230000,
+      "annual_tuition": 968000,
+      "facility_fee": 260000,
+      "other_fees": 123000,
+      "first_year_total": 1581000,
+      "currency": "JPY",
+      "as_of": "2026-12-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f040402",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 230000,
+      "annual_tuition": 700000,
+      "facility_fee": 210000,
+      "other_fees": 63000,
+      "first_year_total": 1203000,
+      "currency": "JPY",
+      "as_of": "2026-12-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f040403",
+      "department_id": "d040406",
+      "program_id": null,
+      "admission_fee": 230000,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1273000,
+      "currency": "JPY",
+      "as_of": "2026-12-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f040403",
+      "department_id": "d040407",
+      "program_id": null,
+      "admission_fee": 230000,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 1303000,
+      "currency": "JPY",
+      "as_of": "2026-12-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.senshu-u.ac.jp/ishinomaki/admission/senbatsu/application.html",
+    "application_guidelines_url": "https://www.senshu-u.ac.jp/ishinomaki/admission/senbatsu/",
+    "admissions_url": "https://www.senshu-u.ac.jp/ishinomaki/admission/senbatsu/",
+    "methods": [
+      {
+        "method_id": "a040401",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜・大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.senshu-u.ac.jp/ishinomaki/admission/senbatsu/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a040402",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜・総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.senshu-u.ac.jp/ishinomaki/admission/senbatsu/",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "幼稚園・小学校・中学校・高等学校教諭一種免許状、保育士",
+      "type": "teaching_license",
+      "faculty_id": "f040403",
+      "department_id": "d040407",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "東北電力",
+      "トヨタ自動車東日本",
+      "七十七銀行"
+    ],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "石巻専修大学 公式サイト",
+      "url": "https://www.senshu-u.ac.jp/ishinomaki/",
+      "publisher": "学校法人専修大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数（2026年5月1日） | 石巻専修大学",
+      "url": "https://www.senshu-u.ac.jp/ishinomaki/about/introduction/gakuseisu.html",
+      "publisher": "学校法人専修大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入学者選抜・学費 | 石巻専修大学",
+      "url": "https://www.senshu-u.ac.jp/ishinomaki/admission/senbatsu/",
+      "publisher": "学校法人専修大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "就職データ（2026年3月卒） | 石巻専修大学",
+      "url": "https://www.senshu-u.ac.jp/ishinomaki/career/careersupport/data.html",
+      "publisher": "学校法人専修大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F104310100950。2027年4月理工学部創造工学科新設予定。学費は2027年度（委託徴収金30,000円含む）。"
+  }
+}

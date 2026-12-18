@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010024",
+  "id": "u010024",
+  "name": "北海商科大学",
+  "name_kana": "ほっかいしょうかだいがく",
+  "name_en": "Hokkai School of Commerce",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "札幌市豊平区",
+  "operator": "学校法人北海学園",
+  "founded_year": 1885,
+  "opened_year": 1977,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "学校法人北海学園が運営する商学・観光系私立大学。商学部（商学科・観光産業学科）および大学院商学研究科を札幌市豊平区に擁する。",
+  "official_url": "https://www.hokkai.ac.jp/",
+  "admissions_url": "https://www.hokkai.ac.jp/nyugaku/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 753,
+    "graduate": 4,
+    "other": null,
+    "total": 757,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "国際・語学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010061",
+      "name": "商学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010034"
+      ],
+      "departments": [
+        {
+          "department_id": "d010133",
+          "name": "商学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010134",
+          "name": "観光産業学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010038",
+      "name": "商学研究科",
+      "campus_ids": [
+        "c010034"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010044",
+          "name": "ビジネス専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010034",
+      "name": "本部キャンパス",
+      "postal_code": "062-8607",
+      "prefecture": "北海道",
+      "municipality": "札幌市豊平区",
+      "address": "北海道札幌市豊平区豊平6条6-10",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "中島公園",
+          "line": "札幌市営地下鉄南北線",
+          "access": "中島公園駅より徒歩15分",
+          "walk_minutes": 15
+        },
+        {
+          "station": "平岸",
+          "line": "札幌市営地下鉄南北線",
+          "access": "平岸駅より徒歩15分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f010061"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2025,
+      "faculty_id": "f010061",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 220000,
+      "annual_tuition": 872000,
+      "facility_fee": null,
+      "other_fees": 115000,
+      "first_year_total": 1207000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.hokkai.ac.jp/nyugaku/",
+    "methods": [
+      {
+        "method_id": "a010083",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（3教科型・2教科型）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hokkai.ac.jp/nyugaku/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010084",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（Ⅰ期・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.hokkai.ac.jp/nyugaku/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010085",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（Ⅰ期・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hokkai.ac.jp/nyugaku/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010086",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校制・公募制・併設校）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hokkai.ac.jp/nyugaku/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a010087",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（海外帰国生徒）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hokkai.ac.jp/nyugaku/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": 95.2,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 0.6,
+    "main_employers": [
+      "星野リゾート・トマム",
+      "富士ソフト",
+      "コープさっぽろ",
+      "北海道職員"
+    ],
+    "main_career_fields": [
+      "観光・ホスピタリティ",
+      "情報通信",
+      "流通",
+      "公務員"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src004",
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "北海商科大学公式サイト",
+      "url": "https://www.hokkai.ac.jp/",
+      "publisher": "北海商科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "在学生数 | 北海商科大学",
+      "url": "https://www.hokkai.ac.jp/daigaku/daigaku04/daigaku04-01/daigaku04-04/",
+      "publisher": "北海商科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費 | 北海商科大学",
+      "url": "https://www.hokkai.ac.jp/nyugaku/nyugaku01-07/",
+      "publisher": "北海商科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入学案内 | 北海商科大学",
+      "url": "https://www.hokkai.ac.jp/nyugaku/",
+      "publisher": "北海商科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "就職データ | 北海商科大学",
+      "url": "https://www.hokkai.ac.jp/career/career02/",
+      "publisher": "北海商科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費は令和7年度確認額（入学金220,000・授業料872,000・教育充実100,000・諸費15,000＝計1,207,000円）。 令和7年度卒就職率95.2%・大学院進学率0.6%および2027年度入試方式を確認済。"
+  }
+}

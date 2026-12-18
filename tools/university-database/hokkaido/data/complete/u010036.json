@@ -1,0 +1,512 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010036",
+  "id": "u010036",
+  "name": "日本医療大学",
+  "name_kana": "にほんいりょうだいがく",
+  "name_en": "Japan Healthcare University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "札幌市豊平区",
+  "operator": "学校法人日本医療大学",
+  "founded_year": 2014,
+  "opened_year": 2014,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "保健医療学部・総合福祉学部（通学・通信）に加え、2026年4月にヒューマンデザイン学部を開設。2024年4月には大学院保健医療学研究科も開設し、医療・福祉・DX分野の実践人材を育成している。",
+  "official_url": "https://www.jhu.ac.jp/",
+  "admissions_url": "https://admissions.jhu.ac.jp/admissions/page.php?id=32",
+  "application_guidelines_url": "https://admissions.jhu.ac.jp/request/page.php?id=12",
+  "brochure_request_url": null,
+  "open_campus_url": "https://admissions.jhu.ac.jp/event/page.php?id=18",
+  "student_counts": {
+    "undergraduate": 1819,
+    "graduate": null,
+    "other": 382,
+    "total": 2201,
+    "as_of": null,
+    "source_id": "src006"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉",
+    "情報・AI・工学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010083",
+      "name": "保健医療学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010049",
+        "c010051"
+      ],
+      "departments": [
+        {
+          "department_id": "d010168",
+          "name": "看護学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src003"
+        },
+        {
+          "department_id": "d010169",
+          "name": "リハビリテーション学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src003"
+        },
+        {
+          "department_id": "d010170",
+          "name": "診療放射線学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src003"
+        },
+        {
+          "department_id": "d010171",
+          "name": "臨床検査学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src003"
+        },
+        {
+          "department_id": "d010172",
+          "name": "臨床工学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "faculty_id": "f010084",
+      "name": "総合福祉学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010050"
+      ],
+      "departments": [
+        {
+          "department_id": "d010173",
+          "name": "介護福祉マネジメント学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src003"
+        },
+        {
+          "department_id": "d010174",
+          "name": "ソーシャルワーク学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    },
+    {
+      "faculty_id": "f010085",
+      "name": "ヒューマンデザイン学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010049"
+      ],
+      "departments": [
+        {
+          "department_id": "d010175",
+          "name": "医療DXマネジメント学科（2026年4月開設）",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src003"
+        },
+        {
+          "department_id": "d010176",
+          "name": "共生社会デザイン学科（2026年4月開設）",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010054",
+      "name": "保健医療学研究科",
+      "campus_ids": [
+        "c010049"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010060",
+          "name": "保健医療学専攻",
+          "course_type": "master",
+          "source_id": "src005"
+        }
+      ],
+      "source_id": "src005"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010049",
+      "name": "月寒本キャンパス",
+      "postal_code": "062-0053",
+      "prefecture": "北海道",
+      "municipality": "札幌市豊平区",
+      "address": "北海道札幌市豊平区月寒東3条11丁目1番50号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "南郷13丁目",
+          "line": "札幌市営地下鉄東西線",
+          "access": "2番出口より徒歩約10分",
+          "walk_minutes": 10
+        },
+        {
+          "station": "福住",
+          "line": "札幌市営地下鉄東豊線",
+          "access": "2番出口より徒歩約13分",
+          "walk_minutes": 13
+        },
+        {
+          "station": "月寒中央",
+          "line": "札幌市営地下鉄東豊線",
+          "access": "3番出口より徒歩約15分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f010083",
+        "f010085"
+      ],
+      "official_url": null,
+      "source_id": "src004"
+    },
+    {
+      "campus_id": "c010050",
+      "name": "真栄キャンパス",
+      "postal_code": "004-0839",
+      "prefecture": "北海道",
+      "municipality": "札幌市清田区",
+      "address": "北海道札幌市清田区真栄434-1 アンデルセン福祉村",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f010084"
+      ],
+      "official_url": null,
+      "source_id": "src004"
+    },
+    {
+      "campus_id": "c010051",
+      "name": "恵み野キャンパス",
+      "postal_code": "061-1373",
+      "prefecture": "北海道",
+      "municipality": "恵庭市",
+      "address": "北海道恵庭市恵み野西6丁目17-3",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "恵み野",
+          "line": "JR千歳線",
+          "access": "JR恵み野駅周辺",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010083"
+      ],
+      "official_url": null,
+      "source_id": "src004"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010083",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 1500000,
+      "facility_fee": 100000,
+      "other_fees": null,
+      "first_year_total": 1900000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src002"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f010085",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 800000,
+      "facility_fee": 100000,
+      "other_fees": null,
+      "first_year_total": 1200000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src002"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://admissions.jhu.ac.jp/request/page.php?id=12",
+    "admissions_url": "https://admissions.jhu.ac.jp/admissions/page.php?id=32",
+    "methods": [
+      {
+        "method_id": "a010139",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admissions.jhu.ac.jp/admissions/page.php?id=32",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a010140",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admissions.jhu.ac.jp/admissions/page.php?id=32",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a010141",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admissions.jhu.ac.jp/admissions/page.php?id=32",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a010142",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://admissions.jhu.ac.jp/admissions/page.php?id=32",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a010143",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "編入学試験",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://admissions.jhu.ac.jp/admissions/page.php?id=32",
+        "source_id": "src007"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・理学療法士・作業療法士・診療放射線技師・臨床検査技師・臨床工学技士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010083",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [
+      "大学病院・国公立・民間病院（看護・リハ・診療放射線各学科最終就職率100%）"
+    ],
+    "national_exam_results": [
+      {
+        "name": "理学療法士国家試験（令和7年度）",
+        "year": 2026,
+        "examinees": 77,
+        "passers": 76,
+        "pass_rate": 98.7,
+        "source_id": "src009"
+      },
+      {
+        "name": "臨床工学技士国家試験（令和7年度）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 60.9,
+        "source_id": "src009"
+      }
+    ],
+    "source_ids": [
+      "src007",
+      "src008",
+      "src009"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "日本医療大学公式サイト",
+      "url": "https://www.jhu.ac.jp/",
+      "publisher": "日本医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "授業料等納付金 | 日本医療大NAVI",
+      "url": "https://admissions.jhu.ac.jp/admissions/page.php?id=94",
+      "publisher": "日本医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "授業料等納付金 | 日本医療大学",
+      "url": "https://www.jhu.ac.jp/student/page.php?id=101",
+      "publisher": "日本医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "アクセス | 日本医療大学",
+      "url": "https://www.jhu.ac.jp/about/page.php?id=120",
+      "publisher": "日本医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "大学院保健医療学研究科 | 日本医療大学",
+      "url": "https://www.jhu.ac.jp/graduate_school/page.php?id=389",
+      "publisher": "日本医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "大学ポートレート 日本医療大学（2026年データ）",
+      "url": "https://up-j.shigaku.go.jp/school/category06/00000000000801000.html",
+      "publisher": "日本私立学校振興・共済事業団",
+      "source_type": "official_organization",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "入試情報 | 日本医療大学",
+      "url": "https://admissions.jhu.ac.jp/admissions/page.php?id=32",
+      "publisher": "日本医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "就職率推移（PDF） | 日本医療大学",
+      "url": "https://www.jhu.ac.jp/common/img/content/content_20260730_161616.pdf",
+      "publisher": "日本医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src009",
+      "title": "2027大学案内パンフレット（PDF） | 日本医療大学",
+      "url": "https://admissions.jhu.ac.jp/uploads/pamphlet2027.pdf",
+      "publisher": "日本医療大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "公式英語名・大学院生数・総合福祉学部初年度入学金は一次未確認のためnull。学生数other=382は通信教育部。2026年4月ヒューマンデザイン学部開設。 公式英語名（Japan Healthcare University）・2027年度入試方式・主要学科就職率100%およびPT/臨床工学技士国試合格率を確認済。"
+  }
+}

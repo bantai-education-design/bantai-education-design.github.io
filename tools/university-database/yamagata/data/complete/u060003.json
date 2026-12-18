@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u060003",
+  "id": "u060003",
+  "name": "山形県立米沢栄養大学",
+  "name_kana": "やまがたけんりつよねざわえいようだいがく",
+  "name_en": "Yamagata Prefectural Yonezawa University of Nutrition Sciences",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "山形県",
+  "municipality": "米沢市",
+  "operator": "山形県公立大学法人",
+  "founded_year": 2013,
+  "opened_year": 2014,
+  "founder": "山形県",
+  "philosophy": "豊かな人間性と栄養に関する高度な専門知識・技術を備え、県民の健康で豊かな暮らしに寄与する人材育成",
+  "mission": "山形県初の管理栄養士養成単科大学として、食と健康の専門人材を育成し地域社会に貢献する。",
+  "history_summary": "2013年設置認可、2014年4月開学（山形県立米沢女子短期大学と同一の山形県公立大学法人が設置）。大学院健康栄養科学研究科（修士課程）を併設。",
+  "feature_summary": "米沢市に健康栄養学部・大学院健康栄養科学研究科を擁する山形県初の管理栄養士養成公立単科大学。令和7年度卒就職率100%、第40回管理栄養士国家試験95.1%と全国トップクラスの合格率を誇る。",
+  "official_url": "https://www.u.yone.ac.jp/",
+  "admissions_url": "https://www.u.yone.ac.jp/exam/",
+  "application_guidelines_url": "https://www.u.yone.ac.jp/application/files/6317/9075/7875/R9ippan.pdf",
+  "brochure_request_url": "https://www.u.yone.ac.jp/request/",
+  "open_campus_url": "https://www.u.yone.ac.jp/exam/",
+  "student_counts": {
+    "undergraduate": 181,
+    "graduate": 4,
+    "other": 0,
+    "total": 185,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "理学・農学・環境・食",
+    "医療・看護・薬・歯・リハ"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f060301",
+      "name": "健康栄養学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食",
+        "医療・看護・薬・歯・リハ"
+      ],
+      "campus_ids": [
+        "c060301"
+      ],
+      "departments": [
+        {
+          "department_id": "d060301",
+          "name": "健康栄養学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食",
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g060301",
+      "name": "健康栄養科学研究科",
+      "campus_ids": [
+        "c060301"
+      ],
+      "programs": [
+        {
+          "program_id": "gp060301",
+          "name": "健康栄養科学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c060301",
+      "name": "米沢キャンパス（本部）",
+      "postal_code": "992-0025",
+      "prefecture": "山形県",
+      "municipality": "米沢市",
+      "address": "山形県米沢市通町6-15-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "米沢駅",
+          "line": "JR奥羽本線・山形新幹線",
+          "access": "JR米沢駅からバス約10分（自転車約15分）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f060301"
+      ],
+      "official_url": "https://www.u.yone.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f060301",
+      "department_id": "d060301",
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 155580,
+      "first_year_total": 973380,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f060301",
+      "department_id": "d060301",
+      "program_id": null,
+      "admission_fee": 564000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 155580,
+      "first_year_total": 1255380,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.u.yone.ac.jp/exam/web_application/",
+    "application_guidelines_url": "https://www.u.yone.ac.jp/application/files/6317/9075/7875/R9ippan.pdf",
+    "admissions_url": "https://www.u.yone.ac.jp/exam/",
+    "methods": [
+      {
+        "method_id": "a060301",
+        "faculty_id": "f060301",
+        "department_id": "d060301",
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・後期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.u.yone.ac.jp/exam/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a060302",
+        "faculty_id": "f060301",
+        "department_id": "d060301",
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜・社会人選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.u.yone.ac.jp/exam/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士国家試験受験資格・栄養士免許・栄養教諭一種免許状・食品衛生管理者／監視員任用資格",
+      "type": "national_license",
+      "faculty_id": "f060301",
+      "department_id": "d060301",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "公立置賜総合病院",
+      "自治体（県・市町村）",
+      "アップルケアネット"
+    ],
+    "main_career_fields": [
+      "医療機関",
+      "行政・自治体",
+      "福祉施設",
+      "調剤薬局",
+      "学校（栄養教諭）"
+    ],
+    "national_exam_results": [
+      {
+        "name": "第40回管理栄養士国家試験",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 95.1,
+        "source_id": "src004"
+      }
+    ],
+    "source_ids": [
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "山形県立米沢栄養大学 公式サイト",
+      "url": "https://www.u.yone.ac.jp/",
+      "publisher": "山形県公立大学法人",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "大学ポートレート（山形県立米沢栄養大学・2026年5月1日）",
+      "url": "https://portraits.niad.ac.jp/univ/outline/1123/1123.html",
+      "publisher": "独立行政法人大学改革支援・学位授与機構",
+      "source_type": "official_organization",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費・奨学金 | 山形県立米沢栄養大学",
+      "url": "https://www.u.yone.ac.jp/campuslife/expenses/",
+      "publisher": "山形県公立大学法人",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "キャリア・就職および国家試験実績 | 山形県立米沢栄養大学",
+      "url": "https://www.u.yone.ac.jp/career/",
+      "publisher": "山形県公立大学法人",
+      "source_type": "official_university",
+      "published_at": "2026-03-31",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F106210101192。初年度合計（諸会費155,580円含む）は県内者973,380円・県外者1,255,380円。令和9年度入試より全区分インターネット出願限定。"
+  }
+}

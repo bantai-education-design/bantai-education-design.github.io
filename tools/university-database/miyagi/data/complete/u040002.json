@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u040002",
+  "id": "u040002",
+  "name": "宮城教育大学",
+  "name_kana": "みやぎきょういくだいがく",
+  "name_en": "Miyagi University of Education",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "宮城県",
+  "municipality": "仙台市青葉区",
+  "operator": "国立大学法人宮城教育大学",
+  "founded_year": 1965,
+  "opened_year": 1965,
+  "founder": "日本国（東北大学教育学部教員養成課程から分離独立）",
+  "philosophy": "教員養成を主たる目的とし、豊かな人間性と高い実践的指導力を備えた教育者を養成する。",
+  "mission": "東北地方の学校教育を牽引する実践力ある教員を養成し、教育研究と地域連携を推進する。",
+  "history_summary": "1965年東北大学教育学部から分離独立し宮城教育大学として開学。1988年大学院教育学研究科設置、2008年教職大学院設置。",
+  "feature_summary": "仙台市青葉区の青葉山キャンパスに拠点を置く東北唯一の単科教員養成系国立大学。初等・中等・芸術体育生活系・特別支援の各専攻と教職大学院を備え、教員就職率77.5%（2026-05-01時点）を誇る。",
+  "official_url": "https://www.miyakyo-u.ac.jp/",
+  "admissions_url": "https://www.miyakyo-u.ac.jp/wp-content/uploads/2026/10/R9ippannsennbatubosyuuyoukou.pdf",
+  "application_guidelines_url": "https://www.miyakyo-u.ac.jp/wp-content/uploads/2026/10/R9ippannsennbatubosyuuyoukou.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.miyakyo-u.ac.jp/",
+  "student_counts": {
+    "undergraduate": 1463,
+    "graduate": 91,
+    "other": 0,
+    "total": 1554,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども",
+    "人文・心理・社会・福祉",
+    "芸術・デザイン・スポーツ"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f040201",
+      "name": "教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c040201"
+      ],
+      "departments": [
+        {
+          "department_id": "d040201",
+          "name": "学校教育教員養成課程（初等教育・中等教育・芸術体育生活系・特別支援教育）",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g040201",
+      "name": "教育学研究科（教職大学院・高度教職実践専攻）",
+      "campus_ids": [
+        "c040201"
+      ],
+      "programs": [
+        {
+          "program_id": "gp040201",
+          "name": "高度教職実践専攻（専門職学位課程）",
+          "course_type": "professional",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c040201",
+      "name": "青葉山キャンパス（本部）",
+      "postal_code": "980-0845",
+      "prefecture": "宮城県",
+      "municipality": "仙台市青葉区",
+      "address": "宮城県仙台市青葉区荒巻字青葉149",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "青葉山駅",
+          "line": "仙台市地下鉄東西線",
+          "access": "青葉山駅から徒歩約9分",
+          "walk_minutes": 9
+        }
+      ],
+      "faculty_ids": [
+        "f040201"
+      ],
+      "official_url": "https://www.miyakyo-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f040201",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://kkc-comet.com/miyakyo-u/",
+    "application_guidelines_url": "https://www.miyakyo-u.ac.jp/wp-content/uploads/2026/10/R9ippannsennbatubosyuuyoukou.pdf",
+    "admissions_url": "https://www.miyakyo-u.ac.jp/wp-content/uploads/2026/10/R9ippannsennbatubosyuuyoukou.pdf",
+    "methods": [
+      {
+        "method_id": "a040201",
+        "faculty_id": "f040201",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程・後期日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.miyakyo-u.ac.jp/wp-content/uploads/2026/10/R9ippannsennbatubosyuuyoukou.pdf",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a040202",
+        "faculty_id": "f040201",
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜・総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.miyakyo-u.ac.jp/wp-content/uploads/2026/10/R9ippannsennbatubosyuuyoukou.pdf",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "幼稚園・小学校・中学校・高等学校・特別支援学校教諭一種免許状",
+      "type": "teaching_license",
+      "faculty_id": "f040201",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 77.5,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 8.3,
+    "main_employers": [],
+    "main_career_fields": [
+      "小学校・中学校・高等学校・特別支援学校教員"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "宮城教育大学 公式サイト",
+      "url": "https://www.miyakyo-u.ac.jp/",
+      "publisher": "国立大学法人宮城教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "教員数・学生数データ（2026年5月1日） | 宮城教育大学",
+      "url": "https://www.miyakyo-u.ac.jp/about/outline/teacher-student-data/index.html",
+      "publisher": "国立大学法人宮城教育大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "令和9年度一般選抜学生募集要項 | 宮城教育大学",
+      "url": "https://www.miyakyo-u.ac.jp/wp-content/uploads/2026/10/R9ippannsennbatubosyuuyoukou.pdf",
+      "publisher": "国立大学法人宮城教育大学",
+      "source_type": "official_university",
+      "published_at": "2026-10-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入学料・授業料 | 宮城教育大学",
+      "url": "https://www.miyakyo-u.ac.jp/campuslife/expenses/tuition/index.html",
+      "publisher": "国立大学法人宮城教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "卒業者の就職状況 | 宮城教育大学",
+      "url": "https://www.miyakyo-u.ac.jp/campuslife/employment-career-support/employment-status/index.html",
+      "publisher": "国立大学法人宮城教育大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F104110100865。employment_rate=77.5%は教員就職率（234名）、進学率8.3%（28/336名）。"
+  }
+}

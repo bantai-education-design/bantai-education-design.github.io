@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010009",
+  "id": "u010009",
+  "name": "釧路公立大学",
+  "name_kana": "くしろこうりつだいがく",
+  "name_en": "Kushiro Public University of Economics",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "釧路市",
+  "operator": "公立大学法人釧路公立大学",
+  "founded_year": 1988,
+  "opened_year": 1988,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "釧路管内市町村による一部事務組合方式で全国初として1988年に開学し、2023年4月に公立大学法人化された経済学部（経済学科・経営学科）の公立単科大学。",
+  "official_url": "https://www.kushiro-pu.ac.jp/",
+  "admissions_url": "https://www.kushiro-pu.ac.jp/examinfo/",
+  "application_guidelines_url": "https://www.kushiro-pu.ac.jp/examinfo/entrance_examination/recruit.html",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.kushiro-pu.ac.jp/examinfo/event/open.html",
+  "student_counts": {
+    "undergraduate": 1379,
+    "graduate": 0,
+    "other": 0,
+    "total": 1379,
+    "as_of": "2026-09-23",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010021",
+      "name": "経済学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010014"
+      ],
+      "departments": [
+        {
+          "department_id": "d010050",
+          "name": "経済学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d010051",
+          "name": "経営学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c010014",
+      "name": "本部キャンパス",
+      "postal_code": "085-8585",
+      "prefecture": "北海道",
+      "municipality": "釧路市",
+      "address": "北海道釧路市芦野4-1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "釧路",
+          "line": "JR根室本線",
+          "access": "JR釧路駅よりくしろバス「釧路公立大学前」下車（所要16〜19分）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010021"
+      ],
+      "official_url": null,
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2025,
+      "faculty_id": "f010021",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 302000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 44660,
+      "first_year_total": 882460,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src004"
+    },
+    {
+      "academic_year": 2025,
+      "faculty_id": "f010021",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 242000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 44660,
+      "first_year_total": 822460,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src004"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.kushiro-pu.ac.jp/examinfo/entrance_examination/recruit.html",
+    "admissions_url": "https://www.kushiro-pu.ac.jp/examinfo/",
+    "methods": [
+      {
+        "method_id": "a010024",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.kushiro-pu.ac.jp/examinfo/",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a010025",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.kushiro-pu.ac.jp/examinfo/",
+        "source_id": "src007"
+      },
+      {
+        "method_id": "a010026",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人特別選抜・帰国生徒特別選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.kushiro-pu.ac.jp/examinfo/",
+        "source_id": "src007"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校教諭一種免許状（社会）",
+      "type": "teaching_license",
+      "faculty_id": "f010021",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    },
+    {
+      "name": "高等学校教諭一種免許状（地理歴史・公民・商業）",
+      "type": "teaching_license",
+      "faculty_id": "f010021",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.5,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [
+      "経済・経営関連企業",
+      "公務員"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src007",
+      "src008"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "法人概要 | 釧路公立大学",
+      "url": "https://www.kushiro-pu.ac.jp/aboutus/houzinngaiyou.html",
+      "publisher": "釧路公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数 | 釧路公立大学",
+      "url": "https://www.kushiro-pu.ac.jp/aboutus/disclosure_info/educational_information/student.html",
+      "publisher": "釧路公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "アクセス | 釧路公立大学",
+      "url": "https://www.kushiro-pu.ac.jp/aboutus/overview/access.html",
+      "publisher": "釧路公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "学費 | 釧路公立大学",
+      "url": "https://www.kushiro-pu.ac.jp/examinfo/fee.html",
+      "publisher": "釧路公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "教職課程 | 釧路公立大学",
+      "url": "https://www.kushiro-pu.ac.jp/facilities/teacher-training/index.html",
+      "publisher": "釧路公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "オープンキャンパス | 釧路公立大学",
+      "url": "https://www.kushiro-pu.ac.jp/examinfo/event/open.html",
+      "publisher": "釧路公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "入試情報・募集要項 | 釧路公立大学",
+      "url": "https://www.kushiro-pu.ac.jp/examinfo/entrance_examination/recruit.html",
+      "publisher": "釧路公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src008",
+      "title": "令和7年度就職実績資料（PDF） | 釧路公立大学",
+      "url": "https://www.kushiro-pu.ac.jp/aboutus/torjeq00000001r4-att/vfn5150000000hrk.pdf",
+      "publisher": "釧路公立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費は令和7年度（2025年度）確認額（関係市町村在住者822,460円／その他882,460円）。2年次より学科配属。大学院なし。 令和7年度卒業生就職率98.5%および令和9年度入試方式を確認済。 学費1：地域外。 学費2：地域内。"
+  }
+}

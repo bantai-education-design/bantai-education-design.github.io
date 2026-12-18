@@ -1,0 +1,373 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010008",
+  "id": "u010008",
+  "name": "札幌医科大学",
+  "name_kana": "さっぽろいかだいがく",
+  "name_en": "Sapporo Medical University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "札幌市中央区",
+  "operator": "北海道公立大学法人札幌医科大学",
+  "founded_year": 1945,
+  "opened_year": 1950,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1945年創基の道立医科大学であり、医学部・保健医療学部・専攻科（公衆衛生看護学・助産学）・大学院2研究科を擁し、道内の地域医療を支える医療人を育成している。",
+  "official_url": "https://web.sapmed.ac.jp/",
+  "admissions_url": "https://web.sapmed.ac.jp/jp/public/exam/",
+  "application_guidelines_url": "https://web.sapmed.ac.jp/jp/public/exam/l0re8300000000eh.html",
+  "brochure_request_url": null,
+  "open_campus_url": "https://web.sapmed.ac.jp/jp/public/exam/l0re8300000003c8.html",
+  "student_counts": {
+    "undergraduate": 1022,
+    "graduate": 281,
+    "other": 28,
+    "total": 1331,
+    "as_of": "2026-10-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010019",
+      "name": "医学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010013"
+      ],
+      "departments": [
+        {
+          "department_id": "d010046",
+          "name": "医学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f010020",
+      "name": "保健医療学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010013"
+      ],
+      "departments": [
+        {
+          "department_id": "d010047",
+          "name": "看護学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d010048",
+          "name": "理学療法学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d010049",
+          "name": "作業療法学科",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010008",
+      "name": "医学研究科",
+      "campus_ids": [
+        "c010013"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010011",
+          "name": "医科学専攻",
+          "course_type": "master",
+          "source_id": "src002"
+        },
+        {
+          "program_id": "gp010012",
+          "name": "地域医療人間総合医学専攻・分子・器官制御医学専攻・情報伝達制御医学専攻",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "graduate_school_id": "g010009",
+      "name": "保健医療学研究科",
+      "campus_ids": [
+        "c010013"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010013",
+          "name": "看護学専攻（博士前期・後期）",
+          "course_type": "other",
+          "source_id": "src002"
+        },
+        {
+          "program_id": "gp010014",
+          "name": "理学療法学・作業療法学専攻（博士前期・後期）",
+          "course_type": "other",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010013",
+      "name": "本部キャンパス",
+      "postal_code": "060-8556",
+      "prefecture": "北海道",
+      "municipality": "札幌市中央区",
+      "address": "北海道札幌市中央区南1条西17丁目",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "西18丁目",
+          "line": "札幌市営地下鉄東西線",
+          "access": "6番出口より徒歩約3分",
+          "walk_minutes": 3
+        }
+      ],
+      "faculty_ids": [
+        "f010019",
+        "f010020"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": null,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://web.sapmed.ac.jp/jp/public/exam/l0re8300000000eh.html",
+    "admissions_url": "https://web.sapmed.ac.jp/jp/public/exam/",
+    "methods": []
+  },
+  "qualifications": [
+    {
+      "name": "医師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010019",
+      "department_id": "d010046",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    },
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010020",
+      "department_id": "d010047",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    },
+    {
+      "name": "理学療法士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010020",
+      "department_id": "d010048",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    },
+    {
+      "name": "作業療法士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010020",
+      "department_id": "d010049",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    },
+    {
+      "name": "保健師・助産師国家試験受験資格（専攻科）",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [
+      "札幌医科大学附属病院",
+      "勤医協中央病院",
+      "NTT東日本札幌病院",
+      "製鉄記念室蘭病院"
+    ],
+    "main_career_fields": [
+      "医師（道内定着率88.0%）",
+      "看護師",
+      "理学療法士・作業療法士"
+    ],
+    "national_exam_results": [
+      {
+        "name": "医師国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 97.1,
+        "source_id": "src006"
+      },
+      {
+        "name": "看護師国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "理学療法士国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      },
+      {
+        "name": "作業療法士国家試験（新卒）",
+        "year": 2025,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 100.0,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src005",
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "札幌医科大学公式サイト",
+      "url": "https://web.sapmed.ac.jp/",
+      "publisher": "札幌医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "在籍学生数（2026年10月1日現在・PDF）",
+      "url": "https://web.sapmed.ac.jp/jp/summary/03bqho00000042gg-att/jmjbbn000000jd9o.pdf",
+      "publisher": "札幌医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入学者選抜要項 | 札幌医科大学",
+      "url": "https://web.sapmed.ac.jp/jp/public/exam/l0re8300000000eh.html",
+      "publisher": "札幌医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "オープンキャンパス | 札幌医科大学",
+      "url": "https://web.sapmed.ac.jp/jp/public/exam/l0re8300000003c8.html",
+      "publisher": "札幌医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "入試情報 | 札幌医科大学",
+      "url": "https://web.sapmed.ac.jp/jp/public/exam/",
+      "publisher": "札幌医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "統合報告書2026（PDF） | 札幌医科大学",
+      "url": "https://web.sapmed.ac.jp/jp/section/publicity/03bqho0000000a75-att/03bqho0000000x3q.pdf",
+      "publisher": "札幌医科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "admissions",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学生数total=1,331は学部1,022＋大学院281＋専攻科28の合算。入学金は地域内外一律282,000円。 2025年度新卒国家試験合格率（医師97.1%・看護/PT/OT各100%）を確認済。"
+  }
+}

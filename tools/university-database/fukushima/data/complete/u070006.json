@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u070006",
+  "id": "u070006",
+  "name": "郡山女子大学",
+  "name_kana": "こおりやまじょしだいがく",
+  "name_en": "Koriyama Women's University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "福島県",
+  "municipality": "郡山市",
+  "operator": "学校法人郡山開成学園",
+  "founded_year": 1947,
+  "opened_year": 1966,
+  "founder": "関口富左（1947年郡山女子専門学院創立）",
+  "philosophy": "善美なる生活の創造（建学の精神）",
+  "mission": "生活科学・食物栄養・社会福祉・建築デザインの専門教育を通じて地域社会に貢献する女性を育成する。",
+  "history_summary": "1947年郡山女子専門学院創立、1950年短期大学、1966年4月大学設置。2026年4月より「家政学部」を「生活科学部」へ、大学院「人間生活学研究科」を「生活科学研究科」へ名称変更。",
+  "feature_summary": "郡山市の開成キャンパスに2026年4月改称の「生活科学部」（生活科学科・食物栄養学科）と大学院生活科学研究科を設置。管理栄養士・社会福祉士・建築士・教員免許の養成に強く、大学就職率は3年連続100.0%（2026年3月卒）。",
+  "official_url": "https://www.koriyama-kgc.ac.jp/",
+  "admissions_url": "https://www.koriyama-kgc.ac.jp/admission/noufu",
+  "application_guidelines_url": "https://www.koriyama-kgc.ac.jp/admission/noufu",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.koriyama-kgc.ac.jp/",
+  "student_counts": {
+    "undergraduate": 346,
+    "graduate": 5,
+    "other": 0,
+    "total": 351,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "理学・農学・環境・食",
+    "人文・心理・社会・福祉",
+    "工学・建築・情報・データ",
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f070601",
+      "name": "生活科学部（2026年4月家政学部より名称変更）",
+      "academic_field_tags": [
+        "理学・農学・環境・食",
+        "人文・心理・社会・福祉",
+        "工学・建築・情報・データ"
+      ],
+      "campus_ids": [
+        "c070601"
+      ],
+      "departments": [
+        {
+          "department_id": "d070601",
+          "name": "生活科学科（社会福祉専攻・建築デザイン専攻）",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉",
+            "工学・建築・情報・データ"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d070602",
+          "name": "食物栄養学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食",
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g070601",
+      "name": "生活科学研究科（2026年4月人間生活学研究科より名称変更）",
+      "campus_ids": [
+        "c070601"
+      ],
+      "programs": [
+        {
+          "program_id": "gp070601",
+          "name": "生活科学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp070602",
+          "name": "生活科学専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c070601",
+      "name": "開成キャンパス（本部）",
+      "postal_code": "963-8503",
+      "prefecture": "福島県",
+      "municipality": "郡山市",
+      "address": "福島県郡山市開成三丁目25番2号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "郡山駅",
+          "line": "JR東北新幹線・東北本線",
+          "access": "JR郡山駅前から福島交通バス約25分「郡山女子大学」下車（タクシー約15分）",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f070601"
+      ],
+      "official_url": "https://www.koriyama-kgc.ac.jp/access",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f070601",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 780000,
+      "facility_fee": 431000,
+      "other_fees": 18000,
+      "first_year_total": 1479000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.koriyama-kgc.ac.jp/admission/noufu",
+    "admissions_url": "https://www.koriyama-kgc.ac.jp/admission/noufu",
+    "methods": [
+      {
+        "method_id": "a070601",
+        "faculty_id": "f070601",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜・大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.koriyama-kgc.ac.jp/admission/noufu",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a070602",
+        "faculty_id": "f070601",
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜・学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.koriyama-kgc.ac.jp/admission/noufu",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士受験資格、栄養士、栄養教諭一種、社会福祉士・介護福祉士受験資格、一級・二級建築士受験資格、中・高教諭一種（家庭・工業）、特別支援学校教諭一種",
+      "type": "national_license",
+      "faculty_id": "f070601",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src002"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "太田綜合病院",
+      "総合南東北病院",
+      "会津中央病院",
+      "星総合病院",
+      "日清医療食品",
+      "エームサービス",
+      "佐藤工業",
+      "住友林業ホームテック",
+      "福島県職員"
+    ],
+    "main_career_fields": [
+      "病院・福祉施設・食品/給食・建築住宅・公務員・教員"
+    ],
+    "national_exam_results": [
+      {
+        "name": "社会福祉士国家試験",
+        "year": 2024,
+        "examinees": null,
+        "passers": 10,
+        "pass_rate": 63.0,
+        "source_id": "src005"
+      },
+      {
+        "name": "介護福祉士国家試験",
+        "year": 2024,
+        "examinees": 11,
+        "passers": 11,
+        "pass_rate": 100.0,
+        "source_id": "src005"
+      }
+    ],
+    "source_ids": [
+      "src004",
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [
+      {
+        "title": "生活文化博物館（登録博物館）・建学記念講堂",
+        "summary": "2022年開館・2023年登録の生活文化博物館を無料一般公開。丹下健三設計・監修の建学記念講堂（1,800席）を有する。",
+        "field_tags": [
+          "人文・心理・社会・福祉",
+          "芸術・デザイン・音楽"
+        ],
+        "source_id": "src006"
+      },
+      {
+        "title": "スポーツ栄養研究所・地域連携推進室",
+        "summary": "2023年開設のスポーツ栄養研究所およびJA福島さくら・自治体等との地域農産物レシピ開発等を推進。",
+        "field_tags": [
+          "理学・農学・環境・食",
+          "スポーツ・健康"
+        ],
+        "source_id": "src006"
+      }
+    ],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "郡山女子大学 法人概要・学生数（2026年5月1日現在）",
+      "url": "https://www.koriyama-kgc.ac.jp/aboutus/gaiyo",
+      "publisher": "学校法人郡山開成学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "郡山女子大学 生活科学部（生活科学科・食物栄養学科）",
+      "url": "https://www.koriyama-kgc.ac.jp/departments/life2021",
+      "publisher": "学校法人郡山開成学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "郡山女子大学 納付金（2026年度）",
+      "url": "https://www.koriyama-kgc.ac.jp/admission/noufu",
+      "publisher": "学校法人郡山開成学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "郡山女子大学 就職率データ（令和7年度）",
+      "url": "https://www.koriyama-kgc.ac.jp/job/data",
+      "publisher": "学校法人郡山開成学園",
+      "source_type": "official_university",
+      "published_at": "2026-03-31",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "郡山女子大学 社会福祉士・介護福祉士国家試験合格実績",
+      "url": "https://www.koriyama-kgc.ac.jp/info/info-news/73654",
+      "publisher": "学校法人郡山開成学園",
+      "source_type": "official_university",
+      "published_at": "2024-03-31",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "郡山女子大学 沿革・地域連携推進室",
+      "url": "https://www.koriyama-kgc.ac.jp/aboutus/enkaku",
+      "publisher": "学校法人郡山開成学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers",
+      "research"
+    ],
+    "pending_sections": [
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード F107310101304。学生数は4年制大学＋大学院計351名（併設短大277名・専攻科18名除く）。2026年4月家政学部→生活科学部へ名称変更。管理栄養士最新回公式実数は非公表。"
+  }
+}

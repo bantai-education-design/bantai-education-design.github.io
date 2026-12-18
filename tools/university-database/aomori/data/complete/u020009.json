@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u020009",
+  "id": "u020009",
+  "name": "弘前医療福祉大学",
+  "name_kana": "ひろさきいりょうふくしだいがく",
+  "name_en": "Hirosaki University of Health and Welfare",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "青森県",
+  "municipality": "弘前市",
+  "operator": "学校法人弘前城東学園",
+  "founded_year": 1965,
+  "opened_year": 2009,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "弘前市に本部を置き、保健学部（看護学科・医療技術学科〈作業療法学専攻・言語聴覚学専攻〉）および2024年開設の大学院地域健康支援学研究科を擁する医療・リハビリテーション系私立大学。",
+  "official_url": "https://www.hirosakiuhw.jp/",
+  "admissions_url": "https://www.hirosakiuhw.jp/entrance/",
+  "application_guidelines_url": "https://www.hirosakiuhw.jp/info/no1066/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.hirosakiuhw.jp/opencampus/",
+  "student_counts": {
+    "undergraduate": 381,
+    "graduate": 12,
+    "other": 0,
+    "total": 393,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f020901",
+      "name": "保健学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c020901"
+      ],
+      "departments": [
+        {
+          "department_id": "d020901",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d020902",
+          "name": "医療技術学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [
+            {
+              "program_id": "p020901",
+              "name": "作業療法学専攻",
+              "type": "major",
+              "academic_field_tags": [
+                "医療・看護・薬・保健"
+              ],
+              "source_id": "src002"
+            },
+            {
+              "program_id": "p020902",
+              "name": "言語聴覚学専攻",
+              "type": "major",
+              "academic_field_tags": [
+                "医療・看護・薬・保健"
+              ],
+              "source_id": "src002"
+            }
+          ],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g020901",
+      "name": "地域健康支援学研究科",
+      "campus_ids": [
+        "c020901"
+      ],
+      "programs": [
+        {
+          "program_id": "gp020901",
+          "name": "修士課程",
+          "course_type": "master",
+          "source_id": "src005"
+        }
+      ],
+      "source_id": "src005"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c020901",
+      "name": "本部キャンパス",
+      "postal_code": "036-8102",
+      "prefecture": "青森県",
+      "municipality": "弘前市",
+      "address": "青森県弘前市小比内3-18-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "運動公園前駅",
+          "line": "弘南鉄道弘南線",
+          "access": "徒歩約3分",
+          "walk_minutes": 3
+        }
+      ],
+      "faculty_ids": [
+        "f020901"
+      ],
+      "official_url": "https://www.hirosakiuhw.jp/outline/access/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f020901",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 870000,
+      "facility_fee": 300000,
+      "other_fees": 220000,
+      "first_year_total": 1640000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.hirosakiuhw.jp/info/no1066/",
+    "admissions_url": "https://www.hirosakiuhw.jp/entrance/",
+    "methods": [
+      {
+        "method_id": "a020901",
+        "faculty_id": "f020901",
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hirosakiuhw.jp/entrance/schedule/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020902",
+        "faculty_id": "f020901",
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hirosakiuhw.jp/entrance/schedule/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020903",
+        "faculty_id": "f020901",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hirosakiuhw.jp/entrance/schedule/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020904",
+        "faculty_id": "f020901",
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.hirosakiuhw.jp/entrance/schedule/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a020905",
+        "faculty_id": "f020901",
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "転入学選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.hirosakiuhw.jp/entrance/schedule/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020901",
+      "department_id": "d020901",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020901",
+      "department_id": "d020901",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "作業療法士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020901",
+      "department_id": "d020902",
+      "program_id": "p020901",
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "言語聴覚士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f020901",
+      "department_id": "d020902",
+      "program_id": "p020902",
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "弘前医療福祉大学 公式サイト",
+      "url": "https://www.hirosakiuhw.jp/",
+      "publisher": "学校法人弘前城東学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "令和8年度 大学情報公表 | 弘前医療福祉大学",
+      "url": "https://www.hirosakiuhw.jp/disclosure/disclosure_daigaku/r08huhw/",
+      "publisher": "学校法人弘前城東学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費 | 弘前医療福祉大学",
+      "url": "https://www.hirosakiuhw.jp/entrance/gakuhi/",
+      "publisher": "学校法人弘前城東学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入試日程 | 弘前医療福祉大学",
+      "url": "https://www.hirosakiuhw.jp/entrance/schedule/",
+      "publisher": "学校法人弘前城東学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "大学院 | 弘前医療福祉大学",
+      "url": "https://www.hirosakiuhw.jp/faculty/daigakuin/",
+      "publisher": "学校法人弘前城東学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "About Us | 弘前医療福祉大学/短期大学部",
+      "url": "https://www.hirosakiuhw.jp/english/about-us/",
+      "publisher": "学校法人弘前城東学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "公式英語名（Hirosaki University of Health and Welfare）を公式英語ページより確認済み。最新就職率・国家試験合格率は未確認のためnull。短期大学部は別集計。"
+  }
+}

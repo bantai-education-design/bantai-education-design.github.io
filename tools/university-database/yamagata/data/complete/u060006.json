@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u060006",
+  "id": "u060006",
+  "name": "東北文教大学",
+  "name_kana": "とうほくぶんきょうだいがく",
+  "name_en": "Tohoku Bunkyo University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "山形県",
+  "municipality": "山形市",
+  "operator": "学校法人富澤学園",
+  "founded_year": 1926,
+  "opened_year": 2010,
+  "founder": "富澤カネ（学校法人富澤学園）",
+  "philosophy": "敬・愛・信（人を敬し、人を愛し、人を信ずる）",
+  "mission": "子ども教育・心理・福祉・グローカルコミュニケーションの実践教育を通じ、地域社会を支える対人援助専門職を育成する。",
+  "history_summary": "1926年山形裁縫女学校開校、1966年山形女子短期大学開学。2010年4年制の東北文教大学開学、2021年人間関係学科設置。2027年4月より特別支援学校教諭一種免許状課程を開始予定。",
+  "feature_summary": "山形市片谷地（JR蔵王駅徒歩7分）に人間科学部（子ども教育・人間関係の2学科）を擁する私立大学。2025年度卒就職率は両学科とも100.0%、社会福祉士国家試験72%（2025年度）を達成し、2027年度からは特別支援学校教諭一種免許状課程も始まる。",
+  "official_url": "https://www.t-bunkyo.ac.jp/",
+  "admissions_url": "https://www.t-bunkyo.ac.jp/admissions/nyushi/",
+  "application_guidelines_url": "https://www.t-bunkyo.ac.jp/admissions/documents/",
+  "brochure_request_url": "https://www.t-bunkyo.ac.jp/contact/",
+  "open_campus_url": "https://www.t-bunkyo.ac.jp/admissions/",
+  "student_counts": {
+    "undergraduate": 451,
+    "graduate": 0,
+    "other": 0,
+    "total": 451,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども",
+    "人文・心理・社会・福祉",
+    "国際・語学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f060601",
+      "name": "人間科学部",
+      "academic_field_tags": [
+        "教育・保育・子ども",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c060601"
+      ],
+      "departments": [
+        {
+          "department_id": "d060601",
+          "name": "子ども教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d060602",
+          "name": "人間関係学科（グローカルコミュニケーション／心理総合／福祉マネジメント）",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉",
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c060601",
+      "name": "山形キャンパス（本部）",
+      "postal_code": "990-2316",
+      "prefecture": "山形県",
+      "municipality": "山形市",
+      "address": "山形県山形市片谷地515",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "蔵王駅",
+          "line": "JR奥羽本線",
+          "access": "JR蔵王駅から徒歩約7分",
+          "walk_minutes": 7
+        }
+      ],
+      "faculty_ids": [
+        "f060601"
+      ],
+      "official_url": "https://www.t-bunkyo.ac.jp/aboutus/access/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f060601",
+      "department_id": "d060601",
+      "program_id": null,
+      "admission_fee": 280000,
+      "annual_tuition": 700000,
+      "facility_fee": 195000,
+      "other_fees": 192000,
+      "first_year_total": 1367000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f060601",
+      "department_id": "d060602",
+      "program_id": null,
+      "admission_fee": 280000,
+      "annual_tuition": 700000,
+      "facility_fee": 195000,
+      "other_fees": 157000,
+      "first_year_total": 1332000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://e-apply.jp/ds/t-bunkyo/",
+    "application_guidelines_url": "https://www.t-bunkyo.ac.jp/admissions/documents/",
+    "admissions_url": "https://www.t-bunkyo.ac.jp/admissions/nyushi/",
+    "methods": [
+      {
+        "method_id": "a060601",
+        "faculty_id": "f060601",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）・共通テスト利用選抜（A〜C日程）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.t-bunkyo.ac.jp/admissions/nyushi/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a060602",
+        "faculty_id": "f060601",
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜・学校推薦型選抜・特別入試・編入学",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.t-bunkyo.ac.jp/admissions/nyushi/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "小学校・幼稚園・特別支援学校（2027年度〜）教諭一種免許状、保育士",
+      "type": "teaching_license",
+      "faculty_id": "f060601",
+      "department_id": "d060601",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "社会福祉士・介護福祉士・公認心理師（学部カリキュラム）国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": "f060601",
+      "department_id": "d060602",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 2.88,
+    "main_employers": [],
+    "main_career_fields": [
+      "小学校・幼稚園・保育所・認定こども園",
+      "福祉・医療・介護施設",
+      "公務員",
+      "一般企業"
+    ],
+    "national_exam_results": [
+      {
+        "name": "社会福祉士国家試験（2025年度）",
+        "year": 2026,
+        "examinees": 18,
+        "passers": 13,
+        "pass_rate": 72.0,
+        "source_id": "src004"
+      }
+    ],
+    "source_ids": [
+      "src002",
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "東北文教大学 公式サイト",
+      "url": "https://www.t-bunkyo.ac.jp/",
+      "publisher": "学校法人富澤学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "情報公開データ（2026年5月1日現在） | 東北文教大学",
+      "url": "https://www.t-bunkyo.ac.jp/aboutus/disclosure/disclosure/data01/",
+      "publisher": "学校法人富澤学園",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費について【大学】 | 東北文教大学",
+      "url": "https://www.t-bunkyo.ac.jp/campuslife/tuition/c/",
+      "publisher": "学校法人富澤学園",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "社会福祉士国家試験合格状況 | 東北文教大学",
+      "url": "https://www.t-bunkyo.ac.jp/wp/wp-content/uploads/2026/10/a6b9ef566131a48aaa031cabd7dae732.pdf",
+      "publisher": "学校法人富澤学園",
+      "source_type": "official_university",
+      "published_at": "2026-10-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F106310101225。大学院なし（[]確認済）。other_feesは教育充実費142,000円＋実験実習費（子ども教育50,000円／人間関係15,000円）。2027年4月入学者より特別支援学校教諭一種免許状課程開始。併設短大部現代福祉学科は2025年度より募集停止。"
+  }
+}

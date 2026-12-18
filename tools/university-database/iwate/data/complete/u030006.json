@@ -1,0 +1,430 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u030006",
+  "id": "u030006",
+  "name": "盛岡大学",
+  "name_kana": "もりおかだいがく",
+  "name_en": "Morioka University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岩手県",
+  "municipality": "滝沢市",
+  "operator": "学校法人盛岡大学",
+  "founded_year": 1950,
+  "opened_year": 1981,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "滝沢市砂込キャンパスに文学部（4学科）と栄養科学部（栄養科学科）を置くキリスト教主義の私立大学。教員・保育者・管理栄養士などの専門職養成と99.1%の高い就職率を特徴としている。",
+  "official_url": "https://morioka-u.ac.jp/",
+  "admissions_url": "https://morioka-u.ac.jp/nyushi/",
+  "application_guidelines_url": "https://morioka-u.ac.jp/nyushi/bungakubu/dguide/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://morioka-u.ac.jp/event/",
+  "student_counts": {
+    "undergraduate": 1525,
+    "graduate": 0,
+    "other": 0,
+    "total": 1525,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉",
+    "教育・保育・子ども",
+    "理学・農学・環境・食",
+    "国際・語学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f030601",
+      "name": "文学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉",
+        "教育・保育・子ども",
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c030601"
+      ],
+      "departments": [
+        {
+          "department_id": "d030601",
+          "name": "英語文化学科",
+          "academic_field_tags": [
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d030602",
+          "name": "日本文学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d030603",
+          "name": "社会文化学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d030604",
+          "name": "児童教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f030602",
+      "name": "栄養科学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食",
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c030601"
+      ],
+      "departments": [
+        {
+          "department_id": "d030605",
+          "name": "栄養科学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食",
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c030601",
+      "name": "砂込キャンパス（本部）",
+      "postal_code": "020-0694",
+      "prefecture": "岩手県",
+      "municipality": "滝沢市",
+      "address": "岩手県滝沢市砂込808番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "盛岡駅",
+          "line": "JR・IGR",
+          "access": "岩手県北バス「沼宮内行」で約30分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f030601",
+        "f030602"
+      ],
+      "official_url": "https://morioka-u.ac.jp/access/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f030601",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 260000,
+      "annual_tuition": 720000,
+      "facility_fee": 270000,
+      "other_fees": 0,
+      "first_year_total": 1250000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2027,
+      "faculty_id": "f030602",
+      "department_id": "d030605",
+      "program_id": null,
+      "admission_fee": 260000,
+      "annual_tuition": 720000,
+      "facility_fee": 270000,
+      "other_fees": 90000,
+      "first_year_total": 1340000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://morioka-u.ac.jp/nyushi/bungakubu/dguide/",
+    "admissions_url": "https://morioka-u.ac.jp/nyushi/",
+    "methods": [
+      {
+        "method_id": "a030601",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（専願制・併願制／自己推薦）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://morioka-u.ac.jp/nyushi/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a030602",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（一般・スポーツ芸術・指定校等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://morioka-u.ac.jp/nyushi/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a030603",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://morioka-u.ac.jp/nyushi/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a030604",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "共通テスト利用選抜（Ⅰ〜Ⅲ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://morioka-u.ac.jp/nyushi/",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a030605",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "社会人・帰国生徒・外国人留学生・編入学選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://morioka-u.ac.jp/nyushi/",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "管理栄養士国家試験受験資格・栄養士免許",
+      "type": "examination_eligibility",
+      "faculty_id": "f030602",
+      "department_id": "d030605",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "小学校・幼稚園教諭一種免許状・保育士資格",
+      "type": "teaching_license",
+      "faculty_id": "f030601",
+      "department_id": "d030604",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "中学校・高等学校教諭一種免許状（英語・国語・社会・書道・地歴・公民）",
+      "type": "teaching_license",
+      "faculty_id": "f030601",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    },
+    {
+      "name": "図書館司書・学芸員・日本語教員",
+      "type": "certification",
+      "faculty_id": "f030601",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": 99.1,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": 1.1,
+    "main_employers": [
+      "岩手県教育委員会",
+      "宮城県教育委員会",
+      "盛岡市役所",
+      "滝沢市役所",
+      "岩手銀行",
+      "北日本銀行",
+      "JR東日本",
+      "岩手県医療局",
+      "日清医療食品",
+      "薬王堂"
+    ],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "管理栄養士国家試験（第40回）",
+        "year": 2026,
+        "examinees": 26,
+        "passers": 17,
+        "pass_rate": 65.4,
+        "source_id": "src007"
+      }
+    ],
+    "source_ids": [
+      "src005",
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "盛岡大学 公式サイト",
+      "url": "https://morioka-u.ac.jp/",
+      "publisher": "学校法人盛岡大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "収容定員、在学者数（令和8年5月1日）",
+      "url": "https://morioka-u.ac.jp/8033efb355afa821c03f1a3161fa6fc1.pdf",
+      "publisher": "学校法人盛岡大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学納金について | 盛岡大学",
+      "url": "https://morioka-u.ac.jp/nyushi/hogosya/gakunoukin/",
+      "publisher": "学校法人盛岡大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入試情報 | 盛岡大学",
+      "url": "https://morioka-u.ac.jp/nyushi/",
+      "publisher": "学校法人盛岡大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "令和7年度盛岡大学進路状況PDF",
+      "url": "https://morioka-u.ac.jp/f5acc5a4d09ad12a9a957b31bb4f2194.pdf",
+      "publisher": "学校法人盛岡大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "取得可能資格 | 盛岡大学",
+      "url": "https://morioka-u.ac.jp/qualification/",
+      "publisher": "学校法人盛岡大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "管理栄養士国家試験の合格状況PDF",
+      "url": "https://morioka-u.ac.jp/information/uploads/20835a8ed1ecf0e131c95adad03efa76.pdf",
+      "publisher": "学校法人盛岡大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費は別途保険料・学友会費・後援会費・同窓会費等あり。併設の盛岡大学短期大学部は別機関のため除外。"
+  }
+}

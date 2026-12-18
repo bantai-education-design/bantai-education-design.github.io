@@ -1,0 +1,402 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u050006",
+  "id": "u050006",
+  "name": "秋田看護福祉大学",
+  "name_kana": "あきたかんごふくしだいがく",
+  "name_en": "Akita University of Nursing and Welfare",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "秋田県",
+  "municipality": "大館市",
+  "operator": "学校法人ノースアジア大学",
+  "founded_year": 1996,
+  "opened_year": 2005,
+  "founder": "学校法人ノースアジア大学（前身：秋田桂城短期大学）",
+  "philosophy": "真理 調和 実学",
+  "mission": "保健・医療・福祉領域における専門教育を通じ、豊かな人間性と高度な専門知識・技術で社会に貢献する人材を養成する。",
+  "history_summary": "1996年大館市に秋田桂城短期大学開学。2005年4月に4年制の秋田看護福祉大学へ改組転換。2017年秋田キャンパス開設、2020年医療福祉学科へ名称変更。",
+  "feature_summary": "大館市（本部）と秋田市にキャンパスを構え、看護福祉学部（看護学科・医療福祉学科）で看護師・保健師・助産師・社会福祉士・精神保健福祉士などの専門職を養成する私立大学。高い国家試験合格率と就職率を誇る。",
+  "official_url": "https://www.well.ac.jp/",
+  "admissions_url": "https://www.well.ac.jp/exam/requirements",
+  "application_guidelines_url": "https://www.well.ac.jp/exam/requirements",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.well.ac.jp/exam/requirements",
+  "student_counts": {
+    "undergraduate": 313,
+    "graduate": 0,
+    "other": 0,
+    "total": 313,
+    "as_of": "2025-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f050601",
+      "name": "看護福祉学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c050601",
+        "c050602"
+      ],
+      "departments": [
+        {
+          "department_id": "d050601",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d050602",
+          "name": "医療福祉学科（心理・医療福祉・公務員・企業コース）",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉",
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c050601",
+      "name": "大館キャンパス（本部）",
+      "postal_code": "017-0046",
+      "prefecture": "秋田県",
+      "municipality": "大館市",
+      "address": "秋田県大館市清水2丁目3番4号",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "大館駅",
+          "line": "JR奥羽本線・花輪線",
+          "access": "JR大館駅から徒歩約8分",
+          "walk_minutes": 8
+        }
+      ],
+      "faculty_ids": [
+        "f050601"
+      ],
+      "official_url": "https://www.well.ac.jp/information/accessmap",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c050602",
+      "name": "秋田キャンパス",
+      "postal_code": "010-8515",
+      "prefecture": "秋田県",
+      "municipality": "秋田市",
+      "address": "秋田県秋田市下北手桜字守沢46-1（ノースアジア大学敷地内）",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "秋田駅",
+          "line": "JR秋田新幹線・奥羽本線・羽越本線",
+          "access": "JR秋田駅東口から無料スクールバスで約10分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f050601"
+      ],
+      "official_url": "https://www.well.ac.jp/information/accessmap",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2025,
+      "faculty_id": "f050601",
+      "department_id": "d050601",
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 750000,
+      "facility_fee": 300000,
+      "other_fees": 216500,
+      "first_year_total": 1566500,
+      "currency": "JPY",
+      "as_of": "2025-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2025,
+      "faculty_id": "f050601",
+      "department_id": "d050602",
+      "program_id": null,
+      "admission_fee": 300000,
+      "annual_tuition": 650000,
+      "facility_fee": 300000,
+      "other_fees": 116500,
+      "first_year_total": 1366500,
+      "currency": "JPY",
+      "as_of": "2025-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.well.ac.jp/exam/requirements",
+    "application_guidelines_url": "https://www.well.ac.jp/exam/requirements",
+    "admissions_url": "https://www.well.ac.jp/exam/requirements",
+    "methods": [
+      {
+        "method_id": "a050601",
+        "faculty_id": "f050601",
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（Ⅰ期・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.well.ac.jp/exam/requirements",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a050602",
+        "faculty_id": "f050601",
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・一般公募・学園内）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.well.ac.jp/exam/requirements",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a050603",
+        "faculty_id": "f050601",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.well.ac.jp/exam/requirements",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a050604",
+        "faculty_id": "f050601",
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.well.ac.jp/exam/requirements",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師・保健師・助産師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f050601",
+      "department_id": "d050601",
+      "program_id": null,
+      "condition": "保健師・助産師は選択制",
+      "source_id": "src005"
+    },
+    {
+      "name": "社会福祉士・精神保健福祉士・介護福祉士国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f050601",
+      "department_id": "d050602",
+      "program_id": null,
+      "condition": "介護福祉士は大館キャンパスのみ",
+      "source_id": "src006"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2025-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [
+      "大館市病院職員",
+      "秋田大学医学部附属病院",
+      "大館市社会福祉事業団",
+      "秋田県職員"
+    ],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験（令和6年度卒・新卒）",
+        "year": 2025,
+        "pass_rate": 97.2,
+        "examinees": 72,
+        "passers": 70,
+        "source_id": "src005"
+      },
+      {
+        "name": "保健師国家試験（令和6年度卒・新卒）",
+        "year": 2025,
+        "pass_rate": 93.7,
+        "examinees": 16,
+        "passers": 15,
+        "source_id": "src005"
+      },
+      {
+        "name": "助産師国家試験（令和6年度卒・新卒）",
+        "year": 2025,
+        "pass_rate": 100.0,
+        "examinees": 4,
+        "passers": 4,
+        "source_id": "src005"
+      },
+      {
+        "name": "社会福祉士国家試験（令和6年度卒・新卒）",
+        "year": 2025,
+        "pass_rate": 100.0,
+        "examinees": 17,
+        "passers": 17,
+        "source_id": "src006"
+      },
+      {
+        "name": "精神保健福祉士国家試験（令和6年度卒・新卒）",
+        "year": 2025,
+        "pass_rate": 100.0,
+        "examinees": 11,
+        "passers": 11,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src005",
+      "src006",
+      "src007"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "秋田看護福祉大学 概要と沿革・アクセスマップ",
+      "url": "https://www.well.ac.jp/information/outline",
+      "publisher": "学校法人ノースアジア大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "秋田看護福祉大学 入試Q&A・令和8年度収容定員PDF",
+      "url": "https://www.well.ac.jp/exam/qa",
+      "publisher": "学校法人ノースアジア大学",
+      "source_type": "official_university",
+      "published_at": "2025-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "納付金と奨学金制度 | 秋田看護福祉大学",
+      "url": "https://www.well.ac.jp/exam/payment_scholarship",
+      "publisher": "学校法人ノースアジア大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入学者選抜要項等 | 秋田看護福祉大学",
+      "url": "https://www.well.ac.jp/exam/requirements",
+      "publisher": "学校法人ノースアジア大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "看護学科 取得可能資格・国家試験合格実績",
+      "url": "https://www.well.ac.jp/nursing/sikaku",
+      "publisher": "学校法人ノースアジア大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "医療福祉学科 取得可能資格・国家試験合格実績",
+      "url": "https://www.well.ac.jp/welfare/sikaku",
+      "publisher": "学校法人ノースアジア大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src007",
+      "title": "就職率一覧 | 秋田看護福祉大学",
+      "url": "https://www.well.ac.jp/job/employment_rate",
+      "publisher": "学校法人ノースアジア大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F105310101100。大学院設置なし（確認済み）。在籍者数313名は2025年5月1日現在公式値（2026年5月1日現在の学科別在籍総計・専任教員数は未確認）。"
+  }
+}

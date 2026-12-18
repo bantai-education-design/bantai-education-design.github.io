@@ -1,0 +1,353 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u050005",
+  "id": "u050005",
+  "name": "ノースアジア大学",
+  "name_kana": "のーすあじあだいがく",
+  "name_en": "NORTH ASIA University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "秋田県",
+  "municipality": "秋田市",
+  "operator": "学校法人ノースアジア大学",
+  "founded_year": 1953,
+  "opened_year": 1964,
+  "founder": "古田重二良（1953年初代理事長）",
+  "philosophy": "真理 調和 実学",
+  "mission": "教養教育と密接な関連のもとに科学的で実際的な専門教育を施し、健全にして善良な社会人を育成する。",
+  "history_summary": "1953年秋田短期大学開学、1964年秋田経済大学開設、1983年秋田経済法科大学へ改称。2007年4月にノースアジア大学へ名称変更し、2024年4月に法学部を総合政策学部へ改称。",
+  "feature_summary": "経済学部と総合政策学部（2024年4月法学部より改称）の2学部3学科を擁する秋田市の私立大学。国家試験等センターによる公務員・資格取得支援と資格報奨制度に強みを持つ。",
+  "official_url": "https://www.nau.ac.jp/",
+  "admissions_url": "https://www.nau.ac.jp/examination",
+  "application_guidelines_url": "https://www.nau.ac.jp/assets/uploads/2026/07/6d59a14edfd8001ce6693cd0a524f45e.pdf",
+  "brochure_request_url": "https://www.nau.ac.jp/seikyu",
+  "open_campus_url": "https://www.nau.ac.jp/examination",
+  "student_counts": {
+    "undergraduate": 421,
+    "graduate": 0,
+    "other": 0,
+    "total": 421,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "国際・語学",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f050501",
+      "name": "経済学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c050501"
+      ],
+      "departments": [
+        {
+          "department_id": "d050501",
+          "name": "経済学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    },
+    {
+      "faculty_id": "f050502",
+      "name": "総合政策学部（2024年4月法学部より改称）",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "国際・語学",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c050501"
+      ],
+      "departments": [
+        {
+          "department_id": "d050502",
+          "name": "法律学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d050503",
+          "name": "国際学科",
+          "academic_field_tags": [
+            "国際・語学",
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c050501",
+      "name": "本部・秋田キャンパス",
+      "postal_code": "010-8515",
+      "prefecture": "秋田県",
+      "municipality": "秋田市",
+      "address": "秋田県秋田市下北手桜字守沢46-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "秋田駅",
+          "line": "JR秋田新幹線・奥羽本線・羽越本線",
+          "access": "JR秋田駅東口から無料スクールバスで約8〜10分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f050501",
+        "f050502"
+      ],
+      "official_url": "https://www.nau.ac.jp/info/access",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 668000,
+      "facility_fee": 225000,
+      "other_fees": 87500,
+      "first_year_total": 1180500,
+      "currency": "JPY",
+      "as_of": "2026-07-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.nau.ac.jp/examination",
+    "application_guidelines_url": "https://www.nau.ac.jp/assets/uploads/2026/07/6d59a14edfd8001ce6693cd0a524f45e.pdf",
+    "admissions_url": "https://www.nau.ac.jp/examination",
+    "methods": [
+      {
+        "method_id": "a050501",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（Ⅰ〜Ⅳ期・学園内）",
+        "quota": 55,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nau.ac.jp/examination",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a050502",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（指定校・学園内・公募）",
+        "quota": 25,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nau.ac.jp/examination",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a050503",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": 20,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.nau.ac.jp/examination",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a050504",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（前・中・後期）",
+        "quota": 40,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.nau.ac.jp/examination",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校教諭一種免許状（社会）・高等学校教諭一種免許状（地歴・公民・商業）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    },
+    {
+      "name": "国家公務員・地方公務員・宅地建物取引士・行政書士・日商簿記・FP等の取得支援",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": "国家試験等センター支援対象",
+      "source_id": "src004"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [
+      {
+        "title": "地域経済・総合政策研究",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      },
+      {
+        "title": "国家試験・公務員対策教育",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      }
+    ],
+    "institutes": [
+      {
+        "title": "総合研究センター",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      },
+      {
+        "title": "国家試験等センター",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      },
+      {
+        "title": "雪国民俗館",
+        "summary": null,
+        "field_tags": [],
+        "source_id": "src001"
+      }
+    ],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "ノースアジア大学 沿革・理念・アクセス",
+      "url": "https://www.nau.ac.jp/info/profile",
+      "publisher": "学校法人ノースアジア大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "収容定員及び在籍学生数（2026年5月1日現在）",
+      "url": "https://www.nau.ac.jp/assets/uploads/2026/07/8b281691150b71540190c693dee010ca.pdf",
+      "publisher": "学校法人ノースアジア大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "令和9年度入学者選抜要項・納付金等",
+      "url": "https://www.nau.ac.jp/assets/uploads/2026/07/6d59a14edfd8001ce6693cd0a524f45e.pdf",
+      "publisher": "学校法人ノースアジア大学",
+      "source_type": "official_university",
+      "published_at": "2026-07-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "資格取得者支援と報奨制度 | ノースアジア大学",
+      "url": "https://www.nau.ac.jp/employment/certification",
+      "publisher": "学校法人ノースアジア大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "就職・進路（令和7年度卒業生） | ノースアジア大学",
+      "url": "https://www.nau.ac.jp/employment/company",
+      "publisher": "学校法人ノースアジア大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers",
+      "research"
+    ],
+    "pending_sections": [
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F105310101093。大学院設置なし（確認済み）。other_fees=87,500円は教育資料等諸費63,000円＋課外活動諸費24,500円。主な個別就職先企業名・専任教員数は未確認。"
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010002",
+  "id": "u010002",
+  "name": "北海道教育大学",
+  "name_kana": "ほっかいどうきょういくだいがく",
+  "name_en": "Hokkaido University of Education",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "札幌市北区",
+  "operator": "国立大学法人北海道教育大学",
+  "founded_year": null,
+  "opened_year": null,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "札幌・旭川・釧路・函館・岩見沢の道内5キャンパス体制を敷く国立教育大学。教員養成課程（札幌・旭川・釧路）に加え、国際地域学科（函館）および芸術・スポーツ文化学科（岩見沢）を展開している。",
+  "official_url": "https://www.hokkyodai.ac.jp/",
+  "admissions_url": "https://www.hokkyodai.ac.jp/exam/faculties/",
+  "application_guidelines_url": "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%E5%85%A5%E5%AD%A6%E8%80%85%E9%81%B8%E6%8A%9C%E8%A6%81%E9%A0%85%20.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.hokkyodai.ac.jp/exam/faculties/outline/event/opencampus.html",
+  "student_counts": {
+    "undergraduate": 5078,
+    "graduate": 175,
+    "other": null,
+    "total": 5253,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども",
+    "国際・語学",
+    "芸術・デザイン・音楽",
+    "スポーツ・健康",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010013",
+      "name": "教育学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010003",
+        "c010004",
+        "c010005",
+        "c010006",
+        "c010007"
+      ],
+      "departments": [
+        {
+          "department_id": "d010032",
+          "name": "教員養成課程（札幌校・旭川校・釧路校）",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010033",
+          "name": "国際地域学科（函館校）",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010034",
+          "name": "芸術・スポーツ文化学科（岩見沢校）",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010002",
+      "name": "教育学研究科",
+      "campus_ids": [
+        "c010003",
+        "c010004",
+        "c010005",
+        "c010006",
+        "c010007"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010002",
+          "name": "高度教職実践専攻（教職大学院）ほか",
+          "course_type": "professional",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010003",
+      "name": "札幌校（本部）",
+      "postal_code": "002-8501",
+      "prefecture": "北海道",
+      "municipality": "札幌市北区",
+      "address": "北海道札幌市北区あいの里5条3-1-3",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "あいの里教育大",
+          "line": "JR学園都市線",
+          "access": "JRあいの里教育大駅より徒歩約20分またはバス",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010013"
+      ],
+      "official_url": null,
+      "source_id": "src003"
+    },
+    {
+      "campus_id": "c010004",
+      "name": "旭川校",
+      "postal_code": "070-8621",
+      "prefecture": "北海道",
+      "municipality": "旭川市",
+      "address": "北海道旭川市北門町9丁目",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "旭川",
+          "line": "JR函館本線・宗谷本線・富良野線",
+          "access": "JR旭川駅よりバス利用",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010013"
+      ],
+      "official_url": null,
+      "source_id": "src003"
+    },
+    {
+      "campus_id": "c010005",
+      "name": "釧路校",
+      "postal_code": "085-8580",
+      "prefecture": "北海道",
+      "municipality": "釧路市",
+      "address": "北海道釧路市城山1-15-55",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "釧路",
+          "line": "JR根室本線",
+          "access": "JR釧路駅よりバス利用",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010013"
+      ],
+      "official_url": null,
+      "source_id": "src003"
+    },
+    {
+      "campus_id": "c010006",
+      "name": "函館校",
+      "postal_code": "040-8567",
+      "prefecture": "北海道",
+      "municipality": "函館市",
+      "address": "北海道函館市八幡町1-2",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "函館",
+          "line": "JR函館本線",
+          "access": "JR函館駅より市電またはバス利用",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010013"
+      ],
+      "official_url": null,
+      "source_id": "src003"
+    },
+    {
+      "campus_id": "c010007",
+      "name": "岩見沢校",
+      "postal_code": "068-8642",
+      "prefecture": "北海道",
+      "municipality": "岩見沢市",
+      "address": "北海道岩見沢市緑が丘2-34-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "岩見沢",
+          "line": "JR函館本線・室蘭本線",
+          "access": "JR岩見沢駅よりバス利用",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010013"
+      ],
+      "official_url": null,
+      "source_id": "src003"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": null,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%E5%85%A5%E5%AD%A6%E8%80%85%E9%81%B8%E6%8A%9C%E8%A6%81%E9%A0%85%20.pdf",
+    "admissions_url": "https://www.hokkyodai.ac.jp/exam/faculties/",
+    "methods": [
+      {
+        "method_id": "a010005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期・後期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.hokkyodai.ac.jp/exam/faculties/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a010006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（一般・地域指定）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.hokkyodai.ac.jp/exam/faculties/",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a010007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（教員養成特別・北海道みらいの教員・自己推薦等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.hokkyodai.ac.jp/exam/faculties/",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "小学校・中学校・高等学校・特別支援学校・幼稚園教諭一種免許状（課程・専攻により異なる）",
+      "type": "teaching_license",
+      "faculty_id": "f010013",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [
+      "教員（R2卒5年後調査50.6%）",
+      "民間企業（25.7%）",
+      "公務員（16.8%）"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005",
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "北海道教育大学公式サイト",
+      "url": "https://www.hokkyodai.ac.jp/",
+      "publisher": "北海道教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "在学生数（学部・大学院） | 北海道教育大学",
+      "url": "https://www.hokkyodai.ac.jp/intro/outline/regular/students_daigakuin.html",
+      "publisher": "北海道教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "アクセス | 北海道教育大学",
+      "url": "https://www.hokkyodai.ac.jp/access/",
+      "publisher": "北海道教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "オープンキャンパス | 北海道教育大学",
+      "url": "https://www.hokkyodai.ac.jp/exam/faculties/outline/event/opencampus.html",
+      "publisher": "北海道教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "令和9年度入学者選抜要項（PDF）",
+      "url": "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%E5%85%A5%E5%AD%A6%E8%80%85%E9%81%B8%E6%8A%9C%E8%A6%81%E9%A0%85%20.pdf",
+      "publisher": "北海道教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "卒業生進路調査（2026年公開PDF）",
+      "url": "https://www.hokkyodai.ac.jp/files/00005800/00005820/2026careersurveyforgraduates.pdf",
+      "publisher": "北海道教育大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "源流創立年・1949年開学年の一次確認、入試トップ・募集要項URL、全課程別資格詳細は未確認のためnull/簡略記載。 令和9年度入試方式を確認済。R7/R8最新就職率は未確認のためnull。"
+  }
+}

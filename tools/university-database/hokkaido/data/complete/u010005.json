@@ -1,0 +1,326 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u010005",
+  "id": "u010005",
+  "name": "帯広畜産大学",
+  "name_kana": "おびひろちくさんだいがく",
+  "name_en": "Obihiro University of Agriculture and Veterinary Medicine",
+  "establishment_type": "national",
+  "status": "active",
+  "prefecture": "北海道",
+  "municipality": "帯広市",
+  "operator": "国立大学法人北海道国立大学機構",
+  "founded_year": 1941,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "1941年創立の帯広高等獣医学校を前身とし、北海道国立大学機構を構成する国立農学・獣医学系単科大学。畜産学部（共同獣医学課程・畜産科学課程）、大学院畜産学研究科、別科酪農専修を擁する。",
+  "official_url": "https://www.obihiro.ac.jp/",
+  "admissions_url": "https://www.obihiro.ac.jp/nyushi",
+  "application_guidelines_url": "https://www.obihiro.ac.jp/wp/wp-content/uploads/2026/01/R8ippan.pdf",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.obihiro.ac.jp/navi-open",
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "理学・農学・環境・食",
+    "医療・看護・薬・保健"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f010016",
+      "name": "畜産学部",
+      "academic_field_tags": [],
+      "campus_ids": [
+        "c010010"
+      ],
+      "departments": [
+        {
+          "department_id": "d010041",
+          "name": "共同獣医学課程",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d010042",
+          "name": "畜産科学課程（7ユニット）",
+          "academic_field_tags": [],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g010005",
+      "name": "畜産学研究科",
+      "campus_ids": [
+        "c010010"
+      ],
+      "programs": [
+        {
+          "program_id": "gp010006",
+          "name": "畜産学専攻",
+          "course_type": "master",
+          "source_id": "src001"
+        },
+        {
+          "program_id": "gp010007",
+          "name": "獣医学専攻",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c010010",
+      "name": "本部キャンパス",
+      "postal_code": "080-8555",
+      "prefecture": "北海道",
+      "municipality": "帯広市",
+      "address": "北海道帯広市稲田町西2線11番地",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "帯広",
+          "line": "JR根室本線",
+          "access": "JR帯広駅よりバス約30分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f010016"
+      ],
+      "official_url": null,
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": null,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src002"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.obihiro.ac.jp/wp/wp-content/uploads/2026/01/R8ippan.pdf",
+    "admissions_url": "https://www.obihiro.ac.jp/nyushi",
+    "methods": [
+      {
+        "method_id": "a010016",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.obihiro.ac.jp/nyushi",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a010017",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（A推薦・B推薦）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.obihiro.ac.jp/nyushi",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a010018",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.obihiro.ac.jp/nyushi",
+        "source_id": "src005"
+      },
+      {
+        "method_id": "a010019",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "帰国生・社会人・国際バカロレア選抜等",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.obihiro.ac.jp/nyushi",
+        "source_id": "src005"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "獣医師国家試験受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": "f010016",
+      "department_id": "d010041",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [
+      "獣医療・動物医療",
+      "農畜産業・食品",
+      "公務員・研究機関"
+    ],
+    "national_exam_results": [
+      {
+        "name": "獣医師国家試験",
+        "year": 2023,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 84.2,
+        "source_id": "src006"
+      }
+    ],
+    "source_ids": [
+      "src005",
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "帯広畜産大学公式サイト",
+      "url": "https://www.obihiro.ac.jp/",
+      "publisher": "帯広畜産大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "入学料・授業料 | 帯広畜産大学",
+      "url": "https://www.obihiro.ac.jp/navi-fees",
+      "publisher": "帯広畜産大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "令和8年度一般選抜学生募集要項（PDF）",
+      "url": "https://www.obihiro.ac.jp/wp/wp-content/uploads/2026/01/R8ippan.pdf",
+      "publisher": "帯広畜産大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "オープンキャンパス | 帯広畜産大学",
+      "url": "https://www.obihiro.ac.jp/navi-open",
+      "publisher": "帯広畜産大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "入試情報 | 帯広畜産大学",
+      "url": "https://www.obihiro.ac.jp/nyushi",
+      "publisher": "帯広畜産大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "共同獣医学課程（獣医師国家試験合格率） | 帯広畜産大学",
+      "url": "https://www.obihiro.ac.jp/vet-med-prg",
+      "publisher": "帯広畜産大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "最新在籍学生数は統計サブドメインの閲覧制限により一次確認未了のためnull。 獣医師国家試験合格率（令和5年度84.2%）を確認済。在学生総数・最新就職率は未確認のためnull（令和8年度入学者：学部272・院96・別科5）。"
+  }
+}

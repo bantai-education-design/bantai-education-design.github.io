@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u070003",
+  "id": "u070003",
+  "name": "会津大学",
+  "name_kana": "あいづだいがく",
+  "name_en": "The University of Aizu",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "福島県",
+  "municipality": "会津若松市",
+  "operator": "公立大学法人会津大学",
+  "founded_year": 1993,
+  "opened_year": 1993,
+  "founder": "福島県（1993年4月日本初のコンピュータ理工学専門大学として開学）",
+  "philosophy": "to Advance Knowledge for Humanity（人類の平和と繁栄のために知識を深める）",
+  "mission": "高度な国際性と英語・コンピュータ理工学教育により世界で活躍するICT人材と大学発ベンチャーを育成する。",
+  "history_summary": "1992年12月設置認可、1993年4月開学。日本初のコンピュータ理工学専門大学として発足し、先端情報科学研究センター（CAIST）・宇宙情報科学研究センター（ARC-Space）等を整備。",
+  "feature_summary": "会津若松市に拠点を置く日本初のコンピュータ理工学専門公立大学。全教員の約4割が外国人教員で卒業論文は全員英語で作成・発表。開学以来の平均就職内定率は学部約97%・大学院ほぼ100%を誇る。",
+  "official_url": "https://u-aizu.ac.jp/",
+  "admissions_url": "https://u-aizu.ac.jp/admissions/undergraduate/schedule/",
+  "application_guidelines_url": "https://u-aizu.ac.jp/admissions/undergraduate/schedule/",
+  "brochure_request_url": null,
+  "open_campus_url": "https://u-aizu.ac.jp/admissions/undergraduate/schedule/",
+  "student_counts": {
+    "undergraduate": 1096,
+    "graduate": 284,
+    "other": 0,
+    "total": 1380,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "工学・建築・情報・データ",
+    "国際・語学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f070301",
+      "name": "コンピュータ理工学部",
+      "academic_field_tags": [
+        "工学・建築・情報・データ",
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c070301"
+      ],
+      "departments": [
+        {
+          "department_id": "d070301",
+          "name": "コンピュータ理工学科",
+          "academic_field_tags": [
+            "工学・建築・情報・データ"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g070301",
+      "name": "コンピュータ理工学研究科",
+      "campus_ids": [
+        "c070301"
+      ],
+      "programs": [
+        {
+          "program_id": "gp070301",
+          "name": "コンピュータ・情報システム学専攻／情報技術・プロジェクトマネジメント専攻（博士前期課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        },
+        {
+          "program_id": "gp070302",
+          "name": "コンピュータ・情報システム学専攻（博士後期課程）",
+          "course_type": "doctoral",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c070301",
+      "name": "会津大学キャンパス（本部）",
+      "postal_code": "965-8580",
+      "prefecture": "福島県",
+      "municipality": "会津若松市",
+      "address": "福島県会津若松市一箕町大字鶴賀字上居合90",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "会津若松駅",
+          "line": "JR磐越西線・只見線",
+          "access": "JR会津若松駅より市内バス約10分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f070301"
+      ],
+      "official_url": "https://u-aizu.ac.jp/access/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f070301",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 520800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 802800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f070301",
+      "department_id": "d070301",
+      "program_id": null,
+      "admission_fee": 564000,
+      "annual_tuition": 520800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 1084800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://u-aizu.ac.jp/admissions/undergraduate/schedule/",
+    "admissions_url": "https://u-aizu.ac.jp/admissions/undergraduate/schedule/",
+    "methods": [
+      {
+        "method_id": "a070301",
+        "faculty_id": "f070301",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（前期日程等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://u-aizu.ac.jp/admissions/undergraduate/schedule/",
+        "source_id": "src002"
+      },
+      {
+        "method_id": "a070302",
+        "faculty_id": "f070301",
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜・総合型選抜・特別選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://u-aizu.ac.jp/admissions/undergraduate/schedule/",
+        "source_id": "src002"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校教諭一種免許状（数学）、高等学校教諭一種免許状（数学・情報）",
+      "type": "teaching_license",
+      "faculty_id": "f070301",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src004"
+    }
+  ],
+  "careers": {
+    "employment_rate": 97.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": 31.1,
+    "main_employers": [
+      "ソフトバンク",
+      "LINEヤフー",
+      "楽天グループ",
+      "NECソリューションイノベータ",
+      "NTT東日本－東北",
+      "デンソー",
+      "カプコン",
+      "産総研",
+      "大日本印刷"
+    ],
+    "main_career_fields": [
+      "IT・情報通信・ソフトウェア・AI・スタートアップ"
+    ],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005"
+    ]
+  },
+  "research": {
+    "strengths": [
+      {
+        "title": "国際性・英語教育と約3,000台のコンピュータ環境",
+        "summary": "全教員の約4割が外国人教員、外国語講座比率約60%、卒業論文は全員英語で作成・発表。",
+        "field_tags": [
+          "工学・建築・情報・データ",
+          "国際・語学"
+        ],
+        "source_id": "src006"
+      },
+      {
+        "title": "先端情報科学研究センター（CAIST）・AIセンター・宇宙情報科学研究センター（ARC-Space）",
+        "summary": "先端IT・AI・宇宙情報科学の研究と産学イノベーションセンター（UBIC）による大学発ベンチャー創出を推進。",
+        "field_tags": [
+          "工学・建築・情報・データ"
+        ],
+        "source_id": "src006"
+      }
+    ],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "会津大学 学生数及び教員数（2026年5月1日現在）",
+      "url": "https://u-aizu.ac.jp/intro/outline/number/",
+      "publisher": "公立大学法人会津大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "会津大学 学部・大学院入試日程・定員",
+      "url": "https://u-aizu.ac.jp/admissions/undergraduate/schedule/",
+      "publisher": "公立大学法人会津大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "会津大学 入学検定料・入学料・授業料",
+      "url": "https://u-aizu.ac.jp/admissions/tuition/",
+      "publisher": "公立大学法人会津大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "会津大学 教職課程（一種免許状）",
+      "url": "https://u-aizu.ac.jp/curriculum/undergraduate/teacher-certification/",
+      "publisher": "公立大学法人会津大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "会津大学 進路・就職実績",
+      "url": "https://u-aizu.ac.jp/curriculum/career/",
+      "publisher": "公立大学法人会津大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "会津大学の強み",
+      "url": "https://u-aizu.ac.jp/intro/strengths/",
+      "publisher": "公立大学法人会津大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers",
+      "research"
+    ],
+    "pending_sections": [
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード F107210101299。学費は県内者802,800円・県外者1,084,800円。就職率97.0%は開学以来の学部平均内定率（2025年度学部卒業者219名中 就職151・進学68［31.1%］）。"
+  }
+}

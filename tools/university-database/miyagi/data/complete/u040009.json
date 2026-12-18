@@ -1,0 +1,393 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u040009",
+  "id": "u040009",
+  "name": "東北医科薬科大学",
+  "name_kana": "とうほくいかやっかだいがく",
+  "name_en": "Tohoku Medical and Pharmaceutical University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "宮城県",
+  "municipality": "仙台市青葉区",
+  "operator": "学校法人東北医科薬科大学",
+  "founded_year": 1939,
+  "opened_year": 1949,
+  "founder": "学校法人東北医科薬科大学（旧・東北薬学専門学校）",
+  "philosophy": "東北の地域医療を支える総合的な医療人の育成",
+  "mission": "医学・薬学の融合教育と附属病院での臨床実践を通じ、地域医療と生命科学の発展に貢献する。",
+  "history_summary": "1939年東北薬学専門学校創立、1949年東北薬科大学開学。2016年4月に医学部新設に伴い東北医科薬科大学へ改称。2027年4月に看護学部看護学科の開設が決定。",
+  "feature_summary": "仙台市内に小松島・福室の2キャンパスを構える医・薬系総合大学。第120回医師国家試験91.3%（新卒92.7%）、第111回薬剤師国家試験新卒83.49%の実績を持ち、2027年4月には看護学部看護学科を開設予定。",
+  "official_url": "https://www.tohoku-mpu.ac.jp/",
+  "admissions_url": "https://www.tohoku-mpu.ac.jp/admission/",
+  "application_guidelines_url": "https://www.tohoku-mpu.ac.jp/admission/",
+  "brochure_request_url": "https://www.tohoku-mpu.ac.jp/request/",
+  "open_campus_url": "https://www.tohoku-mpu.ac.jp/admission/",
+  "student_counts": {
+    "undergraduate": 2496,
+    "graduate": 90,
+    "other": 0,
+    "total": 2586,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・歯・リハ"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f040901",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "医療・看護・薬・歯・リハ"
+      ],
+      "campus_ids": [
+        "c040901"
+      ],
+      "departments": [
+        {
+          "department_id": "d040901",
+          "name": "薬学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d040902",
+          "name": "生命薬科学科（4年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f040902",
+      "name": "医学部",
+      "academic_field_tags": [
+        "医療・看護・薬・歯・リハ"
+      ],
+      "campus_ids": [
+        "c040901",
+        "c040902"
+      ],
+      "departments": [
+        {
+          "department_id": "d040903",
+          "name": "医学科（6年制）",
+          "academic_field_tags": [
+            "医療・看護・薬・歯・リハ"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g040901",
+      "name": "薬学研究科",
+      "campus_ids": [
+        "c040901"
+      ],
+      "programs": [
+        {
+          "program_id": "gp040901",
+          "name": "博士前期課程・博士後期課程・博士課程",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g040902",
+      "name": "医学研究科",
+      "campus_ids": [
+        "c040902"
+      ],
+      "programs": [
+        {
+          "program_id": "gp040902",
+          "name": "博士課程",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c040901",
+      "name": "小松島キャンパス（本部）",
+      "postal_code": "981-8558",
+      "prefecture": "宮城県",
+      "municipality": "仙台市青葉区",
+      "address": "宮城県仙台市青葉区小松島4-4-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "東照宮駅 / 台原駅",
+          "line": "JR仙山線 / 仙台市地下鉄南北線",
+          "access": "JR東照宮駅または地下鉄台原駅から徒歩約15分",
+          "walk_minutes": 15
+        }
+      ],
+      "faculty_ids": [
+        "f040901",
+        "f040902"
+      ],
+      "official_url": "https://www.tohoku-mpu.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c040902",
+      "name": "福室キャンパス",
+      "postal_code": "983-8536",
+      "prefecture": "宮城県",
+      "municipality": "仙台市宮城野区",
+      "address": "宮城県仙台市宮城野区福室1-15-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "陸前高砂駅",
+          "line": "JR仙石線",
+          "access": "JR陸前高砂駅から徒歩約7分",
+          "walk_minutes": 7
+        }
+      ],
+      "faculty_ids": [
+        "f040902"
+      ],
+      "official_url": "https://www.tohoku-mpu.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": "f040902",
+      "department_id": "d040903",
+      "program_id": null,
+      "admission_fee": 1000000,
+      "annual_tuition": 3000000,
+      "facility_fee": 1200000,
+      "other_fees": 1800000,
+      "first_year_total": 7000000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f040901",
+      "department_id": "d040901",
+      "program_id": null,
+      "admission_fee": 400000,
+      "annual_tuition": 1400000,
+      "facility_fee": 600000,
+      "other_fees": 0,
+      "first_year_total": 2400000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": "f040901",
+      "department_id": "d040902",
+      "program_id": null,
+      "admission_fee": 400000,
+      "annual_tuition": 1200000,
+      "facility_fee": 430000,
+      "other_fees": 0,
+      "first_year_total": 2030000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": "https://www.tohoku-mpu.ac.jp/admission/internet-application/",
+    "application_guidelines_url": "https://www.tohoku-mpu.ac.jp/admission/",
+    "admissions_url": "https://www.tohoku-mpu.ac.jp/admission/",
+    "methods": [
+      {
+        "method_id": "a040901",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（修学資金枠・一般枠）・共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.tohoku-mpu.ac.jp/admission/",
+        "source_id": "src003"
+      },
+      {
+        "method_id": "a040902",
+        "faculty_id": "f040901",
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜・学校推薦型選抜（薬学部）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.tohoku-mpu.ac.jp/admission/",
+        "source_id": "src003"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "医師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": "f040902",
+      "department_id": "d040903",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "薬剤師国家試験受験資格",
+      "type": "national_license",
+      "faculty_id": "f040901",
+      "department_id": "d040901",
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 91.66,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "第120回医師国家試験（全体）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 91.3,
+        "source_id": "src001"
+      },
+      {
+        "name": "第120回医師国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 92.7,
+        "source_id": "src001"
+      },
+      {
+        "name": "第111回薬剤師国家試験（全体）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 68.25,
+        "source_id": "src004"
+      },
+      {
+        "name": "第111回薬剤師国家試験（新卒）",
+        "year": 2026,
+        "examinees": null,
+        "passers": null,
+        "pass_rate": 83.49,
+        "source_id": "src004"
+      }
+    ],
+    "source_ids": [
+      "src001",
+      "src004"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "東北医科薬科大学 公式サイト",
+      "url": "https://www.tohoku-mpu.ac.jp/",
+      "publisher": "学校法人東北医科薬科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "収容定員・在籍学生数（2026年5月1日） | 東北医科薬科大学",
+      "url": "https://www.tohoku-mpu.ac.jp/about/information/capacity/",
+      "publisher": "学校法人東北医科薬科大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "入試情報・学費 | 東北医科薬科大学",
+      "url": "https://www.tohoku-mpu.ac.jp/admission/",
+      "publisher": "学校法人東北医科薬科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "第111回薬剤師国家試験 大学別合格者数 | 厚生労働省",
+      "url": "https://www.mhlw.go.jp/content/11121000/001678072.pdf",
+      "publisher": "厚生労働省",
+      "source_type": "government",
+      "published_at": "2026-03-25",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "文科省学校コード: F104310100923。2027年4月看護学部看護学科開設決定。employment_rate=91.66%は医学部2025年度卒実績。"
+  }
+}

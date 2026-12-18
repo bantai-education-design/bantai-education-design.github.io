@@ -1,0 +1,373 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u030005",
+  "id": "u030005",
+  "name": "富士大学",
+  "name_kana": "ふじだいがく",
+  "name_en": "Fuji University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岩手県",
+  "municipality": "花巻市",
+  "operator": "学校法人富士大学",
+  "founded_year": 1965,
+  "opened_year": 1965,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "花巻市に本部を置き、PBL（課題解決型学習）を軸とした実践的な経済・経営・法学教育を展開する私立大学。プロスポーツ選手や公務員・地域企業人材を多数輩出しており、2027年4月に「いわて富士大学」へ改称・学部名称変更を予定している。",
+  "official_url": "https://www.fuji-u.ac.jp/",
+  "admissions_url": "https://www.fuji-u.ac.jp/admissions/information.html",
+  "application_guidelines_url": "https://www.fuji-u.ac.jp/admissions/guidelines.html",
+  "brochure_request_url": null,
+  "open_campus_url": "https://www.fuji-u.ac.jp/ifu/visit.html",
+  "student_counts": {
+    "undergraduate": 645,
+    "graduate": 16,
+    "other": 0,
+    "total": 661,
+    "as_of": "2026-05-01",
+    "source_id": "src002"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f030501",
+      "name": "経済学部（2027年4月「経済経営学部」へ改称予定）",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c030501"
+      ],
+      "departments": [
+        {
+          "department_id": "d030501",
+          "name": "経済学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        },
+        {
+          "department_id": "d030502",
+          "name": "経営法学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "スポーツ・健康"
+          ],
+          "programs": [],
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g030501",
+      "name": "経済・経営システム研究科",
+      "campus_ids": [
+        "c030501"
+      ],
+      "programs": [
+        {
+          "program_id": "gp030501",
+          "name": "経済・経営学専攻（修士課程）",
+          "course_type": "master",
+          "source_id": "src002"
+        }
+      ],
+      "source_id": "src002"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c030501",
+      "name": "花巻キャンパス（本部）",
+      "postal_code": "025-8501",
+      "prefecture": "岩手県",
+      "municipality": "花巻市",
+      "address": "岩手県花巻市下根子450-3",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [
+        {
+          "station": "花巻駅",
+          "line": "JR東北本線・釜石線",
+          "access": "無料スクールバス約15分または路線バス「富士大学前」下車",
+          "walk_minutes": null
+        },
+        {
+          "station": "北上駅",
+          "line": "JR東北新幹線・東北本線",
+          "access": "無料スクールバス約20分",
+          "walk_minutes": null
+        }
+      ],
+      "faculty_ids": [
+        "f030501"
+      ],
+      "official_url": "https://www.fuji-u.ac.jp/about-ifu/access.html",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": "f030501",
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 260000,
+      "annual_tuition": 700000,
+      "facility_fee": 265000,
+      "other_fees": 0,
+      "first_year_total": 1225000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": "https://www.fuji-u.ac.jp/admissions/guidelines.html",
+    "admissions_url": "https://www.fuji-u.ac.jp/admissions/information.html",
+    "methods": [
+      {
+        "method_id": "a030501",
+        "faculty_id": "f030501",
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜（Ⅰ〜Ⅴ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fuji-u.ac.jp/admissions/guidelines.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a030502",
+        "faculty_id": "f030501",
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜（Ⅰ・Ⅱ期：指定校・公募）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fuji-u.ac.jp/admissions/guidelines.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a030503",
+        "faculty_id": "f030501",
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜（Ⅰ〜Ⅲ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fuji-u.ac.jp/admissions/guidelines.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a030504",
+        "faculty_id": "f030501",
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜（Ⅰ・Ⅱ期）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.fuji-u.ac.jp/admissions/guidelines.html",
+        "source_id": "src004"
+      },
+      {
+        "method_id": "a030505",
+        "faculty_id": "f030501",
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜・社会人・編入学・外国人留学生選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.fuji-u.ac.jp/admissions/guidelines.html",
+        "source_id": "src004"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学校教諭一種免許状（社会・保健体育）",
+      "type": "teaching_license",
+      "faculty_id": "f030501",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    },
+    {
+      "name": "高等学校教諭一種免許状（地理歴史・公民・商業・保健体育）",
+      "type": "teaching_license",
+      "faculty_id": "f030501",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    },
+    {
+      "name": "司書資格",
+      "type": "national_license",
+      "faculty_id": "f030501",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    },
+    {
+      "name": "スポーツコーチングリーダー",
+      "type": "certification",
+      "faculty_id": "f030501",
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src005"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.5,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": 0.76,
+    "main_employers": [
+      "花巻市役所",
+      "岩手県警察",
+      "海上保安庁",
+      "北日本銀行",
+      "東北銀行",
+      "七十七銀行",
+      "JR東日本",
+      "アイリスオーヤマ"
+    ],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src005",
+      "src006"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "富士大学 公式サイト",
+      "url": "https://www.fuji-u.ac.jp/",
+      "publisher": "学校法人富士大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "教育に関する公開情報 | 富士大学",
+      "url": "https://www.fuji-u.ac.jp/about-ifu/announcement.html",
+      "publisher": "学校法人富士大学",
+      "source_type": "official_university",
+      "published_at": "2026-05-01",
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "学費・奨学金 | 富士大学",
+      "url": "https://www.fuji-u.ac.jp/admissions/tuition.html",
+      "publisher": "学校法人富士大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "募集要項・選考試験日程 | 富士大学",
+      "url": "https://www.fuji-u.ac.jp/admissions/guidelines.html",
+      "publisher": "学校法人富士大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src005",
+      "title": "主な就職実績・就職支援 | 富士大学",
+      "url": "https://www.fuji-u.ac.jp/career/achievements.html",
+      "publisher": "学校法人富士大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src006",
+      "title": "大学ポートレート 富士大学 進路・就職",
+      "url": "https://up-j.shigaku.go.jp/school/category04/00000000052601000.html",
+      "publisher": "日本私立学校振興・共済事業団",
+      "source_type": "official_organization",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "2027年4月に「いわて富士大学（Iwate Fuji University）」へ大学名変更および「経済経営学部」へ学部名変更予定（2028年度に1学科統合予定）。学費は図書費・委託徴収金別途。"
+  }
+}
