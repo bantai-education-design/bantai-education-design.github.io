@@ -1,0 +1,358 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u350002",
+  "id": "u350002",
+  "name": "下関市立大学",
+  "name_kana": "しものせきしりつだいがく",
+  "name_en": "Shimonoseki City University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "山口県",
+  "municipality": "下関市",
+  "operator": "公立大学法人下関市立大学",
+  "founded_year": 1962,
+  "opened_year": 1962,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2024年データサイエンス学部・2025年看護学部を開設し3学部体制へ拡充。",
+  "official_url": "https://www.shimonoseki-cu.ac.jp/",
+  "admissions_url": "https://www.shimonoseki-cu.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 2194,
+    "graduate": 26,
+    "other": 28,
+    "total": 2248,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "情報・AI・工学",
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f350012",
+      "name": "経済学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c350004"
+      ],
+      "departments": [
+        {
+          "department_id": "d350019",
+          "name": "経済学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d350020",
+          "name": "国際商学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d350021",
+          "name": "公共マネジメント学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "国際・語学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f350013",
+      "name": "データサイエンス学部",
+      "academic_field_tags": [
+        "情報・AI・工学"
+      ],
+      "campus_ids": [
+        "c350004"
+      ],
+      "departments": [
+        {
+          "department_id": "d350022",
+          "name": "データサイエンス学科",
+          "academic_field_tags": [
+            "情報・AI・工学"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f350014",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c350004"
+      ],
+      "departments": [
+        {
+          "department_id": "d350023",
+          "name": "看護学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g350008",
+      "name": "経済学研究科",
+      "campus_ids": [
+        "c350004"
+      ],
+      "programs": [
+        {
+          "program_id": "gp350008",
+          "name": "経済学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c350004",
+      "name": "本部キャンパス",
+      "postal_code": "751-8510",
+      "prefecture": "山口県",
+      "municipality": "下関市",
+      "address": "下関市大学町2-1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f350012",
+        "f350013",
+        "f350014"
+      ],
+      "official_url": "https://www.shimonoseki-cu.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 141000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 64010,
+      "first_year_total": 740810,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 64010,
+      "first_year_total": 881810,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.shimonoseki-cu.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a350005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shimonoseki-cu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a350006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.shimonoseki-cu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a350007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（社会人・帰国生・留学生等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shimonoseki-cu.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学・高校教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "特別支援学校教諭一種（専攻科）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "看護師・保健師受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 98.8,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "入学料・授業料等",
+      "url": "https://www.shimonoseki-cu.ac.jp/life/campus_support/tokutai/hiyou",
+      "publisher": "下関市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "在籍学生数",
+      "url": "https://www.shimonoseki-cu.ac.jp/about/publication/172-2/172-2_5",
+      "publisher": "下関市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "就職実績",
+      "url": "https://www.shimonoseki-cu.ac.jp/career/support/job",
+      "publisher": "下関市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "入学者選抜要項",
+      "url": "https://www.shimonoseki-cu.ac.jp/nyushi/admiss/yoko",
+      "publisher": "下関市立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "careers"
+    ],
+    "pending_sections": [
+      "qualifications"
+    ],
+    "notes": "就職率98.8%は経済学部（429/434名）。DS・看護学部は卒業生未輩出。"
+  }
+}

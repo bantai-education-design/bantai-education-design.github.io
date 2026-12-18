@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u350010",
+  "id": "u350010",
+  "name": "山口学芸大学",
+  "name_kana": "やまぐちがくげいだいがく",
+  "name_en": "Yamaguchi Gakugei University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "山口県",
+  "municipality": "山口市",
+  "operator": "学校法人宇部学園",
+  "founded_year": 2007,
+  "opened_year": 2007,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "教員・保育士養成に特化した教育単科大学。令和6年度卒就職率100.0%（74/74名）。",
+  "official_url": "https://www.y-gakugei.ac.jp/",
+  "admissions_url": "https://www.y-gakugei.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 313,
+    "graduate": 0,
+    "other": 0,
+    "total": 313,
+    "as_of": "2025-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f350031",
+      "name": "教育学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c350013"
+      ],
+      "departments": [
+        {
+          "department_id": "d350053",
+          "name": "教育学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g350016",
+      "name": "教育学研究科",
+      "campus_ids": [
+        "c350013"
+      ],
+      "programs": [
+        {
+          "program_id": "gp350016",
+          "name": "教育学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c350013",
+      "name": "本部キャンパス",
+      "postal_code": "754-0032",
+      "prefecture": "山口県",
+      "municipality": "山口市",
+      "address": "山口市小郡みらい町1-7-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f350031"
+      ],
+      "official_url": "https://www.y-gakugei.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 700000,
+      "facility_fee": 180000,
+      "other_fees": 80000,
+      "first_year_total": 1210000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.y-gakugei.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a350033",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.y-gakugei.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a350034",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.y-gakugei.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a350035",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.y-gakugei.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "保育士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "幼稚園・小学校・特別支援学校教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "中・高教諭一種（英語）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "学納金",
+      "url": "https://www.y-gakugei.ac.jp/admission/expenses/",
+      "publisher": "山口学芸大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "就職・進路データ",
+      "url": "https://www.y-gakugei.ac.jp/career/data/",
+      "publisher": "山口学芸大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "取得可能な免許・資格一覧PDF",
+      "url": "https://www.y-gakugei.ac.jp/files/pdf/about/disclosure/license2025.pdf",
+      "publisher": "山口学芸大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers"
+    ],
+    "notes": "一次情報に基づき収録。未確認項目はnull/[]。"
+  }
+}

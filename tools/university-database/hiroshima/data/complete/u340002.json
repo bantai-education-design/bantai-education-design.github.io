@@ -1,0 +1,517 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u340002",
+  "id": "u340002",
+  "name": "県立広島大学",
+  "name_kana": "けんりつひろしまだいがく",
+  "name_en": "Prefectural University of Hiroshima",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "広島県",
+  "municipality": "広島市南区",
+  "operator": "公立大学法人県立広島大学",
+  "founded_year": 1920,
+  "opened_year": 2005,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "広島・庄原・三原の3キャンパス。2026年度情報学科開設。2025年度学部就職率100.0%（471/471名）。",
+  "official_url": "https://www.pu-hiroshima.ac.jp/",
+  "admissions_url": "https://www.pu-hiroshima.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 2256,
+    "graduate": 219,
+    "other": 10,
+    "total": 2485,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "経済・経営・法・政治",
+    "理学・農学・環境・食"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f340013",
+      "name": "地域創生学部",
+      "academic_field_tags": [
+        "情報・AI・工学",
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c340004"
+      ],
+      "departments": [
+        {
+          "department_id": "d340020",
+          "name": "地域創生学科",
+          "academic_field_tags": [
+            "情報・AI・工学",
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d340021",
+          "name": "情報学科",
+          "academic_field_tags": [
+            "情報・AI・工学",
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f340014",
+      "name": "生物資源科学部",
+      "academic_field_tags": [
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c340004"
+      ],
+      "departments": [
+        {
+          "department_id": "d340022",
+          "name": "地域資源開発学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d340023",
+          "name": "生命環境学科",
+          "academic_field_tags": [
+            "理学・農学・環境・食"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f340015",
+      "name": "保健福祉学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c340004"
+      ],
+      "departments": [
+        {
+          "department_id": "d340024",
+          "name": "保健福祉学科",
+          "academic_field_tags": [
+            "医療・看護・薬・保健"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g340006",
+      "name": "総合学術研究科",
+      "campus_ids": [
+        "c340004"
+      ],
+      "programs": [
+        {
+          "program_id": "gp340006",
+          "name": "総合学術研究科",
+          "course_type": "doctoral",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g340007",
+      "name": "経営管理研究科（HBMS）",
+      "campus_ids": [
+        "c340004"
+      ],
+      "programs": [
+        {
+          "program_id": "gp340007",
+          "name": "経営管理研究科（HBMS）",
+          "course_type": "professional",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c340004",
+      "name": "広島キャンパス",
+      "postal_code": "734-8558",
+      "prefecture": "広島県",
+      "municipality": "広島市南区",
+      "address": "広島市南区宇品東1-1-71",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f340013",
+        "f340014",
+        "f340015"
+      ],
+      "official_url": "https://www.pu-hiroshima.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c340005",
+      "name": "庄原キャンパス",
+      "postal_code": "727-0023",
+      "prefecture": "広島県",
+      "municipality": "庄原市",
+      "address": "庄原市七塚町5562",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.pu-hiroshima.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c340006",
+      "name": "三原キャンパス",
+      "postal_code": "723-0053",
+      "prefecture": "広島県",
+      "municipality": "三原市",
+      "address": "三原市学園町1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.pu-hiroshima.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 282000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 817800,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    },
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 394800,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 0,
+      "first_year_total": 930600,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.pu-hiroshima.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a340005",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.pu-hiroshima.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340006",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.pu-hiroshima.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a340007",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.pu-hiroshima.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "看護師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保健師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "助産師",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "理学療法士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "作業療法士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "言語聴覚士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "社会福祉士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "精神保健福祉士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "管理栄養士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-05-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [
+      {
+        "name": "看護師国家試験",
+        "year": 2026,
+        "examinees": 58,
+        "passers": 57,
+        "pass_rate": 98.3,
+        "source_id": "src001"
+      },
+      {
+        "name": "保健師国家試験",
+        "year": 2026,
+        "examinees": 20,
+        "passers": 19,
+        "pass_rate": 95.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "理学療法士国家試験",
+        "year": 2026,
+        "examinees": 34,
+        "passers": 34,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "作業療法士国家試験",
+        "year": 2026,
+        "examinees": 29,
+        "passers": 29,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "言語聴覚士国家試験",
+        "year": 2026,
+        "examinees": 25,
+        "passers": 25,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "社会福祉士国家試験",
+        "year": 2026,
+        "examinees": 38,
+        "passers": 35,
+        "pass_rate": 92.1,
+        "source_id": "src001"
+      },
+      {
+        "name": "精神保健福祉士国家試験",
+        "year": 2026,
+        "examinees": 18,
+        "passers": 18,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "助産師国家試験",
+        "year": 2026,
+        "examinees": 9,
+        "passers": 9,
+        "pass_rate": 100.0,
+        "source_id": "src001"
+      },
+      {
+        "name": "管理栄養士国家試験",
+        "year": 2026,
+        "examinees": 33,
+        "passers": 32,
+        "pass_rate": 97.0,
+        "source_id": "src001"
+      }
+    ],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "学生数PDF（2026-05-01）",
+      "url": "https://www.pu-hiroshima.ac.jp/uploaded/attachment/24410.pdf",
+      "publisher": "県立広島大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "数字でみるけんひろ",
+      "url": "https://www.pu-hiroshima.ac.jp/p/introducing/numbers/",
+      "publisher": "県立広島大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "広島県大学ポータル",
+      "url": "https://www.pref.hiroshima.lg.jp/site/daigakuportal/nyuugakukin.html",
+      "publisher": "広島県",
+      "source_type": "government",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "一次情報に基づき収録。未確認項目はnull/[]。"
+  }
+}

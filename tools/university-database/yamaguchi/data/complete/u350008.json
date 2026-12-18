@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u350008",
+  "id": "u350008",
+  "name": "至誠館大学",
+  "name_kana": "しせいかんだいがく",
+  "name_en": "Shiseikan University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "山口県",
+  "municipality": "萩市",
+  "operator": "学校法人至誠館大学",
+  "founded_year": 1999,
+  "opened_year": 1999,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "山口県萩市に本部を置き東京キャンパスも併設する現代社会学部単科大学。",
+  "official_url": "https://www.shiseikan.ac.jp/",
+  "admissions_url": "https://www.shiseikan.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 677,
+    "graduate": 0,
+    "other": 0,
+    "total": 677,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f350028",
+      "name": "現代社会学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c350010"
+      ],
+      "departments": [
+        {
+          "department_id": "d350050",
+          "name": "現代社会学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c350010",
+      "name": "萩本校",
+      "postal_code": "758-8585",
+      "prefecture": "山口県",
+      "municipality": "萩市",
+      "address": "萩市椿東浦田5000",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f350028"
+      ],
+      "official_url": "https://www.shiseikan.ac.jp/",
+      "source_id": "src001"
+    },
+    {
+      "campus_id": "c350011",
+      "name": "東京キャンパス",
+      "postal_code": "164-0001",
+      "prefecture": "東京都",
+      "municipality": "中野区",
+      "address": "東京都中野区中野2-18-3",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.shiseikan.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 200000,
+      "annual_tuition": 600000,
+      "facility_fee": 300000,
+      "other_fees": 196000,
+      "first_year_total": 1296000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.shiseikan.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a350028",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shiseikan.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a350029",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shiseikan.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a350030",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.shiseikan.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a350031",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.shiseikan.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a350032",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（社会人・帰国生・留学生等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.shiseikan.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "幼稚園教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "中・高教諭一種（保健体育）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "児童指導員・社会福祉主事任用資格",
+      "type": "other",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 77.3,
+    "employment_rate_as_of": "2026-04-01",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "学費",
+      "url": "https://www.shiseikan.ac.jp/fees",
+      "publisher": "至誠館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "学生数",
+      "url": "https://www.shiseikan.ac.jp/guidance/disclosure/number-students",
+      "publisher": "至誠館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "卒業生進路状況",
+      "url": "https://www.shiseikan.ac.jp/guidance/disclosure/graduate-students",
+      "publisher": "至誠館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "取得可能な資格・免許",
+      "url": "https://www.shiseikan.ac.jp/study/license",
+      "publisher": "至誠館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers"
+    ],
+    "pending_sections": [],
+    "notes": "就職率内訳：萩本校100.0%（69/69）・東京46.0%（23/50）。"
+  }
+}

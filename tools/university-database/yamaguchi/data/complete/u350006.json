@@ -1,0 +1,298 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u350006",
+  "id": "u350006",
+  "name": "梅光学院大学",
+  "name_kana": "ばいこうがくいんだいがく",
+  "name_en": "Baiko Gakuin University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "山口県",
+  "municipality": "下関市",
+  "operator": "学校法人梅光学院",
+  "founded_year": 1967,
+  "opened_year": 1967,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2024年国際学部へ名称変更。2027年度初年度納入金770,000円（2026年3月卒就職率100%）。",
+  "official_url": "https://www.baiko.ac.jp/",
+  "admissions_url": "https://www.baiko.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": 1128,
+    "as_of": null,
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "教育・保育・子ども",
+    "国際・語学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f350023",
+      "name": "国際学部",
+      "academic_field_tags": [
+        "国際・語学",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c350008"
+      ],
+      "departments": [
+        {
+          "department_id": "d350041",
+          "name": "国際言語文化学科",
+          "academic_field_tags": [
+            "国際・語学",
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f350024",
+      "name": "子ども学部",
+      "academic_field_tags": [
+        "教育・保育・子ども"
+      ],
+      "campus_ids": [
+        "c350008"
+      ],
+      "departments": [
+        {
+          "department_id": "d350042",
+          "name": "子ども未来学科",
+          "academic_field_tags": [
+            "教育・保育・子ども"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c350008",
+      "name": "本部キャンパス",
+      "postal_code": "750-8511",
+      "prefecture": "山口県",
+      "municipality": "下関市",
+      "address": "下関市向洋町1-1-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f350023",
+        "f350024"
+      ],
+      "official_url": "https://www.baiko.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 50000,
+      "annual_tuition": 700000,
+      "facility_fee": 10000,
+      "other_fees": 10000,
+      "first_year_total": 770000,
+      "currency": "JPY",
+      "as_of": "2026-04-01",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.baiko.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a350019",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.baiko.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a350020",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.baiko.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a350021",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.baiko.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a350022",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.baiko.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中・高教諭一種（英語）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "小学校教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "幼稚園教諭一種",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "保育士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": 100.0,
+    "employment_rate_as_of": "2026-03-31",
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "入試要項2027 PDF",
+      "url": "https://www.baiko.ac.jp/university/files/uploads/%E5%85%A5%E8%A9%A6%E8%A6%81%E9%A0%852027.pdf",
+      "publisher": "梅光学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "数字で見る梅光",
+      "url": "https://www.baiko.ac.jp/university/outline/numbers",
+      "publisher": "梅光学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "取得可能な免許・資格",
+      "url": "https://www.baiko.ac.jp/university/career/license",
+      "publisher": "梅光学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers"
+    ],
+    "notes": "一次情報に基づき収録。未確認項目はnull/[]。"
+  }
+}

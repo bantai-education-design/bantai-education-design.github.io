@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>全国大学データベース | Ban.Tai Education Design</title>
-<meta name="description" content="北海道・東北92大学、関東272大学、中部139大学、近畿123大学（うち大阪府の23大学）、計626大学を公開中。大学検索・比較、大学駅伝、大学音楽コンクール、写真投稿へ進めるBan.Tai全国大学データベースの入口です。">
+<meta name="description" content="北海道・東北92大学、関東272大学、中部139大学、近畿123大学（うち大阪府の23大学）、中国53大学、計679大学を公開中。大学検索・比較、大学駅伝、大学音楽コンクール、写真投稿へ進めるBan.Tai全国大学データベースの入口です。">
 <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,8 +33,8 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
 .uni-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
 .uni-cta-primary{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;background:#f5b942;color:#0c1e35;font-size:.9rem;font-weight:800;text-decoration:none;box-shadow:0 6px 18px rgba(245,185,66,.28);transition:transform .15s ease,background .15s ease}
 .uni-cta-primary:hover{background:#fcd34d;transform:translateY(-1px)}
-.uni-cta-ghost,.uni-cta-north,.uni-cta-chubu,.uni-cta-kinki{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:.84rem;font-weight:700;text-decoration:none;transition:background .15s ease}
-.uni-cta-ghost:hover,.uni-cta-north:hover,.uni-cta-chubu:hover,.uni-cta-kinki:hover{background:rgba(255,255,255,.18)}
+.uni-cta-ghost,.uni-cta-north,.uni-cta-chubu,.uni-cta-kinki,.uni-cta-chugoku{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:.84rem;font-weight:700;text-decoration:none;transition:background .15s ease}
+.uni-cta-ghost:hover,.uni-cta-north:hover,.uni-cta-chubu:hover,.uni-cta-kinki:hover,.uni-cta-chugoku:hover{background:rgba(255,255,255,.18)}
 
 .uni-pref-pills{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:.78rem}
 .uni-pref-pills-label{color:rgba(226,232,240,.78);font-weight:700;margin-right:2px}
@@ -168,6 +168,7 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
       <a href="/tools/university-database/north/">北海道・東北（92校）</a>
       <a href="/tools/university-database/chubu/">中部（139校）</a>
       <a href="/tools/university-database/kinki/">近畿（123校）</a>
+      <a href="/tools/university-database/chugoku/">中国（53校）</a>
       <a href="/tools/university-database/osaka/">大阪府（23校）</a>
       <a href="/tools/university-database/awards/">全国大会実績</a>
       <a href="/tools/university-database/guide/">大会出場ガイド</a>
@@ -182,8 +183,8 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
     <div>
       <span class="uni-kicker">UNIVERSITY DATABASE</span>
       <h1>全国大学データベース</h1>
-      <p class="uni-lead">北海道・東北92校、関東272校、中部139校、近畿123校（うち大阪府の23校）、計626校を掲載。地域ごとに学部・学科や所在地を比較できます。全国の大学の運動・武道、文化・演劇・音楽の大会実績と出場ガイドも調べられます。</p>
-      <div class="uni-cta-row"><a class="uni-cta-primary" href="/tools/university-database/tokyo/">関東272校を検索・比較 →</a><a class="uni-cta-north" href="/tools/university-database/north/">北海道・東北92校を検索・比較 →</a><a class="uni-cta-chubu" href="/tools/university-database/chubu/">中部139校を検索・比較 →</a><a class="uni-cta-kinki" href="/tools/university-database/kinki/">近畿123校を検索・比較 →</a><a class="uni-cta-ghost" href="/tools/university-database/osaka/">大阪府23校を検索・比較 →</a></div>
+      <p class="uni-lead">北海道・東北92校、関東272校、中部139校、近畿123校（うち大阪府の23校）、中国53校、計679校を掲載。地域ごとに学部・学科や所在地を比較できます。全国の大学の運動・武道、文化・演劇・音楽の大会実績と出場ガイドも調べられます。</p>
+      <div class="uni-cta-row"><a class="uni-cta-primary" href="/tools/university-database/tokyo/">関東272校を検索・比較 →</a><a class="uni-cta-north" href="/tools/university-database/north/">北海道・東北92校を検索・比較 →</a><a class="uni-cta-chubu" href="/tools/university-database/chubu/">中部139校を検索・比較 →</a><a class="uni-cta-kinki" href="/tools/university-database/kinki/">近畿123校を検索・比較 →</a><a class="uni-cta-chugoku" href="/tools/university-database/chugoku/">中国53校を検索・比較 →</a><a class="uni-cta-ghost" href="/tools/university-database/osaka/">大阪府23校を検索・比較 →</a></div>
       
     </div>
 
@@ -275,6 +276,23 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
       <a class="uni-mini-stat" href="/tools/university-database/kinki/?pref=wakayama" data-kinki-pref="和歌山県"><span>和歌山県の大学（国立1・公立1・私立3）</span><strong>5</strong></a>
     </div>
   </section>
+
+  <section class="uni-north-panel uni-chugoku-panel" aria-label="中国の地域一覧" style="margin-top:16px">
+    <div class="uni-north-head">
+      <div class="uni-north-title">
+        <h2>中国地方の大学</h2>
+        <span data-chugoku-total-meta>中国5県の収録大学の合計 53校（国立5・公立13・私立35）</span>
+      </div>
+      <a class="uni-cta-primary" href="/tools/university-database/chugoku/">中国53校を検索・比較 →</a>
+    </div>
+    <div class="uni-north-grid">
+      <a class="uni-mini-stat" href="/tools/university-database/chugoku/?pref=tottori" data-chugoku-pref="鳥取県"><span>鳥取県の大学（国立1・公立1・私立1）</span><strong>3</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/chugoku/?pref=shimane" data-chugoku-pref="島根県"><span>島根県の大学（国立1・公立1・私立0）</span><strong>2</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/chugoku/?pref=okayama" data-chugoku-pref="岡山県"><span>岡山県の大学（国立1・公立2・私立15）</span><strong>18</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/chugoku/?pref=hiroshima" data-chugoku-pref="広島県"><span>広島県の大学（国立1・公立5・私立14）</span><strong>20</strong></a>
+      <a class="uni-mini-stat" href="/tools/university-database/chugoku/?pref=yamaguchi" data-chugoku-pref="山口県"><span>山口県の大学（国立1・公立4・私立5）</span><strong>10</strong></a>
+    </div>
+  </section>
   <!-- 受験生・保護者が大学検索の使い方を理解するための特集記事。コラム一覧と同じ正本記事を参照します。 -->
   <section class="db-entry-nav" aria-labelledby="university-applicants-heading">
     <h2 id="university-applicants-heading">受験生・保護者の方へ｜大学選びの読みもの</h2>
@@ -340,7 +358,7 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
   </section>
 
   <section class="uni-roadmap">
-    <div><strong>全国へ順次拡張中：</strong><span>関東1都6県（272校）・北海道東北7道県（92校）・中部8県（139校）・近畿7府県（123校／うち大阪府23校・残り私立33校調査中）の計626校を統一インターフェースで公開中です。</span></div>
+    <div><strong>全国へ順次拡張中：</strong><span>関東1都6県（272校）・北海道東北7道県（92校）・中部8県（139校）・近畿7府県（123校／うち大阪府23校・残り私立33校調査中）・中国5県（53校）の計679校を統一インターフェースで公開中です。</span></div>
     <a href="/databases/">← DB・情報検索へ戻る</a>
   </section>
 <section class="db-entry-nav" aria-label="伝統文化への入口"><h2>日本の伝統文化・国際交流</h2><div class="db-entry-grid"><article class="db-entry-panel"><h3>和太鼓・箏曲・邦楽</h3><p>全国大会や演奏活動、海外公演の紹介。</p><a href="/tools/university-database/music/#traditional-music">大学の和太鼓・箏曲・邦楽 →</a><a href="/databases/">教育情報DB総合入口 →</a></article></div></section>
@@ -448,6 +466,22 @@ body{background:#f3f6fa;color:#0f172a;font-family:"Noto Sans JP",system-ui,-appl
       var tot=kinkiRows.length+(m?m.universities:0);
       var pend=m?m.private_pending_count:33;
       meta.textContent='近畿7府県の収録大学の合計 '+tot+'校（国立'+nat+'・公立'+pub+'・私立'+priv+' ／ 大阪府の私立'+pend+'校は調査中）';
+    }
+  });
+  get('chugoku/profiles.json').then(function(chugokuRows){
+    if(!Array.isArray(chugokuRows)||!chugokuRows.length)return;
+    var count=function(arr,t){return arr.filter(function(r){return r.establishment_type===t;}).length;};
+    ['鳥取県','島根県','岡山県','広島県','山口県'].forEach(function(p){
+      var sub=chugokuRows.filter(function(r){return r.prefecture===p;});
+      var box=document.querySelector('[data-chugoku-pref="'+p+'"]');
+      if(box&&sub.length){
+        box.querySelector('strong').textContent=String(sub.length);
+        box.querySelector('span').textContent=p+'の大学（国立'+count(sub,'national')+'・公立'+count(sub,'public')+'・私立'+count(sub,'private')+'）';
+      }
+    });
+    var meta=document.querySelector('[data-chugoku-total-meta]');
+    if(meta){
+      meta.textContent='中国5県の収録大学の合計 '+chugokuRows.length+'校（国立'+count(chugokuRows,'national')+'・公立'+count(chugokuRows,'public')+'・私立'+count(chugokuRows,'private')+'）';
     }
   });
 })();

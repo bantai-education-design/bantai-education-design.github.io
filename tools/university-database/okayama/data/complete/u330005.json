@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u330005",
+  "id": "u330005",
+  "name": "岡山商科大学",
+  "name_kana": "おかやましょうかだいがく",
+  "name_en": "Okayama Shoka University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "岡山県",
+  "municipality": "岡山市北区",
+  "operator": "学校法人吉備学園",
+  "founded_year": 1965,
+  "opened_year": 1965,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "法・経済・経営の社会科学系3学部を擁する大学。",
+  "official_url": "https://www.osu.ac.jp/",
+  "admissions_url": "https://www.osu.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 1644,
+    "graduate": 29,
+    "other": 41,
+    "total": 1714,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f330022",
+      "name": "法学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c330008"
+      ],
+      "departments": [
+        {
+          "department_id": "d330041",
+          "name": "法学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f330023",
+      "name": "経済学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c330008"
+      ],
+      "departments": [
+        {
+          "department_id": "d330042",
+          "name": "経済学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f330024",
+      "name": "経営学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c330008"
+      ],
+      "departments": [
+        {
+          "department_id": "d330043",
+          "name": "経営学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        },
+        {
+          "department_id": "d330044",
+          "name": "商学科",
+          "academic_field_tags": [
+            "経済・経営・法・政治"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g330016",
+      "name": "法学研究科",
+      "campus_ids": [
+        "c330008"
+      ],
+      "programs": [
+        {
+          "program_id": "gp330016",
+          "name": "法学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g330017",
+      "name": "経済学研究科",
+      "campus_ids": [
+        "c330008"
+      ],
+      "programs": [
+        {
+          "program_id": "gp330017",
+          "name": "経済学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    },
+    {
+      "graduate_school_id": "g330018",
+      "name": "商学研究科",
+      "campus_ids": [
+        "c330008"
+      ],
+      "programs": [
+        {
+          "program_id": "gp330018",
+          "name": "商学研究科",
+          "course_type": "master",
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c330008",
+      "name": "津島キャンパス",
+      "postal_code": "700-8601",
+      "prefecture": "岡山県",
+      "municipality": "岡山市北区",
+      "address": "岡山市北区津島京町2-10-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f330022",
+        "f330023",
+        "f330024"
+      ],
+      "official_url": "https://www.osu.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2025,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 100000,
+      "annual_tuition": 840000,
+      "facility_fee": 320000,
+      "other_fees": 0,
+      "first_year_total": 1260000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.osu.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a330016",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.osu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330017",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://www.osu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330018",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "common_test",
+        "name": "大学入学共通テスト利用選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": true,
+        "official_url": "https://www.osu.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330019",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://www.osu.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "中学・高校教員免許（社会・地歴・公民・商業等）",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "学芸員",
+      "type": "certification",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "税理士受験資格",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "修学上の情報等",
+      "url": "https://www.osu.ac.jp/about/disclosures/education/",
+      "publisher": "岡山商科大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers"
+    ],
+    "notes": "一次情報に基づき収録。未確認項目はnull/[]。"
+  }
+}

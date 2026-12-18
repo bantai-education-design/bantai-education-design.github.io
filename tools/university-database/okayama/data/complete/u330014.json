@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u330014",
+  "id": "u330014",
+  "name": "岡山学院大学",
+  "name_kana": "おかやまがくいんだいがく",
+  "name_en": "Okayama Gakuin University",
+  "establishment_type": "private",
+  "status": "admissions_stopped",
+  "prefecture": "岡山県",
+  "municipality": "倉敷市",
+  "operator": "学校法人原田学園",
+  "founded_year": 2002,
+  "opened_year": 2002,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2025年4月デジタル生活学部へ改組後、2026年2月に2027年度以降の学生募集停止を発表。",
+  "official_url": "https://owc.ac.jp/",
+  "admissions_url": "https://owc.ac.jp/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 41,
+    "graduate": 0,
+    "other": 0,
+    "total": 41,
+    "as_of": "2026-05-01",
+    "source_id": "src001"
+  },
+  "academic_field_tags": [
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f330058",
+      "name": "デジタル生活学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c330018"
+      ],
+      "departments": [
+        {
+          "department_id": "d330112",
+          "name": "フードマネジメント学科",
+          "academic_field_tags": [
+            "人文・心理・社会・福祉"
+          ],
+          "programs": [],
+          "source_id": "src001"
+        }
+      ],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c330018",
+      "name": "倉敷キャンパス",
+      "postal_code": "710-8511",
+      "prefecture": "岡山県",
+      "municipality": "倉敷市",
+      "address": "倉敷市有城787",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f330058"
+      ],
+      "official_url": "https://owc.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2025,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": 250000,
+      "annual_tuition": 700000,
+      "facility_fee": 140000,
+      "other_fees": 200000,
+      "first_year_total": 1290000,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://owc.ac.jp/",
+    "methods": [
+      {
+        "method_id": "a330053",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "comprehensive",
+        "name": "総合型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://owc.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330054",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "recommendation",
+        "name": "学校推薦型選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://owc.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330055",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "general",
+        "name": "一般選抜",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": null,
+        "official_url": "https://owc.ac.jp/",
+        "source_id": "src001"
+      },
+      {
+        "method_id": "a330056",
+        "faculty_id": null,
+        "department_id": null,
+        "program_id": null,
+        "category": "special",
+        "name": "特別選抜（社会人・帰国生・留学生等）",
+        "quota": null,
+        "application_period": null,
+        "exam_date": null,
+        "result_date": null,
+        "subjects": [],
+        "common_test_required": false,
+        "official_url": "https://owc.ac.jp/",
+        "source_id": "src001"
+      }
+    ]
+  },
+  "qualifications": [
+    {
+      "name": "栄養士",
+      "type": "national_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "管理栄養士受験資格（旧課程）",
+      "type": "examination_eligibility",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    },
+    {
+      "name": "栄養教諭",
+      "type": "teaching_license",
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "condition": null,
+      "source_id": "src001"
+    }
+  ],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "教育情報（2026年5月1日）",
+      "url": "https://owc.ac.jp/ogu-kyouiku-info/",
+      "publisher": "岡山学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "令和7年度募集要項",
+      "url": "https://owc.ac.jp/cms/wp-content/uploads/2024/09/r7boshuyoukou_dai.pdf",
+      "publisher": "岡山学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "partial",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition",
+      "admissions",
+      "qualifications"
+    ],
+    "pending_sections": [
+      "careers"
+    ],
+    "notes": "2026-02-09に2027年度以降の学生募集停止を発表。"
+  }
+}
