@@ -52,10 +52,29 @@ dialog.showModal();dialog.scrollTop=0;try{if(!(history.state&&history.state.udlg
 function enhance(){document.querySelectorAll('.tokyo-card').forEach(card=>{const actions=card.querySelector('.card-actions');if(!actions)return;let b=card.querySelector('.card-detail-open');if(!b){b=document.createElement('button');b.type='button';b.className='btn card-detail-open';b.textContent='詳しく見る';actions.prepend(b);}b.dataset.detail=card.dataset.id;b.setAttribute('aria-label',`${card.querySelector('h3')?.textContent||'大学'}の概要を表示`);if(b.dataset.detailBound==='true')return;b.dataset.detailBound='true';b.onclick=e=>{e.preventDefault();e.stopPropagation();openDetail(card.dataset.id,b);};});}
 const grid=document.querySelector('#tokyo-grid');new MutationObserver(enhance).observe(grid,{childList:true,subtree:true});enhance();
 if(!window.universityRegion)applyCanonicalAdmissions();
-else document.addEventListener('click',event=>{
-  const a=event.target.closest('a[href^="detail.html?id="]');
-  if(!a)return;
-  event.preventDefault();
-  openDetail(new URL(a.href).searchParams.get('id'),a);
-});
+else {
+  // Keep shared cards and their keyboard behavior. Northern profiles live in this page.
+  function showProfile(event){
+    if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    const link=event.target.closest('a[href^="detail.html?id="]');
+    const card=event.target.closest('.tokyo-card[data-detail-url]');
+    if(!link&&(!card||event.target.closest('a,button,input,select,textarea,summary,details,[role="button"]')))return;
+    event.preventDefault();
+    event.stopPropagation();
+    openDetail(link?new URL(link.href).searchParams.get('id'):card.dataset.id,link||card);
+  }
+  document.addEventListener('click',showProfile,true);
+  document.addEventListener('keydown',event=>{
+    if(event.key==='Enter'||event.key===' ')showProfile(event);
+  },true);
+  const requested=params.get('university');
+  if(requested&&/^u0[1-7]\d{4}$/.test(requested)){
+    const initial=()=>{if(state.rows.length)openDetail(requested,null)};
+    if(state.rows.length)initial();
+    else {
+      const watch=new MutationObserver(()=>{watch.disconnect();initial()});
+      watch.observe(grid,{childList:true});
+    }
+  }
+}
 })();

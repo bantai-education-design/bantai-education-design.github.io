@@ -1,16 +1,13 @@
 name: University regional search
 on:
   pull_request:
-    paths: &ui
+    paths:
       - 'tools/university-database/north/**'
       - 'tools/university-database/tokyo/assets/*.js'
       - 'tools/university-database/tokyo/index.html'
       - 'tools/university-database/assets/region-search.css'
       - 'scripts/test_university_regions.py'
       - '.github/workflows/university-regions.yml'
-  push:
-    branches: ['feature/region-search-20261218']
-    paths: *ui
 permissions:
   contents: read
 jobs:

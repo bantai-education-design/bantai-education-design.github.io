@@ -14,3 +14,16 @@ body .region-art.card-visual{display:grid;place-items:center;background:linear-g
 .area-switch a{padding:12px 3px}
 .area-switch a:nth-child(3){margin-left:0}
 }
+
+/* A single, compact update notice keeps search within reach on a phone. */
+#university-db-development-status.university-development-status{padding:8px 16px;background:#f1f6fa;color:#213f59;border:0;border-bottom:1px solid #d9e5ef}
+#university-db-development-status .inner{max-width:1300px;display:flex;gap:12px;align-items:center;font-size:13px}
+#university-db-development-status .label{background:#dceaf4;color:#183e5c;font-size:12px;padding:3px 10px;margin:0}
+#university-db-development-status .inner p{font-size:12px;color:#3f566b;margin:0}
+@media(max-width:640px){
+ #university-db-development-status.university-development-status{padding:8px 12px}
+ #university-db-development-status .inner{gap:8px;font-size:12px}
+ #university-db-development-status .inner p{display:none}
+ #university-db-development-status .label{font-size:11px;padding:3px 6px}
+ .university-detail-dialog .detail-actions{position:static!important}
+}

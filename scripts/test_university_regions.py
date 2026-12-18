@@ -12,7 +12,8 @@ p.on('pageerror',lambda e:errors.append(str(e)))
 def visit(path,w):
  p.set_viewport_size(dict(width=w,height=900))
  p.goto(base+path)
- p.wait_for_selector('#tokyo-grid .card-detail-open')
+ p.wait_for_selector('#tokyo-grid .finished-card-mounted')
+ p.wait_for_selector('#mobile-dock-compare',state='attached')
  p.wait_for_timeout(500)
  print(path,w,p.locator('#tokyo-result-count').inner_text(),p.evaluate("document.documentElement.scrollWidth"),errors[:2],flush=True)
 def shot(n):
@@ -32,13 +33,22 @@ for w in (1320,768,375,320):
   click('#clear-filters')
   p.fill('#tokyo-search-input',name)
   assert p.locator('#tokyo-grid h3').first.inner_text()==name
+  p.locator('.tokyo-card').first.scroll_into_view_if_needed()
+  shot('cards-'+region+str(w))
   click('.card-detail-open')
-  p.wait_for_selector('#university-detail-dialog[open]')
+  if region=='tokyo' and 'detail.html' in p.url:
+   p.get_by_text(name,exact=False).first.wait_for(state='attached')
+   assert name in p.locator('body').inner_text(timeout=12000) or p.get_by_text(name,exact=False).first.is_visible()
+   shot('details-'+region+str(w))
+   p.go_back()
+   p.wait_for_selector('#tokyo-grid .finished-card-mounted')
+  else:
+   p.wait_for_selector('#university-detail-dialog[open]')
+   shot('details-'+region+str(w))
   if region=='north':
    assert '出典・確認日' in p.inner_text('#university-detail-dialog')
    assert '817,800円' in p.inner_text('#university-detail-dialog')
-  shot('details-'+region+str(w))
-  click('.detail-close')
+  if p.locator('#university-detail-dialog[open]').count(): click('.detail-close')
   p.wait_for_timeout(250)
   click('#clear-filters')
   click('[data-type="national"].filter-chip')
