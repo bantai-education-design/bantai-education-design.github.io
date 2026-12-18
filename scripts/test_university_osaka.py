@@ -28,7 +28,7 @@ assert all(any(f['university_id']==d['university_id'] and f['id']==d['faculty_id
 Path('osaka-previews').mkdir(exist_ok=True)
 with sync_playwright() as pw:
     browser=pw.chromium.launch()
-    for w,h in [(1366,960),(768,1024),(390,844),(320,780)]:
+    for w,h in [(1366,960),(1024,768),(768,1024),(390,844),(375,812),(320,780)]:
         p=browser.new_page(viewport={'width':w,'height':h},locale='ja-JP')
         p.route('**/*',lambda route:route.continue_() if route.request.url.startswith('http://127.0.0.1') else route.abort())
         errors=[]
@@ -67,9 +67,9 @@ with sync_playwright() as pw:
         assert '未確認' in p.locator('#u000275 .os-students').inner_text()
         assert '23,462人' in p.locator('#u000273 .os-students').inner_text()
         assert '4,312人' in p.locator('#u000274 .os-students').inner_text()
-        for q,n in [('大阪大学',1),('森之宮',1),('情報工学科',2),('箕面',1),('天王寺',1),('京都大学',0),('大阪公立大学　看護',1),('常磐会学園大学',1),('大阪河﨑リハビリテーション大学',1),('和歌山',1)]:
+        for q,names in [('大阪大学',['大阪大学']),('森之宮',['大阪公立大学']),('情報工学科',['大阪大学','大阪公立大学']),('箕面',['大阪大学','大阪青山大学']),('天王寺',['大阪教育大学']),('京都大学',[]),('大阪公立大学　看護',['大阪公立大学']),('常磐会学園大学',['大阪常磐会大学']),('大阪河﨑リハビリテーション大学',['和泉大学']),('和歌山',['和泉大学'])]:
             p.fill('#query',q)
-            assert p.locator('.os-school:visible').count()==n,(q,p.locator('#result').inner_text())
+            assert p.locator('.os-school:visible h3').all_inner_texts()==names,(q,p.locator('#result').inner_text())
         p.select_option('#kind','national')
         assert p.is_visible('#empty')
         p.click('#reset')
