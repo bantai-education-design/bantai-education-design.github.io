@@ -12,6 +12,7 @@ body.db-visual-system{background:#f3f6f8}
 .os-hero .os-label{font-size:.82rem;font-weight:700;letter-spacing:.09em;color:#f9d58e}
 .os-filter,.os-school,.osaka aside{background:white;border:1px solid var(--os-border);border-radius:16px;box-shadow:0 4px 12px #17384a06}
 .os-filter{display:grid;grid-template-columns:1fr 23% auto;align-items:end;gap:16px;margin:16px 0 24px;padding:16px 22px}
+.osaka #coverage{margin:12px 2px 0;color:#446475;font-size:.89rem}
 .os-filter div{min-width:0}
 .os-filter label{display:block;font-size:.85rem;font-weight:700;margin-bottom:5px}
 .os-filter :is(input,select,button){height:46px;width:100%;padding:0 14px;color:#132d3c;background:#fff;border:1px solid #9cb4c0;border-radius:9px;font:inherit;font-size:1rem}
@@ -22,10 +23,12 @@ body.db-visual-system{background:#f3f6f8}
 .os-title p{font-size:.86rem;color:#446475}
 .osaka #schools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
 .os-school{padding:20px 21px 8px;overflow-wrap:anywhere;border-top:4px solid #247880;scroll-margin-top:104px}
-.os-school:last-child{border-top-color:#366395}
+.os-school[data-type="public"]{border-top-color:#366395}
+.os-school[data-type="private"]{border-top-color:#9b793d}
 .os-meta{display:flex;align-items:center;gap:12px;color:#496170;font-size:.82rem}
 .os-meta span{color:#11575c;background:#dff2ef;border-radius:5px;padding:2px 10px;font-weight:700}
-.os-school:last-child .os-meta span{background:#e3edf9;color:#204f80}
+.os-school[data-type="public"] .os-meta span{background:#e3edf9;color:#204f80}
+.os-school[data-type="private"] .os-meta span{background:#f7eddc;color:#6e511f}
 .osaka .os-school h3{color:#102f44;font:700 1.52rem/1.5 "Noto Serif JP",serif;margin:7px 0 15px}
 .os-links{display:flex;gap:8px}
 .os-links a{flex:1;padding:10px 0;border:1px solid #175466;font-size:.87rem;text-align:center;text-decoration:none;font-weight:700;border-radius:8px}

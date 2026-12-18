@@ -2,25 +2,29 @@
   "generated_at": "2026-12-18",
   "source": "文部科学省学校コード・機関要件リスト・大学公式資料",
   "prefecture": "大阪府",
-  "universities": 3,
+  "universities": 11,
   "type_counts": {
     "national": 2,
-    "public": 1
+    "public": 1,
+    "private": 8
   },
-  "faculties": 24,
-  "departments": 66,
-  "graduate_schools": 33,
-  "official_urls": 3,
-  "admissions_urls": 3,
-  "campus_records": 3,
-  "campus_items": 13,
+  "faculties": 35,
+  "departments": 79,
+  "graduate_schools": 38,
+  "official_urls": 11,
+  "admissions_urls": 11,
+  "campus_records": 11,
+  "campus_items": 26,
   "core_shards": [
     {
       "file": "osaka_core_01.json",
-      "count": 3,
+      "count": 11,
       "first_id": "u000273",
-      "last_id": "u000275"
+      "last_id": "u000283"
     }
   ],
-  "scope_note": "2026年度の国公立3校。募集停止した旧研究科を除く。所在地は学舎・サテライトを含む。"
+  "scope_note": "2026年度の国公立3校と確認済み私立8校。私立の残りは調査中。募集停止した旧研究科を除く。所在地は学舎・サテライトを含む。",
+  "population_candidate_count": 56,
+  "private_candidate_count": 53,
+  "private_pending_count": 45
 }

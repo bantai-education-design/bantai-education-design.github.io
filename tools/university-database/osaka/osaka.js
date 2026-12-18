@@ -5,7 +5,7 @@
   const list = byId('schools'), status = byId('result');
   const number = n => Number.isInteger(n) ? n.toLocaleString('ja-JP') + '人' : '未確認';
   const norm = value => value.normalize('NFKC').toLowerCase().replace(/\s+/g, '');
-  const types = {national: '国立', public: '公立'};
+  const types = {national: '国立', public: '公立', private: '私立'};
   const el = (tag, text, cls) => {
     const node = document.createElement(tag);
     if (text !== undefined) node.textContent = text;
@@ -36,6 +36,7 @@
   function school(u, faculties, departments, graduate, sites) {
     const node = el('section', undefined, 'os-school');
     node.id = u.id;
+    node.dataset.type = u.establishment_type;
     node.setAttribute('aria-labelledby', u.id + '-title');
     const name = el('h3', u.name);
     name.id = u.id + '-title';
@@ -45,7 +46,7 @@
     actions.append(link('公式サイト ↗', u.official_url), link('入試情報 ↗', u.admissions_url));
     const metrics = el('dl', undefined, 'os-counts');
     metrics.append(metric('学部等', faculties.length), metric('学科等', departments.length),
-                   metric('研究科', graduate.length));
+                   metric('研究科', u.graduate_school_status === 'unconfirmed' ? '未確認' : graduate.length));
     const students = el('dl', undefined, 'os-students');
     students.append(metric('学生数', number(u.student_counts?.total)),
                     metric('学部', number(u.student_counts?.undergraduate)),
@@ -69,9 +70,9 @@
     hits.hidden = true;
     node.append(meta, name, actions, metrics, students, hits,
       section('学部・学科', units),
-      section('大学院', graduate.map(g => el('p', g.name))),
+      section('大学院', graduate.length ? graduate.map(g => el('p', g.name)) : [el('p', u.graduate_school_status === 'not_established' ? '大学院の設置なし' : '設置状況は未確認')]),
       section('本部・キャンパス・地図', places),
-      section('大学の概要・出典', [el('p', u.feature_summary), sources]));
+      section('大学の概要・出典', [el('p', u.feature_summary), ...(u.student_note ? [el('p', u.student_note)] : []), sources]));
     const fields = [u.name, u.headquarters.address, ...faculties.map(f => f.name),
       ...departments.map(d => d.name), ...graduate.map(g => g.name),
       ...sites.flatMap(s => [s.name, s.address])];
@@ -98,6 +99,18 @@
     if (core.records.length !== manifest.universities || faculties.length !== manifest.faculties ||
         departments.length !== manifest.departments || graduate.length !== manifest.graduate_schools) {
       throw new Error('大阪府のデータ件数が一致しません');
+    }
+    const typeCounts = core.records.reduce((counts, u) => {
+      counts[u.establishment_type] = (counts[u.establishment_type] || 0) + 1;
+      return counts;
+    }, {});
+    if (['national', 'public', 'private'].some(t => (typeCounts[t] || 0) !== (manifest.type_counts[t] || 0)) ||
+        new Set(core.records.map(u => u.id)).size !== core.records.length) {
+      throw new Error('大阪府の設置区分または大学IDが一致しません');
+    }
+    if (Number.isInteger(manifest.private_pending_count)) {
+      byId('coverage').textContent = '公開済み ' + manifest.universities + '校／登録候補' + manifest.population_candidate_count +
+        '校（国公立3校、私立' + (typeCounts.private || 0) + '校。私立' + manifest.private_pending_count + '校は調査中）';
     }
     const cards = core.records.map(u => {
       const belongs = row => row.university_id === u.id;

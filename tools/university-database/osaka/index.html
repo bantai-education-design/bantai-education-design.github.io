@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>大阪府の国公立大学を比較する | Ban.Tai 全国大学データベース</title>
-<meta name="description" content="大阪大学・大阪教育大学・大阪公立大学の学部、学科、大学院、学生数やキャンパスを比較。公式サイトと入試情報へ移動できます。">
+<title>大阪府の大学を比較する | Ban.Tai 全国大学データベース</title>
+<meta name="description" content="大阪府の国公立・私立大学の学部、学科、大学院、学生数やキャンパスを比較。公式サイトと入試情報へ移動できます。">
 <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,8 +74,8 @@
 <main class="osaka">
   <section class="os-hero">
     <p class="os-label">近畿　／　大阪府　　2026年度</p>
-    <h1>大阪府の国公立大学</h1>
-    <p>大阪大学・大阪教育大学・大阪公立大学の学びと通学先を比べられます。</p>
+    <h1>大阪府の大学</h1>
+    <p>国公立・私立大学の学びと通学先を比べられます。</p>
     <svg viewBox="0 0 460 205" fill="none" aria-hidden="true" focusable="false">
       <circle cx="327" cy="91" r="67" fill="#f5cb7a"/>
       <g fill="#46727b">
@@ -85,11 +85,12 @@
       <path d="M3 170h457M89 170q67-58 134 0m0 0q67-58 134 0m0 0q67-58 134 0M70 138h390M150 126v12m8-12v12m126-12v12m8-12v12M104 185h68m30 0h119m-33 9h154m-278 0h50" stroke="#f6d798" stroke-width="2"/>
     </svg>
   </section>
+  <p id="coverage" aria-live="polite">大阪府の大学は順次追加しています。</p>
   <section class="os-filter" aria-label="大学の絞り込み">
     <div><label for="query">大学名・学部・学科・所在地</label>
       <input type="search" id="query" placeholder="例　情報工学科、森之宮" disabled></div>
     <div><label for="kind">設置区分</label>
-      <select id="kind" disabled><option value="">すべて</option><option value="national">国立</option><option value="public">公立</option></select></div>
+      <select id="kind" disabled><option value="">すべて</option><option value="national">国立</option><option value="public">公立</option><option value="private">私立</option></select></div>
     <button type="button" id="reset" disabled>条件をクリア</button>
   </section>
   <div class="os-title"><h2>大学を比較する</h2><p id="result" role="status">読み込み中です</p></div>
@@ -98,7 +99,7 @@
   <p id="empty" hidden>条件に合う大学がありません。検索語を短くするか、設置区分を変更してください。</p>
   <aside>
     <h2>データの見方</h2>
-    <p>学生数は2026年5月1日現在の学部生と大学院生の合計です。非正規学生と特別専攻科は含みません。同じ基準で確認できなかった項目は「未確認」と表示します。</p>
+    <p>学生数は2026年5月1日現在の学部生と大学院生の合計です。非正規学生と専攻科は含みません。同じ基準で確認できなかった項目は「未確認」と表示します。</p>
     <p>学部等には学域、学科等には課程・学類を含みます。大阪公立大学の都市経営研究科は2025年度入学生で募集を停止し、2026年度から経営学研究科都市経営専攻に移行しました。</p>
     <p>本部と通学先が異なる場合があります。出願前に、各大学の入試情報やキャンパス案内で最新情報をご確認ください。</p>
   </aside>
