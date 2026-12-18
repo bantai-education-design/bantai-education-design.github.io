@@ -15,15 +15,15 @@ assert {f['file'] for f in sync['files']}=={p.name for p in data.glob('*.json') 
 for item in sync['files']:
     b=(data/item['file']).read_bytes()
     assert hashlib.sha1(b'blob %d\0'%len(b)+b).hexdigest()==item['git_blob_sha'],item['file']
-assert [u['id'] for u in core]==[f'u{i:06d}' for i in range(273,284)]
+assert [u['id'] for u in core]==[f'u{i:06d}' for i in range(273,296)]
 manifest=json.load(open(data/'manifest.json'))
-assert manifest['universities']==11 and manifest['type_counts']=={'national':2,'public':1,'private':8}
-assert manifest['population_candidate_count']==56 and manifest['private_pending_count']==45
-assert sync['expected_university_count']==11 and sync['expected_establishment_counts']==manifest['type_counts']
+assert manifest['universities']==23 and manifest['type_counts']=={'national':2,'public':1,'private':20}
+assert manifest['population_candidate_count']==56 and manifest['private_pending_count']==33
+assert sync['expected_university_count']==23 and sync['expected_establishment_counts']==manifest['type_counts']
 assert all(u['prefecture']=='大阪府' and u['sources'] for u in core)
 fac=json.load(open(data/'faculties_osaka_all.generated.json'))
 dep=json.load(open(data/'departments_osaka_all.generated.json'))
-assert len(fac)==35 and len(dep)==79
+assert len(fac)==62 and len(dep)==124
 assert all(any(f['university_id']==d['university_id'] and f['id']==d['faculty_id'] for f in fac) for d in dep)
 Path('osaka-previews').mkdir(exist_ok=True)
 with sync_playwright() as pw:
@@ -38,14 +38,16 @@ with sync_playwright() as pw:
         assert p.locator('[data-total-stat] strong').inner_text()=='272'
         assert p.locator('[data-pref-stat]').count()==7
         assert p.locator('[data-total-stat] span').inner_text().startswith('関東1都6県')
+        assert '大阪府の23校、計387校' in p.locator('.uni-lead').inner_text()
+        assert '大阪府23校' in p.locator('.uni-cta-ghost').inner_text()
         p.screenshot(path=f'osaka-previews/hub{w}.png')
         p.locator('.uni-cta-ghost').click()
         p.wait_for_selector('.os-school')
         p.evaluate('document.fonts.ready')
         p.screenshot(path=f'osaka-previews/os{w}.png',full_page=True)
         assert p.locator('body').evaluate('e=>e.scrollWidth')<=w
-        assert p.locator('.os-school').count()==11
-        assert '私立45校は調査中' in p.locator('#coverage').inner_text()
+        assert p.locator('.os-school').count()==23
+        assert '私立33校は調査中' in p.locator('#coverage').inner_text()
         for u in core:
             card=p.locator('#'+u['id'])
             assert card.locator('h3').inner_text()==u['name']
@@ -56,16 +58,16 @@ with sync_playwright() as pw:
             links=card.locator('ol a').evaluate_all("a=>a.map(x=>x.getAttribute('href'))")
             assert links==expected,(u['id'],links,expected)
         p.screenshot(path=f'osaka-previews/details{w}.png')
-        assert p.locator('.os-group').count()==35
-        assert p.locator('.os-school details:nth-of-type(2) p').count()==41
+        assert p.locator('.os-group').count()==62
+        assert p.locator('.os-school details:nth-of-type(2) p').count()==55
         assert '設置状況は未確認' in p.locator('#u000280 details:nth-of-type(2)').inner_text()
         assert '大学院の設置なし' in p.locator('#u000278 details:nth-of-type(2)').inner_text()
-        assert p.locator('a[href*="google.com/maps/"]').count()==37
+        assert p.locator('a[href*="google.com/maps/"]').count()==68
         assert p.locator('body').evaluate('e=>e.scrollWidth')<=w
         assert '未確認' in p.locator('#u000275 .os-students').inner_text()
         assert '23,462人' in p.locator('#u000273 .os-students').inner_text()
         assert '4,312人' in p.locator('#u000274 .os-students').inner_text()
-        for q,n in [('大阪大学',1),('森之宮',1),('情報工学科',2),('箕面',1),('天王寺',1),('京都大学',0),('大阪公立大学　看護',1)]:
+        for q,n in [('大阪大学',1),('森之宮',1),('情報工学科',2),('箕面',1),('天王寺',1),('京都大学',0),('大阪公立大学　看護',1),('常磐会学園大学',1),('大阪河﨑リハビリテーション大学',1),('和歌山',1)]:
             p.fill('#query',q)
             assert p.locator('.os-school:visible').count()==n,(q,p.locator('#result').inner_text())
         p.select_option('#kind','national')
@@ -74,13 +76,13 @@ with sync_playwright() as pw:
         p.select_option('#kind','public')
         assert p.locator('.os-school:visible h3').inner_text()=='大阪公立大学'
         p.click('#reset')
-        assert p.locator('.os-school:visible').count()==11
+        assert p.locator('.os-school:visible').count()==23
         p.select_option('#kind','private')
-        assert p.locator('.os-school:visible').count()==8
+        assert p.locator('.os-school:visible').count()==20
         p.fill('#query','診療放射線')
         assert p.locator('.os-school:visible').count()==2
         p.click('#reset')
-        assert p.locator('.os-school:visible').count()==11
+        assert p.locator('.os-school:visible').count()==23
         print(w,errors)
         assert not errors
         p.close()
