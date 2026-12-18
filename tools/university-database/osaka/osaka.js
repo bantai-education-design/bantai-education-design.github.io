@@ -72,8 +72,8 @@
       section('学部・学科', units),
       section('大学院', graduate.length ? graduate.map(g => el('p', g.name)) : [el('p', u.graduate_school_status === 'not_established' ? '大学院の設置なし' : '設置状況は未確認')]),
       section('本部・キャンパス・地図', places),
-      section('大学の概要・出典', [el('p', u.feature_summary), ...(u.student_note ? [el('p', u.student_note)] : []), sources]));
-    const fields = [u.name, u.headquarters.address, ...faculties.map(f => f.name),
+      section('大学の概要・出典', [el('p', u.feature_summary), ...(u.previous_names?.length ? [el('p', '旧称：' + u.previous_names.join('、'))] : []), ...(u.student_note ? [el('p', u.student_note)] : []), sources]));
+    const fields = [u.name, ...(u.previous_names || []), u.headquarters.address, ...faculties.map(f => f.name),
       ...departments.map(d => d.name), ...graduate.map(g => g.name),
       ...sites.flatMap(s => [s.name, s.address])];
     const index = norm(fields.join(' '));
