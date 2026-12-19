@@ -1,0 +1,121 @@
+/* 教科書・年間学習計画ガイド（学年別ページ）専用。.tg-guide の中だけに効かせ、サイト共通CSSとは分ける。 */
+.tg-guide { color: var(--ink); line-height: 1.8; }
+.tg-guide *, .tg-guide *::before, .tg-guide *::after { box-sizing: border-box; }
+.tg-guide { --bg: #f8f7f3; --surface: #ffffff; --surface-soft: #f1f4f6; --ink: #1f2933; --ink-muted: #52606d; --primary: #1e3a5f; --primary-light: #e8eff7; --accent: #2b6e5b; --accent-light: #e7f4ef; --warn: #b45309; --warn-bg: #fef6e7; --ng: #b91c1c; --ng-bg: #fef2f2; --border: #dce3ea; --radius: 12px; --shadow: 0 2px 10px rgba(30, 58, 95, 0.06); }
+.tg-guide a { color: var(--primary); text-decoration: none; }
+.tg-guide a:hover { text-decoration: underline; }
+.tg-guide .tg-container { max-width: 920px; margin: 0 auto; padding: 20px 18px 64px; }
+.tg-guide .tg-breadcrumb { font-size: 0.84rem; color: var(--ink-muted); margin-bottom: 18px; display: flex; flex-wrap: wrap; gap: 6px; }
+.tg-guide .tg-hero { background: linear-gradient(135deg, #1e3a5f 0%, #274c77 100%); color: #ffffff; border-radius: 16px; padding: 28px 24px 24px; margin-bottom: 24px; box-shadow: var(--shadow); }
+.tg-guide .tg-hero-eyebrow { display: inline-block; background: rgba(255, 255, 255, 0.16); padding: 4px 12px; border-radius: 999px; font-size: 0.8rem; letter-spacing: 0.04em; margin-bottom: 12px; }
+.tg-guide .tg-hero h1 { margin: 0 0 10px; font-size: clamp(1.5rem, 3.6vw, 2.05rem); line-height: 1.35; }
+.tg-guide .tg-hero-lead { margin: 0 0 16px; color: rgba(255, 255, 255, 0.92); font-size: 0.98rem; }
+.tg-guide .tg-hero-meta { display: flex; flex-wrap: wrap; gap: 10px 18px; font-size: 0.84rem; color: rgba(255, 255, 255, 0.86); margin-bottom: 18px; }
+.tg-guide .tg-hero-points { background: rgba(255, 255, 255, 0.11); border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 10px; padding: 14px 16px; margin-bottom: 18px; }
+.tg-guide .tg-hero-points-title { font-size: 0.84rem; font-weight: 700; margin: 0 0 6px; color: #fde68a; }
+.tg-guide .tg-hero-points ul { margin: 0; padding-left: 1.2em; font-size: 0.92rem; }
+.tg-guide .tg-hero-points li { margin-bottom: 4px; }
+.tg-guide .tg-toc-nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.tg-guide .tg-toc-nav a { background: #ffffff; color: var(--primary); font-size: 0.85rem; font-weight: 700; padding: 8px 13px; border-radius: 999px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12); transition: transform 0.15s ease; }
+.tg-guide .tg-toc-nav a:hover { text-decoration: none; transform: translateY(-1px); background: #fef6e7; }
+.tg-guide .tg-section { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px 22px; margin-bottom: 24px; box-shadow: var(--shadow); }
+.tg-guide .tg-section-tag { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 4px; }
+.tg-guide .tg-section h2 { margin: 0 0 14px; font-size: 1.35rem; color: var(--primary); border-left: 5px solid var(--accent); padding-left: 12px; line-height: 1.4; }
+.tg-guide .tg-section h3 { margin: 22px 0 10px; font-size: 1.1rem; color: var(--primary); }
+.tg-guide .tg-section-intro { margin: 0 0 18px; color: var(--ink-muted); font-size: 0.95rem; }
+.tg-guide .tg-grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-bottom: 22px; }
+.tg-guide .tg-change-card { background: var(--surface-soft); border-radius: 10px; padding: 16px; border-top: 3px solid var(--primary); }
+.tg-guide .tg-change-num { font-size: 0.78rem; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+.tg-guide .tg-change-card h3 { margin: 0 0 8px; font-size: 1rem; color: var(--primary); }
+.tg-guide .tg-change-card p { margin: 0; font-size: 0.9rem; color: var(--ink); }
+.tg-guide .tg-hours-box { background: #fafbfc; border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; }
+.tg-guide .tg-hours-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.tg-guide .tg-hours-header strong { color: var(--primary); font-size: 1rem; }
+.tg-guide .tg-hours-total { background: var(--primary-light); color: var(--primary); font-weight: 700; font-size: 0.88rem; padding: 3px 10px; border-radius: 999px; }
+.tg-guide .tg-hours-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 8px 18px; }
+.tg-guide .tg-hour-row { display: flex; align-items: center; gap: 8px; font-size: 0.86rem; }
+.tg-guide .tg-hour-label { width: 76px; font-weight: 700; flex-shrink: 0; }
+.tg-guide .tg-hour-bar-wrap { flex: 1; height: 10px; background: #e5ebf1; border-radius: 999px; overflow: hidden; }
+.tg-guide .tg-hour-bar { height: 100%; background: var(--primary); border-radius: 999px; }
+.tg-guide .tg-hour-bar.tg-accent { background: var(--accent); }
+.tg-guide .tg-hour-val { width: 48px; text-align: right; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+.tg-guide .tg-hours-note { margin: 12px 0 0; font-size: 0.86rem; color: var(--ink-muted); }
+.tg-guide .tg-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; border: 1px solid var(--border); border-radius: 10px; }
+.tg-guide table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 0.9rem; }
+.tg-guide th, .tg-guide td { padding: 12px 14px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.tg-guide thead th { background: var(--primary); color: #ffffff; font-weight: 700; white-space: nowrap; }
+.tg-guide tbody tr:nth-child(even) { background: #f9fbfc; }
+.tg-guide tbody tr:last-child td { border-bottom: none; }
+.tg-guide .tg-term-badge { display: inline-block; background: var(--accent-light); color: var(--accent); font-weight: 700; font-size: 0.82rem; padding: 3px 9px; border-radius: 6px; white-space: nowrap; }
+.tg-guide .tg-subject-card { border: 1px solid var(--border); border-radius: 12px; margin-bottom: 16px; overflow: hidden; background: var(--surface); }
+.tg-guide .tg-subject-head { background: var(--primary-light); padding: 12px 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; border-bottom: 1px solid var(--border); }
+.tg-guide .tg-subject-head h3 { margin: 0; font-size: 1.08rem; color: var(--primary); }
+.tg-guide .tg-subject-badge { font-size: 0.8rem; font-weight: 700; color: var(--primary); background: #ffffff; padding: 3px 10px; border-radius: 999px; }
+.tg-guide .tg-subject-body { padding: 16px 18px; display: grid; gap: 12px; }
+.tg-guide .tg-sub-block { border-radius: 8px; padding: 12px 14px; font-size: 0.93rem; }
+.tg-guide .tg-sub-learn { background: #f8fafc; border-left: 4px solid var(--primary); }
+.tg-guide .tg-sub-stumble { background: var(--warn-bg); border-left: 4px solid var(--warn); }
+.tg-guide .tg-sub-home { background: var(--accent-light); border-left: 4px solid var(--accent); }
+.tg-guide .tg-sub-label { display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 4px; }
+.tg-guide .tg-sub-learn .tg-sub-label { color: var(--primary); }
+.tg-guide .tg-sub-stumble .tg-sub-label { color: var(--warn); }
+.tg-guide .tg-sub-home .tg-sub-label { color: var(--accent); }
+.tg-guide .tg-mini-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin-top: 14px; }
+.tg-guide .tg-mini-card { background: #fafbfc; border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; font-size: 0.9rem; }
+.tg-guide .tg-mini-card strong { display: block; color: var(--primary); margin-bottom: 4px; font-size: 0.95rem; }
+.tg-guide .tg-voice-grid { display: grid; gap: 12px; margin: 14px 0 20px; }
+.tg-guide .tg-voice-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; border: 1px solid var(--border); border-radius: 10px; padding: 12px; background: #fcfcfd; }
+@media (max-width: 640px) {
+.tg-guide .tg-voice-row { grid-template-columns: 1fr; }
+}
+.tg-guide .tg-voice-ng { background: var(--ng-bg); border-radius: 8px; padding: 10px 12px; font-size: 0.9rem; }
+.tg-guide .tg-voice-ok { background: var(--accent-light); border-radius: 8px; padding: 10px 12px; font-size: 0.9rem; }
+.tg-guide .tg-voice-tag { display: inline-block; font-size: 0.76rem; font-weight: 700; margin-bottom: 4px; }
+.tg-guide .tg-voice-ng .tg-voice-tag { color: var(--ng); }
+.tg-guide .tg-voice-ok .tg-voice-tag { color: var(--accent); }
+.tg-guide .tg-bantai-box { background: linear-gradient(135deg, #f3f8f6 0%, #eef4fa 100%); border: 1px solid #c9dcd5; border-left: 5px solid var(--accent); border-radius: 10px; padding: 18px 20px; margin-top: 18px; }
+.tg-guide .tg-bantai-box-title { font-weight: 700; color: var(--accent); font-size: 0.95rem; margin: 0 0 6px; }
+.tg-guide .tg-bantai-box p { margin: 0; font-size: 0.94rem; }
+.tg-guide .tg-checklist-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+.tg-guide .tg-checklist-card { background: #fafbfc; border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.tg-guide .tg-checklist-card h3 { margin: 0 0 10px; font-size: 0.98rem; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+.tg-guide .tg-check-item { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px; font-size: 0.9rem; cursor: pointer; }
+.tg-guide .tg-check-item input[type="checkbox"] { margin-top: 5px; accent-color: var(--accent); width: 16px; height: 16px; flex-shrink: 0; }
+.tg-guide .tg-check-item input[type="checkbox"]:checked + span { text-decoration: line-through; color: var(--ink-muted); }
+.tg-guide details.tg-faq-item { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 10px; background: #fafbfc; overflow: hidden; }
+.tg-guide details.tg-faq-item summary { padding: 14px 16px; font-weight: 700; color: var(--primary); cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 0.96rem; }
+.tg-guide details.tg-faq-item summary::-webkit-details-marker { display: none; }
+.tg-guide details.tg-faq-item summary::after { content: "＋"; font-size: 1.1rem; color: var(--accent); flex-shrink: 0; }
+.tg-guide details.tg-faq-item[open] summary::after { content: "－"; }
+.tg-guide .tg-faq-body { padding: 0 16px 15px; font-size: 0.93rem; color: var(--ink); border-top: 1px solid #e9eef3; padding-top: 12px; background: #ffffff; }
+.tg-guide .tg-btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 22px; }
+.tg-guide .tg-btn { display: inline-block; padding: 11px 18px; border-radius: 8px; font-weight: 700; font-size: 0.92rem; text-decoration: none; }
+.tg-guide .tg-btn-primary { background: var(--primary); color: #ffffff; }
+.tg-guide .tg-btn-primary:hover { background: #162c48; text-decoration: none; }
+.tg-guide .tg-btn-outline { background: #ffffff; color: var(--primary); border: 1.5px solid var(--primary); }
+.tg-guide .tg-btn-outline:hover { background: var(--primary-light); text-decoration: none; }
+.tg-guide .tg-grade-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
+@media (max-width: 560px) {
+.tg-guide .tg-grade-nav { grid-template-columns: 1fr; }
+}
+.tg-guide .tg-grade-nav-card { display: block; background: var(--surface-soft); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; transition: border-color 0.15s ease; }
+.tg-guide .tg-grade-nav-card:hover { border-color: var(--primary); text-decoration: none; }
+.tg-guide .tg-grade-nav-dir { display: block; font-size: 0.78rem; color: var(--ink-muted); margin-bottom: 2px; }
+.tg-guide .tg-grade-nav-title { display: block; font-weight: 700; color: var(--primary); font-size: 0.96rem; }
+.tg-guide .tg-grade-nav-card.tg-next { text-align: right; }
+.tg-guide .tg-disclaimer-box { background: #f3f4f6; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; font-size: 0.85rem; }
+.tg-guide .tg-hour-val { white-space: nowrap; }
+/* 上に固定されたサイトのメニューの帯に見出しが隠れないようにする */
+.tg-guide .tg-section { scroll-margin-top: 96px; }
+/* スマホでは学期別の表を学期ごとのカードにして、列見出しを各項目の前に出す */
+@media (max-width: 640px) {
+.tg-guide .tg-table-wrap { overflow: visible; border: 0; }
+.tg-guide table { min-width: 0; }
+.tg-guide table, .tg-guide tbody, .tg-guide tr, .tg-guide td { display: block; width: 100%; }
+.tg-guide thead { display: none; }
+.tg-guide tbody tr { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 12px; background: var(--surface); }
+.tg-guide tbody tr:nth-child(even) { background: var(--surface); }
+.tg-guide td { border: 0; border-top: 1px solid var(--border); padding: 10px 12px; }
+.tg-guide td:first-child { border-top: 0; background: var(--primary-light); border-radius: 10px 10px 0 0; }
+.tg-guide td:not(:first-child)::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 700; color: var(--primary); margin-bottom: 2px; }
+}
