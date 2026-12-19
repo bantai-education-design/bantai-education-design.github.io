@@ -1447,6 +1447,9 @@ def output_path(slug: str) -> Path:
 
 def build(slug: str) -> Path:
     data = load_data(slug)
+    # 直接編集を正本に切り替えたページは、古いデータで上書きしないよう生成を止める
+    if data.get("generationDisabled"):
+        raise SystemExit(f"{slug}: 生成を停止しています。{data['generationDisabled']}")
     template = Template(TEMPLATE_PATH.read_text(encoding="utf-8"))
     body_class = data.get("bodyClass", "")
     body_tag = f'<body class="{html_attr(body_class)}">' if body_class else "<body>"
