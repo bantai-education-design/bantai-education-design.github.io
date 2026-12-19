@@ -68,3 +68,24 @@
 .books-catalog .sports-preview-section p{font-size:.88rem;line-height:1.7}
 .books-catalog .sports-preview-section p a:not(.sports-preview-link){color:#154a7e;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:760px){.books-catalog .sports-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.books-catalog .sports-preview-card{padding:10px}.books-catalog .sports-preview-title{font-size:.94rem}}
+
+/* BOOK SHELF: すべての本を最初の画面で見渡し、紹介ページへすぐ進めるようにする */
+.books-catalog .book-shelf{padding:18px 0 22px;background:#fff;border-bottom:1px solid #e3e9ef}
+.books-catalog .book-shelf .shelf-heading{margin:0 0 4px;font-size:clamp(1.1rem,2.2vw,1.4rem);color:#10253b}
+.books-catalog .book-shelf .shelf-group{margin:12px 0 8px;font-size:.95rem;color:#234c6d}
+.books-catalog .book-shelf .shelf-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.books-catalog .book-shelf .shelf-card{display:flex;gap:12px;align-items:flex-start;height:100%;box-sizing:border-box;padding:12px;border:1px solid #dbe3eb;border-radius:10px;background:#f8fafc;color:#10253b;text-decoration:none;min-width:0}
+.books-catalog .book-shelf .shelf-card:hover,.books-catalog .book-shelf .shelf-card:focus-visible{border-color:#154a7e;background:#eef4fa}
+.books-catalog .book-shelf .shelf-card img{flex:0 0 auto;width:72px;height:auto;border-radius:3px;box-shadow:0 4px 10px #10253b2e}
+.books-catalog .book-shelf .shelf-text{display:flex;flex-direction:column;gap:3px;min-width:0;overflow-wrap:anywhere}
+.books-catalog .book-shelf .shelf-title{font-size:.98rem;line-height:1.45}
+.books-catalog .book-shelf .shelf-hook{font-size:.84rem;line-height:1.6;color:#34465a}
+.books-catalog .book-shelf .shelf-format{font-size:.76rem;color:#475569}
+.books-catalog .book-shelf .shelf-more{margin-top:2px;font-size:.84rem;font-weight:700;color:#154a7e}
+@media(max-width:1000px){.books-catalog .book-shelf .shelf-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+  .books-catalog .book-shelf .shelf-list{grid-template-columns:minmax(0,1fr);gap:8px}
+  .books-catalog .book-shelf .shelf-card{padding:10px;gap:10px}
+  .books-catalog .book-shelf .shelf-card img{width:56px}
+  .books-catalog .book-shelf .shelf-hook{font-size:.82rem}
+}
