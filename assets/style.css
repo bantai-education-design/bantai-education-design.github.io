@@ -1547,6 +1547,57 @@ img.hero {
   max-width: 780px;
 }
 
+.textbook-resources-page section[id] {
+  scroll-margin-top: 96px;
+}
+
+.textbook-resources-page .textbook-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.textbook-resources-page .textbook-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 1px solid rgba(244, 223, 170, 0.55);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.textbook-resources-page .textbook-hero-btn:hover,
+.textbook-resources-page .textbook-hero-btn:focus-visible {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: #f4dfaa;
+}
+
+.textbook-resources-page .textbook-hero-btn-primary {
+  background: #f0cf86;
+  border-color: #f0cf86;
+  color: #10253f;
+}
+
+.textbook-resources-page .textbook-hero-btn-primary:hover,
+.textbook-resources-page .textbook-hero-btn-primary:focus-visible {
+  background: #f7dea4;
+  border-color: #f7dea4;
+  color: #10253f;
+}
+
+.textbook-resources-page .textbook-audience-grid + .textbook-prominent-notice {
+  margin-top: 24px;
+  margin-bottom: 0;
+}
+
 .textbook-resources-page .textbook-resource-hero-media {
   position: relative;
   border-radius: 16px;

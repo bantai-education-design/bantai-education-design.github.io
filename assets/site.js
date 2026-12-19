@@ -233,7 +233,7 @@
     addCrumb(path === "/tools/university-database/" ? "全国大学DB" : pageTitle || "全国大学DB", null);
   } else if (path.startsWith("/resources/textbook-plans/")) {
     addCrumb("DB・情報検索", "/databases/");
-    addCrumb(pageTitle || "教科書会社DB", null);
+    addCrumb(pageTitle || "教科書・年間学習計画ガイド", null);
   } else if (path === "/products/" || path === "/products") {
     addCrumb("全商品", null);
   } else if (path.startsWith("/products/categories/")) {
@@ -323,7 +323,21 @@
       a.append(label);
       menu.append(a);
     }
-    for (const a of existing) panel.append(a);
+    const textbookLinks = [
+      ['/resources/textbook-plans/#for-parents', '小学生の学年別ガイド（保護者の方へ）'],
+      ['/resources/textbook-plans/#for-teachers', '教科書会社・年間指導計画（先生向け）']
+    ];
+    for (const [href, label] of textbookLinks) {
+      const link = document.createElement('a');
+      link.href = href;
+      link.textContent = label;
+      panel.append(link);
+    }
+    for (const a of existing) {
+      const rawHref = a.getAttribute('href') || '';
+      if (rawHref.startsWith('/resources/textbook-plans/')) continue;
+      panel.append(a);
+    }
     if (!panel.querySelector('a[href="/contact/"]')) {
       const link = document.createElement('a');
       link.href = '/contact/';
