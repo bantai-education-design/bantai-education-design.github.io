@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u450005",
+  "id": "u450005",
+  "name": "宮崎産業経営大学",
+  "name_kana": "みやざきさんぎょうけいえいだいがく",
+  "name_en": "Miyazaki Sangyo-keiei University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "宮崎県",
+  "municipality": "宮崎市",
+  "operator": "学校法人大淀学園",
+  "founded_year": 1987,
+  "opened_year": 1987,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "就職率99.5%（公式公表値）。",
+  "official_url": "https://www.miyasankei-u.ac.jp/",
+  "admissions_url": null,
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f450011",
+      "name": "法学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c450005"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f450012",
+      "name": "経営学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c450005"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c450005",
+      "name": "宮崎キャンパス",
+      "postal_code": "880-0931",
+      "prefecture": "宮崎県",
+      "municipality": "宮崎市",
+      "address": "宮崎県宮崎市古城町丸尾100",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f450011",
+        "f450012"
+      ],
+      "official_url": "https://www.miyasankei-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "admission_fee": 200000,
+      "annual_tuition": 600000,
+      "facility_fee": 250000,
+      "other_fees": 32660,
+      "first_year_total": 1082660,
+      "currency": "JPY",
+      "as_of": "2026-12-18",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": null,
+    "methods": []
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": 99.5,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "情報公開（宮崎産業経営大学公式）",
+      "url": "https://www.miyasankei-u.ac.jp/public-information/",
+      "publisher": "宮崎産業経営大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "キャンパス写真（Wikimedia Commons）",
+      "url": "https://commons.wikimedia.org/wiki/File:Miyazaki_Sangyo-keiei_University_2009.JPG",
+      "publisher": "Wikimedia Commons",
+      "source_type": "other_primary",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "初年度納付金（2027年度・宮崎産業経営大学）",
+      "url": "https://nyushi.miyasankei-u.ac.jp/nyushi",
+      "publisher": "宮崎産業経営大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "careers",
+      "tuition"
+    ],
+    "pending_sections": [
+      "admissions",
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費区分: 初年度納付金合計（内訳未確認） / アクセス: JR「南宮崎駅」よりバス約15分 / 写真ステータス: unverified / 【追記】2027年度確認済（委託徴収金32,660円込、R6要項と同額）"
+  }
+}

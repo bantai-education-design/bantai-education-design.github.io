@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u440004",
+  "id": "u440004",
+  "name": "別府大学",
+  "name_kana": "べっぷだいがく",
+  "name_en": "Beppu University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "大分県",
+  "municipality": "別府市",
+  "operator": "学校法人別府大学",
+  "founded_year": 1950,
+  "opened_year": 1950,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2025年看護学部開設。",
+  "official_url": "https://www.beppu-u.ac.jp/",
+  "admissions_url": "https://www.beppu-u.ac.jp/exam/exam2027/course-cost/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "経済・経営・法・政治",
+    "国際・語学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f440011",
+      "name": "文学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c440004"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f440012",
+      "name": "国際経営学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c440004"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f440013",
+      "name": "食物栄養科学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c440004"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f440014",
+      "name": "看護学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健"
+      ],
+      "campus_ids": [
+        "c440004"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c440004",
+      "name": "別府キャンパス",
+      "postal_code": "874-8501",
+      "prefecture": "大分県",
+      "municipality": "別府市",
+      "address": "大分県別府市北石垣82",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f440011",
+        "f440012",
+        "f440013",
+        "f440014"
+      ],
+      "official_url": "https://www.beppu-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "admission_fee": 200000,
+      "annual_tuition": 700000,
+      "facility_fee": 140000,
+      "other_fees": 170000,
+      "first_year_total": 1210000,
+      "currency": "JPY",
+      "as_of": "2026-12-18",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.beppu-u.ac.jp/exam/exam2027/course-cost/",
+    "methods": []
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "学費・納付金（別府大学公式）",
+      "url": "https://www.beppu-u.ac.jp/exam/exam2027/course-cost/",
+      "publisher": "別府大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "キャンパス写真（Wikimedia Commons）",
+      "url": "https://commons.wikimedia.org/wiki/File:Beppu_University.JPG",
+      "publisher": "Wikimedia Commons",
+      "source_type": "other_primary",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "初年度納付金（2026年度・別府大学）",
+      "url": "https://www.beppu-u.ac.jp/life/cost/",
+      "publisher": "別府大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition"
+    ],
+    "pending_sections": [
+      "admissions",
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni",
+      "careers"
+    ],
+    "notes": "学費区分: 初年度納付金下限〜上限（1,210,000〜1,710,000円） / アクセス: JR日豊本線「別府大学駅」徒歩約10分 / 写真ステータス: unverified / 【追記】2026年度公式確認済（食物栄養科学1,390,000円、看護1,710,000円。委託徴収金30,000円込）"
+  }
+}

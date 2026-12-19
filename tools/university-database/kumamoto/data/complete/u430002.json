@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u430002",
+  "id": "u430002",
+  "name": "熊本県立大学",
+  "name_kana": "くまもとけんりつだいがく",
+  "name_en": "Prefectural University of Kumamoto",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "熊本県",
+  "municipality": "熊本市東区",
+  "operator": "公立大学法人熊本県立大学",
+  "founded_year": 1949,
+  "opened_year": 1949,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2027年半導体関連学部新設予定。",
+  "official_url": "https://www.pu-kumamoto.ac.jp/",
+  "admissions_url": null,
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "情報・AI・工学",
+    "経済・経営・法・政治",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f430010",
+      "name": "文学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c430002"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f430011",
+      "name": "環境共生学部",
+      "academic_field_tags": [
+        "情報・AI・工学",
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c430002"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f430012",
+      "name": "総合管理学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治",
+        "理学・農学・環境・食"
+      ],
+      "campus_ids": [
+        "c430002"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c430002",
+      "name": "月出キャンパス",
+      "postal_code": "862-8502",
+      "prefecture": "熊本県",
+      "municipality": "熊本市東区",
+      "address": "熊本県熊本市東区月出3-1-100",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f430010",
+        "f430011",
+        "f430012"
+      ],
+      "official_url": "https://www.pu-kumamoto.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "faculty_id": null,
+      "department_id": null,
+      "program_id": null,
+      "admission_fee": null,
+      "annual_tuition": null,
+      "facility_fee": null,
+      "other_fees": null,
+      "first_year_total": 742800,
+      "currency": "JPY",
+      "as_of": null,
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": null,
+    "methods": []
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "大学案内2026（PDF）",
+      "url": "https://www.pu-kumamoto.ac.jp/sys/wp-content/uploads/2025/05/puk-2026-guide.pdf",
+      "publisher": "熊本県立大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "キャンパス写真（Wikimedia Commons）",
+      "url": "https://commons.wikimedia.org/wiki/File:Prefectural_University_of_Kumamoto.JPG",
+      "publisher": "Wikimedia Commons",
+      "source_type": "other_primary",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses"
+    ],
+    "pending_sections": [
+      "admissions",
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni",
+      "careers",
+      "tuition"
+    ],
+    "notes": "学費区分: 県内者742,800円／県外者949,800円 / アクセス: JR「熊本駅」より都市バス「県立大前」下車 / 写真ステータス: unverified"
+  }
+}
