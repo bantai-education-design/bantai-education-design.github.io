@@ -1,0 +1,92 @@
+name: University nationwide search guard
+on:
+  pull_request:
+    paths:
+      - 'tools/university-database/**'
+      - 'scripts/build_university_search_index.py'
+      - '.github/workflows/university-search-index-guard.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'tools/university-database/**'
+      - 'scripts/build_university_search_index.py'
+      - '.github/workflows/university-search-index-guard.yml'
+permissions:
+  contents: read
+jobs:
+  search-index:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Search index must match published regional data (no hand edits)
+        run: python3 scripts/build_university_search_index.py --check
+      - name: Kyushu-Okinawa sync manifest matches published files
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          root = Path('tools/university-database')
+          m = json.loads((root / 'kyushu/source-sync-manifest.json').read_text(encoding='utf-8'))
+          assert m['source_repository'] == 'bantai-education-design/daigaku_DB' and len(m['source_commit']) == 40
+          assert m['count'] == 83, m['count']
+          for name, sha in m['sha256'].items():
+              assert hashlib.sha256((root / name).read_bytes()).hexdigest() == sha, name
+          prof = json.loads((root / 'kyushu/profiles.json').read_text(encoding='utf-8'))
+          assert len(prof) == 83 and len({p['university_id'] for p in prof}) == 83
+          text = (root / 'kyushu/profiles.json').read_text(encoding='utf-8')
+          assert '偏差値' not in text
+          for host in ('portraits.niad.ac.jp', 'up-j.shigaku.go.jp'):
+              assert all(host not in (p['official_url'] or '') for p in prof), host
+          partial = sorted(p['name'] for p in prof if p['verification']['verification_status'] == 'partial')
+          assert partial == sorted(['福岡国際音楽大学', '武雄アジア大学']), partial
+          print('kyushu sync OK', len(m['sha256']), 'files')
+          PY
+      - name: Scripts parse
+        run: |
+          node --check tools/university-database/search/search.js
+          node --check tools/university-database/kyushu/app.js
+          node --check tools/university-database/kyushu/detail.js
+      - name: Install Playwright Chromium
+        run: |
+          npm install --no-save playwright@1.55.0
+          npx playwright install chromium
+      - name: Start local site
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 >/tmp/search-site.log 2>&1 &
+          sleep 2
+      - name: Search and Kyushu pages work at five widths
+        run: |
+          mkdir -p visual-preview
+          node <<'NODE'
+          const { chromium } = require('playwright');
+          const assert = require('node:assert/strict');
+          (async () => {
+            const b = await chromium.launch();
+            for (const w of [1366, 1024, 768, 375, 320]) {
+              const p = await b.newPage({ viewport: { width: w, height: 900 } });
+              await p.goto('http://127.0.0.1:4173/tools/university-database/search/', { waitUntil: 'networkidle' });
+              await p.waitForFunction(() => document.querySelectorAll('.xs-card').length >= 30, null, { timeout: 20000 });
+              assert.match(await p.locator('#xs-count').innerText(), /781校/);
+              assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `search ${w}: horizontal overflow`);
+              await p.fill('#xs-q', '沖縄科学技術');
+              await p.waitForFunction(() => /^1校/.test(document.querySelector('#xs-count').textContent), null, { timeout: 5000 });
+              await p.screenshot({ path: `visual-preview/search-${w}.png` });
+              await p.goto('http://127.0.0.1:4173/tools/university-database/kyushu/', { waitUntil: 'networkidle' });
+              await p.waitForFunction(() => document.querySelectorAll('.tokyo-card').length >= 24, null, { timeout: 20000 });
+              assert.match(await p.locator('#tokyo-result-count').innerText(), /83校/);
+              assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `kyushu ${w}: horizontal overflow`);
+              await p.screenshot({ path: `visual-preview/kyushu-${w}.png` });
+              await p.close();
+            }
+            await b.close();
+          })().catch(e => { console.error(e); process.exit(1); });
+          NODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: university-search-preview
+          path: visual-preview/*.png

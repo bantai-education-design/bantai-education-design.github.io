@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u470008",
+  "id": "u470008",
+  "name": "沖縄科学技術大学院大学",
+  "name_kana": "おきなわかがくぎじゅつだいがくいんだいがく",
+  "name_en": "Okinawa Institute of Science and Technology Graduate University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "沖縄県",
+  "municipality": "国頭郡恩納村",
+  "operator": "学校法人沖縄科学技術大学院大学学園",
+  "founded_year": 2011,
+  "opened_year": 2012,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "学部を置かない大学院大学。科学技術研究科（科学技術専攻）の5年一貫制博士課程のみを置く。",
+  "official_url": "https://www.oist.jp/ja",
+  "admissions_url": null,
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": 0,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "理学・農学・環境・食",
+    "情報・AI・工学"
+  ],
+  "academics": [],
+  "graduate_schools": [
+    {
+      "graduate_school_id": "g470001",
+      "name": "科学技術研究科",
+      "campus_ids": [
+        "c470008"
+      ],
+      "programs": [
+        {
+          "program_id": "gp470001",
+          "name": "科学技術専攻（5年一貫制博士課程）",
+          "course_type": "integrated",
+          "source_id": "src003"
+        }
+      ],
+      "source_id": "src003"
+    }
+  ],
+  "campuses": [
+    {
+      "campus_id": "c470008",
+      "name": "メインキャンパス",
+      "postal_code": "904-0495",
+      "prefecture": "沖縄県",
+      "municipality": "国頭郡恩納村",
+      "address": "沖縄県国頭郡恩納村谷茶1919-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [],
+      "official_url": "https://www.oist.jp/ja",
+      "source_id": "src004"
+    }
+  ],
+  "tuition": [],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": null,
+    "methods": []
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "私立大学（九州・沖縄地区）リンク一覧（文部科学省）",
+      "url": "https://www.mext.go.jp/b_menu/link/1401948.htm",
+      "publisher": "文部科学省",
+      "source_type": "government",
+      "published_at": null,
+      "verified_at": "2026-12-19",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "沖縄科学技術大学院大学（OIST）（内閣府沖縄政策）",
+      "url": "https://www8.cao.go.jp/okinawa/4/49.html",
+      "publisher": "内閣府",
+      "source_type": "government",
+      "published_at": null,
+      "verified_at": "2026-12-19",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "沖縄科学技術大学院大学学則（2026年7月1日）",
+      "url": "https://www.oist.jp/sites/default/files/2026-06/info-discl_University-Regulations_EJ_20260701.pdf",
+      "publisher": "沖縄科学技術大学院大学",
+      "source_type": "official_university",
+      "published_at": "2026-07-01",
+      "verified_at": "2026-12-19",
+      "status": "active"
+    },
+    {
+      "source_id": "src004",
+      "title": "Access（OIST公式）",
+      "url": "https://oist.jp/node/325",
+      "publisher": "沖縄科学技術大学院大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-19",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-19",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses"
+    ],
+    "pending_sections": [
+      "tuition",
+      "admissions",
+      "qualifications",
+      "careers",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学部なしの大学院大学（academics=[]）。学則第5条: 科学技術研究科 科学技術専攻、第14条: 入学定員60人・収容定員300人、第35条: 学位は博士（学術）。学費は学則第40条で学長が別に定めるとされ、金額は未確認のため未収録。在学者数は未確認。写真ステータス: unverified"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u460005",
+  "id": "u460005",
+  "name": "志學館大学",
+  "name_kana": "しがくかんだいがく",
+  "name_en": "Shigakukan University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "鹿児島県",
+  "municipality": "鹿児島市",
+  "operator": "学校法人志學館学園",
+  "founded_year": 1979,
+  "opened_year": 1979,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "就職率98.1%（公式公表値）。",
+  "official_url": "https://www.shigakukan.ac.jp/",
+  "admissions_url": "https://www.shigakukan.ac.jp/examination/undergraduate-tuition/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "経済・経営・法・政治",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f460016",
+      "name": "人間関係学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c460005"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f460017",
+      "name": "法学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c460005"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c460005",
+      "name": "紫原キャンパス",
+      "postal_code": "890-8504",
+      "prefecture": "鹿児島県",
+      "municipality": "鹿児島市",
+      "address": "鹿児島県鹿児島市紫原1-59-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f460016",
+        "f460017"
+      ],
+      "official_url": "https://www.shigakukan.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2026,
+      "admission_fee": 150000,
+      "annual_tuition": 654000,
+      "facility_fee": 301000,
+      "other_fees": 34660,
+      "first_year_total": 1139660,
+      "currency": "JPY",
+      "as_of": "2026-12-18",
+      "source_id": "src001"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.shigakukan.ac.jp/examination/undergraduate-tuition/",
+    "methods": []
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": 98.1,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": [
+      "src001"
+    ]
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "学納金（志學館大学公式）",
+      "url": "https://www.shigakukan.ac.jp/examination/undergraduate-tuition/",
+      "publisher": "志學館大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "careers",
+      "tuition"
+    ],
+    "pending_sections": [
+      "admissions",
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni"
+    ],
+    "notes": "学費区分: 初年度納付金合計 / アクセス: JR「鹿児島中央駅」よりバス約15分 / 写真ステータス: unverified / 【追記】2026・2027年度公式確認済（委託徴収金34,660円込）"
+  }
+}

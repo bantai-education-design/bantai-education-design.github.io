@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u420006",
+  "id": "u420006",
+  "name": "長崎国際大学",
+  "name_kana": "ながさきこくさいだいがく",
+  "name_en": "Nagasaki International University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "長崎県",
+  "municipality": "佐世保市",
+  "operator": "学校法人九州文化学園",
+  "founded_year": 2000,
+  "opened_year": 2000,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "2027年情報系学部新設予定。",
+  "official_url": "https://www1.niu.ac.jp/",
+  "admissions_url": null,
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "国際・語学",
+    "人文・心理・社会・福祉"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f420022",
+      "name": "人間社会学部",
+      "academic_field_tags": [
+        "国際・語学",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c420006"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f420023",
+      "name": "健康管理学部",
+      "academic_field_tags": [
+        "国際・語学",
+        "理学・農学・環境・食",
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c420006"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f420024",
+      "name": "薬学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c420006"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c420006",
+      "name": "佐世保キャンパス",
+      "postal_code": "859-3298",
+      "prefecture": "長崎県",
+      "municipality": "佐世保市",
+      "address": "長崎県佐世保市ハウステンボス町2825-7",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f420022",
+        "f420023",
+        "f420024"
+      ],
+      "official_url": "https://www1.niu.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "admission_fee": 250000,
+      "annual_tuition": 930000,
+      "facility_fee": 0,
+      "other_fees": 34660,
+      "first_year_total": 1214660,
+      "currency": "JPY",
+      "as_of": "2026-12-18",
+      "source_id": "src002"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": null,
+    "methods": []
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "授業料・納付金（長崎国際大学公式）",
+      "url": "https://www1.niu.ac.jp/life/expense/tuition/",
+      "publisher": "長崎国際大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "初年度納付金（2027年度・長崎国際大学）",
+      "url": "https://niupr.jp/exam/cost/",
+      "publisher": "長崎国際大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition"
+    ],
+    "pending_sections": [
+      "admissions",
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni",
+      "careers"
+    ],
+    "notes": "学費区分: 初年度納付金下限〜上限（1,214,660〜1,996,840円） / アクセス: JR大村線「ハウステンボス駅」より徒歩圏内 / 写真ステータス: unverified / 【追記】2027年度公式確認済（健康栄養1,324,730円、情報1,534,660円、薬学部1,996,840円）"
+  }
+}

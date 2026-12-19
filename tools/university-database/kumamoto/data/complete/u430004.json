@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u430004",
+  "id": "u430004",
+  "name": "熊本学園大学",
+  "name_kana": "くまもとがくえんだいがく",
+  "name_en": "Kumamoto Gakuen University",
+  "establishment_type": "private",
+  "status": "active",
+  "prefecture": "熊本県",
+  "municipality": "熊本市中央区",
+  "operator": "学校法人熊本学園",
+  "founded_year": 1954,
+  "opened_year": 1954,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "商・経済・語学・社会福祉4学部＋学環を擁する総合私大。",
+  "official_url": "https://www.kumagaku.ac.jp/",
+  "admissions_url": null,
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "医療・看護・薬・保健",
+    "経済・経営・法・政治",
+    "国際・語学"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f430018",
+      "name": "商学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c430004"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f430019",
+      "name": "経済学部",
+      "academic_field_tags": [
+        "経済・経営・法・政治"
+      ],
+      "campus_ids": [
+        "c430004"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f430020",
+      "name": "外国語学部",
+      "academic_field_tags": [
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c430004"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f430021",
+      "name": "社会福祉学部",
+      "academic_field_tags": [
+        "医療・看護・薬・保健",
+        "人文・心理・社会・福祉"
+      ],
+      "campus_ids": [
+        "c430004"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c430004",
+      "name": "大江キャンパス",
+      "postal_code": "862-8680",
+      "prefecture": "熊本県",
+      "municipality": "熊本市中央区",
+      "address": "熊本県熊本市中央区大江2-5-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f430018",
+        "f430019",
+        "f430020",
+        "f430021"
+      ],
+      "official_url": "https://www.kumagaku.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "admission_fee": 180000,
+      "annual_tuition": 730000,
+      "facility_fee": 240000,
+      "other_fees": 0,
+      "first_year_total": 1150000,
+      "currency": "JPY",
+      "as_of": "2026-12-18",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": null,
+    "methods": []
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "修学支援制度・学費資料（PDF）",
+      "url": "https://www.kumagaku.ac.jp/files/document/syugakushien/2026_syugakushien.pdf",
+      "publisher": "熊本学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "キャンパス写真（著者: UNVERIFIED / ライセンス: UNVERIFIED）",
+      "url": "https://commons.wikimedia.org/wiki/File:Kumamoto_Gakuen_University_2021.JPG",
+      "publisher": "Wikimedia Commons",
+      "source_type": "other_primary",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "初年度納付金（2027年度・熊本学園大学）",
+      "url": "https://www.kumagaku.ac.jp/news/archives/4393",
+      "publisher": "熊本学園大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition"
+    ],
+    "pending_sections": [
+      "admissions",
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni",
+      "careers"
+    ],
+    "notes": "学費区分: 一部1,096,000円（二部687,000円） / アクセス: JR豊肥本線「水前寺駅」徒歩約12分／熊本市電「味噌天神」徒歩圏内 / 写真ステータス: partial / 【追記】2027年度改定値公式確認済（2026年度は委託徴収金21,000円込1,096,000円）"
+  }
+}

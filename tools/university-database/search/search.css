@@ -1,0 +1,105 @@
+/* 全国横断検索（全地方の大学をまとめて検索） */
+.xsearch-page{
+  --xs-navy:#082844;
+  --xs-navy-2:#0f3a60;
+  --xs-gold:#f0c85b;
+  --xs-paper:#f7f7f4;
+  --xs-card:#fff;
+  --xs-ink:#101216;
+  --xs-muted:#5b6472;
+  --xs-line:#dcd8cc;
+  --xs-national:#1f5fa8;
+  --xs-public:#2f7d4f;
+  --xs-private:#8a4b14;
+  background:var(--xs-paper);
+  color:var(--xs-ink);
+  font-family:"Noto Sans JP",system-ui,-apple-system,sans-serif;
+}
+.xsearch-page *,.xsearch-page *:before,.xsearch-page *:after{box-sizing:border-box}
+.xs-main{max-width:1180px;margin:0 auto;padding:24px 22px 56px}
+
+.xs-hero{background:linear-gradient(135deg,var(--xs-navy),var(--xs-navy-2));color:#fff;border-radius:22px;padding:30px 32px;box-shadow:0 14px 34px rgba(8,40,68,.18)}
+.xs-kicker{display:inline-block;color:var(--xs-gold);font-weight:800;letter-spacing:.14em;font-size:.74rem}
+.xs-hero h1{margin:8px 0 10px;font-family:"Noto Serif JP",serif;font-size:clamp(1.35rem,3.2vw,2.1rem);line-height:1.4}
+.xs-hero p{margin:0;max-width:52em;line-height:1.85;color:#e6edf5}
+.xs-hero p strong{color:var(--xs-gold);font-size:1.15em}
+.xs-region-stats{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.xs-region-stats li{display:inline-flex;gap:6px;align-items:baseline;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);font-size:.82rem}
+.xs-region-stats b{color:var(--xs-gold);font-size:1rem}
+
+.xs-panel{margin-top:20px;background:var(--xs-card);border:1px solid var(--xs-line);border-radius:18px;padding:22px 24px}
+.xs-label{display:block;font-weight:800;font-size:.86rem;margin:0 0 6px;color:var(--xs-navy)}
+.xs-qrow{position:relative}
+.xs-qrow input{width:100%;min-height:52px;padding:12px 48px 12px 16px;border:2px solid var(--xs-navy);border-radius:14px;font:600 1.02rem/1.4 inherit;font-family:inherit;background:#fff;color:var(--xs-ink)}
+.xs-qrow input:focus-visible{outline:3px solid var(--xs-gold);outline-offset:2px}
+.xs-clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:#eef1f5;color:var(--xs-navy);font-size:1.2rem;cursor:pointer}
+.xs-clear[hidden]{display:none}
+.xs-hint{margin:6px 0 0;color:var(--xs-muted);font-size:.8rem;line-height:1.6}
+.xs-filter{margin-top:16px;min-width:0}
+.xs-grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+.xs-chips{display:flex;flex-wrap:wrap;gap:8px}
+.xs-chip{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--xs-line);background:#fff;color:var(--xs-ink);font:700 .86rem/1 inherit;font-family:inherit;cursor:pointer}
+.xs-chip:hover{border-color:var(--xs-navy)}
+.xs-chip.is-on{background:var(--xs-navy);border-color:var(--xs-navy);color:#fff}
+.xs-chip small{font-weight:600;opacity:.75;margin-left:4px}
+.xsearch-page select{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--xs-line);border-radius:12px;background:#fff;font:600 .92rem/1.3 inherit;font-family:inherit;color:var(--xs-ink)}
+.xs-chip:focus-visible,.xsearch-page select:focus-visible,.xs-reset:focus-visible,.xs-more:focus-visible,.xs-card a:focus-visible{outline:3px solid var(--xs-gold);outline-offset:2px}
+.xs-actions{margin-top:16px;display:flex;justify-content:flex-end}
+.xs-reset{border:0;background:none;color:var(--xs-navy);font:700 .86rem/1 inherit;font-family:inherit;text-decoration:underline;cursor:pointer;padding:8px 4px}
+
+.xs-results{margin-top:24px}
+.xs-results-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+.xs-results-head h2{margin:0;font-size:1.15rem}
+.xs-active{margin:0;color:var(--xs-muted);font-size:.84rem}
+.xs-list{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.xs-card{background:var(--xs-card);border:1px solid var(--xs-line);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.xs-card-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.xs-badge{display:inline-flex;align-items:center;min-height:24px;padding:0 9px;border-radius:999px;font-size:.74rem;font-weight:800;color:#fff}
+.xs-badge.t-national{background:var(--xs-national)}
+.xs-badge.t-public{background:var(--xs-public)}
+.xs-badge.t-private{background:var(--xs-private)}
+.xs-region{font-size:.74rem;font-weight:700;color:var(--xs-navy);background:#eef3f9;border-radius:999px;padding:3px 9px}
+.xs-card h3{margin:0;font-size:1.08rem;line-height:1.45;overflow-wrap:anywhere}
+.xs-card h3 a{color:var(--xs-ink);text-decoration:none}
+.xs-card h3 a:hover{text-decoration:underline}
+.xs-en{display:block;font-size:.74rem;font-weight:600;color:var(--xs-muted);margin-top:2px}
+.xs-place{margin:0;font-size:.86rem;color:var(--xs-muted)}
+.xs-facs{margin:0;font-size:.84rem;line-height:1.65;overflow-wrap:anywhere}
+.xs-facs b{color:var(--xs-navy)}
+.xs-why{margin:0;font-size:.8rem;color:#6b4e00;background:#fff7dc;border-radius:8px;padding:5px 9px;overflow-wrap:anywhere}
+.xs-why mark{background:none;color:inherit;font-weight:800}
+.xs-links{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:6px}
+.xs-links a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:999px;font-size:.84rem;font-weight:800;text-decoration:none}
+.xs-links .xs-go{background:var(--xs-navy);color:#fff}
+.xs-links .xs-off{border:1px solid var(--xs-line);color:var(--xs-navy);background:#fff}
+.xs-empty{grid-column:1/-1;background:#fff;border:1px dashed var(--xs-line);border-radius:16px;padding:24px;text-align:center;color:var(--xs-muted);line-height:1.8}
+.xs-more-wrap{text-align:center;margin-top:18px}
+.xs-more{min-height:46px;padding:0 28px;border-radius:999px;border:2px solid var(--xs-navy);background:#fff;color:var(--xs-navy);font:800 .95rem/1 inherit;font-family:inherit;cursor:pointer}
+.xs-more[hidden]{display:none}
+.xs-note{margin-top:32px;background:#fff;border:1px solid var(--xs-line);border-radius:16px;padding:18px 22px}
+.xs-note h2{margin:0 0 6px;font-size:1rem}
+.xs-note p{margin:0;font-size:.86rem;line-height:1.8;color:var(--xs-muted)}
+
+@media (max-width:760px){
+  .xs-main{padding:16px 16px 44px}
+  .xs-hero{padding:22px 18px;border-radius:18px}
+  .xs-panel{padding:18px 16px}
+  .xs-grid2{grid-template-columns:1fr}
+  .xs-list{grid-template-columns:1fr}
+}
+@media (max-width:360px){
+  .xs-chip{padding:0 11px;font-size:.8rem}
+  .xs-links a{padding:0 12px}
+}
+@media (prefers-reduced-motion:reduce){.xsearch-page *{transition:none!important;scroll-behavior:auto!important}}
+
+/* ヘッダー（各地方ページと同じ見た目） */
+.xsearch-page .site-header{background:#fff;border-bottom:1px solid var(--xs-line)}
+.xsearch-page .header-inner{max-width:1338px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between}
+.xsearch-page .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.xsearch-page .brand:before{content:'BT';display:grid;place-items:center;width:36px;height:36px;border-radius:9px;background:linear-gradient(145deg,#0b2b49,#07192c);color:#d9ad3a;font:800 .65rem/1 Georgia,serif;box-shadow:inset 0 0 0 2px #b68420,0 2px 5px rgba(6,26,44,.18)}
+.xsearch-page .brand-title{font-family:Georgia,'Yu Mincho',serif;font-size:1.18rem;font-weight:700;color:#151b25}
+.xsearch-page .site-footer{background:var(--xs-navy);color:#cbd5e1;margin-top:20px}
+.xsearch-page .footer-inner{max-width:1180px;margin:0 auto;padding:22px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline}
+.xsearch-page .footer-inner strong{color:#fff}
+@media (max-width:620px){.xsearch-page .header-inner{padding:10px 16px}.xsearch-page .brand:before{width:30px;height:30px}.xsearch-page .brand-title{font-size:.95rem}}

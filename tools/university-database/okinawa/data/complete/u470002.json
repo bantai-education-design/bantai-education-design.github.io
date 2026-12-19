@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "university_id": "u470002",
+  "id": "u470002",
+  "name": "名桜大学",
+  "name_kana": "めいおうだいがく",
+  "name_en": "Meio University",
+  "establishment_type": "public",
+  "status": "active",
+  "prefecture": "沖縄県",
+  "municipality": "名護市",
+  "operator": "公立大学法人名桜大学",
+  "founded_year": 1994,
+  "opened_year": 1994,
+  "founder": null,
+  "philosophy": null,
+  "mission": null,
+  "history_summary": null,
+  "feature_summary": "沖縄本島北部の公立大学。",
+  "official_url": "https://www.meio-u.ac.jp/",
+  "admissions_url": "https://www.meio-u.ac.jp/admission/exam/expense/college/",
+  "application_guidelines_url": null,
+  "brochure_request_url": null,
+  "open_campus_url": null,
+  "student_counts": {
+    "undergraduate": null,
+    "graduate": null,
+    "other": null,
+    "total": null,
+    "as_of": null,
+    "source_id": null
+  },
+  "academic_field_tags": [
+    "国際・語学",
+    "人文・心理・社会・福祉",
+    "スポーツ・健康"
+  ],
+  "academics": [
+    {
+      "faculty_id": "f470008",
+      "name": "国際学部",
+      "academic_field_tags": [
+        "国際・語学"
+      ],
+      "campus_ids": [
+        "c470002"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    },
+    {
+      "faculty_id": "f470009",
+      "name": "人間健康学部",
+      "academic_field_tags": [
+        "人文・心理・社会・福祉",
+        "スポーツ・健康"
+      ],
+      "campus_ids": [
+        "c470002"
+      ],
+      "departments": [],
+      "source_id": "src001"
+    }
+  ],
+  "graduate_schools": [],
+  "campuses": [
+    {
+      "campus_id": "c470002",
+      "name": "名護キャンパス",
+      "postal_code": "905-8585",
+      "prefecture": "沖縄県",
+      "municipality": "名護市",
+      "address": "沖縄県名護市為又1220-1",
+      "latitude": null,
+      "longitude": null,
+      "nearest_stations": [],
+      "faculty_ids": [
+        "f470008",
+        "f470009"
+      ],
+      "official_url": "https://www.meio-u.ac.jp/",
+      "source_id": "src001"
+    }
+  ],
+  "tuition": [
+    {
+      "academic_year": 2027,
+      "admission_fee": 125000,
+      "annual_tuition": 535800,
+      "facility_fee": 0,
+      "other_fees": 44660,
+      "first_year_total": 705460,
+      "currency": "JPY",
+      "as_of": "2026-12-18",
+      "source_id": "src003"
+    }
+  ],
+  "admissions": {
+    "admission_year": 2027,
+    "web_application_url": null,
+    "application_guidelines_url": null,
+    "admissions_url": "https://www.meio-u.ac.jp/admission/exam/expense/college/",
+    "methods": []
+  },
+  "qualifications": [],
+  "careers": {
+    "employment_rate": null,
+    "employment_rate_as_of": null,
+    "graduate_school_rate": null,
+    "main_employers": [],
+    "main_career_fields": [],
+    "national_exam_results": [],
+    "source_ids": []
+  },
+  "research": {
+    "strengths": [],
+    "institutes": [],
+    "notable_projects": [],
+    "awards": []
+  },
+  "sports_culture": [],
+  "notable_alumni": [],
+  "sources": [
+    {
+      "source_id": "src001",
+      "title": "学費・納付金（名桜大学公式）",
+      "url": "https://www.meio-u.ac.jp/admission/exam/expense/college/",
+      "publisher": "名桜大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src002",
+      "title": "キャンパス写真（著者: UNVERIFIED / ライセンス: UNVERIFIED）",
+      "url": "https://commons.wikimedia.org/wiki/File:Meio_University_SAKURAUM.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "other_primary",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    },
+    {
+      "source_id": "src003",
+      "title": "初年度納付金（2027年度・名桜大学）",
+      "url": "https://www.meio-u.ac.jp/news/assets/r9_gakubu_nyugakutetuduki_261215.pdf",
+      "publisher": "名桜大学",
+      "source_type": "official_university",
+      "published_at": null,
+      "verified_at": "2026-12-18",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "last_verified_at": "2026-12-18",
+    "verification_status": "verified",
+    "verified_sections": [
+      "basic",
+      "academics",
+      "campuses",
+      "tuition"
+    ],
+    "pending_sections": [
+      "admissions",
+      "qualifications",
+      "research",
+      "sports_culture",
+      "notable_alumni",
+      "careers"
+    ],
+    "notes": "学費区分: 初年度納付金下限〜上限（705,460〜849,100円） / アクセス: 那覇バスターミナルより高速バス「名桜大学入口」下車 / 写真ステータス: partial / 【追記】2027年度入学手続要項PDF確認済（地域内705,460〜724,100円 / 地域外830,460〜849,100円）"
+  }
+}
