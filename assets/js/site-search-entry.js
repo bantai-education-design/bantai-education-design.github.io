@@ -36,7 +36,12 @@
       '.bt-ss-bar a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid rgba(197,160,89,.5);border-radius:999px;background:#fffaf0;color:#0c1b33;font:700 .88rem/1 system-ui,sans-serif;text-decoration:none}' +
       '.bt-ss-bar a:focus-visible{outline:3px solid #c5a059;outline-offset:2px}' +
       'a.site-search-link{white-space:nowrap}@media print{.bt-ss-bar{display:none}}' +
-      '@media(min-width:1180px){.bt-bar #global-menu a.site-search-link .bt-ss-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}';
+      '.bt-bar>a.bt-ss-icon{display:flex;align-items:center;justify-content:center;flex:none;width:48px;height:48px;border:1px solid #e2d7c3;border-radius:13px;background:linear-gradient(#fff,#fbf8f0);color:#15314a;box-shadow:0 2px 4px #49341209;box-sizing:border-box}' +
+      '.bt-bar>a.bt-ss-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}' +
+      '.bt-bar>a.bt-ss-icon:hover,.bt-bar>a.bt-ss-icon[aria-current]{background:linear-gradient(125deg,#183c5b,#071e38);border-color:#143550;color:#fff}' +
+      '@media(max-width:1319px){.bt-bar>a.bt-ss-icon{width:30px;height:44px;border-radius:10px}.bt-bar>a.bt-ss-icon svg{width:18px;height:18px}}' +
+      '@media(max-width:1179px){.bt-bar>a.bt-ss-icon{width:44px;height:44px;border-radius:13px}.bt-bar>a.bt-ss-icon svg{width:22px;height:22px}}' +
+      '@media(max-width:385px){.bt-bar>a.bt-ss-icon{width:40px;height:40px;border-radius:11px}}';
     document.head.appendChild(s);
   }
 
@@ -44,17 +49,13 @@
     if (document.querySelector('[data-site-search-entry], a.site-search-link, nav a[href="/search/"]')) return;
     var gm = document.getElementById('global-menu');
     if (gm && gm.closest('.bt-bar')) {
-      // Pill-style menu built by /assets/site.js: match its look and sit before "その他".
-      var pill = make('bt-link');
-      pill.textContent = '';
-      pill.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21" stroke="var(--bt-accent,#ac7828)"/></svg>';
-      var t = document.createElement('span');
-      t.className = 'bt-ss-t';
-      t.textContent = '検索';
-      pill.appendChild(t);
+      // Pill-style header built by /assets/site.js: a round search button beside the menu
+      // (outside #global-menu so the menu's own structure stays exactly as designed).
+      var icon = make('bt-ss-icon');
+      icon.textContent = '';
+      icon.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>';
+      gm.parentNode.insertBefore(icon, gm.nextSibling);
       addStyle();
-      var more = gm.querySelector(':scope > .bt-more');
-      if (more) gm.insertBefore(pill, more); else gm.appendChild(pill);
       return;
     }
     if (gm) return afterFirstLink(gm);
