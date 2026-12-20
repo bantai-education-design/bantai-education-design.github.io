@@ -24,3 +24,12 @@
     if (a) mark(a);
   }, true);
 })();
+
+/* サイト内検索の入口（メニューへのリンク）を読み込む */
+(function () {
+  if (window.__btSiteSearchEntry || document.querySelector('script[src*="site-search-entry.js"]')) return;
+  var s = document.createElement('script');
+  s.src = '/assets/js/site-search-entry.js?v=20261220';
+  s.defer = true;
+  document.head.appendChild(s);
+})();
