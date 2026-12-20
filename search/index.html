@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サイト内検索 | Ban.Tai Education Design</title>
+<meta name="description" content="Ban.Tai Education Design 公式ホームページ全体から、書籍・コラム・製品・教材・スポーツ・教育データベース・全国の大学を、キーワードでまとめて探せます。">
+<link rel="icon" type="image/png" href="/assets/images/favicon.png">
+<link rel="canonical" href="https://bantai-education-design.github.io/search/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/search/site-search.css?v=20261220">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
+  <script>
+    (function() {
+      try {
+        var url = new URL(window.location.href);
+        var adminParam = url.searchParams.get('bantai_admin');
+        if (adminParam === 'true') {
+          localStorage.setItem('bantai_admin', 'true');
+        } else if (adminParam === 'clear') {
+          localStorage.removeItem('bantai_admin');
+        }
+
+        if (adminParam !== null) {
+          url.searchParams.delete('bantai_admin');
+          var cleanSearch = url.searchParams.toString();
+          var newUrl = url.pathname + (cleanSearch ? '?' + cleanSearch : '') + url.hash;
+          window.history.replaceState(null, '', newUrl);
+        }
+      } catch (e) {}
+
+      var isLocal = window.location.hostname === 'localhost' ||
+                    window.location.hostname === '127.0.0.1' ||
+                    window.location.protocol === 'file:';
+      var isExcluded = false;
+      try {
+        isExcluded = localStorage.getItem('bantai_admin') === 'true';
+      } catch (e) {}
+
+      if (isLocal || isExcluded) {
+        window['ga-disable-G-KPGJ0R2KXR'] = true;
+      }
+    })();
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KPGJ0R2KXR');
+  </script>
+
+  <!-- KARTE Tag -->
+  <script>!function(n){if(!window[n]){var o=window[n]=function(){var n=[].slice.call(arguments);return o.x?o.x.apply(0,n):o.q.push(n)};o.q=[],o.i=Date.now(),o.allow=function(){o.o="allow"},o.deny=function(){o.o="deny"}}}("krt")</script>
+  <script async src="https://cdn-edge.karte.io/9b7377fac6a5e8e760f7e836a7dddbf3/edge.js"></script>
+  <script src="/assets/js/analytics-events.js" defer></script>
+</head>
+<body class="ss-page">
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">
+        <img src="/assets/images/brand-logo.png" width="46" height="46" decoding="async" alt="Ban.Tai Education Design">
+        <span>Ban.Tai Education Design</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-menu"><span></span><span></span><span></span></button>
+      <nav id="global-menu" class="menu" aria-label="グローバルナビゲーション">
+        <a href="/">ホーム</a>
+        <a href="/products/">製品・教材</a>
+        <a href="/books/">📖 書籍</a>
+        <a href="/sports/">🏅 スポーツ</a>
+        <a class="db-menu-entry" href="/databases/">教育情報DB</a>
+        <a href="/resources/textbook-plans/">📚 教科書会社DB</a>
+        <a href="/tools/university-database/">🎓 全国大学DB</a>
+        <a href="/tools/school-database/">🏫 全国学校DB</a>
+        <a href="/tools/school-database/analytics/">📊 地域統計</a>
+        <a href="/columns/">コラム</a>
+        <a href="/about/">Ban.Taiについて</a>
+        <a href="/contact/">サポート</a>
+        <a class="mini" href="/products/">全製品一覧</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ss-main">
+    <section class="ss-hero" aria-labelledby="ss-title">
+      <p class="ss-kicker">SITE SEARCH</p>
+      <h1 id="ss-title">サイト内検索</h1>
+      <p class="ss-lead">書籍、コラム、製品・教材、スポーツ、教育データベース、全国の大学まで、このホームページ全体からまとめて探せます。</p>
+      <form class="ss-form" id="ss-form" role="search" action="/search/" method="get">
+        <label class="ss-sr" for="ss-q">検索するキーワード</label>
+        <input id="ss-q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="例：週案、保護者 連絡帳、駅伝、看護 大学">
+        <button type="submit">検索</button>
+      </form>
+      <p class="ss-hint">スペースで区切ると、すべての言葉を含むページにしぼれます。</p>
+      <div class="ss-suggest" id="ss-suggest" aria-label="よく探されている言葉">
+        <span>よく探されている言葉：</span>
+        <a href="?q=週案">週案</a><a href="?q=教務主任">教務主任</a><a href="?q=保護者">保護者</a><a href="?q=生成AI">生成AI</a><a href="?q=駅伝">駅伝</a><a href="?q=大学">大学</a>
+      </div>
+    </section>
+
+    <section class="ss-results" aria-labelledby="ss-count">
+      <div class="ss-tabs" id="ss-tabs" role="group" aria-label="種類でしぼる"></div>
+      <h2 id="ss-count" aria-live="polite">キーワードを入れて検索してください</h2>
+      <ol class="ss-list" id="ss-list"></ol>
+      <div class="ss-more-wrap"><button type="button" class="ss-more" id="ss-more" hidden>もっと見る</button></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-grid"><div><h2>Ban.Tai Education Design</h2><p>教育現場の実務を知る立場から、先生方の日常事務を少しでも軽くするためのアプリ開発を進めています。</p></div><div><p><strong>お問い合わせ</strong><br><a href="mailto:ban.tai3educationdesign@gmail.com">ban.tai3educationdesign@gmail.com</a></p><p><a href="/legal/">利用規約・免責事項</a></p></div></div><div class="container copyright">© Ban.Tai Education Design. All Rights Reserved.</div></footer>
+  <script src="/assets/site.js" data-menu-only></script>
+  <script src="/search/site-search.js?v=20261220" defer></script>
+  <script src="/assets/js/external-links.js?v=20261130" defer></script>
+</body>
+</html>

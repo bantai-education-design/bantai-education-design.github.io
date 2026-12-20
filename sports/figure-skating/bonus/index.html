@@ -174,5 +174,6 @@ document.getElementById('save-sheet').addEventListener('click',()=>{const labels
 form.addEventListener('submit',e=>e.preventDefault());
 const calc=document.getElementById('reader-calc');calc.addEventListener('submit',e=>{e.preventDefault();if(!calc.reportValidity())return;const f=new FormData(calc);const cents=k=>Math.round(Number(f.get(k))*100);const el=cents('base')+cents('goe');const out=document.getElementById('reader-result');if(el<0){out.textContent='要素得点が負にならないよう入力を確認してください。';return}const tes=el+cents('other');const total=tes+cents('pcs')-cents('deduction');const fmt=v=>(v/100).toFixed(2);out.textContent='要素得点 '+fmt(el)+'点 ／ TES '+fmt(tes)+'点 ／ 合計 '+fmt(total)+'点'});
 })();
-</script></body>
+</script><script src="/assets/js/site-search-entry.js?v=20261220" defer></script>
+</body>
 </html>

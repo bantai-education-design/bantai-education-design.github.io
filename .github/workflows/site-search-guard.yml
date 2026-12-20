@@ -1,0 +1,84 @@
+name: Site search guard
+on:
+  pull_request:
+    paths:
+      - 'search/**'
+      - 'assets/js/site-search-entry.js'
+      - 'assets/js/external-links.js'
+      - 'assets/site.js'
+      - 'assets/css/astra-nav.css'
+      - 'assets/css/astra-home.css'
+      - 'index.html'
+      - 'scripts/build_site_search_index.py'
+      - '.github/workflows/site-search-guard.yml'
+permissions:
+  contents: read
+jobs:
+  site-search:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Index builds from the pages
+        run: |
+          python3 scripts/build_site_search_index.py
+          python3 - <<'PY'
+          import json
+          d = json.load(open('search/site-index.json', encoding='utf-8'))
+          assert d['total'] >= 150, d['total']
+          for need in ('書籍', 'コラム', '製品・教材'):
+              assert d['categories'].get(need), need
+          assert not any(p['u'].startswith(('/admin/', '/drafts/', '/templates/')) for p in d['pages'])
+          print('index OK', d['total'], d['categories'])
+          PY
+      - name: Scripts parse
+        run: |
+          node --check search/site-search.js
+          node --check assets/js/site-search-entry.js
+          node --check assets/js/external-links.js
+      - name: Install Playwright Chromium
+        run: |
+          npm install --no-save playwright@1.55.0
+          npx playwright install chromium
+      - name: Start local site
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 >/tmp/site.log 2>&1 &
+          sleep 2
+      - name: Search works and every page type shows the search entry, at five widths
+        run: |
+          mkdir -p visual-preview
+          node <<'NODE'
+          const { chromium } = require('playwright');
+          const assert = require('node:assert/strict');
+          const pages = ['/', '/about/', '/products/', '/books/', '/columns/annual-plan-efficiency/', '/sports/', '/tools/university-database/', '/search/'];
+          (async () => {
+            const b = await chromium.launch();
+            for (const w of [1366, 1024, 768, 375, 320]) {
+              const p = await b.newPage({ viewport: { width: w, height: 900 } });
+              await p.route(/googletagmanager|karte\.io|unsplash|fonts\.g/, r => r.abort());
+              for (const url of pages) {
+                await p.goto('http://127.0.0.1:4173' + url, { waitUntil: 'load' });
+                await p.waitForFunction(() => document.querySelectorAll('a[data-site-search-entry]').length >= 1, null, { timeout: 8000 });
+                assert.equal(await p.locator('a[data-site-search-entry]').count(), url === '/sports/' ? 2 : 1, `${url} ${w}: search entry count`);
+                assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${url} ${w}: horizontal overflow`);
+              }
+              await p.goto('http://127.0.0.1:4173/search/?q=' + encodeURIComponent('保護者'), { waitUntil: 'load' });
+              await p.waitForFunction(() => document.querySelectorAll('.ss-item').length > 0, null, { timeout: 15000 });
+              assert.match(await p.locator('#ss-count').innerText(), /検索結果：\d+件/);
+              await p.screenshot({ path: `visual-preview/search-${w}.png` });
+              await p.goto('http://127.0.0.1:4173/search/?q=' + encodeURIComponent('九州大学'), { waitUntil: 'load' });
+              await p.waitForFunction(() => document.querySelectorAll('.ss-item').length > 0, null, { timeout: 15000 });
+              assert.ok((await p.locator('.ss-item h3').first().innerText()).includes('九州大学'));
+              await p.close();
+            }
+            await b.close();
+          })().catch(e => { console.error(e); process.exit(1); });
+          NODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: site-search-preview
+          path: visual-preview/*.png
