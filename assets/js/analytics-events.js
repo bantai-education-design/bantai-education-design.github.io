@@ -303,6 +303,8 @@
   function getBookNameFromAmazonUrl(url) {
     if (/B0HT3VVJY3|B0H95MJHBM/i.test(url)) return '担任の実務ハンドブック';
     if (/B0HT5QPSXY|B0HSC8S4XD/i.test(url)) return '言葉からわかるAI入門';
+    if (/B0HVXLYC37/i.test(url)) return '駅伝完全ガイド';
+    if (url.includes('/s?') && url.includes('%E5%A4%A7%E7%9B%B8%E6%92%B2%E5%A4%A7%E5%85%A8')) return '大相撲大全（商品検索）';
     if (/B0HVWVLB7R/i.test(url)) return 'フィギュアスケート完全ガイド';
     if (/B0HVBWG8FM/i.test(url)) return '体操大全&観戦ガイド';
     if (url.includes('B0HLSZPLPQ')) {
