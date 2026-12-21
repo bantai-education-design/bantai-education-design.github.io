@@ -68,7 +68,7 @@
       if (panel) panel.appendChild(make());
       return;
     }
-    var topNav = document.querySelector('body > nav');
+    var topNav = document.querySelector('body > nav:not(.bt-reading-nav)');
     if (topNav && topNav.querySelector('a')) {
       addStyle();
       return topNav.appendChild(make());
