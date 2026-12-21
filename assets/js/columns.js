@@ -21,6 +21,7 @@
   let activeColumn = null;
   let columnStartTime = null;
   let columnEngagementSent = false;
+  let returnFocus = null;
 
   function isTrackingDisabled() {
     if (typeof window === 'undefined') return true;
@@ -633,7 +634,10 @@
 
     modal.innerHTML = `
       <div class="column-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-        <button class="column-modal-close" aria-label="閉じる" onclick="window.closeColumnModal()">&times;</button>
+        <div class="bt-modal-tools">
+          <button type="button" data-column-top>↑ 記事先頭</button>
+          <button type="button" data-column-close onclick="window.closeColumnModal()">× 閉じる</button>
+        </div>
         <div class="column-modal-content">
           <div class="column-modal-header">
             <div class="column-meta" style="margin-bottom:8px;">
@@ -677,8 +681,15 @@
       });
     });
 
+    returnFocus = document.activeElement;
     modal.classList.add('is-open');
     document.body.style.overflow = 'hidden';
+    const dialog = modal.querySelector('.column-modal-dialog');
+    dialog.scrollTop = 0;
+    modal.querySelector('[data-column-top]').addEventListener('click', () => {
+      dialog.scrollTo({top:0, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+    });
+    modal.querySelector('[data-column-close]').focus({preventScroll:true});
 
     modal.onclick = function(e) {
       if (e.target === modal) {
@@ -697,7 +708,13 @@
       modal.classList.remove('is-open');
     }
     document.body.style.overflow = '';
+    if (returnFocus?.isConnected) returnFocus.focus({preventScroll:true});
+    returnFocus = null;
   };
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && document.querySelector('#column-modal.is-open')) window.closeColumnModal();
+  });
 
   function checkUrlQuery() {
     const params = new URLSearchParams(window.location.search);

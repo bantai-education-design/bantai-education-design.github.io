@@ -46,7 +46,7 @@
  body.menu-open .bt-header .bt-bar #global-menu{
    display:grid;position:absolute;grid-template-columns:repeat(2,minmax(0,1fr));top:100%;left:auto;right:0;gap:8px;
    background:#fffefa;border:1px solid #e6ddcb;padding:11px;width:min(94vw,450px);max-height:calc(100dvh - 82px);overflow:auto;
-   border-radius:16px;box-shadow:0 9px 26px #081d3940;box-sizing:border-box;visibility:visible;opacity:1;transform:none
+   border-radius:16px;box-shadow:0 9px 26px #081d3940;box-sizing:border-box;visibility:visible;opacity:1;transform:none;pointer-events:auto
  }
  .bt-bar #global-menu .bt-link{justify-content:flex-start}
  .bt-bar #global-menu .bt-link:first-child,.bt-bar .bt-more{grid-column:1/-1;justify-content:center}

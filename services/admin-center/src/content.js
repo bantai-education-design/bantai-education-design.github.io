@@ -72,7 +72,7 @@ export function renderDoc(doc, imageURL = s => s, options = {}) {
   const rendered=node(doc);if(rendered.length>2000000)throw Error('本文の表示サイズが大きすぎます');return rendered;
 }
 export function articlePage(a, imageURL, options = {}) {
-  return `<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(a.title)} | Ban.Tai</title><meta name="description" content="${escape(a.excerpt)}"><link rel="stylesheet" href="/admin/center/content.css"><main class="article"><a href="/columns/">コラム一覧へ</a><h1>${escape(a.title)}</h1>${renderDoc(a.doc, imageURL, options)}</main></html>`;
+  return `<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escape(a.title)} | Ban.Tai</title><meta name="description" content="${escape(a.excerpt)}"><link rel="stylesheet" href="/admin/center/content.css"><link rel="stylesheet" href="/assets/css/reading-nav.css?v=20261221"><main class="article"><a href="/columns/">コラム一覧へ</a><h1>${escape(a.title)}</h1>${renderDoc(a.doc, imageURL, options)}</main><nav class="bt-reading-nav bt-reading-nav--article" aria-label="コラム閲覧ナビゲーション"><a href="/">ホーム</a><a href="/columns/">コラム一覧</a><a href="#" aria-label="ページの先頭へ">↑ 先頭</a></nav></html>`;
 }
 export function imagePaths(doc) {
   const out = new Set();
