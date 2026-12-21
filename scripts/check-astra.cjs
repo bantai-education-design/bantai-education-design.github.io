@@ -69,6 +69,52 @@ fs.mkdirSync(dir,{recursive:true});
     console.log('checked',path)
    }catch(e){errors.push([path,e.message.slice(0,300)]);await screen(slug+'-issue')}
   }
+  // Long-reading navigation: actual standalone articles plus the catalog's legacy dialog.
+  await page.emulateMedia({reducedMotion:'reduce'});
+  for(const width of [1440,390,320]){
+   try{
+    await page.setViewportSize({width,height:800});
+    for(const article of ['kizuna-mitori-20261221','figure-skating-score-guide-20261213','school-workstyle-culture-20261209']){
+     await page.goto(origin+'/columns/'+article+'/',{waitUntil:'domcontentloaded'});
+     const dock=page.locator('body > .bt-reading-nav--article');
+     await dock.waitFor();
+     await page.evaluate(()=>window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}));
+     const rect=await dock.boundingBox();
+     assert(rect.x>=0&&rect.x+rect.width<=width+1&&rect.y>=0&&rect.y+rect.height<=801);
+     await dock.locator('a[href="/columns/"]').click({trial:true});
+     await dock.locator('a[href="/"]').click({trial:true});
+     if(article==='kizuna-mitori-20261221'&&width!==320)await screen('reading-article-'+width);
+     await dock.locator('a[href="#"]').click();
+     await page.waitForFunction(()=>scrollY<5);
+    }
+    await page.goto(origin+'/columns/',{waitUntil:'domcontentloaded'});
+    await page.locator('.bt-bar').waitFor();
+    await page.waitForSelector('.column-card');
+    await page.evaluate(()=>window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}));
+    const top=page.locator('.bt-reading-nav--page a');
+    await top.waitFor();
+    if(width<1180){
+     await toggle.click();
+     await nav.locator('a[href="/books/"]').click({trial:true});
+     await page.keyboard.press('Escape');
+    }
+    await top.click();
+    await page.waitForFunction(()=>scrollY<5);
+    const id=await page.evaluate(async()=> (await (await fetch('/data/columns.json')).json()).find(a=>a.content&&!a.url).id);
+    await page.evaluate(id=>window.openColumnModal(id),id);
+    const dialog=page.locator('.column-modal-dialog');
+    await dialog.waitFor();
+    await dialog.evaluate(el=>el.scrollTop=el.scrollHeight);
+    await page.locator('[data-column-close]').click({trial:true});
+    if(width!==320)await screen('reading-dialog-'+width);
+    await page.locator('[data-column-top]').click();
+    await page.waitForFunction(()=>document.querySelector('.column-modal-dialog').scrollTop<5);
+    await dialog.evaluate(el=>el.scrollTop=el.scrollHeight);
+    await page.locator('[data-column-close]').click();
+    await page.locator('#column-modal').waitFor({state:'hidden'});
+    console.log('checked long-reading controls',width);
+   }catch(e){errors.push(['long-reading',width,e.message.slice(0,300)]);await screen('reading-issue-'+width)}
+  }
  }finally{await browser.close()}
  fs.writeFileSync(dir+'/results.json', JSON.stringify(errors,null,2));
  assert.deepEqual(errors,[]);

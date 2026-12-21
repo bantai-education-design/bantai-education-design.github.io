@@ -355,7 +355,7 @@
     });
     matchMedia('(max-width: 1179px)').addEventListener('change', close);
   }
-  const url = '/assets/css/astra-nav.css?v=1';
+  const url = '/assets/css/astra-nav.css?v=2';
   const css = document.querySelector('link[href="' + url + '"]');
   if (css && css.sheet) mount();
   else if (css) css.addEventListener('load', mount, {once:true});
@@ -366,4 +366,31 @@
     link.onload = mount;
     document.head.append(link);
   }
+})();
+
+// Long pages: use a native link, independent of the global menu enhancement.
+(function () {
+  if (!document.querySelector('.site-header') || document.querySelector('.bt-reading-nav')) return;
+  const css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = '/assets/css/reading-nav.css?v=20261221';
+  document.head.append(css);
+  const nav = document.createElement('nav');
+  nav.className = 'bt-reading-nav bt-reading-nav--page';
+  nav.setAttribute('aria-label', 'ページ移動');
+  nav.hidden = true;
+  const link = document.createElement('a');
+  link.href = '#';
+  link.textContent = '↑ ページ先頭へ';
+  nav.append(link);
+  document.body.append(nav);
+  function update() { nav.hidden = window.scrollY < 320 && !nav.contains(document.activeElement); }
+  window.addEventListener('scroll', update, { passive: true });
+  nav.addEventListener('focusout', () => requestAnimationFrame(update));
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    document.querySelector('.site-header .brand')?.focus({preventScroll:true});
+    window.scrollTo({top:0, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+  });
+  css.addEventListener('load', update, {once:true});
 })();
