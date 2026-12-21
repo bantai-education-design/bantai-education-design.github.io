@@ -1,36 +1,61 @@
-/* Long-page navigation: shared across the official site and standalone columns. */
+/* Long-page navigation: keep controls compact, preserve their original accessible names. */
 body > nav.bt-reading-nav {
-  position: fixed; inset: auto max(12px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) auto;
-  z-index: 90; display: flex; flex-wrap: nowrap; align-items: center; gap: 4px;
-  width: max-content; max-width: calc(100% - 24px); margin: 0; padding: 4px;
-  border: 1px solid #d4bd90; border-radius: 12px; background: #fffefa;
-  box-shadow: 0 3px 14px #102b4326; box-sizing: border-box;
-  font: 700 14px/1.3 "Yu Gothic", "Meiryo", sans-serif;
+  --bt-reading-size: 36px;
+  position: fixed; inset: auto max(8px, env(safe-area-inset-right)) max(12px, env(safe-area-inset-bottom)) auto;
+  z-index: 90; display: flex; flex-direction: column; align-items: center; gap: 4px;
+  width: max-content; max-width: calc(100% - 16px); margin: 0; padding: 0;
+  border: 0; border-radius: 0; background: transparent; box-shadow: none;
+  box-sizing: border-box;
 }
 body > nav.bt-reading-nav[hidden] { display: none; }
 body > nav.bt-reading-nav > a {
-  display: inline-flex; align-items: center; justify-content: center; flex: 0 1 auto;
-  min-height: 44px; padding: 8px 12px; margin: 0; box-sizing: border-box;
-  border-radius: 8px; color: #102b43; background: #fffefa; text-decoration: none; white-space: nowrap;
-  font: inherit; border: 0;
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: var(--bt-reading-size); height: var(--bt-reading-size); min-height: 0; padding: 0; margin: 0;
+  box-sizing: border-box; border: 1px solid #d4bd90; border-radius: 8px;
+  color: #102b43; background: #fffefa; text-decoration: none; white-space: nowrap;
+  box-shadow: 0 2px 6px #102b4326;
+  /* Keep the actual link text available to assistive technology and when CSS is unavailable. */
+  font-size: 0; line-height: 1;
 }
-body > nav.bt-reading-nav > a:last-child { background: #102b43; color: #fff; }
+body > nav.bt-reading-nav > a::before, .bt-modal-tools button::before {
+  font: 700 22px/1 "Segoe UI Symbol", Arial, sans-serif;
+}
+body > nav.bt-reading-nav > a[href="/"]::before { content: "⌂"; content: "⌂" / ""; }
+body > nav.bt-reading-nav > a[href="/columns/"]::before { content: "≡"; content: "≡" / ""; }
+body > nav.bt-reading-nav > a[href="#"]::before { content: "↑"; content: "↑" / ""; }
+body > nav.bt-reading-nav > a:last-child { background: #102b43; color: #fff; border-color: #102b43; }
 body > nav.bt-reading-nav > a:hover { background: #f1e7d2; color: #102b43; }
 body > nav.bt-reading-nav > a:focus-visible { outline: 3px solid #b98228; outline-offset: 2px; }
-body:has(> nav.bt-reading-nav--article) { padding-bottom: max(88px, calc(76px + env(safe-area-inset-bottom))) !important; }
+/* Give standalone articles a dedicated right gutter on smaller screens, rather than covering the text. */
+@media (max-width: 1024px) {
+  body:has(> nav.bt-reading-nav--article) {
+    box-sizing: border-box;
+    padding-inline-end: max(52px, calc(44px + env(safe-area-inset-right))) !important;
+  }
+}
+body:has(> nav.bt-reading-nav--article) { padding-bottom: max(56px, calc(48px + env(safe-area-inset-bottom))) !important; }
 body:has(.column-modal-backdrop.is-open) > nav.bt-reading-nav { display:none; }
 .site-header.bt-header { position: sticky; top: 0; }
 #category-filter-tabs { scroll-margin-top: 105px; }
 .column-modal-backdrop { z-index: 1200; }
 .column-modal-dialog { max-height: min(90vh, 90dvh); overscroll-behavior: contain; }
 .column-modal-dialog .bt-modal-tools {
-  position: sticky; top: 0; z-index: 20; display: flex; justify-content: end; gap: 8px;
-  padding: 8px 12px; background: #fffefa; border-bottom: 1px solid #e2d7c3;
+  position: sticky; top: 0; z-index: 20; display: flex; justify-content: end; gap: 4px;
+  padding: 3px 8px; background: #fffefa; border-bottom: 1px solid #e2d7c3;
 }
 .bt-modal-tools button {
-  min-height: 44px; padding: 8px 12px; border: 1px solid #d4bd90; border-radius: 8px;
-  font: 700 14px/1.3 "Yu Gothic", "Meiryo", sans-serif; cursor: pointer; color: #102b43; background: #fff;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; min-height: 0; padding: 0; border: 1px solid #d4bd90;
+  border-radius: 7px; font-size: 0; line-height: 1; cursor: pointer; color: #102b43; background: #fff;
 }
-.bt-modal-tools button:last-child { color: #fff; background:#102b43; border-color:#102b43; }
-@media (max-width: 360px) { body > nav.bt-reading-nav > a { padding-inline:8px; font-size:13px; } }
-@media print { body > nav.bt-reading-nav, .bt-modal-tools { display:none !important; } }
+.bt-modal-tools [data-column-top]::before { content: "↑"; content: "↑" / ""; }
+.bt-modal-tools [data-column-close]::before { content: "×"; content: "×" / ""; }
+.bt-modal-tools button:last-child { color: #fff; background: #102b43; border-color: #102b43; }
+.bt-modal-tools button:focus-visible { outline: 3px solid #b98228; outline-offset: 2px; }
+@media (max-width: 768px), (pointer: coarse) {
+  body > nav.bt-reading-nav { --bt-reading-size: 40px; }
+  .bt-modal-tools button { width: 40px; height: 40px; }
+}
+@media print {
+  body > nav.bt-reading-nav, .bt-modal-tools { display:none !important; }
+}

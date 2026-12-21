@@ -81,6 +81,23 @@ fs.mkdirSync(dir,{recursive:true});
      await page.evaluate(()=>window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}));
      const rect=await dock.boundingBox();
      assert(rect.x>=0&&rect.x+rect.width<=width+1&&rect.y>=0&&rect.y+rect.height<=801);
+     assert(rect.width<=40 && rect.height<=128, 'article dock is not compact');
+     assert.equal(await dock.getByRole('link',{name:'ホーム',exact:true}).count(),1);
+     assert.equal(await dock.getByRole('link',{name:'コラム一覧',exact:true}).count(),1);
+     assert.equal(await dock.getByRole('link',{name:'ページの先頭へ',exact:true}).count(),1);
+     // At mid-scroll no article paragraph text may intrude into the fixed controls.
+     for(const fraction of [.3,.6]){
+      await page.evaluate(f=>window.scrollTo({top:(document.documentElement.scrollHeight-innerHeight)*f,behavior:'instant'}),fraction);
+      const overlapping=await page.evaluate(()=>{
+       const d=document.querySelector('.bt-reading-nav--article').getBoundingClientRect();
+       return [...document.querySelectorAll('main p,article p')].some(p=>{
+        const r=document.createRange();r.selectNodeContents(p);
+        return [...r.getClientRects()].some(b=>b.width>0&&b.height>0&&b.left<d.right&&b.right>d.left&&b.top<d.bottom&&b.bottom>d.top);
+       });
+      });
+      assert(!overlapping,'article text intersects navigation');
+     }
+     if(article==='kizuna-mitori-20261221'&&width!==320)await screen('reading-mid-'+width);
      await dock.locator('a[href="/columns/"]').click({trial:true});
      await dock.locator('a[href="/"]').click({trial:true});
      if(article==='kizuna-mitori-20261221'&&width!==320)await screen('reading-article-'+width);
@@ -93,6 +110,7 @@ fs.mkdirSync(dir,{recursive:true});
     await page.evaluate(()=>window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}));
     const top=page.locator('.bt-reading-nav--page a');
     await top.waitFor();
+    const topRect=await top.boundingBox();assert(topRect.width<=40&&topRect.height<=40,'page top button is not compact');
     if(width<1180){
      await toggle.click();
      await nav.locator('a[href="/books/"]').click({trial:true});
@@ -105,6 +123,7 @@ fs.mkdirSync(dir,{recursive:true});
     const dialog=page.locator('.column-modal-dialog');
     await dialog.waitFor();
     await dialog.evaluate(el=>el.scrollTop=el.scrollHeight);
+    const toolbar=await page.locator('.bt-modal-tools').boundingBox();assert(toolbar.height<=48,'modal toolbar is too tall');
     await page.locator('[data-column-close]').click({trial:true});
     if(width!==320)await screen('reading-dialog-'+width);
     await page.locator('[data-column-top]').click();
