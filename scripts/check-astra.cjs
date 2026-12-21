@@ -81,13 +81,20 @@ fs.mkdirSync(dir,{recursive:true});
      await page.evaluate(()=>window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}));
      const rect=await dock.boundingBox();
      assert(rect.x>=0&&rect.x+rect.width<=width+1&&rect.y>=0&&rect.y+rect.height<=801);
-     assert(rect.width<=40 && rect.height<=128, 'article dock is not compact');
+     assert(rect.width<=40 && rect.height<=128, article+' dock is not compact: '+JSON.stringify(rect));
+     assert.equal(await dock.locator('a[href="/search/"]').count(),0);
+     if(article==='figure-skating-score-guide-20261213') assert.equal(await page.locator('a[data-site-search-entry][href="/search/"]').count(),1);
      assert.equal(await dock.getByRole('link',{name:'ホーム',exact:true}).count(),1);
      assert.equal(await dock.getByRole('link',{name:'コラム一覧',exact:true}).count(),1);
      assert.equal(await dock.getByRole('link',{name:'ページの先頭へ',exact:true}).count(),1);
      // At mid-scroll no article paragraph text may intrude into the fixed controls.
      for(const fraction of [.3,.6]){
-      await page.evaluate(f=>window.scrollTo({top:(document.documentElement.scrollHeight-innerHeight)*f,behavior:'instant'}),fraction);
+      await page.evaluate(f=>{
+       const ps=[...document.querySelectorAll('main p,article p')].filter(p=>p.textContent.trim().length>30);
+       const p=ps[Math.floor((ps.length-1)*f)];
+       if(p) p.scrollIntoView({block:'center',behavior:'instant'});
+       else window.scrollTo({top:(document.documentElement.scrollHeight-innerHeight)*f,behavior:'instant'});
+      },fraction);
       const overlapping=await page.evaluate(()=>{
        const d=document.querySelector('.bt-reading-nav--article').getBoundingClientRect();
        return [...document.querySelectorAll('main p,article p')].some(p=>{
@@ -97,7 +104,7 @@ fs.mkdirSync(dir,{recursive:true});
       });
       assert(!overlapping,'article text intersects navigation');
      }
-     if(article==='kizuna-mitori-20261221'&&width!==320)await screen('reading-mid-'+width);
+     if(article==='figure-skating-score-guide-20261213'&&width!==320)await screen('reading-mid-'+width);
      await dock.locator('a[href="/columns/"]').click({trial:true});
      await dock.locator('a[href="/"]').click({trial:true});
      if(article==='kizuna-mitori-20261221'&&width!==320)await screen('reading-article-'+width);

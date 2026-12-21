@@ -23,7 +23,8 @@ body > nav.bt-reading-nav > a::before, .bt-modal-tools button::before {
 body > nav.bt-reading-nav > a[href="/"]::before { content: "⌂"; content: "⌂" / ""; }
 body > nav.bt-reading-nav > a[href="/columns/"]::before { content: "≡"; content: "≡" / ""; }
 body > nav.bt-reading-nav > a[href="#"]::before { content: "↑"; content: "↑" / ""; }
-body > nav.bt-reading-nav > a:last-child { background: #102b43; color: #fff; border-color: #102b43; }
+body > nav.bt-reading-nav > a[href="/search/"]::before { content: "⌕"; content: "⌕" / ""; }
+body > nav.bt-reading-nav > a[href="#"] { background: #102b43; color: #fff; border-color: #102b43; }
 body > nav.bt-reading-nav > a:hover { background: #f1e7d2; color: #102b43; }
 body > nav.bt-reading-nav > a:focus-visible { outline: 3px solid #b98228; outline-offset: 2px; }
 /* Give standalone articles a dedicated right gutter on smaller screens, rather than covering the text. */
