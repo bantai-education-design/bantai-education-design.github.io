@@ -117,7 +117,7 @@
   // Load column data from /data/columns.json
   async function fetchColumns() {
     try {
-      const response = await fetch('/data/columns.json?v=family-home-graves-20261221');
+      const response = await fetch('/data/columns.json?v=teacher-break-flextime-20261221');
       if (!response.ok) throw new Error('Failed to fetch columns data');
       allColumns = await response.json();
       initTopNewsTicker();
