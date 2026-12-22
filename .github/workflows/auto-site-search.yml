@@ -5,29 +5,66 @@ on:
     paths:
       - '**/*.html'
       - 'sitemap.xml'
+      - 'search/site-index.json'
       - 'scripts/build_site_search_index.py'
+      - '.github/workflows/auto-site-search.yml'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: site-search-auto-update
   cancel-in-progress: false
 jobs:
   update:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Rebuild search/site-index.json from published pages
-        run: python3 scripts/build_site_search_index.py
-      - name: Commit the index only when it changed
+        id: index
         run: |
+          python3 scripts/build_site_search_index.py
+          python3 scripts/build_site_search_index.py --check
           if git diff --quiet -- search/site-index.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "検索索引の変更なし"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Keep the generated index for review and manual recovery
+        if: steps.index.outputs.changed == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-search-index
+          path: search/site-index.json
+          if-no-files-found: error
+          retention-days: 7
+      - name: Open a review PR instead of pushing to protected main
+        if: steps.index.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          pending=$(gh pr list --base main --state open --limit 100 --json headRefName,url --jq '.[] | select(.headRefName | startswith("automation/site-search-index-")) | .url')
+          if [ -n "$pending" ]; then
+            echo "既存の検索索引PRが承認待ちです。今回の生成結果はartifactから確認できます。"
+            printf '%s\n' "$pending"
             exit 0
           fi
+          # 新規の一意なブランチだけへpush。mainへの直接push、force push、自動マージは禁止。
+          branch="automation/site-search-index-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
           git add -- search/site-index.json
           git commit -m "サイト内検索の索引を更新"
-          git pull --rebase origin main
-          git push
+          git push origin "HEAD:refs/heads/$branch"
+          if ! gh pr create --base main --head "$branch" --title 'サイト内検索の索引を更新（自動生成）' --body '公開HTML・サイトマップから再生成した索引のみ。既存の必須検査と人による公開承認を経てマージしてください。自動作成PRの検査には追加承認が必要な場合があります。'; then
+            echo "::error::索引は生成済みですが自動PR作成が拒否されました。生成済みブランチまたはartifactから手動PRを作成してください（mainへの直接pushは行いません）。"
+            exit 1
+          fi
