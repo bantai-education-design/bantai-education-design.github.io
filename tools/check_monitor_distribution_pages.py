@@ -34,7 +34,7 @@ require("6041825b1ea069bc1b56d67caa10a591e5f2875946e7d7b67aaae9a3a75d4f73" in do
 require("2027年8月31日" in download, "adjusted monitor deadline missing")
 require("verify:setup" in download, "adjusted local release gate missing")
 require("2027年8月31日" in adjusted, "adjusted detail deadline missing")
-require("制度未確定" in adjusted, "adjusted policy wording missing")
+require("国がまだ示していない数字は、アプリに入れていません" in adjusted and "正式な判定はしません" in adjusted, "adjusted policy wording missing")
 require("無料モニター公開中｜2027年8月31日まで" in detail, "adjusted release status missing from product page")
 require("公開準備中" not in detail and "公開準備を進めています" not in detail, "stale adjusted release wording in product page")
 require("通常版は2027年3月31日まで、調整授業時数対応版は2027年8月31日まで" in overview, "monitor overview must distinguish deadlines")
