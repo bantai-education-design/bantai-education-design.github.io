@@ -304,6 +304,8 @@
     if (/B0HT3VVJY3|B0H95MJHBM/i.test(url)) return '担任の実務ハンドブック';
     if (/B0HT5QPSXY|B0HSC8S4XD/i.test(url)) return '言葉からわかるAI入門';
     if (/B0HVWVLB7R/i.test(url)) return 'フィギュアスケート完全ガイド';
+    if (/B0HVXLYC37/i.test(url)) return '駅伝完全ガイド';
+    if (/B0HX1QZFCH/i.test(url)) return '大相撲大全';
     if (/B0HVBWG8FM/i.test(url)) return '体操大全&観戦ガイド';
     if (url.includes('B0HLSZPLPQ')) {
       return '学校の時間割が変わる。';
