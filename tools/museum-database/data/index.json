@@ -1,0 +1,48 @@
+{
+  "updated_at": "2026-12-24",
+  "total_count": 100,
+  "verification_summary": {
+    "open_count": 95,
+    "renovation_count": 3,
+    "pending_count": 2
+  },
+  "categories": [
+    {
+      "name": "博物館・歴史・民俗",
+      "count": 20
+    },
+    {
+      "name": "美術館・工芸・書道・写真",
+      "count": 25
+    },
+    {
+      "name": "科学館・プラネタリウム",
+      "count": 15
+    },
+    {
+      "name": "動物園・水族館",
+      "count": 12
+    },
+    {
+      "name": "庭園・植物園・自然観察園",
+      "count": 14
+    },
+    {
+      "name": "工場見学・企業ミュージアム",
+      "count": 14
+    }
+  ],
+  "areas": [
+    {
+      "code": "tokyo",
+      "name": "東京都",
+      "region": "関東",
+      "count": 100,
+      "sub_areas": {
+        "東京23区": 76,
+        "多摩地域": 24
+      },
+      "list_path": "data/areas/tokyo/list.json"
+    }
+  ]
+}
