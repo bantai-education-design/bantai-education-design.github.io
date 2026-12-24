@@ -1,0 +1,23 @@
+/* /databases/ 上部の4択カード（数字を主役に、紺＋金の細線1本） */
+.db-choice{margin:34px 0 46px}
+.db-choice-title{margin:0 0 20px;font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(1.25rem,2.2vw,1.55rem);font-weight:700;letter-spacing:.06em;color:#142840}
+.db-choice-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.db-choice-card{display:flex;flex-direction:column;min-width:0;padding:30px 24px 24px;background:#fff;border:1px solid #d9dfe6;border-radius:14px;color:#142840;text-decoration:none;box-shadow:0 4px 16px rgba(20,40,64,.06);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.db-choice-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(20,40,64,.13);border-color:#b9c6d4}
+.db-choice-card:focus-visible{outline:3px solid #b48e49;outline-offset:4px}
+.db-choice-name{font-size:.86rem;font-weight:700;letter-spacing:.08em;color:#4b5f75}
+.db-choice-num{display:block;margin:14px 0 0;font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;color:#10263d}
+.db-choice-num b{font-size:clamp(2.6rem,4.4vw,3.6rem);font-weight:700;line-height:1;letter-spacing:.01em}
+.db-choice-num small{margin-left:6px;font-size:1rem;font-weight:700;color:#294d70}
+.db-choice-num::after{content:"";display:block;width:44px;height:1px;margin-top:16px;background:#b48e49}
+.db-choice-text{margin:14px 0 22px;font-size:.95rem;line-height:1.7;color:#33475c;overflow-wrap:anywhere}
+.db-choice-go{margin-top:auto;font-size:.92rem;font-weight:700;color:#145c89}
+.db-choice-card:hover .db-choice-go{text-decoration:underline}
+.db-choice-more{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin:20px 0 0;font-size:.88rem;color:#4b5f75}
+.db-choice-more a{color:#145c89;font-weight:700;text-decoration:none}
+.db-choice-more a:hover{text-decoration:underline}
+.db-choice-more a:focus-visible{outline:3px solid #b48e49;outline-offset:3px;border-radius:4px}
+@media(max-width:1023px){.db-choice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:599px){.db-choice{margin:24px 0 34px}.db-choice-grid{grid-template-columns:1fr;gap:14px}.db-choice-card{padding:24px 20px 20px}}
+@media(prefers-reduced-motion:reduce){.db-choice-card{transition:none}.db-choice-card:hover{transform:none}}
+.db-choice-num--word b{font-size:clamp(2.2rem,3.6vw,2.95rem);letter-spacing:.04em}
