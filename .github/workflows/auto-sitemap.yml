@@ -8,6 +8,7 @@ on:
       - 'columns/*/index.html'
       - 'scripts/update_sitemap_for_new_pages.py'
       - 'sitemap.xml'
+      - 'scripts/build_split_sitemaps.py'
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,18 +24,20 @@ jobs:
           fetch-depth: 0
       - name: Python syntax and smoke tests
         run: |
-          python3 -m py_compile scripts/update_sitemap_for_new_pages.py
+          python3 -m py_compile scripts/update_sitemap_for_new_pages.py scripts/build_split_sitemaps.py
           python3 -m unittest discover -s tests -p 'test_sitemap_auto.py'
       - name: Add newly published page URLs
         run: python3 scripts/update_sitemap_for_new_pages.py
+      - name: Build split sitemaps and the HTML site map
+        run: python3 scripts/build_split_sitemaps.py
       - name: Commit sitemap only when changed
         run: |
-          if git diff --quiet -- sitemap.xml; then
+          if git diff --quiet -- sitemap.xml sitemap-index.xml sitemaps site-map; then
             echo "サイトマップの変更なし"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- sitemap.xml
+          git add -- sitemap.xml sitemap-index.xml sitemaps site-map
           git commit -m "検索用サイトマップへ新しい公開ページを追加"
           git push
