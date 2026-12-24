@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="新宿御苑 園内3様式庭園・施設 概念配置図">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#233f6b"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#9c7224"/>
+    </marker>
+    <style>
+      .t-head { font-family: Noto Serif JP, Hiragino Mincho ProN, Yu Mincho, serif; font-weight: 700; }
+      .t-ui { font-family: Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="960" height="560" fill="#faf8f3"/>
+  <rect x="0.75" y="0.75" width="958.5" height="558.5" fill="none" stroke="#d7ccb8" stroke-width="1.5"/>
+
+  <rect x="0" y="0" width="960" height="66" fill="#132642"/>
+  <rect x="0" y="66" width="960" height="4" fill="#c9a66a"/>
+  <text class="t-head" x="28" y="42" font-size="22" fill="#ffffff">新宿御苑</text>
+  <rect x="699" y="19" width="233" height="30" rx="15" fill="#20385e" stroke="#c9a66a" stroke-width="1.2"/>
+  <text class="t-ui" x="815.5" y="38.5" text-anchor="middle" font-size="13" font-weight="700" fill="#f3e09f">園内3様式庭園・施設 概念配置図</text>
+
+  
+  <rect x="28" y="84" width="904" height="398" rx="12" fill="#e9f3e4" stroke="#5b8d47" stroke-width="1.3"/>
+  <g transform="translate(896,120)">
+    <circle r="19" fill="#ffffff" stroke="#d7ccb8" stroke-width="1.3"/>
+    <polygon points="0,-14 -4.5,0 4.5,0" fill="#132642"/>
+    <polygon points="0,14 -4.5,0 4.5,0" fill="#cfd6e2"/>
+    <text class="t-ui" x="0" y="-22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#132642">北</text>
+  </g>
+
+  <!-- 西・北西：母と子の森・新宿門 -->
+  <rect x="52" y="108" width="174" height="104" rx="8" fill="#d7ebd0" stroke="#5b8d47" stroke-width="1.6"/>
+  <text class="t-ui" x="139.0" y="148.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#264e1c">母と子の森</text>
+  <text class="t-ui" x="139.0" y="164.8" text-anchor="middle" font-size="10.4" fill="#4a5568">武蔵野の里山を模した</text>
+  <text class="t-ui" x="139.0" y="179.7" text-anchor="middle" font-size="10.4" fill="#4a5568">自然観察エリア</text>
+  <rect x="52" y="232" width="152" height="56" rx="8" fill="#fbf6e3" stroke="#c9a66a" stroke-width="2"/>
+  <text class="t-ui" x="128.0" y="256.2" text-anchor="middle" font-size="13" font-weight="700" fill="#694a0e">新宿門</text>
+  <text class="t-ui" x="128.0" y="271.8" text-anchor="middle" font-size="10" fill="#4a5568">主な入園門</text>
+  <rect x="52" y="310" width="174" height="62" rx="8" fill="#e9edf3" stroke="#61728a" stroke-width="1.6"/>
+  <text class="t-ui" x="139.0" y="336.8" text-anchor="middle" font-size="12" font-weight="700" fill="#132642">案内所・展示室</text>
+  <text class="t-ui" x="139.0" y="352.2" text-anchor="middle" font-size="10" fill="#4a5568">案内所・美術展示室</text>
+
+  <!-- 中央：風景式庭園 -->
+  <ellipse cx="436" cy="236" rx="176" ry="118" fill="#dcefd3" stroke="#5b8d47" stroke-width="1.8"/>
+  <text class="t-head" x="436" y="218" text-anchor="middle" font-size="16" fill="#28521e">イギリス風景式庭園</text>
+  <text class="t-ui" x="436" y="242" text-anchor="middle" font-size="11.2" fill="#3a6330">広大な芝生と巨樹の景観</text>
+  <rect x="348" y="268" width="176" height="46" rx="8" fill="#f8ead6" stroke="#b98544" stroke-width="1.6"/>
+  <text class="t-ui" x="436.0" y="286.9" text-anchor="middle" font-size="12" font-weight="700" fill="#6c4213">旧洋館御休所</text>
+  <text class="t-ui" x="436.0" y="302.2" text-anchor="middle" font-size="9.8" fill="#4a5568">歴史的建造物</text>
+
+  <!-- 南：日本庭園 -->
+  <path d="M 190 368 Q 350 344, 520 374 Q 560 400, 528 430 Q 380 456, 200 426 Q 160 400, 190 368 Z" fill="#cfe5f5" stroke="#5a90b8" stroke-width="1.8"/>
+  <text class="t-ui" x="360" y="394" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1c4f78">日本庭園（上の池・中の池・下の池）</text>
+  <text class="t-ui" x="360" y="414" text-anchor="middle" font-size="10.8" fill="#2a5d85">旧御凉亭・茶室（楽羽亭）</text>
+
+  <!-- 千駄ヶ谷門 -->
+  <rect x="286" y="434" width="148" height="38" rx="8" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1.8"/>
+  <text class="t-ui" x="360.0" y="448.9" text-anchor="middle" font-size="11.8" font-weight="700" fill="#694a0e">千駄ヶ谷門</text>
+  <text class="t-ui" x="360.0" y="463.9" text-anchor="middle" font-size="9.5" fill="#4a5568">南側入園門</text>
+
+  <!-- 東：整形式庭園 -->
+  <rect x="646" y="190" width="214" height="160" rx="8" fill="#f4e5ec" stroke="#964d6d" stroke-width="1.6"/>
+  <text class="t-ui" x="753.0" y="258.6" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6c2345">フランス式整形庭園</text>
+  <text class="t-ui" x="753.0" y="274.8" text-anchor="middle" font-size="10.6" fill="#4a5568">バラ花壇・プラタナス並木</text>
+  <text class="t-ui" x="753.0" y="289.9" text-anchor="middle" font-size="10.6" fill="#4a5568">左右対称の整然とした構成</text>
+
+  <!-- 北東：玉藻池・大温室・大木戸門 -->
+  <rect x="560" y="104" width="150" height="62" rx="8" fill="#cfe5f5" stroke="#5a90b8" stroke-width="1.6"/>
+  <text class="t-ui" x="635.0" y="131.1" text-anchor="middle" font-size="12.6" font-weight="700" fill="#1d4f78">玉藻池</text>
+  <text class="t-ui" x="635.0" y="146.6" text-anchor="middle" font-size="10" fill="#4a5568">江戸期の庭園遺構</text>
+  <rect x="728" y="104" width="132" height="62" rx="8" fill="#dcf0ed" stroke="#2f7d73" stroke-width="1.6"/>
+  <text class="t-ui" x="794.0" y="131.1" text-anchor="middle" font-size="12.6" font-weight="700" fill="#1e564e">大温室</text>
+  <text class="t-ui" x="794.0" y="146.6" text-anchor="middle" font-size="10" fill="#4a5568">熱帯低地の植物等</text>
+  <rect x="728" y="372" width="166" height="58" rx="8" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text class="t-ui" x="811.0" y="390.1" text-anchor="middle" font-size="12.2" font-weight="700" fill="#694a0e">大木戸門</text>
+  <text class="t-ui" x="811.0" y="405.1" text-anchor="middle" font-size="9.5" fill="#4a5568">※2026年12月工事</text>
+  <text class="t-ui" x="811.0" y="419.1" text-anchor="middle" font-size="9.5" fill="#4a5568">通行規制案内あり</text>
+
+  <rect x="52" y="444" width="216" height="28" rx="6" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1.2"/>
+  <text class="t-ui" x="64" y="462.2" font-size="11.2" fill="#5e430b">3つの門から各庭園へ回遊可</text>
+  
+
+  <line x1="28" y1="498" x2="932" y2="498" stroke="#d7ccb8" stroke-width="1"/>
+  <rect x="30" y="505" width="14" height="14" rx="3" fill="#dcefd3" stroke="#5b8d47" stroke-width="1.3"/><text x="50" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">風景式庭園・里山</text><rect x="171" y="505" width="14" height="14" rx="3" fill="#f4e5ec" stroke="#964d6d" stroke-width="1.3"/><text x="191" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">整形式庭園（バラ）</text><rect x="324" y="505" width="14" height="14" rx="3" fill="#cfe5f5" stroke="#5a90b8" stroke-width="1.3"/><text x="344" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">日本庭園・玉藻池</text><rect x="465" y="505" width="14" height="14" rx="3" fill="#dcf0ed" stroke="#2f7d73" stroke-width="1.3"/><text x="485" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">大温室</text><rect x="545" y="505" width="14" height="14" rx="3" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1.3"/><text x="565" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">入園門（3箇所）</text>
+
+  <rect x="1" y="528" width="958" height="31" fill="#efeae0"/>
+  <text class="t-ui" x="28" y="548" font-size="11.2" fill="#4f483b">※公式案内に基づく概念構成図です。最新・詳細な館内配置は公式フロアマップをご確認ください。</text>
+  <text class="t-ui" x="932" y="548" text-anchor="end" font-size="11" fill="#5e5648">出典：環境省・国民公園協会 新宿御苑マップ（確認：2026年12月24日）</text>
+</svg>

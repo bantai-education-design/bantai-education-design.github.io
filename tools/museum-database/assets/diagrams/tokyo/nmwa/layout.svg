@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="国立西洋美術館 本館・新館・企画展示館 構成図">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#233f6b"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#9c7224"/>
+    </marker>
+    <style>
+      .t-head { font-family: Noto Serif JP, Hiragino Mincho ProN, Yu Mincho, serif; font-weight: 700; }
+      .t-ui { font-family: Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="960" height="560" fill="#faf8f3"/>
+  <rect x="0.75" y="0.75" width="958.5" height="558.5" fill="none" stroke="#d7ccb8" stroke-width="1.5"/>
+
+  <rect x="0" y="0" width="960" height="66" fill="#132642"/>
+  <rect x="0" y="66" width="960" height="4" fill="#c9a66a"/>
+  <text class="t-head" x="28" y="42" font-size="22" fill="#ffffff">国立西洋美術館</text>
+  <rect x="707" y="19" width="225" height="30" rx="15" fill="#20385e" stroke="#c9a66a" stroke-width="1.2"/>
+  <text class="t-ui" x="819.5" y="38.5" text-anchor="middle" font-size="13" font-weight="700" fill="#f3e09f">本館・新館・企画展示館 構成図</text>
+
+  
+  <rect x="28" y="84" width="904" height="398" rx="12" fill="#f2f3f5" stroke="#d7ccb8" stroke-width="1.2"/>
+  <g transform="translate(894,122)">
+    <circle r="19" fill="#ffffff" stroke="#d7ccb8" stroke-width="1.3"/>
+    <polygon points="0,-14 -4.5,0 4.5,0" fill="#132642"/>
+    <polygon points="0,14 -4.5,0 4.5,0" fill="#cfd6e2"/>
+    <text class="t-ui" x="0" y="-22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#132642">北</text>
+  </g>
+
+  <!-- 前庭 -->
+  <rect x="52" y="378" width="856" height="86" rx="8" fill="#e1f0dc" stroke="#5b8d47" stroke-width="1.6"/>
+  <text class="t-ui" x="480.0" y="417.6" text-anchor="middle" font-size="15" font-weight="700" fill="#2c5420">前庭（屋外彫刻展示・無料エリア）</text>
+  <text class="t-ui" x="480.0" y="434.3" text-anchor="middle" font-size="11.2" fill="#4a5568">ロダンの彫刻作品群などを屋外鑑賞／前庭地下に企画展示館の展示室を配置</text>
+
+  <!-- 企画展示館（地下） -->
+  <rect x="52" y="232" width="224" height="128" rx="8" fill="#e3eef8" stroke="#3b6fa0" stroke-width="1.6"/>
+  <rect x="60" y="239" width="60.0" height="20" rx="10" fill="#3b6fa0"/>
+  <text class="t-ui" x="90.0" y="253" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">特別展棟</text>
+  <text class="t-ui" x="164.0" y="277.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#19436e">企画展示館</text>
+  <text class="t-ui" x="164.0" y="293.5" text-anchor="middle" font-size="11" fill="#4a5568">前庭地下の企画展示室と</text>
+  <text class="t-ui" x="164.0" y="309.0" text-anchor="middle" font-size="11" fill="#4a5568">本館西側の地上棟で構成</text>
+  <text class="t-ui" x="164.0" y="324.5" text-anchor="middle" font-size="11" fill="#4a5568">大規模な特別展などを開催</text>
+
+  <!-- 本館 -->
+  <rect x="306" y="130" width="300" height="222" rx="8" fill="#f8ead6" stroke="#b98544" stroke-width="1.6"/>
+  <rect x="314" y="137" width="106.0" height="20" rx="10" fill="#9c6b2d"/>
+  <text class="t-ui" x="367.0" y="151" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">歴史建築・常設展</text>
+  <text class="t-ui" x="456.0" y="206.2" text-anchor="middle" font-size="15" font-weight="700" fill="#6c4213">本館（世界文化遺産・1959年）</text>
+  <text class="t-ui" x="456.0" y="222.9" text-anchor="middle" font-size="11.2" fill="#4a5568">設計：ル・コルビュジエ</text>
+  <text class="t-ui" x="456.0" y="238.6" text-anchor="middle" font-size="11.2" fill="#4a5568">1階：彫刻と中庭を囲む吹抜け</text>
+  <text class="t-ui" x="456.0" y="254.3" text-anchor="middle" font-size="11.2" fill="#4a5568">（19世紀ホール）</text>
+  <text class="t-ui" x="456.0" y="270.0" text-anchor="middle" font-size="11.2" fill="#4a5568">2階：14〜18世紀の絵画など</text>
+  <text class="t-ui" x="456.0" y="285.7" text-anchor="middle" font-size="11.2" fill="#4a5568">（無限成長美術館の発想）</text>
+
+  <!-- 新館 -->
+  <rect x="636" y="130" width="240" height="222" rx="8" fill="#f4e5ec" stroke="#964d6d" stroke-width="1.6"/>
+  <rect x="644" y="137" width="106.0" height="20" rx="10" fill="#964d6d"/>
+  <text class="t-ui" x="697.0" y="151" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">近現代美術・版画</text>
+  <text class="t-ui" x="756.0" y="206.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#6c2345">新館（1979年増築）</text>
+  <text class="t-ui" x="756.0" y="222.7" text-anchor="middle" font-size="11.2" fill="#4a5568">中庭を囲む正方形の平面</text>
+  <text class="t-ui" x="756.0" y="238.4" text-anchor="middle" font-size="11.2" fill="#4a5568">松方コレクションを中心に</text>
+  <text class="t-ui" x="756.0" y="254.1" text-anchor="middle" font-size="11.2" fill="#4a5568">19〜20世紀の美術を展示</text>
+  <text class="t-ui" x="756.0" y="269.8" text-anchor="middle" font-size="11.2" fill="#4a5568">版画・素描・小企画展示室を</text>
+  <text class="t-ui" x="756.0" y="285.5" text-anchor="middle" font-size="11.2" fill="#4a5568">含む多彩な常設構成</text>
+
+  <!-- 接続通路・自由空間 -->
+  <line x1="606" y1="240" x2="636" y2="240" stroke="#233f6b" stroke-width="2.4" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <line x1="276" y1="296" x2="306" y2="296" stroke="#233f6b" stroke-width="2.2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <line x1="456" y1="378" x2="456" y2="352" stroke="#9c7224" stroke-width="2.4" marker-end="url(#arrowGold)"/>
+
+  <!-- 自由エリア帯 -->
+  <rect x="306" y="102" width="570" height="22" rx="4" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1"/>
+  <text class="t-ui" x="591.0" y="117.3" text-anchor="middle" font-size="10.6" font-weight="700" fill="#66480d">自由利用エリア（本館ロビー・19世紀ホール・喫茶・売店）</text>
+
+  <!-- 入口ラベル -->
+  <text class="t-ui" x="480" y="369" text-anchor="middle" font-size="11" font-weight="700" fill="#6b4a0d">入口</text>
+  <text class="t-ui" x="621" y="228" text-anchor="middle" font-size="10.2" fill="#233f6b">連絡</text>
+  <text class="t-ui" x="291" y="284" text-anchor="middle" font-size="10.2" fill="#233f6b">連絡</text>
+  
+
+  <line x1="28" y1="498" x2="932" y2="498" stroke="#d7ccb8" stroke-width="1"/>
+  <rect x="30" y="505" width="14" height="14" rx="3" fill="#f8ead6" stroke="#b98544" stroke-width="1.3"/><text x="50" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">本館（世界文化遺産）</text><rect x="196" y="505" width="14" height="14" rx="3" fill="#f4e5ec" stroke="#964d6d" stroke-width="1.3"/><text x="216" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">新館（19〜20世紀）</text><rect x="354" y="505" width="14" height="14" rx="3" fill="#e3eef8" stroke="#3b6fa0" stroke-width="1.3"/><text x="374" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">企画展示館</text><rect x="459" y="505" width="14" height="14" rx="3" fill="#e1f0dc" stroke="#5b8d47" stroke-width="1.3"/><text x="479" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">前庭（屋外彫刻）</text><rect x="600" y="505" width="14" height="14" rx="3" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1.3"/><text x="620" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">自由利用エリア</text>
+
+  <rect x="1" y="528" width="958" height="31" fill="#efeae0"/>
+  <text class="t-ui" x="28" y="548" font-size="11.2" fill="#4f483b">※公式案内に基づく概念構成図です。最新・詳細な館内配置は公式フロアマップをご確認ください。</text>
+  <text class="t-ui" x="932" y="548" text-anchor="end" font-size="11" fill="#5e5648">出典：国立西洋美術館 公式フロアプラン（確認：2026年12月24日）</text>
+</svg>

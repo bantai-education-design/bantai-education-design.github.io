@@ -27,6 +27,7 @@
       fee_band: new Set(),
       style: new Set(),
       companion: new Set(),
+      media: new Set(),
       scale: new Set(),
       operator: new Set(),
       subject: new Set()
@@ -35,12 +36,16 @@
     detailCache: new Map(),
     currentDetailId: null,
     lastTriggerEl: null,
+    lightboxItems: [],
+    lightboxIndex: 0,
+    lightboxTriggerEl: null,
     bundleLoadPromise: null
   };
 
   const els = {
     headerTotalCount: document.getElementById("headerTotalCount"),
     headerVerifiedBadge: document.getElementById("headerVerifiedBadge"),
+    headerMediaBadge: document.getElementById("headerMediaBadge"),
     totalCount: document.getElementById("totalCount"),
     matchedCount: document.getElementById("matchedCount"),
     updatedAt: document.getElementById("updatedAt"),
@@ -62,7 +67,15 @@
     modalBody: document.getElementById("modalBody"),
     closeModalBtn: document.getElementById("closeModalBtn"),
     closeModalFooterBtn: document.getElementById("closeModalFooterBtn"),
-    copyLinkBtn: document.getElementById("copyLinkBtn")
+    copyLinkBtn: document.getElementById("copyLinkBtn"),
+    mediaLightbox: document.getElementById("mediaLightbox"),
+    lightboxCounter: document.getElementById("lightboxCounter"),
+    lightboxCloseBtn: document.getElementById("lightboxCloseBtn"),
+    lightboxPrevBtn: document.getElementById("lightboxPrevBtn"),
+    lightboxNextBtn: document.getElementById("lightboxNextBtn"),
+    lightboxImg: document.getElementById("lightboxImg"),
+    lightboxCaption: document.getElementById("lightboxCaption"),
+    lightboxCredit: document.getElementById("lightboxCredit")
   };
 
   function normalizeForSearch(text) {
@@ -85,9 +98,14 @@
     return /^https?:\/\/[^\s<>"{}|\\^`]+$/i.test(url.trim());
   }
 
-  function isSafePhotoPath(path) {
-    if (typeof path !== "string") return false;
-    return /^assets\/images\/[a-z0-9/_-]+\.(?:webp|png|jpe?g)$/i.test(path.trim());
+  function isSafeMediaUrl(url) {
+    if (typeof url !== "string") return false;
+    const trimmed = url.trim();
+    if (!trimmed || trimmed.includes("..")) return false;
+    if (/^assets\/(?:images|diagrams)\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|svg)$/i.test(trimmed)) {
+      return true;
+    }
+    return /^https:\/\/(?:upload|thumb)\.wikimedia\.org\/wikipedia\/commons\/[^\s<>"{}|\\^`]+$/i.test(trimmed);
   }
 
   function statusClass(status) {
@@ -280,6 +298,12 @@
       if (!(item.companion_tags || []).some((t) => state.checks.companion.has(t))) return false;
     }
 
+    if (state.checks.media.size > 0) {
+      const okDiag = state.checks.media.has("構成図・配置図あり") && (item.diagram_count || 0) > 0;
+      const okPhoto = state.checks.media.has("写真あり") && (item.photo_count || 0) > 0;
+      if (!okDiag && !okPhoto) return false;
+    }
+
     if (state.checks.scale.size > 0) {
       if (!state.checks.scale.has(item.scale_level)) return false;
     }
@@ -365,17 +389,40 @@
 
   function buildCard(item) {
     const meta = CATEGORY_META[item.category] || { color: "#172b4d", icon: "📍", short: item.category };
-    const hasPhoto = Boolean(item.thumbnail && isSafePhotoPath(item.thumbnail));
+    const hasPhoto = Boolean(item.thumbnail && isSafeMediaUrl(item.thumbnail));
 
     const article = document.createElement("article");
     article.className = "mdb-card";
 
     const visual = document.createElement("div");
     visual.className = "mdb-card-visual" + (hasPhoto ? " has-photo" : "");
+    visual.style.background = `linear-gradient(135deg, ${meta.color} 0%, #0f1e36 100%)`;
+
+    const addFallbackIcon = () => {
+      if (visual.querySelector(".mdb-visual-icon")) return;
+      const iconEl = document.createElement("div");
+      iconEl.className = "mdb-visual-icon";
+      iconEl.setAttribute("aria-hidden", "true");
+      iconEl.textContent = meta.icon;
+      const bottomEl = visual.querySelector(".mdb-visual-bottom");
+      if (bottomEl) visual.insertBefore(iconEl, bottomEl);
+      else visual.appendChild(iconEl);
+    };
+
     if (hasPhoto) {
-      visual.style.backgroundImage = `url("${item.thumbnail}")`;
-    } else {
-      visual.style.background = `linear-gradient(135deg, ${meta.color} 0%, #0f1e36 100%)`;
+      const img = document.createElement("img");
+      img.className = "mdb-card-photo-img";
+      img.loading = "lazy";
+      img.decoding = "async";
+      img.referrerPolicy = "no-referrer";
+      img.src = item.thumbnail;
+      img.alt = item.thumbnail_alt || item.name;
+      img.addEventListener("error", () => {
+        img.remove();
+        visual.classList.remove("has-photo");
+        addFallbackIcon();
+      });
+      visual.appendChild(img);
     }
 
     const top = document.createElement("div");
@@ -389,24 +436,39 @@
     top.append(catPill, areaPill);
     visual.appendChild(top);
 
-    if (!hasPhoto) {
-      const iconEl = document.createElement("div");
-      iconEl.className = "mdb-visual-icon";
-      iconEl.setAttribute("aria-hidden", "true");
-      iconEl.textContent = meta.icon;
-      visual.appendChild(iconEl);
-    }
-
     const bottom = document.createElement("div");
     bottom.className = "mdb-visual-bottom";
+    const bottomLeft = document.createElement("div");
+    bottomLeft.className = "mdb-visual-bottom-left";
     const opPill = document.createElement("span");
     opPill.className = "mdb-op-pill";
     opPill.textContent = item.operator_type || "";
     const groupPill = document.createElement("span");
     groupPill.className = "mdb-op-pill";
     groupPill.textContent = item.area_group || "";
-    bottom.append(opPill, groupPill);
+    bottomLeft.append(opPill, groupPill);
+
+    const bottomRight = document.createElement("div");
+    bottomRight.className = "mdb-visual-bottom-right";
+    if ((item.photo_count || 0) > 0) {
+      const photoPill = document.createElement("span");
+      photoPill.className = "mdb-media-pill";
+      photoPill.textContent = `📷 ${item.photo_count}枚`;
+      bottomRight.appendChild(photoPill);
+    }
+    if ((item.diagram_count || 0) > 0) {
+      const diagPill = document.createElement("span");
+      diagPill.className = "mdb-media-pill diagram";
+      diagPill.textContent = "📐 構成図";
+      bottomRight.appendChild(diagPill);
+    }
+
+    bottom.append(bottomLeft, bottomRight);
     visual.appendChild(bottom);
+
+    if (!hasPhoto) {
+      addFallbackIcon();
+    }
 
     const body = document.createElement("div");
     body.className = "mdb-card-body";
@@ -533,23 +595,299 @@
 
     els.modalBody.textContent = "";
 
-    // Photo section (only if valid self-taken/permitted WebP exists)
-    if (detail.photos && detail.photos.main && detail.photos.main.src && isSafePhotoPath(detail.photos.main.src)) {
-      const photoSec = createModalSection("施設写真");
-      photoSec.classList.add("mdb-modal-photo-box");
-      const img = document.createElement("img");
-      img.src = detail.photos.main.src;
-      img.alt = detail.photos.main.alt || detail.basic.name;
-      photoSec.appendChild(img);
-      if (detail.photos.main.caption) {
-        const cap = document.createElement("p");
-        cap.style.margin = "8px 0 0";
-        cap.style.fontSize = "0.86rem";
-        cap.style.color = "#4c596d";
-        cap.textContent = detail.photos.main.caption;
-        photoSec.appendChild(cap);
+    const ASPECT_ORDER = [
+      "外観・建築",
+      "館内・展示空間",
+      "展示・見どころ",
+      "庭園・周辺・季節",
+      "体験・設備・案内"
+    ];
+
+    function appendCreditLinks(container, item) {
+      container.textContent = "";
+      if (item.credit) {
+        container.appendChild(document.createTextNode(item.credit));
       }
+      if (item.license_url && isSafeHttpUrl(item.license_url)) {
+        const licA = document.createElement("a");
+        licA.href = item.license_url;
+        licA.target = "_blank";
+        licA.rel = "noopener noreferrer";
+        licA.textContent = "ライセンス ↗";
+        container.appendChild(licA);
+      }
+      if (item.source_url && isSafeHttpUrl(item.source_url)) {
+        const srcA = document.createElement("a");
+        srcA.href = item.source_url;
+        srcA.target = "_blank";
+        srcA.rel = "noopener noreferrer";
+        srcA.textContent = "Wikimedia Commons ↗";
+        container.appendChild(srcA);
+      }
+    }
+
+    // Multi-aspect Photo Gallery
+    const rawPhotos = [];
+    if (detail.photos && detail.photos.main && detail.photos.main.src) {
+      rawPhotos.push(detail.photos.main);
+    }
+    if (detail.photos && Array.isArray(detail.photos.gallery)) {
+      rawPhotos.push(...detail.photos.gallery);
+    }
+    const validPhotos = rawPhotos.filter((p) => p && isSafeMediaUrl(p.src));
+
+    if (validPhotos.length > 0) {
+      const photoSec = createModalSection(`施設写真（全${validPhotos.length}枚）`);
+      photoSec.classList.add("mdb-modal-photo-box");
+
+      const aspectCounts = new Map();
+      for (const p of validPhotos) {
+        const asp = p.aspect || "展示・見どころ";
+        aspectCounts.set(asp, (aspectCounts.get(asp) || 0) + 1);
+      }
+      const presentAspects = ASPECT_ORDER.filter((a) => aspectCounts.has(a));
+      for (const a of aspectCounts.keys()) {
+        if (!presentAspects.includes(a)) presentAspects.push(a);
+      }
+
+      let activeAspect = "all";
+      let filteredPhotos = [...validPhotos];
+      let activeIndex = 0;
+
+      const aspectBar = document.createElement("div");
+      aspectBar.className = "mdb-gallery-aspect-bar";
+      aspectBar.setAttribute("role", "group");
+      aspectBar.setAttribute("aria-label", "写真の観点フィルタ");
+
+      const stage = document.createElement("div");
+      stage.className = "mdb-gallery-stage";
+      const mainBtn = document.createElement("button");
+      mainBtn.type = "button";
+      mainBtn.className = "mdb-gallery-main-btn";
+      mainBtn.setAttribute("aria-label", "写真を拡大表示");
+      const stageImg = document.createElement("img");
+      stageImg.referrerPolicy = "no-referrer";
+      stageImg.decoding = "async";
+      mainBtn.appendChild(stageImg);
+      const aspBadge = document.createElement("span");
+      aspBadge.className = "mdb-gallery-aspect-badge";
+      const zoomHint = document.createElement("span");
+      zoomHint.className = "mdb-gallery-zoom-hint";
+      zoomHint.textContent = "クリックで拡大";
+      stage.append(mainBtn, aspBadge, zoomHint);
+
+      const metaDiv = document.createElement("div");
+      metaDiv.className = "mdb-gallery-meta";
+      const capEl = document.createElement("span");
+      const creditEl = document.createElement("span");
+      creditEl.className = "mdb-gallery-credit";
+      metaDiv.append(capEl, creditEl);
+
+      const thumbRail = document.createElement("div");
+      thumbRail.className = "mdb-gallery-thumbs";
+
+      const updateGalleryStage = () => {
+        const current = filteredPhotos[activeIndex] || filteredPhotos[0];
+        if (!current) return;
+        stageImg.src = current.src;
+        stageImg.alt = current.alt || detail.basic.name;
+        aspBadge.textContent = current.aspect || "写真";
+        capEl.textContent = current.caption || detail.basic.name;
+        appendCreditLinks(creditEl, current);
+
+        thumbRail.querySelectorAll(".mdb-thumb-btn").forEach((tb, idx) => {
+          tb.classList.toggle("active", idx === activeIndex);
+          tb.setAttribute("aria-current", idx === activeIndex ? "true" : "false");
+        });
+      };
+
+      const renderThumbRail = () => {
+        thumbRail.textContent = "";
+        if (filteredPhotos.length <= 1) {
+          thumbRail.hidden = true;
+          return;
+        }
+        thumbRail.hidden = false;
+        filteredPhotos.forEach((p, idx) => {
+          const tb = document.createElement("button");
+          tb.type = "button";
+          tb.className = "mdb-thumb-btn" + (idx === activeIndex ? " active" : "");
+          tb.setAttribute("aria-label", `${p.aspect || "写真"} ${idx + 1}枚目を表示`);
+          const tImg = document.createElement("img");
+          tImg.loading = "lazy";
+          tImg.decoding = "async";
+          tImg.referrerPolicy = "no-referrer";
+          tImg.src = p.thumb_src && isSafeMediaUrl(p.thumb_src) ? p.thumb_src : p.src;
+          tImg.alt = p.alt || detail.basic.name;
+          const tTag = document.createElement("span");
+          tTag.className = "mdb-thumb-tag";
+          tTag.textContent = p.aspect || "写真";
+          tb.append(tImg, tTag);
+          tb.addEventListener("click", () => {
+            activeIndex = idx;
+            updateGalleryStage();
+          });
+          thumbRail.appendChild(tb);
+        });
+      };
+
+      const renderAspectButtons = () => {
+        aspectBar.textContent = "";
+        if (presentAspects.length <= 1) {
+          aspectBar.hidden = true;
+          return;
+        }
+        aspectBar.hidden = false;
+        const defs = [
+          { key: "all", label: `すべて (${validPhotos.length})` },
+          ...presentAspects.map((a) => ({ key: a, label: `${a} (${aspectCounts.get(a)})` }))
+        ];
+        for (const d of defs) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "mdb-aspect-btn" + (activeAspect === d.key ? " active" : "");
+          btn.setAttribute("aria-pressed", activeAspect === d.key ? "true" : "false");
+          btn.textContent = d.label;
+          btn.addEventListener("click", () => {
+            activeAspect = d.key;
+            filteredPhotos =
+              d.key === "all"
+                ? [...validPhotos]
+                : validPhotos.filter((p) => (p.aspect || "展示・見どころ") === d.key);
+            activeIndex = 0;
+            renderAspectButtons();
+            renderThumbRail();
+            updateGalleryStage();
+          });
+          aspectBar.appendChild(btn);
+        }
+      };
+
+      mainBtn.addEventListener("click", () => {
+        const lbItems = filteredPhotos.map((p) => ({
+          src: p.src,
+          alt: p.alt || detail.basic.name,
+          caption: p.caption || detail.basic.name,
+          credit: p.credit || "",
+          license_url: p.license_url || "",
+          source_url: p.source_url || "",
+          isDiagram: false
+        }));
+        openLightbox(lbItems, activeIndex, mainBtn);
+      });
+
+      renderAspectButtons();
+      renderThumbRail();
+      updateGalleryStage();
+      photoSec.append(aspectBar, stage, metaDiv, thumbRail);
       els.modalBody.appendChild(photoSec);
+    }
+
+    // Pure-Japanese SVG Diagram & Floor Guide section
+    const validDiagrams = (Array.isArray(detail.diagrams) ? detail.diagrams : []).filter(
+      (d) => d && isSafeMediaUrl(d.src)
+    );
+    const floorGuide = detail.floor_guide && typeof detail.floor_guide === "object" ? detail.floor_guide : null;
+    if (validDiagrams.length > 0 || floorGuide) {
+      const diagSec = createModalSection("館内構成図・配置図・エリア案内");
+
+      validDiagrams.forEach((diag, idx) => {
+        const card = document.createElement("div");
+        card.className = "mdb-diagram-card";
+        if (idx > 0) card.style.marginTop = "12px";
+
+        const diagBtn = document.createElement("button");
+        diagBtn.type = "button";
+        diagBtn.className = "mdb-diagram-btn";
+        diagBtn.setAttribute("aria-label", `${diag.title || "構成図"}を拡大表示`);
+        const dImg = document.createElement("img");
+        dImg.className = "mdb-diagram-img";
+        dImg.src = diag.src;
+        dImg.alt = diag.alt || `${detail.basic.name}の構成図`;
+        diagBtn.appendChild(dImg);
+
+        const openDiagLb = (trigger) => {
+          openLightbox(
+            [
+              {
+                src: diag.src,
+                alt: diag.alt || `${detail.basic.name}の構成図`,
+                caption: `${diag.title || "概念構成図"}：${diag.caption || ""}`,
+                credit: diag.credit || "Ban.Tai Education Design 作成",
+                license_url: "",
+                source_url: diag.official_map_url || "",
+                source_label: "公式フロアマップ ↗",
+                isDiagram: true
+              }
+            ],
+            0,
+            trigger
+          );
+        };
+        diagBtn.addEventListener("click", () => openDiagLb(diagBtn));
+        card.appendChild(diagBtn);
+
+        if (diag.caption) {
+          const cap = document.createElement("p");
+          cap.className = "mdb-diagram-caption";
+          cap.textContent = diag.caption;
+          card.appendChild(cap);
+        }
+
+        const actions = document.createElement("div");
+        actions.className = "mdb-diagram-actions";
+        const expandBtn = document.createElement("button");
+        expandBtn.type = "button";
+        expandBtn.className = "mdb-secondary-btn";
+        expandBtn.textContent = "図版を拡大表示";
+        expandBtn.addEventListener("click", () => openDiagLb(expandBtn));
+        actions.appendChild(expandBtn);
+
+        const officialMapUrl = diag.official_map_url || (floorGuide && floorGuide.official_map_url);
+        if (officialMapUrl && isSafeHttpUrl(officialMapUrl)) {
+          const mapLink = document.createElement("a");
+          mapLink.className = "mdb-primary-btn";
+          mapLink.href = officialMapUrl;
+          mapLink.target = "_blank";
+          mapLink.rel = "noopener noreferrer";
+          mapLink.textContent = "公式フロアマップを見る ↗";
+          actions.appendChild(mapLink);
+        }
+        card.appendChild(actions);
+        diagSec.appendChild(card);
+      });
+
+      if (floorGuide) {
+        if (floorGuide.summary) {
+          const sumP = document.createElement("p");
+          sumP.style.margin = "12px 0 0";
+          sumP.style.fontSize = "0.9rem";
+          sumP.style.lineHeight = "1.65";
+          sumP.textContent = floorGuide.summary;
+          diagSec.appendChild(sumP);
+        }
+        if (Array.isArray(floorGuide.zones) && floorGuide.zones.length > 0) {
+          const zDl = document.createElement("dl");
+          zDl.className = "mdb-zone-dl";
+          for (const z of floorGuide.zones) {
+            if (z && z.name) {
+              appendDlRow(zDl, z.name, z.detail || "");
+            }
+          }
+          diagSec.appendChild(zDl);
+        }
+        if (floorGuide.notes || floorGuide.verified_at) {
+          const noteP = document.createElement("p");
+          noteP.className = "mdb-diagram-note";
+          const noteTxt = floorGuide.notes || "最新の館内配置は公式フロアマップをご確認ください。";
+          noteP.textContent = floorGuide.verified_at
+            ? `${noteTxt}（確認日：${floorGuide.verified_at}）`
+            : noteTxt;
+          diagSec.appendChild(noteP);
+        }
+      }
+
+      els.modalBody.appendChild(diagSec);
     }
 
     // Features section
@@ -885,7 +1223,36 @@
     els.detailModal.addEventListener("click", (e) => {
       if (e.target === els.detailModal) closeDetailModal();
     });
+
+    if (els.lightboxCloseBtn) {
+      els.lightboxCloseBtn.addEventListener("click", closeLightbox);
+    }
+    if (els.lightboxPrevBtn) {
+      els.lightboxPrevBtn.addEventListener("click", () => stepLightbox(-1));
+    }
+    if (els.lightboxNextBtn) {
+      els.lightboxNextBtn.addEventListener("click", () => stepLightbox(1));
+    }
+    if (els.mediaLightbox) {
+      els.mediaLightbox.addEventListener("click", (e) => {
+        if (e.target === els.mediaLightbox) closeLightbox();
+      });
+    }
+
     document.addEventListener("keydown", (e) => {
+      if (els.mediaLightbox && !els.mediaLightbox.hidden) {
+        if (e.key === "Escape") {
+          e.preventDefault();
+          closeLightbox();
+        } else if (e.key === "ArrowLeft" && state.lightboxItems.length > 1) {
+          e.preventDefault();
+          stepLightbox(-1);
+        } else if (e.key === "ArrowRight" && state.lightboxItems.length > 1) {
+          e.preventDefault();
+          stepLightbox(1);
+        }
+        return;
+      }
       if (e.key === "Escape" && !els.detailModal.hidden) {
         closeDetailModal();
       }
@@ -916,16 +1283,91 @@
     });
   }
 
+  function renderLightboxItem() {
+    if (!els.mediaLightbox || state.lightboxItems.length === 0) return;
+    const item = state.lightboxItems[state.lightboxIndex];
+    if (!item || !isSafeMediaUrl(item.src)) return;
+
+    els.lightboxCounter.textContent = `${state.lightboxIndex + 1} / ${state.lightboxItems.length}`;
+    const multi = state.lightboxItems.length > 1;
+    els.lightboxPrevBtn.hidden = !multi;
+    els.lightboxNextBtn.hidden = !multi;
+
+    els.lightboxImg.referrerPolicy = "no-referrer";
+    els.lightboxImg.src = item.src;
+    els.lightboxImg.alt = item.alt || "";
+    els.lightboxImg.classList.toggle("is-diagram", Boolean(item.isDiagram));
+    els.lightboxCaption.textContent = item.caption || "";
+
+    els.lightboxCredit.textContent = "";
+    if (item.credit) {
+      els.lightboxCredit.appendChild(document.createTextNode(item.credit));
+    }
+    if (item.license_url && isSafeHttpUrl(item.license_url)) {
+      const licA = document.createElement("a");
+      licA.href = item.license_url;
+      licA.target = "_blank";
+      licA.rel = "noopener noreferrer";
+      licA.textContent = "ライセンス ↗";
+      els.lightboxCredit.appendChild(licA);
+    }
+    if (item.source_url && isSafeHttpUrl(item.source_url)) {
+      const srcA = document.createElement("a");
+      srcA.href = item.source_url;
+      srcA.target = "_blank";
+      srcA.rel = "noopener noreferrer";
+      srcA.textContent = item.source_label || "Wikimedia Commons ↗";
+      els.lightboxCredit.appendChild(srcA);
+    }
+  }
+
+  function openLightbox(items, startIndex, triggerEl) {
+    if (!els.mediaLightbox || !Array.isArray(items) || items.length === 0) return;
+    const safeItems = items.filter((it) => it && isSafeMediaUrl(it.src));
+    if (safeItems.length === 0) return;
+    state.lightboxItems = safeItems;
+    state.lightboxIndex = Math.max(0, Math.min(startIndex || 0, safeItems.length - 1));
+    state.lightboxTriggerEl = triggerEl || null;
+    renderLightboxItem();
+    els.mediaLightbox.hidden = false;
+    els.lightboxCloseBtn.focus();
+  }
+
+  function stepLightbox(delta) {
+    const len = state.lightboxItems.length;
+    if (len <= 1) return;
+    state.lightboxIndex = (state.lightboxIndex + delta + len) % len;
+    renderLightboxItem();
+  }
+
+  function closeLightbox() {
+    if (!els.mediaLightbox) return;
+    els.mediaLightbox.hidden = true;
+    els.lightboxImg.src = "";
+    state.lightboxItems = [];
+    state.lightboxIndex = 0;
+    if (state.lightboxTriggerEl && typeof state.lightboxTriggerEl.focus === "function") {
+      state.lightboxTriggerEl.focus();
+      state.lightboxTriggerEl = null;
+    }
+  }
+
   function updateHeaderSummary(listData) {
     const summary = listData.verification_summary;
-    if (!els.headerVerifiedBadge) return;
-    if (!summary) {
-      els.headerVerifiedBadge.textContent = "東京都100施設収録";
-      return;
+    if (els.headerVerifiedBadge) {
+      if (!summary) {
+        els.headerVerifiedBadge.textContent = "東京都100施設収録";
+      } else {
+        const verified = (summary.open_count || 0) + (summary.renovation_count || 0);
+        els.headerVerifiedBadge.textContent =
+          `一次確認済 ${verified}件（公開中 ${summary.open_count || 0}・休館/改修 ${summary.renovation_count || 0}・確認待ち ${summary.pending_count || 0}）`;
+      }
     }
-    const verified = (summary.open_count || 0) + (summary.renovation_count || 0);
-    els.headerVerifiedBadge.textContent =
-      `一次確認済 ${verified}件（公開中 ${summary.open_count || 0}・休館/改修 ${summary.renovation_count || 0}・確認待ち ${summary.pending_count || 0}）`;
+    const ms = listData.media_summary;
+    if (els.headerMediaBadge && ms) {
+      els.headerMediaBadge.textContent =
+        `写真収録 ${ms.facilities_with_photos || 0}施設（${ms.total_photos || 0}枚）・構成図 ${ms.facilities_with_diagrams || 0}施設`;
+    }
   }
 
   async function init() {
