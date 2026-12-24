@@ -202,6 +202,7 @@
       else if (
         href.includes('/tools/school-database/') ||
         href.includes('/tools/university-database/') ||
+        href.includes('/tools/museum-database/') ||
         href.includes('/databases/')
       ) {
         let dbName = 'データベースポータル';
@@ -211,6 +212,8 @@
           dbName = '全国学校データベース';
         } else if (href.includes('/tools/university-database/')) {
           dbName = '大学データベース';
+        } else if (href.includes('/tools/museum-database/')) {
+          dbName = '博物館・美術館総合データベース';
         }
 
         element.addEventListener('click', () => {

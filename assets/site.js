@@ -231,6 +231,9 @@
   } else if (path.startsWith("/tools/university-database/")) {
     addCrumb("DB・情報検索", "/databases/");
     addCrumb(path === "/tools/university-database/" ? "全国大学DB" : pageTitle || "全国大学DB", null);
+  } else if (path.startsWith("/tools/museum-database/")) {
+    addCrumb("DB・情報検索", "/databases/");
+    addCrumb(path === "/tools/museum-database/" ? "博物館・美術館DB" : pageTitle || "博物館・美術館DB", null);
   } else if (path.startsWith("/resources/textbook-plans/")) {
     addCrumb("DB・情報検索", "/databases/");
     addCrumb(pageTitle || "教科書会社DB", null);
@@ -300,20 +303,96 @@
     "M19 2v5m-2.5-2.5h5M4 16v4m-2-2h4"
   ]
 ];
+  const dbItems = [
+    ["/tools/museum-database/", "🏛️ 博物館・美術館DB", "東京都100施設（動物園・庭園・工場見学含む）"],
+    ["/tools/school-database/", "🏫 全国学校DB", "全国47都道府県・41,000+校"],
+    ["/tools/university-database/", "🎓 全国大学DB", "関東272校・全国横断検索"],
+    ["/resources/textbook-plans/", "📚 教科書会社DB", "主要20+社の年間指導計画"],
+    ["/tools/school-database/analytics/", "📊 教育・地域統計DB", "47都道府県の公式統計比較"]
+  ];
+  const extraItems = [
+    ["/kisetsu-card/", "🎁 季節のイベントカード"],
+    ["/contact/", "サポート・お問い合わせ"]
+  ];
   const path = location.pathname.replace(/index\.html$/, '');
   const section = /^\/(tools|resources)\//.test(path) ? '/databases/' :
     items.find(([url]) => url !== '/' && path.startsWith(url))?.[0] || path;
+  const normLocalPath = (el) => {
+    const raw = el.getAttribute('href') || '';
+    if (!raw || raw.startsWith('#')) return null;
+    try {
+      const u = new URL(raw, location.origin);
+      if (u.origin !== location.origin || u.hash) return null;
+      return u.pathname.replace(/index\.html$/, '');
+    } catch (e) {
+      return null;
+    }
+  };
+  const dedupePaths = new Set([
+    ...items.map(([href]) => href),
+    ...dbItems.map(([href]) => href),
+    ...extraItems.map(([href]) => href)
+  ]);
+  function makeHeading(text, isSub) {
+    const p = document.createElement('p');
+    p.className = 'bt-menu-heading' + (isSub ? ' bt-menu-heading--sub' : '');
+    p.textContent = text;
+    return p;
+  }
   function mount() {
     if (bar.classList.contains('bt-bar')) return;
     const existing = Array.from(menu.children);
+    const takeExisting = (href) => {
+      const match = existing.find(a => normLocalPath(a) === href && !a.classList.contains('mini'));
+      if (match) existing.splice(existing.indexOf(match), 1);
+      return match;
+    };
+    const dbGroup = document.createElement('div');
+    dbGroup.className = 'bt-nav-group bt-db-group';
+    const dbToggle = document.createElement('button');
+    dbToggle.type = 'button';
+    dbToggle.className = 'bt-sub-toggle';
+    dbToggle.setAttribute('aria-expanded', 'false');
+    dbToggle.setAttribute('aria-controls', 'bt-db-submenu');
+    dbToggle.setAttribute('aria-label', 'データベース一覧を開く');
+    dbToggle.innerHTML = '<span aria-hidden="true"></span>';
+    const dbPanel = document.createElement('div');
+    dbPanel.id = 'bt-db-submenu';
+    dbPanel.className = 'bt-sub-panel';
+    dbPanel.append(makeHeading('5つの主要データベース', false));
+    const dbList = document.createElement('div');
+    dbList.className = 'bt-sub-list';
+    for (const [href, label, desc] of dbItems) {
+      const a = takeExisting(href) || document.createElement('a');
+      a.href = href;
+      a.className = 'bt-sub-link';
+      a.removeAttribute('aria-current');
+      const isCurrentDb = href === '/tools/school-database/'
+        ? (path.startsWith('/tools/school-database/') && !path.startsWith('/tools/school-database/analytics/'))
+        : path.startsWith(href);
+      if (isCurrentDb) a.classList.add('is-current');
+      a.textContent = '';
+      const titleSpan = document.createElement('span');
+      titleSpan.className = 'bt-sub-title';
+      titleSpan.textContent = label;
+      const descSpan = document.createElement('span');
+      descSpan.className = 'bt-sub-desc';
+      descSpan.textContent = desc;
+      a.append(titleSpan, descSpan);
+      dbList.append(a);
+    }
+    const dbAll = document.createElement('a');
+    dbAll.className = 'bt-sub-all';
+    dbAll.href = '/databases/';
+    dbAll.textContent = 'すべてのDB・部活動・伝統文化一覧 →';
+    dbPanel.append(dbList, dbAll);
+
     const more = document.createElement('details');
     more.className = 'bt-more';
-    more.innerHTML = '<summary>その他</summary><div></div>';
+    more.innerHTML = '<summary>その他</summary><div class="bt-more-panel"></div>';
     const panel = more.lastElementChild;
     for (const [href, label, outer, inner] of items) {
-      const match = existing.find(a => a.getAttribute('href') === href && !a.classList.contains('mini'));
-      const a = match || document.createElement('a');
-      if (match) existing.splice(existing.indexOf(match), 1);
+      const a = takeExisting(href) || document.createElement('a');
       a.href = href;
       a.className = 'bt-link';
       if (section === href) a.setAttribute('aria-current', path === href ? 'page' : 'location');
@@ -321,14 +400,35 @@
       a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + outer +
         '"/><path d="' + inner + '" stroke="var(--bt-accent,#ac7828)"/></svg>';
       a.append(label);
-      menu.append(a);
+      if (href === '/databases/') {
+        a.classList.add('bt-db-main');
+        dbGroup.append(a, dbToggle, dbPanel);
+        menu.append(dbGroup);
+      } else {
+        menu.append(a);
+      }
     }
-    for (const a of existing) panel.append(a);
-    if (!panel.querySelector('a[href="/contact/"]')) {
-      const link = document.createElement('a');
-      link.href = '/contact/';
-      link.textContent = 'サポート';
-      panel.append(link);
+    panel.append(makeHeading('ツール・サポート', false));
+    for (const [href, label] of extraItems) {
+      const a = takeExisting(href) || document.createElement('a');
+      a.href = href;
+      a.className = '';
+      a.removeAttribute('aria-current');
+      a.textContent = label;
+      panel.append(a);
+    }
+    const remaining = [];
+    for (const a of existing) {
+      const p = normLocalPath(a);
+      if ((a.classList.contains('mini') && p === '/products/') || (p && dedupePaths.has(p))) {
+        a.remove();
+      } else {
+        remaining.push(a);
+      }
+    }
+    if (remaining.length > 0) {
+      panel.append(makeHeading('このセクションのページ', true));
+      for (const a of remaining) panel.append(a);
     }
     menu.append(more);
     if (brand.textContent.trim() === 'Ban.Tai Education Design') {
@@ -336,26 +436,58 @@
     }
     bar.classList.add('bt-bar');
     bar.parentElement.classList.add('bt-header');
+    function setDbOpen(open) {
+      dbGroup.classList.toggle('is-open', open);
+      dbToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      dbToggle.setAttribute('aria-label', open ? 'データベース一覧を閉じる' : 'データベース一覧を開く');
+      if (open) {
+        dbGroup.classList.remove('is-dismissed');
+        more.open = false;
+      }
+    }
+    dbToggle.addEventListener('click', () => {
+      setDbOpen(!dbGroup.classList.contains('is-open'));
+    });
+    dbGroup.addEventListener('mouseleave', () => {
+      dbGroup.classList.remove('is-dismissed');
+    });
+    more.addEventListener('toggle', () => {
+      if (more.open) setDbOpen(false);
+    });
     function close() {
       more.open = false;
+      setDbOpen(false);
       if (toggle.getAttribute('aria-expanded') === 'true') toggle.click();
     }
     document.addEventListener('click', e => {
       if (!more.contains(e.target) || e.target.closest('a')) more.open = false;
+      if (!dbGroup.contains(e.target) || e.target.closest('#bt-db-submenu a')) setDbOpen(false);
     });
     document.addEventListener('focusin', e => {
       if (!bar.contains(e.target)) close();
-      else if (!more.contains(e.target)) more.open = false;
+      else {
+        if (!more.contains(e.target)) more.open = false;
+        if (!dbGroup.contains(e.target)) setDbOpen(false);
+      }
     });
     document.addEventListener('keydown', e => {
       if (e.key !== 'Escape') return;
+      if (dbGroup.classList.contains('is-open') || dbGroup.matches(':hover')) {
+        setDbOpen(false);
+        dbGroup.classList.add('is-dismissed');
+        if (getComputedStyle(dbToggle).display !== 'none' && dbGroup.contains(document.activeElement)) dbToggle.focus();
+        return;
+      }
+      if (more.open) {
+        more.open = false;
+        more.firstElementChild.focus();
+        return;
+      }
       if (getComputedStyle(toggle).display !== 'none' && menu.contains(document.activeElement)) toggle.focus();
-      else if (more.open) more.firstElementChild.focus();
-      more.open = false;
     });
     matchMedia('(max-width: 1179px)').addEventListener('change', close);
   }
-  const url = '/assets/css/astra-nav.css?v=2';
+  const url = '/assets/css/astra-nav.css?v=20261224-dbmenu';
   const css = document.querySelector('link[href="' + url + '"]');
   if (css && css.sheet) mount();
   else if (css) css.addEventListener('load', mount, {once:true});

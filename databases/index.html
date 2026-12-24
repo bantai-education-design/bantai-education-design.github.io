@@ -73,6 +73,13 @@
 .db-stat-feature>p{line-height:1.8;color:#475569}.db-stat-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;margin:15px 0;font-size:.9rem}.db-stat-row strong{font-variant-numeric:tabular-nums;color:#142840}.db-stat-track{grid-column:1/-1;height:12px;background:#e9edf0;border-radius:2px;overflow:hidden}.db-stat-track i{display:block;height:100%;background:#315c77}.db-stat-projection i{background:#94703d}.db-stat-source{font-size:.75rem!important;margin-top:20px!important}.db-stat-more{display:inline-block;margin-top:16px;padding:12px 0;color:#174e77;font-weight:700}
 #db-find+.db-grid .db-editorial-photo{aspect-ratio:16/9}
 .db-intro-visual{height:auto!important;min-height:0!important;aspect-ratio:836/503;align-self:center}
+.db-quick-jumps{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 8px}
+.db-quick-jumps a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid #d5c39f;color:#142840;font-weight:700;font-size:.88rem;line-height:1.3;text-decoration:none;box-shadow:0 2px 6px rgba(20,40,64,.05);box-sizing:border-box}
+.db-quick-jumps a:hover{background:#fbf4e5;border-color:#b48e49;text-decoration:none}
+.db-quick-jumps a.db-quick-jump-museum{background:#142840;border-color:#142840;color:#fff}
+.db-quick-jumps a.db-quick-jump-museum:hover{background:#213f63;border-color:#213f63;color:#fff}
+@media(max-width:640px){.db-quick-jumps{gap:8px;margin-top:16px}.db-quick-jumps a{flex:1 1 calc(50% - 4px);justify-content:center;text-align:center;font-size:.82rem;padding:8px 10px}.db-quick-jumps a.db-quick-jump-museum{flex:1 1 100%;order:-1}}
+@media(max-width:345px){.db-quick-jumps a{flex:1 1 100%}}
 </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
@@ -147,6 +154,13 @@
       </div>
       <img class="db-intro-visual" src="/assets/images/databases-gateway-visual.jpg" width="836" height="503" alt="" fetchpriority="high" decoding="async">
     </section>
+    <nav class="db-quick-jumps" aria-label="データベース目次">
+      <a href="#db-find">🏫 学校・大学</a>
+      <a class="db-quick-jump-museum" href="/tools/museum-database/">🏛️ 博物館・美術館（100施設）</a>
+      <a href="#db-activities">🏅 部活動・大会</a>
+      <a href="#db-tradition">🥁 伝統文化</a>
+      <a href="#db-resources">📊 統計・教科書</a>
+    </nav>
     <section class="db-group" aria-labelledby="db-find">
       <h2 id="db-find">学校・大学を探す</h2>
       <div class="db-grid">
@@ -206,7 +220,7 @@
     <div><p><a href="/products/categories/">商品カテゴリー</a><br><a href="/products/">全商品</a></p></div>
   </div>
 </footer>
-<script src="/assets/site.js"></script>
+<script src="/assets/site.js?v=20261224-dbmenu"></script>
 <script src="/assets/js/external-links.js?v=20261130" defer></script>
 </body>
 </html>
