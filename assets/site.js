@@ -305,9 +305,9 @@
 ];
   const dbItems = [
     ["/tools/museum-database/", "🏛️ 博物館・美術館DB", "東京都100施設（動物園・庭園・工場見学含む）"],
-    ["/tools/school-database/", "🏫 全国学校DB", "全国47都道府県・41,000+校"],
+    ["/tools/school-database/", "🏫 全国学校DB", "全国47都道府県・41,886件"],
     ["/tools/university-database/", "🎓 全国大学DB", "全国781校・エリア横断検索"],
-    ["/resources/textbook-plans/", "📚 教科書会社DB", "主要20+社の年間指導計画"],
+    ["/resources/textbook-plans/", "📚 教科書会社DB", "全国16社の年間指導計画"],
     ["/tools/school-database/analytics/", "📊 教育・地域統計DB", "47都道府県の公式統計比較"]
   ];
   const extraItems = [
