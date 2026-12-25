@@ -60,3 +60,15 @@
 .db-shell a.db-choice-card:hover .db-choice-photo img{transform:scale(1.05)}
 @media(max-width:599px){.db-choice-photo{margin:0 -20px 18px}}
 @media(prefers-reduced-motion:reduce){.db-choice-photo img{transition:none}.db-shell a.db-choice-card:hover .db-choice-photo img{transform:none}}
+/* 小さなアイコン */
+.db-ico{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.db-ico svg{display:block}
+.db-shell .db-links a{justify-content:flex-start}
+.db-shell .db-links a .db-ico{width:34px;height:34px;border-radius:50%;background:#fff;color:#1d5f96;box-shadow:inset 0 0 0 1px #cfdae6}
+.db-ico--card{width:48px;height:48px;margin-bottom:12px;border-radius:12px;background:#142840;color:#e8c987}
+.db-ico--card svg{width:26px;height:26px}
+.db-ico--inline svg{width:18px;height:18px}
+.db-ico--inline{margin-right:6px}
+.db-choice-more a .db-ico--inline{margin-right:5px}
+.db-choice-more a:hover .db-ico{color:#fff}
+.db-discover .db-ico--inline{margin-right:8px}
