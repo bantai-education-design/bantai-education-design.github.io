@@ -32,6 +32,7 @@ def run_step(label: str, cmd: list[str]) -> tuple[str, bool, str]:
 def check_json_and_sitemap() -> tuple[str, bool, str]:
     errors: list[str] = []
     # Validate sitemap.xml
+    locs: list[str] = []
     try:
         tree = ET.parse(ROOT / "sitemap.xml")
         locs = [el.text.strip() for el in tree.getroot().iter() if el.tag.endswith("loc") and el.text]
@@ -39,6 +40,24 @@ def check_json_and_sitemap() -> tuple[str, bool, str]:
             errors.append("sitemap.xml contains no URLs")
         if len(locs) != len(set(locs)):
             errors.append(f"Duplicate <loc> entries in sitemap.xml ({len(locs)} total, {len(set(locs))} unique)")
+        sitemaps_dir = ROOT / "sitemaps"
+        if sitemaps_dir.is_dir():
+            split_locs: set[str] = set()
+            for part_name in ("pages.xml", "universities.xml", "schools.xml"):
+                part_path = sitemaps_dir / part_name
+                if not part_path.is_file():
+                    errors.append(f"Missing split sitemap: sitemaps/{part_name}")
+                    continue
+                part_tree = ET.parse(part_path)
+                split_locs.update(
+                    el.text.strip() for el in part_tree.getroot().iter() if el.tag.endswith("loc") and el.text
+                )
+            if split_locs != set(locs):
+                missing_in_split = len(set(locs) - split_locs)
+                extra_in_split = len(split_locs - set(locs))
+                errors.append(
+                    f"Split sitemap drift vs sitemap.xml (missing={missing_in_split}, extra={extra_in_split})"
+                )
     except Exception as exc:
         errors.append(f"sitemap.xml parse error: {exc}")
 
@@ -84,6 +103,8 @@ def main() -> int:
     commands = [
         ("Static Internal Link Audit Tests", [sys.executable, "-m", "unittest", "discover", "-s", "scripts", "-p", "test_audit_sitemap_links.py", "-v"]),
         ("Static Internal Link Audit", [sys.executable, "scripts/audit_sitemap_links.py"]),
+        ("Sitemap Auto-Registration Tests", [sys.executable, "-m", "unittest", "discover", "-s", "tests", "-p", "test_sitemap_auto.py", "-v"]),
+        ("Sitemap Unregistered Pages Check", [sys.executable, "scripts/update_sitemap_for_new_pages.py", "--check"]),
         ("School DB SEO Metadata", [sys.executable, "tools/school-database/test_seo_metadata.py"]),
         ("GA4 Tracking Guard", [sys.executable, "scripts/check_ga_tracking.py"]),
         ("Product Catalog Check", [sys.executable, "tools/check_products.py"]),

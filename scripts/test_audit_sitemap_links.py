@@ -26,14 +26,22 @@ class LinkAuditTests(unittest.TestCase):
             root = Path(tmp)
             (root / "index.html").write_text(
                 '<a href="/classroom-seat-designer/">project</a>'
-                '<a href="/classroom-seat-designer/missing/">bad</a>', encoding="utf-8")
+                '<a href="/classroom-seat-designer/missing/">bad</a>'
+                '<a href="/kisetsu-card/">kisetsu</a>'
+                '<a href="/kisetsu-card/missing/">bad2</a>', encoding="utf-8")
             (root / "sitemap.xml").write_text(
                 f"<urlset><url><loc>{BASE}/</loc></url></urlset>", encoding="utf-8")
             projects = set()
             checked, issues = audit(root, projects)
             self.assertEqual(checked, 1)
-            self.assertEqual(issues, [(BASE + "/", "/classroom-seat-designer/missing/")])
-            self.assertEqual(projects, {(BASE + "/", BASE + "/classroom-seat-designer/")})
+            self.assertEqual(issues, [
+                (BASE + "/", "/classroom-seat-designer/missing/"),
+                (BASE + "/", "/kisetsu-card/missing/"),
+            ])
+            self.assertEqual(projects, {
+                (BASE + "/", BASE + "/classroom-seat-designer/"),
+                (BASE + "/", BASE + "/kisetsu-card/"),
+            })
 
 if __name__ == "__main__":
     unittest.main()

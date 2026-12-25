@@ -19,7 +19,7 @@ def canonical_for(path: Path) -> str:
     return BASE + "/" + path.parent.as_posix().strip("/") + "/"
 
 
-def page_is_eligible(path: Path) -> bool:
+def page_is_eligible(path: Path, rel: Path | None = None) -> bool:
     text = path.read_text(encoding="utf-8", errors="replace")[:32000]
     if re.search(r'<meta\s+[^>]*name=["\']robots["\'][^>]*content=["\'][^"\']*noindex', text, re.I):
         return False
@@ -28,7 +28,7 @@ def page_is_eligible(path: Path) -> bool:
     match = re.search(r'<link\s+[^>]*rel=["\']canonical["\'][^>]*href=["\']([^"\']+)', text, re.I)
     if match:
         actual = urlsplit(match.group(1))
-        expected = urlsplit(canonical_for(path))
+        expected = urlsplit(canonical_for(rel if rel is not None else path))
         if actual.scheme not in ("http", "https") or actual.netloc != expected.netloc:
             return False
         if actual.path.rstrip("/") != expected.path.rstrip("/"):
@@ -59,9 +59,11 @@ def missing_entries(root: Path, sitemap: Path) -> list[tuple[str, str]]:
     missing = []
     for glob in INDEX_GLOBS:
         for path in sorted(root.glob(glob)):
-            if not path.is_file() or not page_is_eligible(path):
+            if not path.is_file():
                 continue
             rel = path.relative_to(root)
+            if not page_is_eligible(path, rel):
+                continue
             link = canonical_for(rel)
             if link in known:
                 continue
