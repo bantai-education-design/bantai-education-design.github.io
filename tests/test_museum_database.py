@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validation tests for the Ban.Tai Kanto 190 Museum/Zoo/Garden/Factory Database."""
+"""Validation tests for the Ban.Tai Kanto 250 Museum/Zoo/Garden/Factory Database."""
 
 from __future__ import annotations
 
@@ -20,7 +20,14 @@ SOURCE_CSVS = [
     ("saitama", "埼玉県", DATA_DIR / "source" / "saitama_30_master.csv", 30),
     ("kanagawa", "神奈川県", DATA_DIR / "source" / "kanagawa_30_master.csv", 30),
     ("chiba", "千葉県", DATA_DIR / "source" / "chiba_30_master.csv", 30),
+    ("ibaraki", "茨城県", DATA_DIR / "source" / "ibaraki_20_master.csv", 20),
+    ("tochigi", "栃木県", DATA_DIR / "source" / "tochigi_20_master.csv", 20),
+    ("gunma", "群馬県", DATA_DIR / "source" / "gunma_20_master.csv", 20),
 ]
+# Official sites verified to return HTTP 200 while failing HTTPS handshakes (checked 2026-12-25)
+HTTP_ONLY_OFFICIAL_IDS = {
+    "bato-hiroshige-museum",  # http://www.hiroshige.bato.tochigi.jp/
+}
 CONVERTER_PATH = MDB_DIR / "scripts" / "csv_to_json.py"
 
 COMMON_FEE_NOTE = "対象は主に常設展・通常入園です。特別展や最新条件は公式サイトをご確認ください。"
@@ -41,12 +48,12 @@ FORBIDDEN_SECONDARY_DOMAINS = (
 )
 
 EXPECTED_CATEGORIES = {
-    "博物館・歴史・民俗": 38,
-    "美術館・工芸・書道・写真": 43,
-    "科学館・プラネタリウム": 27,
-    "動物園・水族館": 25,
-    "庭園・植物園・自然観察園": 29,
-    "工場見学・企業ミュージアム": 28,
+    "博物館・歴史・民俗": 50,
+    "美術館・工芸・書道・写真": 55,
+    "科学館・プラネタリウム": 36,
+    "動物園・水族館": 34,
+    "庭園・植物園・自然観察園": 38,
+    "工場見学・企業ミュージアム": 37,
 }
 
 
@@ -264,6 +271,16 @@ class ConverterUnitTest(unittest.TestCase):
         self.assertEqual(self.mod.classify_area_group("千葉市美浜区", "千葉県"), "千葉市・ベイエリア")
         self.assertEqual(self.mod.classify_area_group("佐倉市", "千葉県"), "北総・東葛・成田")
         self.assertEqual(self.mod.classify_area_group("鴨川市", "千葉県"), "房総・市原・南房総")
+        self.assertEqual(self.mod.classify_area_group("水戸市", "茨城県"), "水戸・大洗・笠間")
+        self.assertEqual(self.mod.classify_area_group("つくば市", "茨城県"), "つくば・守谷・県南")
+        self.assertEqual(self.mod.classify_area_group("坂東市", "茨城県"), "県西・県北")
+        self.assertEqual(self.mod.classify_area_group("宇都宮市", "栃木県"), "宇都宮・壬生")
+        self.assertEqual(self.mod.classify_area_group("日光市", "栃木県"), "日光・那須・県北")
+        self.assertEqual(self.mod.classify_area_group("足利市", "栃木県"), "足利・栃木・県東")
+        self.assertEqual(self.mod.classify_area_group("前橋市", "群馬県"), "前橋・高崎")
+        self.assertEqual(self.mod.classify_area_group("富岡市", "群馬県"), "富岡・安中・甘楽")
+        self.assertEqual(self.mod.classify_area_group("渋川市", "群馬県"), "渋川・吾妻")
+        self.assertEqual(self.mod.classify_area_group("桐生市", "群馬県"), "桐生・館林・太田")
 
         self.assertEqual(self.mod.classify_operator_group("国立"), "国立・国営")
         self.assertEqual(self.mod.classify_operator_group("国営"), "国立・国営")
@@ -306,8 +323,8 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
         import xml.etree.ElementTree as ET
 
         idx = json.loads((DATA_DIR / "index.json").read_text(encoding="utf-8"))
-        self.assertEqual(idx["total_count"], 190)
-        self.assertEqual(len(idx["areas"]), 4)
+        self.assertEqual(idx["total_count"], 250)
+        self.assertEqual(len(idx["areas"]), 7)
         self.assertTrue((DATA_DIR / "bundle.js").is_file(), "combined data/bundle.js missing")
         self.assertTrue((DATA_DIR / "areas" / "tokyo" / "bundle.js").is_file(), "tokyo compat bundle.js missing")
 
@@ -316,7 +333,7 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
 
         self.assertEqual(
             idx["verification_summary"],
-            {"open_count": 185, "renovation_count": 4, "pending_count": 1},
+            {"open_count": 245, "renovation_count": 4, "pending_count": 1},
         )
 
         area_meta_map = {a["code"]: a for a in idx["areas"]}
@@ -416,14 +433,20 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
                 if status in ("公開中", "休館・リニューアル中"):
                     official = detail["access"]["official_url"]
                     sources = detail["management"]["source_urls"]
+                    allowed_schemes = (
+                        ("https://", "http://") if it["id"] in HTTP_ONLY_OFFICIAL_IDS else ("https://",)
+                    )
                     self.assertTrue(
-                        official and official.startswith("https://"),
-                        f"{it['id']} missing https official_url",
+                        official and official.startswith(allowed_schemes),
+                        f"{it['id']} missing allowed-scheme official_url: {official}",
                     )
                     self.assertFalse(is_forbidden_url(official), f"{it['id']} secondary official_url: {official}")
                     self.assertTrue(sources, f"{it['id']} missing source_urls")
                     for u in sources:
-                        self.assertTrue(u.startswith("https://"), f"{it['id']} invalid source url: {u}")
+                        self.assertTrue(
+                            u.startswith(allowed_schemes),
+                            f"{it['id']} invalid source url: {u}",
+                        )
                         self.assertFalse(is_forbidden_url(u), f"{it['id']} secondary source url: {u}")
                     self.assertTrue(
                         re.fullmatch(r"\d{4}-\d{2}-\d{2}", detail["management"]["last_verified"] or ""),
@@ -449,7 +472,7 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
             total_all_diags += area_total_diags
 
         self.assertEqual(len(all_ids), len(set(all_ids)), "duplicate facility IDs across areas")
-        self.assertEqual(sorted(all_global_nos), list(range(1, 191)), "global_no not contiguous 1..190")
+        self.assertEqual(sorted(all_global_nos), list(range(1, 251)), "global_no not contiguous 1..250")
 
         expected_ms = {
             "facilities_with_photos": total_fac_photos,
@@ -458,7 +481,7 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
             "total_diagrams": total_all_diags,
         }
         self.assertEqual(idx["media_summary"], expected_ms)
-        self.assertEqual(total_fac_diags, 19)
+        self.assertEqual(total_fac_diags, 25)
 
     def test_html_policies_and_ga4(self):
         html = (MDB_DIR / "index.html").read_text(encoding="utf-8")
