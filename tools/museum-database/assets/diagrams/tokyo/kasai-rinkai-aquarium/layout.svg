@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="葛西臨海水族園 館内・屋外エリア 概念構成図">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#233f6b"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#9c7224"/>
+    </marker>
+    <style>
+      .t-head { font-family: Noto Serif JP, Hiragino Mincho ProN, Yu Mincho, serif; font-weight: 700; }
+      .t-ui { font-family: Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="960" height="560" fill="#faf8f3"/>
+  <rect x="0.75" y="0.75" width="958.5" height="558.5" fill="none" stroke="#d7ccb8" stroke-width="1.5"/>
+
+  <rect x="0" y="0" width="960" height="66" fill="#132642"/>
+  <rect x="0" y="66" width="960" height="4" fill="#c9a66a"/>
+  <text class="t-head" x="28" y="42" font-size="22" fill="#ffffff">葛西臨海水族園</text>
+  <rect x="721" y="19" width="211" height="30" rx="15" fill="#20385e" stroke="#c9a66a" stroke-width="1.2"/>
+  <text class="t-ui" x="826.5" y="38.5" text-anchor="middle" font-size="13" font-weight="700" fill="#f3e09f">館内・屋外エリア 概念構成図</text>
+
+  
+  <rect x="28" y="84" width="904" height="398" rx="12" fill="#edf4f9" stroke="#3b6fa0" stroke-width="1.2"/>
+
+  <!-- 中央ガラスドーム -->
+  <circle cx="480" cy="144" r="46" fill="#d9eefc" stroke="#3b6fa0" stroke-width="2.4"/>
+  <circle cx="480" cy="144" r="32" fill="none" stroke="#85b5d8" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text class="t-ui" x="480" y="140" text-anchor="middle" font-size="12.5" font-weight="700" fill="#17446f">ガラスドーム</text>
+  <text class="t-ui" x="480" y="157" text-anchor="middle" font-size="10.2" fill="#2c5f8a">入口・導入空間</text>
+
+  <!-- 世界の海 -->
+  <rect x="52" y="168" width="260" height="152" rx="8" fill="#e3eef8" stroke="#3b6fa0" stroke-width="1.6"/>
+  <rect x="60" y="175" width="60.0" height="20" rx="10" fill="#3b6fa0"/>
+  <text class="t-ui" x="90.0" y="189" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">屋内展示</text>
+  <text class="t-ui" x="182.0" y="217.1" text-anchor="middle" font-size="15" font-weight="700" fill="#19436e">世界の海</text>
+  <text class="t-ui" x="182.0" y="233.8" text-anchor="middle" font-size="11.2" fill="#4a5568">サンゴ礁の海</text>
+  <text class="t-ui" x="182.0" y="249.5" text-anchor="middle" font-size="11.2" fill="#4a5568">極地の海・浮遊生物</text>
+  <text class="t-ui" x="182.0" y="265.2" text-anchor="middle" font-size="11.2" fill="#4a5568">海藻の林など</text>
+  <text class="t-ui" x="182.0" y="280.9" text-anchor="middle" font-size="11.2" fill="#4a5568">各地の海洋環境を再現</text>
+
+  <!-- 大洋の航海者（ドーナツ型水槽モチーフ） -->
+  <rect x="336" y="204" width="288" height="174" rx="12" fill="#153c63" stroke="#c9a66a" stroke-width="2"/>
+  <circle cx="480" cy="285" r="65" fill="none" stroke="#6ec1e8" stroke-width="15"/>
+  <circle cx="480" cy="285" r="56" fill="#153c63"/>
+  <text class="t-ui" x="480" y="271" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">大洋の航海者</text>
+  <text class="t-ui" x="480" y="290" text-anchor="middle" font-size="10.4" fill="#f3e09f">ドーナツ型大水槽</text>
+  <text class="t-ui" x="480" y="307" text-anchor="middle" font-size="9.2" fill="#d9ebf7">水量2200立方メートル</text>
+  <text class="t-ui" x="480" y="368" text-anchor="middle" font-size="10.4" fill="#e2eff8">クロマグロ回遊・アクアシアター</text>
+
+  <!-- 東京の海 -->
+  <rect x="648" y="168" width="260" height="152" rx="8" fill="#dcf0ed" stroke="#2f7d73" stroke-width="1.6"/>
+  <rect x="656" y="175" width="60.0" height="20" rx="10" fill="#2f7d73"/>
+  <text class="t-ui" x="686.0" y="189" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">身近な海</text>
+  <text class="t-ui" x="778.0" y="224.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1d564f">東京の海</text>
+  <text class="t-ui" x="778.0" y="241.6" text-anchor="middle" font-size="11.2" fill="#4a5568">東京湾の内湾から</text>
+  <text class="t-ui" x="778.0" y="257.3" text-anchor="middle" font-size="11.2" fill="#4a5568">伊豆諸島・小笠原諸島まで</text>
+  <text class="t-ui" x="778.0" y="273.0" text-anchor="middle" font-size="11.2" fill="#4a5568">東京をとりまく豊かな海</text>
+
+  <!-- 下段：ペンギン・水辺の自然・サービス -->
+  <rect x="52" y="394" width="272" height="72" rx="8" fill="#f8ead6" stroke="#b98544" stroke-width="1.6"/>
+  <text class="t-ui" x="188.0" y="418.6" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6c4213">ペンギンの生態（屋外）</text>
+  <text class="t-ui" x="188.0" y="434.8" text-anchor="middle" font-size="10.6" fill="#4a5568">フンボルトペンギン等の展示</text>
+  <text class="t-ui" x="188.0" y="449.9" text-anchor="middle" font-size="10.6" fill="#4a5568">水中・陸上の双方から観察</text>
+  <rect x="344" y="394" width="272" height="72" rx="8" fill="#e1f0dc" stroke="#5b8d47" stroke-width="1.6"/>
+  <text class="t-ui" x="480.0" y="426.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2c5520">水辺の自然（屋外）</text>
+  <text class="t-ui" x="480.0" y="442.3" text-anchor="middle" font-size="10.6" fill="#4a5568">淡水池・池沼と周辺の生き物</text>
+  <rect x="636" y="394" width="272" height="72" rx="8" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1.6"/>
+  <text class="t-ui" x="772.0" y="418.4" text-anchor="middle" font-size="13" font-weight="700" fill="#694a0e">売店・食事処・資料室</text>
+  <text class="t-ui" x="772.0" y="434.5" text-anchor="middle" font-size="10.6" fill="#4a5568">売店（アクアマリン）・食堂</text>
+  <text class="t-ui" x="772.0" y="449.6" text-anchor="middle" font-size="10.6" fill="#4a5568">情報資料室ほか</text>
+
+  <!-- 矢印 -->
+  <line x1="480" y1="190" x2="480" y2="206" stroke="#233f6b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="312" y1="264" x2="336" y2="264" stroke="#233f6b" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <line x1="624" y1="264" x2="648" y2="264" stroke="#233f6b" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <line x1="200" y1="320" x2="188" y2="394" stroke="#233f6b" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <line x1="760" y1="320" x2="772" y2="394" stroke="#233f6b" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  
+
+  <line x1="28" y1="498" x2="932" y2="498" stroke="#d7ccb8" stroke-width="1"/>
+  <rect x="30" y="505" width="14" height="14" rx="3" fill="#153c63" stroke="#c9a66a" stroke-width="1.3"/><text x="50" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">ドーナツ型大水槽</text><rect x="171" y="505" width="14" height="14" rx="3" fill="#e3eef8" stroke="#3b6fa0" stroke-width="1.3"/><text x="191" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">世界の海</text><rect x="263" y="505" width="14" height="14" rx="3" fill="#dcf0ed" stroke="#2f7d73" stroke-width="1.3"/><text x="283" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">東京の海</text><rect x="355" y="505" width="14" height="14" rx="3" fill="#f8ead6" stroke="#b98544" stroke-width="1.3"/><text x="375" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">ペンギンの生態</text><rect x="484" y="505" width="14" height="14" rx="3" fill="#e1f0dc" stroke="#5b8d47" stroke-width="1.3"/><text x="504" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">水辺の自然</text>
+
+  <rect x="1" y="528" width="958" height="31" fill="#efeae0"/>
+  <text class="t-ui" x="28" y="548" font-size="11.2" fill="#4f483b">※公式案内に基づく概念構成図です。最新・詳細な館内配置は公式フロアマップをご確認ください。</text>
+  <text class="t-ui" x="932" y="548" text-anchor="end" font-size="11" fill="#5e5648">出典：葛西臨海水族園 公式園内マップ（確認：2026年12月24日）</text>
+</svg>

@@ -176,9 +176,93 @@ class ConverterUnitTest(unittest.TestCase):
                 ["https://example.org/", "https://example.org/fee"],
             )
 
+    def test_local_webp_overrides_media_registry(self):
+        base_headers = [
+            "No.", "施設ID", "施設名", "よみ", "都道府県", "市区町村",
+            "施設カテゴリー", "大ジャンル・分野", "運営区分", "ひとこと紹介・主な特色",
+            "規模区分", "見学時間の目安", "料金帯タグ", "一般料金（常設展）",
+            "子ども・学生料金", "シニア料金・対象年齢", "無料デー・各種割引・パス",
+            "予約区分", "最寄り駅・アクセス", "関連教科・学びタグ",
+            "一般向け利用シーンタグ", "撮影可否・ルールメモ", "メイン写真パス",
+            "カテゴリー固有メモ", "公式サイトURL", "ステータス", "最終確認日",
+        ]
+        row = [
+            "1", "sample-local", "サンプルローカル館", "さんぷるろーかるかん", "東京都", "台東区",
+            "博物館・歴史・民俗", "歴史・民俗", "公立", "テスト紹介",
+            "中規模", "約60分", "", "", "", "", "", "通常予約不要", "上野駅",
+            "社会（歴史）", "ひとりゆったり", "", "", "メモ", "", "一次確認待ち", "",
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            tdir = Path(tmp)
+            csv_file = tdir / "in.csv"
+            with csv_file.open("w", encoding="utf-8-sig", newline="") as f:
+                w = csv.writer(f)
+                w.writerow(base_headers)
+                w.writerow(row)
+            out_dir = tdir / "out"
+            local_webp = out_dir / "assets" / "images" / "tokyo" / "sample-local" / "main.webp"
+            local_webp.parent.mkdir(parents=True, exist_ok=True)
+            local_webp.write_bytes(b"RIFFfakeWEBP")
+            tokyo_dir = out_dir / "data" / "areas" / "tokyo"
+            tokyo_dir.mkdir(parents=True, exist_ok=True)
+            (tokyo_dir / "media_registry.json").write_text(
+                json.dumps(
+                    {
+                        "facilities": {
+                            "sample-local": {
+                                "main": {
+                                    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Test.jpg",
+                                    "thumb_src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Test.jpg",
+                                    "alt": "Commons test",
+                                    "aspect": "展示・見どころ",
+                                    "credit": "Author (CC0)",
+                                    "license": "CC0",
+                                    "source_url": "https://commons.wikimedia.org/wiki/File:Test.jpg",
+                                    "rights_status": "verified_commons",
+                                },
+                                "gallery": [],
+                            }
+                        }
+                    },
+                    ensure_ascii=False,
+                ),
+                encoding="utf-8",
+            )
+            self.mod.convert_csv(csv_file, out_dir)
+            detail = json.loads((tokyo_dir / "items" / "sample-local.json").read_text(encoding="utf-8"))
+            self.assertEqual(detail["photos"]["main"]["src"], "assets/images/tokyo/sample-local/main.webp")
+            self.assertEqual(detail["photos"]["main"]["rights_status"], "self_taken")
+            self.assertEqual(len(detail["photos"]["gallery"]), 1)
+            self.assertEqual(detail["photos"]["gallery"][0]["rights_status"], "verified_commons")
+
 
 class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
+    def _assert_valid_photo(self, fid: str, photo: dict):
+        src = photo.get("src") or ""
+        rights = photo.get("rights_status")
+        if rights == "self_taken":
+            self.assertTrue((MDB_DIR / src).is_file(), f"{fid} missing local photo: {src}")
+            return
+        self.assertEqual(rights, "verified_commons", f"{fid} invalid rights_status: {rights}")
+        self.assertTrue(
+            src.startswith("https://upload.wikimedia.org/wikipedia/commons/"),
+            f"{fid} invalid commons src: {src}",
+        )
+        self.assertTrue(photo.get("credit"), f"{fid} missing credit")
+        lic = (photo.get("license") or "").lower()
+        self.assertTrue(
+            any(k in lic for k in ("cc0", "cc by", "public domain", "pd")),
+            f"{fid} disallowed license: {photo.get('license')}",
+        )
+        source_url = photo.get("source_url") or ""
+        self.assertTrue(
+            source_url.startswith("https://commons.wikimedia.org/wiki/"),
+            f"{fid} invalid commons source_url: {source_url}",
+        )
+
     def test_three_layer_json_integrity(self):
+        import xml.etree.ElementTree as ET
+
         self.assertTrue(SOURCE_CSV.is_file(), "source CSV missing")
         idx = json.loads((DATA_DIR / "index.json").read_text(encoding="utf-8"))
         lst = json.loads((DATA_DIR / "areas" / "tokyo" / "list.json").read_text(encoding="utf-8"))
@@ -200,13 +284,61 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
         ids = [it["id"] for it in lst["items"]]
         self.assertEqual(len(ids), len(set(ids)), "duplicate facility IDs")
 
+        counted_fac_photos = 0
+        counted_total_photos = 0
+        counted_fac_diags = 0
+        counted_total_diags = 0
+
         for it in lst["items"]:
-            self.assertIsNone(it["thumbnail"], f"unexpected thumbnail for {it['id']}")
             detail_path = items_dir / f"{it['id']}.json"
             self.assertTrue(detail_path.is_file(), f"missing detail JSON for {it['id']}")
             detail = json.loads(detail_path.read_text(encoding="utf-8"))
             self.assertEqual(detail["fees"]["common_note"], COMMON_FEE_NOTE)
-            self.assertIsNone(detail["photos"]["main"], f"unexpected photo for {it['id']}")
+
+            main_p = detail["photos"]["main"]
+            gal_p = detail["photos"]["gallery"]
+            all_p = ([main_p] if main_p else []) + list(gal_p)
+            self.assertEqual(len(all_p), it["photo_count"], f"{it['id']} photo_count mismatch")
+            if all_p:
+                counted_fac_photos += 1
+                counted_total_photos += len(all_p)
+                self.assertIsNotNone(it["thumbnail"], f"{it['id']} missing thumbnail")
+                for p in all_p:
+                    self._assert_valid_photo(it["id"], p)
+            else:
+                self.assertIsNone(it["thumbnail"], f"unexpected thumbnail for {it['id']}")
+
+            diags = detail.get("diagrams") or []
+            self.assertEqual(len(diags), it["diagram_count"], f"{it['id']} diagram_count mismatch")
+            if diags:
+                counted_fac_diags += 1
+                counted_total_diags += len(diags)
+                for d in diags:
+                    svg_path = MDB_DIR / d["src"]
+                    self.assertTrue(svg_path.is_file(), f"{it['id']} missing svg: {d['src']}")
+                    root = ET.fromstring(svg_path.read_text(encoding="utf-8"))
+                    for elem in root.iter():
+                        tag = elem.tag.split("}")[-1]
+                        if tag in ("text", "tspan"):
+                            txt = "".join(elem.itertext())
+                            self.assertIsNone(
+                                re.search(r"[A-Za-z]", txt),
+                                f"{it['id']} SVG contains ASCII letters in <{tag}>: {txt!r}",
+                            )
+                fg = detail.get("floor_guide")
+                self.assertIsInstance(fg, dict, f"{it['id']} missing floor_guide")
+                self.assertTrue(
+                    (fg.get("official_map_url") or "").startswith("https://"),
+                    f"{it['id']} invalid official_map_url",
+                )
+                self.assertTrue(fg.get("zones"), f"{it['id']} empty floor_guide.zones")
+                self.assertTrue(
+                    re.fullmatch(r"\d{4}-\d{2}-\d{2}", fg.get("verified_at") or ""),
+                    f"{it['id']} invalid floor_guide.verified_at",
+                )
+                for su in fg.get("source_urls") or []:
+                    self.assertTrue(su.startswith("https://"), f"{it['id']} invalid fg source url: {su}")
+                    self.assertFalse(is_forbidden_url(su), f"{it['id']} secondary fg source url: {su}")
 
             status = detail["management"]["status"]
             if status in ("公開中", "休館・リニューアル中"):
@@ -231,9 +363,23 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
                 self.assertEqual(detail["fees"]["generation"]["child_student"], "公式サイトにて確認中")
                 self.assertEqual(detail["fees"]["generation"]["senior"], "公式サイトにて確認中")
 
+        expected_ms = {
+            "facilities_with_photos": counted_fac_photos,
+            "total_photos": counted_total_photos,
+            "facilities_with_diagrams": counted_fac_diags,
+            "total_diagrams": counted_total_diags,
+        }
+        self.assertEqual(idx["media_summary"], expected_ms)
+        self.assertEqual(lst["media_summary"], expected_ms)
+        self.assertGreaterEqual(counted_fac_photos, 85)
+        self.assertGreaterEqual(counted_fac_diags, 12)
+
     def test_html_policies_and_ga4(self):
         html = (MDB_DIR / "index.html").read_text(encoding="utf-8")
         readme = (MDB_DIR / "README.md").read_text(encoding="utf-8")
+        app_js = (MDB_DIR / "app.js").read_text(encoding="utf-8")
+        diag_reg = (DATA_DIR / "areas" / "tokyo" / "diagrams_registry.json").read_text(encoding="utf-8")
+        media_reg = (DATA_DIR / "areas" / "tokyo" / "media_registry.json").read_text(encoding="utf-8")
 
         self.assertIn(
             '<link rel="canonical" href="https://bantai-education-design.github.io/tools/museum-database/">',
@@ -242,8 +388,14 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
         self.assertIn("bantai_admin", html)
         self.assertLess(html.find("bantai_admin"), html.find("gtag('config'"))
         self.assertIn(COMMON_FEE_NOTE, html)
+        self.assertNotIn("innerHTML", app_js, "innerHTML is forbidden in app.js")
 
-        for label, text in (("index.html", html), ("README.md", readme)):
+        for label, text in (
+            ("index.html", html),
+            ("README.md", readme),
+            ("diagrams_registry.json", diag_reg),
+            ("media_registry.json", media_reg),
+        ):
             self.assertNotIn("**", text, f"markdown bold found in {label}")
             self.assertNotIn("いわたい", text, f"wrong reading found in {label}")
 

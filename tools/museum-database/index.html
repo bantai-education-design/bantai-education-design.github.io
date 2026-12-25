@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/style.css?v=product-image-links-20260722-1">
-  <link rel="stylesheet" href="styles.css?v=20261224-1">
+  <link rel="stylesheet" href="styles.css?v=20261224-2">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -109,6 +109,7 @@
           <span class="mdb-badge-gold">Ban.Tai 総合データベース</span>
           <span class="mdb-badge-area">東京都版・全<span id="headerTotalCount">100</span>施設</span>
           <span class="mdb-badge-status" id="headerVerifiedBadge">一次確認状況を読み込み中</span>
+          <span class="mdb-badge-status mdb-badge-media" id="headerMediaBadge">写真・構成図情報を読み込み中</span>
         </div>
         <h1 id="mdb-title" class="mdb-hero-title">博物館・美術館・動物園・庭園・工場見学<br class="mdb-sp-br"> 総合データベース</h1>
         <p class="mdb-hero-lead">
@@ -203,6 +204,14 @@
               <label class="mdb-check-pill"><input type="checkbox" value="学校・団体" data-type="companion"><span>学校・団体</span></label>
             </div>
           </div>
+
+          <div class="mdb-filter-group">
+            <div class="mdb-filter-title">写真・構成図</div>
+            <div class="mdb-checkbox-list" data-group="media">
+              <label class="mdb-check-pill"><input type="checkbox" value="構成図・配置図あり" data-type="media"><span>構成図・配置図あり</span></label>
+              <label class="mdb-check-pill"><input type="checkbox" value="写真あり" data-type="media"><span>写真あり</span></label>
+            </div>
+          </div>
         </div>
 
         <details class="mdb-advanced" id="advancedDetails">
@@ -278,7 +287,7 @@
 
       <p class="mdb-data-footer-note">
         対象は主に常設展・通常入園です。特別展や最新条件は公式サイトをご確認ください。
-        掲載写真は自作撮影または許諾済みのWebP画像のみを使用し、未撮影の施設はカテゴリーアイコンで表示しています。
+        掲載写真は自作撮影または権利確認済みのWikimedia Commons（CC0・CC BY・CC BY-SA・パブリックドメイン等）を使用し、撮影者・ライセンス・出典ページを詳細画面に明記しています。該当写真が見つからない施設はカテゴリーアイコンで代替表示しています。構成図・配置図は公式案内に基づく概念図であり、最新・詳細な配置は各施設の公式フロアマップをご確認ください。
         データ更新日：<span id="updatedAt">-</span>
       </p>
     </div>
@@ -302,6 +311,22 @@
     </div>
   </div>
 
+  <div id="mediaLightbox" class="mdb-lightbox-backdrop" role="dialog" aria-modal="true" aria-label="写真・構成図の拡大表示" hidden>
+    <div class="mdb-lightbox-dialog">
+      <div class="mdb-lightbox-topbar">
+        <span id="lightboxCounter" class="mdb-lightbox-counter">1 / 1</span>
+        <button type="button" id="lightboxCloseBtn" class="mdb-lightbox-close" aria-label="拡大表示を閉じる">×</button>
+      </div>
+      <div class="mdb-lightbox-stage">
+        <button type="button" id="lightboxPrevBtn" class="mdb-lightbox-nav prev" aria-label="前の画像">‹</button>
+        <img id="lightboxImg" class="mdb-lightbox-img" src="" alt="">
+        <button type="button" id="lightboxNextBtn" class="mdb-lightbox-nav next" aria-label="次の画像">›</button>
+      </div>
+      <div id="lightboxCaption" class="mdb-lightbox-caption"></div>
+      <div id="lightboxCredit" class="mdb-lightbox-credit"></div>
+    </div>
+  </div>
+
   <footer class="footer">
     <div class="container footer-grid">
       <div>
@@ -321,6 +346,6 @@
 
   <script src="/assets/site.js"></script>
   <script src="/assets/js/external-links.js?v=20261130" defer></script>
-  <script src="app.js?v=20261224-1" defer></script>
+  <script src="app.js?v=20261224-2" defer></script>
 </body>
 </html>

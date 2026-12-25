@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="東京国立博物館 構内建物 概念配置図">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#233f6b"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#9c7224"/>
+    </marker>
+    <style>
+      .t-head { font-family: Noto Serif JP, Hiragino Mincho ProN, Yu Mincho, serif; font-weight: 700; }
+      .t-ui { font-family: Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="960" height="560" fill="#faf8f3"/>
+  <rect x="0.75" y="0.75" width="958.5" height="558.5" fill="none" stroke="#d7ccb8" stroke-width="1.5"/>
+
+  <rect x="0" y="0" width="960" height="66" fill="#132642"/>
+  <rect x="0" y="66" width="960" height="4" fill="#c9a66a"/>
+  <text class="t-head" x="28" y="42" font-size="22" fill="#ffffff">東京国立博物館</text>
+  <rect x="775" y="19" width="157" height="30" rx="15" fill="#20385e" stroke="#c9a66a" stroke-width="1.2"/>
+  <text class="t-ui" x="853.5" y="38.5" text-anchor="middle" font-size="13" font-weight="700" fill="#f3e09f">構内建物 概念配置図</text>
+
+  
+  <rect x="28" y="84" width="904" height="398" rx="12" fill="#f3f1ea" stroke="#d7ccb8" stroke-width="1.2"/>
+  <g transform="translate(898,122)">
+    <circle r="19" fill="#ffffff" stroke="#d7ccb8" stroke-width="1.3"/>
+    <polygon points="0,-14 -4.5,0 4.5,0" fill="#132642"/>
+    <polygon points="0,14 -4.5,0 4.5,0" fill="#cfd6e2"/>
+    <text class="t-ui" x="0" y="-22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#132642">北</text>
+  </g>
+
+  <!-- 北側庭園・茶室 -->
+  <rect x="250" y="102" width="430" height="62" rx="8" fill="#e1f0dc" stroke="#5b8d47" stroke-width="1.6"/>
+  <text class="t-ui" x="465.0" y="129.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5721">本館北側庭園・茶室5棟</text>
+  <text class="t-ui" x="465.0" y="145.5" text-anchor="middle" font-size="11" fill="#4a5568">季節の草花と庭園散策・茶室群を望む</text>
+
+  <!-- 屋外展示・資料館 -->
+  <rect x="56" y="126" width="166" height="98" rx="8" fill="#e9edf3" stroke="#61728a" stroke-width="1.6"/>
+  <text class="t-ui" x="139.0" y="163.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#344459">資料館</text>
+  <text class="t-ui" x="139.0" y="179.8" text-anchor="middle" font-size="11" fill="#4a5568">東洋・日本美術の</text>
+  <text class="t-ui" x="139.0" y="195.2" text-anchor="middle" font-size="11" fill="#4a5568">研究資料（西門・東口側）</text>
+
+  <!-- 平成館 -->
+  <rect x="56" y="250" width="198" height="124" rx="8" fill="#e3eef8" stroke="#3b6fa0" stroke-width="1.6"/>
+  <rect x="64" y="257" width="83.0" height="20" rx="10" fill="#3b6fa0"/>
+  <text class="t-ui" x="105.5" y="271" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">考古・特別展</text>
+  <text class="t-ui" x="155.0" y="292.9" text-anchor="middle" font-size="15" font-weight="700" fill="#19436e">平成館</text>
+  <text class="t-ui" x="155.0" y="309.6" text-anchor="middle" font-size="11.2" fill="#4a5568">1階：考古展示室</text>
+  <text class="t-ui" x="155.0" y="325.3" text-anchor="middle" font-size="11.2" fill="#4a5568">2階：特別展専用</text>
+  <text class="t-ui" x="155.0" y="341.0" text-anchor="middle" font-size="11.2" fill="#4a5568">（ラウンジ・企画展示）</text>
+
+  <!-- 本館 -->
+  <rect x="294" y="190" width="342" height="146" rx="8" fill="#f8ead6" stroke="#b98544" stroke-width="1.6"/>
+  <rect x="302" y="197" width="94.5" height="20" rx="10" fill="#9c6b2d"/>
+  <text class="t-ui" x="349.2" y="211" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">常設展示の中心</text>
+  <text class="t-ui" x="465.0" y="244.2" text-anchor="middle" font-size="16.5" font-weight="700" fill="#6c4213">本館（日本ギャラリー）</text>
+  <text class="t-ui" x="465.0" y="261.2" text-anchor="middle" font-size="11.5" fill="#4a5568">2階：日本美術の流れ（時代別展示）</text>
+  <text class="t-ui" x="465.0" y="277.2" text-anchor="middle" font-size="11.5" fill="#4a5568">1階：彫刻・陶磁・刀剣・書画など</text>
+  <text class="t-ui" x="465.0" y="293.2" text-anchor="middle" font-size="11.5" fill="#4a5568">分野別の展示室・特別室</text>
+
+  <!-- 池 -->
+  <ellipse cx="465" cy="368" rx="108" ry="24" fill="#cfe5f5" stroke="#5a90b8" stroke-width="1.3"/>
+  <text class="t-ui" x="465" y="372" text-anchor="middle" font-size="11.2" font-weight="700" fill="#21537a">前庭の池・広場</text>
+
+  <!-- 法隆寺宝物館 -->
+  <rect x="56" y="392" width="198" height="70" rx="8" fill="#f8ead6" stroke="#b98544" stroke-width="1.6"/>
+  <text class="t-ui" x="155.0" y="423.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6c4213">法隆寺宝物館</text>
+  <text class="t-ui" x="155.0" y="439.3" text-anchor="middle" font-size="10.6" fill="#4a5568">法隆寺献納宝物／1階に食事処</text>
+
+  <!-- 表慶館 -->
+  <rect x="276" y="398" width="150" height="64" rx="8" fill="#e9edf3" stroke="#61728a" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <text class="t-ui" x="351.0" y="425.7" text-anchor="middle" font-size="11.8" font-weight="700" fill="#475569">表慶館（重要文化財）</text>
+  <text class="t-ui" x="351.0" y="441.2" text-anchor="middle" font-size="10" fill="#4a5568">※催し物開催時のみ開館</text>
+
+  <!-- 東洋館 -->
+  <rect x="676" y="196" width="224" height="150" rx="8" fill="#f4e5ec" stroke="#964d6d" stroke-width="1.6"/>
+  <rect x="684" y="203" width="60.0" height="20" rx="10" fill="#964d6d"/>
+  <text class="t-ui" x="714.0" y="217" text-anchor="middle" font-size="10.8" font-weight="700" fill="#ffffff">東洋美術</text>
+  <text class="t-ui" x="788.0" y="251.7" text-anchor="middle" font-size="14.5" font-weight="700" fill="#6c2345">東洋館（アジアギャラリー）</text>
+  <text class="t-ui" x="788.0" y="268.4" text-anchor="middle" font-size="11.2" fill="#4a5568">中国・朝鮮・東南アジア・</text>
+  <text class="t-ui" x="788.0" y="284.1" text-anchor="middle" font-size="11.2" fill="#4a5568">インド・西域などの美術</text>
+  <text class="t-ui" x="788.0" y="299.8" text-anchor="middle" font-size="11.2" fill="#4a5568">（別棟にレストラン等）</text>
+
+  <!-- 黒田記念館 -->
+  <rect x="714" y="386" width="186" height="76" rx="8" fill="#f4e5ec" stroke="#964d6d" stroke-width="1.6"/>
+  <text class="t-ui" x="807.0" y="412.4" text-anchor="middle" font-size="13" font-weight="700" fill="#6c2345">黒田記念館（別敷地）</text>
+  <text class="t-ui" x="807.0" y="428.5" text-anchor="middle" font-size="10.6" fill="#4a5568">黒田清輝作品を公開</text>
+  <text class="t-ui" x="807.0" y="443.6" text-anchor="middle" font-size="10.6" fill="#4a5568">別館に喫茶施設</text>
+
+  <!-- 正門プラザ -->
+  <rect x="446" y="404" width="240" height="58" rx="8" fill="#fbf6e3" stroke="#c9a66a" stroke-width="2"/>
+  <text class="t-ui" x="566.0" y="429.1" text-anchor="middle" font-size="13.5" font-weight="700" fill="#694a0e">正門プラザ（入口）</text>
+  <text class="t-ui" x="566.0" y="445.4" text-anchor="middle" font-size="10.8" fill="#4a5568">券売所・総合案内・授乳室</text>
+
+  <!-- 屋外展示注記 -->
+  <rect x="676" y="102" width="190" height="66" rx="8" fill="#e1f0dc" stroke="#5b8d47" stroke-width="1.6"/>
+  <text class="t-ui" x="771.0" y="123.5" text-anchor="middle" font-size="12.8" font-weight="700" fill="#2d5721">屋外展示</text>
+  <text class="t-ui" x="771.0" y="139.4" text-anchor="middle" font-size="10.4" fill="#4a5568">黒門・校倉・灯籠など</text>
+  <text class="t-ui" x="771.0" y="154.3" text-anchor="middle" font-size="10.4" fill="#4a5568">構内各所に点在</text>
+
+  <!-- 動線 -->
+  <line x1="566" y1="404" x2="515" y2="390" stroke="#233f6b" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="360" y1="368" x2="254" y2="328" stroke="#233f6b" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <line x1="570" y1="360" x2="676" y2="300" stroke="#233f6b" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <line x1="465" y1="190" x2="465" y2="165" stroke="#5b8d47" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="636" y1="262" x2="676" y2="262" stroke="#233f6b" stroke-width="1.5" stroke-dasharray="4,3"/>
+  
+
+  <line x1="28" y1="498" x2="932" y2="498" stroke="#d7ccb8" stroke-width="1"/>
+  <rect x="30" y="505" width="14" height="14" rx="3" fill="#f8ead6" stroke="#b98544" stroke-width="1.3"/><text x="50" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">日本・宝物展示館</text><rect x="171" y="505" width="14" height="14" rx="3" fill="#e3eef8" stroke="#3b6fa0" stroke-width="1.3"/><text x="191" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">考古・特別展</text><rect x="288" y="505" width="14" height="14" rx="3" fill="#f4e5ec" stroke="#964d6d" stroke-width="1.3"/><text x="308" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">東洋・黒田記念</text><rect x="417" y="505" width="14" height="14" rx="3" fill="#e1f0dc" stroke="#5b8d47" stroke-width="1.3"/><text x="437" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">庭園・屋外展示</text><rect x="546" y="505" width="14" height="14" rx="3" fill="#e9edf3" stroke="#61728a" stroke-width="1.3"/><text x="566" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">資料館・休館棟</text>
+
+  <rect x="1" y="528" width="958" height="31" fill="#efeae0"/>
+  <text class="t-ui" x="28" y="548" font-size="11.2" fill="#4f483b">※公式案内に基づく概念構成図です。最新・詳細な館内配置は公式フロアマップをご確認ください。</text>
+  <text class="t-ui" x="932" y="548" text-anchor="end" font-size="11" fill="#5e5648">出典：東京国立博物館 館内マップ（確認：2026年12月24日）</text>
+</svg>

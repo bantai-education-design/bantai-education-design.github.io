@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="恩賜上野動物園 東園・西園 園内エリア配置図">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#233f6b"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#9c7224"/>
+    </marker>
+    <style>
+      .t-head { font-family: Noto Serif JP, Hiragino Mincho ProN, Yu Mincho, serif; font-weight: 700; }
+      .t-ui { font-family: Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="960" height="560" fill="#faf8f3"/>
+  <rect x="0.75" y="0.75" width="958.5" height="558.5" fill="none" stroke="#d7ccb8" stroke-width="1.5"/>
+
+  <rect x="0" y="0" width="960" height="66" fill="#132642"/>
+  <rect x="0" y="66" width="960" height="4" fill="#c9a66a"/>
+  <text class="t-head" x="28" y="42" font-size="22" fill="#ffffff">恩賜上野動物園</text>
+  <rect x="721" y="19" width="211" height="30" rx="15" fill="#20385e" stroke="#c9a66a" stroke-width="1.2"/>
+  <text class="t-ui" x="826.5" y="38.5" text-anchor="middle" font-size="13" font-weight="700" fill="#f3e09f">東園・西園 園内エリア配置図</text>
+
+  
+  <rect x="28" y="84" width="904" height="398" rx="12" fill="#eff5ec" stroke="#5b8d47" stroke-width="1.2"/>
+  <g transform="translate(894,120)">
+    <circle r="19" fill="#ffffff" stroke="#d7ccb8" stroke-width="1.3"/>
+    <polygon points="0,-14 -4.5,0 4.5,0" fill="#132642"/>
+    <polygon points="0,14 -4.5,0 4.5,0" fill="#cfd6e2"/>
+    <text class="t-ui" x="0" y="-22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#132642">北</text>
+  </g>
+
+  <!-- 東園 -->
+  <rect x="44" y="102" width="388" height="318" rx="10" fill="#e6f0e1" stroke="#5b8d47" stroke-width="1.7"/>
+  <text class="t-ui" x="238" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#2c5520">東園（表門・森と丘の動物たち）</text>
+  <rect x="62" y="144" width="168" height="62" rx="8" fill="#fff" stroke="#5b8d47" stroke-width="1.6"/>
+  <text class="t-ui" x="146.0" y="170.8" text-anchor="middle" font-size="12.6" font-weight="700" fill="#132642">ゾウのすむ森</text>
+  <text class="t-ui" x="146.0" y="186.8" text-anchor="middle" font-size="10.4" fill="#4a5568">アジアゾウの展示群</text>
+  <rect x="246" y="144" width="168" height="62" rx="8" fill="#fff" stroke="#5b8d47" stroke-width="1.6"/>
+  <text class="t-ui" x="330.0" y="170.8" text-anchor="middle" font-size="12.2" font-weight="700" fill="#132642">ゴリラ・トラのすむ森</text>
+  <text class="t-ui" x="330.0" y="186.4" text-anchor="middle" font-size="10.2" fill="#4a5568">森の生態再現エリア</text>
+  <rect x="62" y="220" width="168" height="62" rx="8" fill="#fff" stroke="#5b8d47" stroke-width="1.6"/>
+  <text class="t-ui" x="146.0" y="246.8" text-anchor="middle" font-size="12.4" font-weight="700" fill="#132642">クマたちの丘</text>
+  <text class="t-ui" x="146.0" y="262.6" text-anchor="middle" font-size="10.2" fill="#4a5568">ツキノワグマ・ヒグマ等</text>
+  <rect x="246" y="220" width="168" height="62" rx="8" fill="#fff" stroke="#3b6fa0" stroke-width="1.6"/>
+  <text class="t-ui" x="330.0" y="246.2" text-anchor="middle" font-size="12" font-weight="700" fill="#1a436d">ホッキョクグマと</text>
+  <text class="t-ui" x="330.0" y="262.9" text-anchor="middle" font-size="11.2" fill="#4a5568">アザラシの海</text>
+  <rect x="62" y="296" width="168" height="56" rx="8" fill="#fff" stroke="#5b8d47" stroke-width="1.6"/>
+  <text class="t-ui" x="146.0" y="319.6" text-anchor="middle" font-size="12" font-weight="700" fill="#132642">日本の動物・夜の森</text>
+  <text class="t-ui" x="146.0" y="335.3" text-anchor="middle" font-size="10.2" fill="#4a5568">国内固有種・夜行性</text>
+  <rect x="246" y="296" width="168" height="56" rx="8" fill="#f8ead6" stroke="#b98544" stroke-width="1.6"/>
+  <text class="t-ui" x="330.0" y="319.7" text-anchor="middle" font-size="11.8" font-weight="700" fill="#6c4213">バク・歴史的建造物</text>
+  <text class="t-ui" x="330.0" y="335.2" text-anchor="middle" font-size="10" fill="#4a5568">五重塔（旧寛永寺）等</text>
+  <rect x="128" y="364" width="220" height="44" rx="8" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1.8"/>
+  <text class="t-ui" x="238.0" y="381.8" text-anchor="middle" font-size="12.2" font-weight="700" fill="#694a0e">表門（正門・上野公園側）</text>
+  <text class="t-ui" x="238.0" y="397.3" text-anchor="middle" font-size="10" fill="#4a5568">主な入園口</text>
+
+  <!-- 接続（いそっぷ橋＋シャトルバス） -->
+  <rect x="444" y="182" width="72" height="156" rx="8" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1.8"/>
+  <text class="t-ui" x="480" y="218" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6b4a0d">いそっぷ</text>
+  <text class="t-ui" x="480" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6b4a0d">橋</text>
+  <line x1="454" y1="260" x2="506" y2="260" stroke="#c9a66a" stroke-width="1.2"/>
+  <text class="t-ui" x="480" y="286" text-anchor="middle" font-size="10.2" font-weight="700" fill="#6b4a0d">園内バス</text>
+  <text class="t-ui" x="480" y="303" text-anchor="middle" font-size="9.6" fill="#6b4a0d">約300</text>
+  <text class="t-ui" x="480" y="317" text-anchor="middle" font-size="9.6" fill="#6b4a0d">メートル</text>
+  <line x1="432" y1="226" x2="444" y2="226" stroke="#233f6b" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <line x1="516" y1="226" x2="528" y2="226" stroke="#233f6b" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+
+  <!-- 西園 -->
+  <rect x="528" y="102" width="388" height="318" rx="10" fill="#e6f2f5" stroke="#2f7d73" stroke-width="1.7"/>
+  <text class="t-ui" x="722" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#1e564e">西園（不忍池北側・ふれあいと草原）</text>
+  <rect x="546" y="144" width="168" height="62" rx="8" fill="#fff" stroke="#2f7d73" stroke-width="1.6"/>
+  <text class="t-ui" x="630.0" y="170.9" text-anchor="middle" font-size="12.6" font-weight="700" fill="#1e564e">パンダのもり</text>
+  <text class="t-ui" x="630.0" y="186.6" text-anchor="middle" font-size="10.2" fill="#4a5568">ジャイアントパンダエリア</text>
+  <rect x="730" y="144" width="168" height="62" rx="8" fill="#fff" stroke="#2f7d73" stroke-width="1.6"/>
+  <text class="t-ui" x="814.0" y="170.8" text-anchor="middle" font-size="12.2" font-weight="700" fill="#1e564e">キリン・カバ・サイ</text>
+  <text class="t-ui" x="814.0" y="186.4" text-anchor="middle" font-size="10.2" fill="#4a5568">ハシビロコウなど</text>
+  <rect x="546" y="220" width="168" height="62" rx="8" fill="#fff" stroke="#2f7d73" stroke-width="1.6"/>
+  <text class="t-ui" x="630.0" y="246.7" text-anchor="middle" font-size="12" font-weight="700" fill="#1e564e">小獣館・アイアイの森</text>
+  <text class="t-ui" x="630.0" y="262.4" text-anchor="middle" font-size="10.2" fill="#4a5568">小型哺乳類と夜行性</text>
+  <rect x="730" y="220" width="168" height="62" rx="8" fill="#fff" stroke="#3b6fa0" stroke-width="1.6"/>
+  <text class="t-ui" x="814.0" y="246.8" text-anchor="middle" font-size="12.4" font-weight="700" fill="#1a436d">両生爬虫類館</text>
+  <text class="t-ui" x="814.0" y="262.6" text-anchor="middle" font-size="10.2" fill="#4a5568">屋内展示館</text>
+  <rect x="546" y="296" width="352" height="56" rx="8" fill="#f8ead6" stroke="#b98544" stroke-width="1.6"/>
+  <text class="t-ui" x="722.0" y="319.9" text-anchor="middle" font-size="12.8" font-weight="700" fill="#6c4213">子ども動物園すてっぷ</text>
+  <text class="t-ui" x="722.0" y="335.8" text-anchor="middle" font-size="10.4" fill="#4a5568">動物とのふれあい・学びの広場</text>
+  <rect x="546" y="364" width="168" height="44" rx="8" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1.8"/>
+  <text class="t-ui" x="630.0" y="381.5" text-anchor="middle" font-size="11.4" font-weight="700" fill="#694a0e">弁天門（不忍池側）</text>
+  <text class="t-ui" x="630.0" y="396.8" text-anchor="middle" font-size="9.8" fill="#4a5568">入園口</text>
+  <rect x="730" y="364" width="168" height="44" rx="8" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1.8"/>
+  <text class="t-ui" x="814.0" y="381.5" text-anchor="middle" font-size="11.4" font-weight="700" fill="#694a0e">池之端門（根津側）</text>
+  <text class="t-ui" x="814.0" y="396.8" text-anchor="middle" font-size="9.8" fill="#4a5568">入園口</text>
+
+  <rect x="44" y="434" width="872" height="36" rx="6" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1.2"/>
+  <text class="t-ui" x="56" y="456.2" font-size="11.2" fill="#5e430b">移動のポイント：東園（動物医療センター前）と西園（いそっぷ橋下）の間は徒歩のほか無料連絡バスも運行。展示動物の公開状況は公式案内を確認。</text>
+  
+
+  <line x1="28" y1="498" x2="932" y2="498" stroke="#d7ccb8" stroke-width="1"/>
+  <rect x="30" y="505" width="14" height="14" rx="3" fill="#e6f0e1" stroke="#5b8d47" stroke-width="1.3"/><text x="50" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">東園エリア</text><rect x="135" y="505" width="14" height="14" rx="3" fill="#e6f2f5" stroke="#2f7d73" stroke-width="1.3"/><text x="155" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">西園エリア</text><rect x="240" y="505" width="14" height="14" rx="3" fill="#f8ead6" stroke="#b98544" stroke-width="1.3"/><text x="260" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">歴史建造物・ふれあい</text><rect x="406" y="505" width="14" height="14" rx="3" fill="#fbf6e3" stroke="#c9a66a" stroke-width="1.3"/><text x="426" y="516.5" font-size="11.5" fill="#4a5568" font-family="Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, Meiryo, sans-serif">入園門・連絡ルート</text>
+
+  <rect x="1" y="528" width="958" height="31" fill="#efeae0"/>
+  <text class="t-ui" x="28" y="548" font-size="11.2" fill="#4f483b">※公式案内に基づく概念構成図です。最新・詳細な館内配置は公式フロアマップをご確認ください。</text>
+  <text class="t-ui" x="932" y="548" text-anchor="end" font-size="11" fill="#5e5648">出典：恩賜上野動物園 公式園内マップ（確認：2026年12月24日）</text>
+</svg>

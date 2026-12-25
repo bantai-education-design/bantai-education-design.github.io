@@ -285,12 +285,49 @@ def build_category_details(category: str, memo: str) -> dict:
     return details
 
 
+def load_media_registry(tokyo_dir: Path) -> dict[str, dict]:
+    reg_path = tokyo_dir / "media_registry.json"
+    if not reg_path.is_file():
+        return {}
+    data = json.loads(reg_path.read_text(encoding="utf-8"))
+    facs = data.get("facilities")
+    return facs if isinstance(facs, dict) else {}
+
+
+def load_diagrams_registry(tokyo_dir: Path) -> dict[str, dict]:
+    reg_path = tokyo_dir / "diagrams_registry.json"
+    if not reg_path.is_file():
+        return {}
+    data = json.loads(reg_path.read_text(encoding="utf-8"))
+    return data if isinstance(data, dict) else {}
+
+
+def resolve_local_photo_path(csv_photo_path: str | None, fid: str, base_dir: Path) -> str | None:
+    if csv_photo_path and (base_dir / csv_photo_path).is_file():
+        return csv_photo_path
+    default_webp = f"assets/images/tokyo/{fid}/main.webp"
+    if (base_dir / default_webp).is_file():
+        return default_webp
+    return None
+
+
 def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -> dict:
+    data_dir = base_dir / "data"
+    tokyo_dir = data_dir / "areas" / "tokyo"
+    media_registry = load_media_registry(tokyo_dir)
+    diagrams_registry = load_diagrams_registry(tokyo_dir)
+
     items_list: list[dict] = []
     items_detail_map: dict[str, dict] = {}
     category_counts = {c: 0 for c in CATEGORY_ORDER}
     area_group_counts = {"東京23区": 0, "多摩地域": 0}
     status_counts = {"open_count": 0, "renovation_count": 0, "pending_count": 0}
+    media_counts = {
+        "facilities_with_photos": 0,
+        "total_photos": 0,
+        "facilities_with_diagrams": 0,
+        "total_diagrams": 0,
+    }
     latest_verified = ""
 
     with csv_path.open("r", encoding="utf-8-sig", newline="") as f:
@@ -330,7 +367,68 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
             ]
             photo_memo = clean_val(row.get("撮影可否・ルールメモ"))
             photo_policy = extract_photo_policy(photo_memo)
-            photo_path = clean_val(row.get("メイン写真パス")) or None
+            csv_photo_path = clean_val(row.get("メイン写真パス")) or None
+            local_photo_path = resolve_local_photo_path(csv_photo_path, fid, base_dir)
+            media_entry = media_registry.get(fid) or {}
+            diag_entry = diagrams_registry.get(fid) or {}
+
+            reg_main = media_entry.get("main") if isinstance(media_entry.get("main"), dict) else None
+            reg_gallery = [
+                g for g in (media_entry.get("gallery") or []) if isinstance(g, dict) and g.get("src")
+            ]
+
+            if local_photo_path:
+                main_photo = {
+                    "src": local_photo_path,
+                    "thumb_src": local_photo_path,
+                    "alt": f"{name}の写真",
+                    "caption": f"{name}（外観・建築）",
+                    "aspect": "外観・建築",
+                    "credit": "自作撮影",
+                    "rights_status": "self_taken",
+                }
+                gallery_photos = reg_gallery
+                if reg_main and reg_main.get("src"):
+                    gallery_photos = [reg_main] + gallery_photos
+            elif reg_main and reg_main.get("src"):
+                main_photo = reg_main
+                gallery_photos = reg_gallery
+            else:
+                main_photo = None
+                gallery_photos = []
+
+            all_photos = ([main_photo] if main_photo else []) + gallery_photos
+            photo_count = len(all_photos)
+            media_aspects = []
+            for p in all_photos:
+                asp = p.get("aspect")
+                if asp and asp not in media_aspects:
+                    media_aspects.append(asp)
+            if photo_count:
+                media_counts["facilities_with_photos"] += 1
+                media_counts["total_photos"] += photo_count
+
+            diagrams = [
+                d for d in (diag_entry.get("diagrams") or []) if isinstance(d, dict) and d.get("src")
+            ]
+            floor_guide = diag_entry.get("floor_guide") if isinstance(diag_entry.get("floor_guide"), dict) else None
+            diagram_count = len(diagrams)
+            if diagram_count:
+                media_counts["facilities_with_diagrams"] += 1
+                media_counts["total_diagrams"] += diagram_count
+
+            diagram_keywords: list[str] = list(diag_entry.get("search_keywords") or [])
+            if floor_guide:
+                for z in floor_guide.get("zones") or []:
+                    if isinstance(z, dict):
+                        diagram_keywords.extend([str(z.get("name") or ""), str(z.get("detail") or "")])
+
+            thumb_src = None
+            thumb_alt = None
+            if main_photo:
+                thumb_src = main_photo.get("thumb_src") or main_photo.get("src")
+                thumb_alt = main_photo.get("alt") or f"{name}の写真"
+
             cat_memo = clean_val(row.get("カテゴリー固有メモ"))
             official_url = clean_val(row.get("公式サイトURL")) or None
             if official_url and not re.match(r"^https?://", official_url):
@@ -360,6 +458,7 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
                 reservation, station,
                 " ".join(subjects), " ".join(scene_tags),
                 " ".join(fee_badges), photo_memo, cat_memo,
+                " ".join(diagram_keywords),
             ])
             search_text = normalize_for_search(search_source)
 
@@ -385,8 +484,11 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
                 "companion_tags": companion_tags,
                 "style_tags": style_tags + other_scene_tags,
                 "subjects": subjects,
-                "thumbnail": photo_path,
-                "thumbnail_alt": f"{name}の外観" if photo_path else None,
+                "thumbnail": thumb_src,
+                "thumbnail_alt": thumb_alt,
+                "photo_count": photo_count,
+                "diagram_count": diagram_count,
+                "media_aspects": media_aspects,
                 "photo_policy": photo_policy,
                 "category_memo": cat_memo,
                 "official_url": official_url,
@@ -447,18 +549,11 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
                     "style": style_tags + other_scene_tags,
                 },
                 "photos": {
-                    "main": (
-                        {
-                            "src": photo_path,
-                            "alt": f"{name}の写真",
-                            "caption": "",
-                            "credit": "自作撮影",
-                        }
-                        if photo_path
-                        else None
-                    ),
-                    "gallery": [],
+                    "main": main_photo,
+                    "gallery": gallery_photos,
                 },
+                "diagrams": diagrams,
+                "floor_guide": floor_guide,
                 "photo_rules": {
                     "policy": photo_policy,
                     "memo": photo_memo or "館内の撮影可否・三脚利用等の規定は現地案内・公式サイトをご確認ください。",
@@ -480,8 +575,6 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
         raise ValueError(f"有効な施設レコードが見つかりませんでした: {csv_path}")
 
     stamp = updated_at or latest_verified or date.today().isoformat()
-    data_dir = base_dir / "data"
-    tokyo_dir = data_dir / "areas" / "tokyo"
     items_dir = tokyo_dir / "items"
     items_dir.mkdir(parents=True, exist_ok=True)
 
@@ -490,6 +583,7 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
         "updated_at": stamp,
         "total_count": len(items_list),
         "verification_summary": status_counts,
+        "media_summary": media_counts,
         "categories": [
             {"name": cat, "count": category_counts.get(cat, 0)}
             for cat in CATEGORY_ORDER
@@ -516,6 +610,7 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
         "area_name": "東京都",
         "total_count": len(items_list),
         "verification_summary": status_counts,
+        "media_summary": media_counts,
         "items": items_list,
     }
     (tokyo_dir / "list.json").write_text(
@@ -550,6 +645,10 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
         f"  一次確認状況: 公開中 {status_counts['open_count']} / "
         f"休館・リニューアル中 {status_counts['renovation_count']} / "
         f"一次確認待ち {status_counts['pending_count']}"
+    )
+    print(
+        f"  メディア状況: 写真あり {media_counts['facilities_with_photos']}施設 ({media_counts['total_photos']}枚) / "
+        f"構成図あり {media_counts['facilities_with_diagrams']}施設 ({media_counts['total_diagrams']}点)"
     )
     print(f"  - {data_dir / 'index.json'}")
     print(f"  - {tokyo_dir / 'list.json'}")
