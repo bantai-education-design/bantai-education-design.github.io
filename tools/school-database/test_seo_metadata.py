@@ -48,8 +48,10 @@ def test_portal_description_shows_current_national_total() -> None:
     prefecture_metadata = json.loads(PREFECTURE_METADATA_JSON.read_text(encoding="utf-8"))
     national_total = sum(m["total"] for m in prefecture_metadata)
     html = PORTAL_PAGE.read_text(encoding="utf-8")
-    assert f"合計{format_number(national_total)}件" in html, "ポータルdescriptionの全国合計件数が現行データと一致しません"
-    assert "47都道府県" in html
+    m = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', html)
+    assert m is not None, "ポータルのmeta descriptionが見つかりません"
+    assert f"{format_number(national_total)}件" in m.group(1), "ポータルdescriptionの全国合計件数が現行データと一致しません"
+    assert "47都道府県" in m.group(1)
     assert "東京都・埼玉県対応" not in Path(ROOT / "index.html").read_text(encoding="utf-8"), (
         "ルートページに古い「東京都・埼玉県対応」表記が残っています"
     )

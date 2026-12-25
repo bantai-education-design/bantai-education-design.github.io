@@ -7,9 +7,9 @@ import sys
 
 BASE = "https://bantai-education-design.github.io"
 ROOT = Path(__file__).resolve().parent.parent
-# Separate GitHub Pages project, verified against its repository README.
-# Only the exact entry URL is exempt from local file resolution; live HTTP is not verified here.
-PROJECT_ENTRY_POINTS = {"/classroom-seat-designer/"}
+# Separate GitHub Pages projects, verified against their repository READMEs.
+# Only exact entry URLs are exempt from local file resolution; live HTTP is not verified here.
+PROJECT_ENTRY_POINTS = {"/classroom-seat-designer/", "/kisetsu-card/"}
 
 class Links(HTMLParser):
     def __init__(self):

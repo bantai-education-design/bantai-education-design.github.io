@@ -63,6 +63,23 @@ class WeeklyHealthAuditTests(unittest.TestCase):
         self.assertFalse(ok)
         self.assertIn("no URLs", msg)
 
+    def test_split_sitemap_sync_and_drift(self):
+        sdir = self.root / "sitemaps"
+        sdir.mkdir()
+        empty = '<?xml version="1.0"?><urlset></urlset>'
+        (sdir / "universities.xml").write_text(empty, encoding="utf-8")
+        (sdir / "schools.xml").write_text(empty, encoding="utf-8")
+        (sdir / "pages.xml").write_text(empty, encoding="utf-8")
+        _, ok, msg = audit.check_json_and_sitemap()
+        self.assertFalse(ok)
+        self.assertIn("Split sitemap drift", msg)
+        (sdir / "pages.xml").write_text(
+            '<?xml version="1.0"?><urlset><url><loc>https://example.org/</loc></url></urlset>',
+            encoding="utf-8",
+        )
+        _, ok, msg = audit.check_json_and_sitemap()
+        self.assertTrue(ok, msg)
+
 
 def audit_required_prefectures():
     return (

@@ -45,6 +45,25 @@ class SitemapAutoTest(unittest.TestCase):
         self.page("products", "redirect", '<link rel="canonical" href="https://elsewhere.example.com/">')
         self.assertEqual(sitemap_auto.missing_entries(self.root, self.root / "sitemap.xml"), [])
 
+    def test_self_canonical_page_is_added(self):
+        self.page(
+            "columns",
+            "with-canonical",
+            '<link rel="canonical" href="https://bantai-education-design.github.io/columns/with-canonical/">',
+        )
+        sitemap = self.root / "sitemap.xml"
+        self.assertEqual(sitemap_auto.generate(self.root, sitemap, False), 0)
+        content = sitemap.read_text(encoding="utf-8")
+        self.assertEqual(content.count("https://bantai-education-design.github.io/columns/with-canonical/"), 1)
+
+    def test_mismatched_internal_canonical_not_added(self):
+        self.page(
+            "columns",
+            "alias",
+            '<link rel="canonical" href="https://bantai-education-design.github.io/columns/other/">',
+        )
+        self.assertEqual(sitemap_auto.missing_entries(self.root, self.root / "sitemap.xml"), [])
+
     def test_check_mode_does_not_write(self):
         self.page("books", "new")
         sitemap = self.root / "sitemap.xml"
