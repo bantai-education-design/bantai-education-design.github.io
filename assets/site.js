@@ -487,7 +487,7 @@
     });
     matchMedia('(max-width: 1179px)').addEventListener('change', close);
   }
-  const url = '/assets/css/astra-nav.css?v=20261225-dbmenu';
+  const url = '/assets/css/astra-nav.css?v=20261225-header1366';
   const css = document.querySelector('link[href="' + url + '"]');
   if (css && css.sheet) mount();
   else if (css) css.addEventListener('load', mount, {once:true});

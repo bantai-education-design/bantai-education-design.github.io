@@ -21,8 +21,9 @@ OUT = ROOT / "search/site-index.json"
 SKIP_TOP = {
     ".git", ".github", ".agents", "node_modules", "admin", "drafts", "templates", "tests", "scratch",
     "monitor", "docs", "data", "data-source", "downloads", "assets", "scripts", "book2", "for-parents",
-    "for-teachers", "search",
+    "for-teachers", "search", "services",
 }
+SKIP_ANY_DIR = {"node_modules", ".git"}
 SKIP_FILES = {"index-new.html", "404.html"}
 TEXT_LIMIT = 1600
 CATEGORIES = [
@@ -128,7 +129,8 @@ def url_of(rel):
 def pages():
     for path in sorted(ROOT.rglob("*.html")):
         rel = path.relative_to(ROOT).as_posix()
-        if rel.split("/")[0] in SKIP_TOP or path.name in SKIP_FILES:
+        parts = rel.split("/")
+        if parts[0] in SKIP_TOP or any(part in SKIP_ANY_DIR for part in parts[:-1]) or path.name in SKIP_FILES:
             continue
         yield rel, path
 
@@ -171,6 +173,7 @@ def build():
         })
     urls = [r["u"] for r in rows]
     assert len(urls) == len(set(urls)), "duplicate URLs"
+    assert not any("/node_modules/" in u or u.startswith("/services/") for u in urls), "internal/node_modules URL leaked into site-index.json"
     order = {label: i for i, (_, label) in enumerate(CATEGORIES)}
     rows.sort(key=lambda r: (order.get(r["c"], 99), r["u"]))
     counts = {}
