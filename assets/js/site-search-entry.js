@@ -39,7 +39,7 @@
       '.bt-bar>a.bt-ss-icon{display:flex;align-items:center;justify-content:center;flex:none;width:48px;height:48px;border:1px solid #e2d7c3;border-radius:13px;background:linear-gradient(#fff,#fbf8f0);color:#15314a;box-shadow:0 2px 4px #49341209;box-sizing:border-box}' +
       '.bt-bar>a.bt-ss-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}' +
       '.bt-bar>a.bt-ss-icon:hover,.bt-bar>a.bt-ss-icon[aria-current]{background:linear-gradient(125deg,#183c5b,#071e38);border-color:#143550;color:#fff}' +
-      '@media(max-width:1319px){.bt-bar>a.bt-ss-icon{width:30px;height:44px;border-radius:10px}.bt-bar>a.bt-ss-icon svg{width:18px;height:18px}}' +
+      '@media(max-width:1399px){.bt-bar>a.bt-ss-icon{width:30px;height:44px;border-radius:10px}.bt-bar>a.bt-ss-icon svg{width:18px;height:18px}}' +
       '@media(max-width:1179px){.bt-bar>a.bt-ss-icon{width:44px;height:44px;border-radius:13px}.bt-bar>a.bt-ss-icon svg{width:22px;height:22px}}' +
       '@media(max-width:385px){.bt-bar>a.bt-ss-icon{width:40px;height:40px;border-radius:11px}}';
     document.head.appendChild(s);

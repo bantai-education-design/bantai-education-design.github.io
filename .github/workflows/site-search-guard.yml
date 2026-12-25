@@ -31,7 +31,7 @@ jobs:
           assert d['total'] >= 150, d['total']
           for need in ('書籍', 'コラム', '製品・教材'):
               assert d['categories'].get(need), need
-          assert not any(p['u'].startswith(('/admin/', '/drafts/', '/templates/')) for p in d['pages'])
+          assert not any(p['u'].startswith(('/admin/', '/drafts/', '/templates/', '/services/')) or '/node_modules/' in p['u'] for p in d['pages'])
           print('index OK', d['total'], d['categories'])
           PY
       - name: Scripts parse

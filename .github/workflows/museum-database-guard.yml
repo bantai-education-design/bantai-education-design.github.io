@@ -1,0 +1,26 @@
+name: Museum database guard
+on:
+  pull_request:
+    paths:
+      - 'tools/museum-database/**'
+      - 'tests/test_museum_database.py'
+      - '.github/workflows/museum-database-guard.yml'
+permissions:
+  contents: read
+jobs:
+  museum-database-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run museum database unit and integrity tests
+        run: python3 -m unittest tests/test_museum_database.py -v
+      - name: Syntax-check museum database script
+        run: node --check tools/museum-database/app.js
+      - name: Check GA4 tracking and self-exclusion
+        run: python3 scripts/check_ga_tracking.py
