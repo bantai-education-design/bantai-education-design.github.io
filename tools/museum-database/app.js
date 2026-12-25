@@ -396,16 +396,19 @@
 
     const visual = document.createElement("div");
     visual.className = "mdb-card-visual" + (hasPhoto ? " has-photo" : "");
-    visual.style.background = `linear-gradient(135deg, ${meta.color} 0%, #0f1e36 100%)`;
+    if (!hasPhoto) {
+      visual.style.background = `linear-gradient(135deg, ${meta.color} 0%, #0f1e36 100%)`;
+    }
 
     const addFallbackIcon = () => {
+      visual.style.background = `linear-gradient(135deg, ${meta.color} 0%, #0f1e36 100%)`;
       if (visual.querySelector(".mdb-visual-icon")) return;
       const iconEl = document.createElement("div");
       iconEl.className = "mdb-visual-icon";
       iconEl.setAttribute("aria-hidden", "true");
       iconEl.textContent = meta.icon;
-      const bottomEl = visual.querySelector(".mdb-visual-bottom");
-      if (bottomEl) visual.insertBefore(iconEl, bottomEl);
+      const cornerEl = visual.querySelector(".mdb-visual-media-corner");
+      if (cornerEl) visual.insertBefore(iconEl, cornerEl);
       else visual.appendChild(iconEl);
     };
 
@@ -423,55 +426,54 @@
         addFallbackIcon();
       });
       visual.appendChild(img);
-    }
-
-    const top = document.createElement("div");
-    top.className = "mdb-visual-top";
-    const catPill = document.createElement("span");
-    catPill.className = "mdb-cat-pill";
-    catPill.textContent = meta.short;
-    const areaPill = document.createElement("span");
-    areaPill.className = "mdb-area-pill";
-    areaPill.textContent = item.municipality || "";
-    top.append(catPill, areaPill);
-    visual.appendChild(top);
-
-    const bottom = document.createElement("div");
-    bottom.className = "mdb-visual-bottom";
-    const bottomLeft = document.createElement("div");
-    bottomLeft.className = "mdb-visual-bottom-left";
-    const opPill = document.createElement("span");
-    opPill.className = "mdb-op-pill";
-    opPill.textContent = item.operator_type || "";
-    const groupPill = document.createElement("span");
-    groupPill.className = "mdb-op-pill";
-    groupPill.textContent = item.area_group || "";
-    bottomLeft.append(opPill, groupPill);
-
-    const bottomRight = document.createElement("div");
-    bottomRight.className = "mdb-visual-bottom-right";
-    if ((item.photo_count || 0) > 0) {
-      const photoPill = document.createElement("span");
-      photoPill.className = "mdb-media-pill";
-      photoPill.textContent = `📷 ${item.photo_count}枚`;
-      bottomRight.appendChild(photoPill);
-    }
-    if ((item.diagram_count || 0) > 0) {
-      const diagPill = document.createElement("span");
-      diagPill.className = "mdb-media-pill diagram";
-      diagPill.textContent = "📐 構成図";
-      bottomRight.appendChild(diagPill);
-    }
-
-    bottom.append(bottomLeft, bottomRight);
-    visual.appendChild(bottom);
-
-    if (!hasPhoto) {
+    } else {
       addFallbackIcon();
+    }
+
+    if ((item.photo_count || 0) > 0 || (item.diagram_count || 0) > 0) {
+      const mediaCorner = document.createElement("div");
+      mediaCorner.className = "mdb-visual-media-corner";
+      if ((item.photo_count || 0) > 0) {
+        const photoPill = document.createElement("span");
+        photoPill.className = "mdb-media-pill";
+        photoPill.textContent = `📷 ${item.photo_count}枚`;
+        mediaCorner.appendChild(photoPill);
+      }
+      if ((item.diagram_count || 0) > 0) {
+        const diagPill = document.createElement("span");
+        diagPill.className = "mdb-media-pill diagram";
+        diagPill.textContent = "📐 構成図";
+        mediaCorner.appendChild(diagPill);
+      }
+      visual.appendChild(mediaCorner);
     }
 
     const body = document.createElement("div");
     body.className = "mdb-card-body";
+
+    const eyebrow = document.createElement("div");
+    eyebrow.className = "mdb-card-eyebrow";
+    const catPill = document.createElement("span");
+    catPill.className = "mdb-eyebrow-cat";
+    const catDot = document.createElement("span");
+    catDot.className = "mdb-eyebrow-dot";
+    catDot.style.backgroundColor = meta.color;
+    catDot.setAttribute("aria-hidden", "true");
+    catPill.append(catDot, document.createTextNode(meta.short));
+    eyebrow.appendChild(catPill);
+    if (item.municipality) {
+      const areaPill = document.createElement("span");
+      areaPill.className = "mdb-eyebrow-area";
+      areaPill.textContent = item.municipality;
+      eyebrow.appendChild(areaPill);
+    }
+    const opLabel = [item.operator_type, item.area_group].filter(Boolean).join("・");
+    if (opLabel) {
+      const opPill = document.createElement("span");
+      opPill.className = "mdb-eyebrow-op";
+      opPill.textContent = opLabel;
+      eyebrow.appendChild(opPill);
+    }
 
     const title = document.createElement("h2");
     title.className = "mdb-card-title";
@@ -520,7 +522,7 @@
     detailBtn.textContent = "詳しく見る";
     footer.append(statusBadge, detailBtn);
 
-    body.append(title, kana, metaRow, summary, station, tags, footer);
+    body.append(eyebrow, title, kana, metaRow, summary, station, tags, footer);
     article.append(visual, body);
     return article;
   }

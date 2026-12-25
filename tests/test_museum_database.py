@@ -376,6 +376,7 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
 
     def test_html_policies_and_ga4(self):
         html = (MDB_DIR / "index.html").read_text(encoding="utf-8")
+        css = (MDB_DIR / "styles.css").read_text(encoding="utf-8")
         readme = (MDB_DIR / "README.md").read_text(encoding="utf-8")
         app_js = (MDB_DIR / "app.js").read_text(encoding="utf-8")
         diag_reg = (DATA_DIR / "areas" / "tokyo" / "diagrams_registry.json").read_text(encoding="utf-8")
@@ -389,6 +390,11 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
         self.assertLess(html.find("bantai_admin"), html.find("gtag('config'"))
         self.assertIn(COMMON_FEE_NOTE, html)
         self.assertNotIn("innerHTML", app_js, "innerHTML is forbidden in app.js")
+        self.assertNotIn(
+            ".mdb-card-visual.has-photo::after",
+            css,
+            "dark photo overlay scrim must not be applied over facility photos",
+        )
 
         for label, text in (
             ("index.html", html),
