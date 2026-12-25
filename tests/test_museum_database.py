@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validation tests for the Ban.Tai Kanto 250 Museum/Zoo/Garden/Factory Database."""
+"""Validation tests for the Ban.Tai Kanto 270 Museum/Zoo/Garden/Factory Database."""
 
 from __future__ import annotations
 
@@ -16,13 +16,13 @@ ROOT = Path(__file__).resolve().parent.parent
 MDB_DIR = ROOT / "tools" / "museum-database"
 DATA_DIR = MDB_DIR / "data"
 SOURCE_CSVS = [
-    ("tokyo", "東京都", DATA_DIR / "source" / "tokyo_100_master.csv", 100),
-    ("saitama", "埼玉県", DATA_DIR / "source" / "saitama_30_master.csv", 30),
-    ("kanagawa", "神奈川県", DATA_DIR / "source" / "kanagawa_30_master.csv", 30),
-    ("chiba", "千葉県", DATA_DIR / "source" / "chiba_30_master.csv", 30),
-    ("ibaraki", "茨城県", DATA_DIR / "source" / "ibaraki_20_master.csv", 20),
-    ("tochigi", "栃木県", DATA_DIR / "source" / "tochigi_20_master.csv", 20),
-    ("gunma", "群馬県", DATA_DIR / "source" / "gunma_20_master.csv", 20),
+    ("tokyo", "東京都", DATA_DIR / "source" / "tokyo_100_master.csv", 104),
+    ("saitama", "埼玉県", DATA_DIR / "source" / "saitama_30_master.csv", 33),
+    ("kanagawa", "神奈川県", DATA_DIR / "source" / "kanagawa_30_master.csv", 33),
+    ("chiba", "千葉県", DATA_DIR / "source" / "chiba_30_master.csv", 33),
+    ("ibaraki", "茨城県", DATA_DIR / "source" / "ibaraki_20_master.csv", 23),
+    ("tochigi", "栃木県", DATA_DIR / "source" / "tochigi_20_master.csv", 22),
+    ("gunma", "群馬県", DATA_DIR / "source" / "gunma_20_master.csv", 22),
 ]
 # Official sites verified to return HTTP 200 while failing HTTPS handshakes (checked 2026-12-25)
 HTTP_ONLY_OFFICIAL_IDS = {
@@ -52,7 +52,7 @@ EXPECTED_CATEGORIES = {
     "美術館・工芸・書道・写真": 55,
     "科学館・プラネタリウム": 36,
     "動物園・水族館": 34,
-    "庭園・植物園・自然観察園": 38,
+    "庭園・植物園・自然観察園": 58,
     "工場見学・企業ミュージアム": 37,
 }
 
@@ -281,6 +281,12 @@ class ConverterUnitTest(unittest.TestCase):
         self.assertEqual(self.mod.classify_area_group("富岡市", "群馬県"), "富岡・安中・甘楽")
         self.assertEqual(self.mod.classify_area_group("渋川市", "群馬県"), "渋川・吾妻")
         self.assertEqual(self.mod.classify_area_group("桐生市", "群馬県"), "桐生・館林・太田")
+        self.assertEqual(self.mod.classify_area_group("伊奈町", "埼玉県"), "北部・秩父")
+        self.assertEqual(self.mod.classify_area_group("平塚市", "神奈川県"), "湘南・鎌倉・三浦")
+        self.assertEqual(self.mod.classify_area_group("袖ケ浦市", "千葉県"), "房総・市原・南房総")
+        self.assertEqual(self.mod.classify_area_group("石岡市", "茨城県"), "つくば・守谷・県南")
+        self.assertEqual(self.mod.classify_area_group("那珂市", "茨城県"), "水戸・大洗・笠間")
+        self.assertEqual(self.mod.classify_area_group("沼田市", "群馬県"), "渋川・吾妻")
 
         self.assertEqual(self.mod.classify_operator_group("国立"), "国立・国営")
         self.assertEqual(self.mod.classify_operator_group("国営"), "国立・国営")
@@ -323,7 +329,7 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
         import xml.etree.ElementTree as ET
 
         idx = json.loads((DATA_DIR / "index.json").read_text(encoding="utf-8"))
-        self.assertEqual(idx["total_count"], 250)
+        self.assertEqual(idx["total_count"], 270)
         self.assertEqual(len(idx["areas"]), 7)
         self.assertTrue((DATA_DIR / "bundle.js").is_file(), "combined data/bundle.js missing")
         self.assertTrue((DATA_DIR / "areas" / "tokyo" / "bundle.js").is_file(), "tokyo compat bundle.js missing")
@@ -333,12 +339,12 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
 
         self.assertEqual(
             idx["verification_summary"],
-            {"open_count": 245, "renovation_count": 4, "pending_count": 1},
+            {"open_count": 265, "renovation_count": 4, "pending_count": 1},
         )
 
         area_meta_map = {a["code"]: a for a in idx["areas"]}
-        self.assertEqual(area_meta_map["tokyo"]["sub_areas"]["東京23区"], 76)
-        self.assertEqual(area_meta_map["tokyo"]["sub_areas"]["多摩地域"], 24)
+        self.assertEqual(area_meta_map["tokyo"]["sub_areas"]["東京23区"], 79)
+        self.assertEqual(area_meta_map["tokyo"]["sub_areas"]["多摩地域"], 25)
 
         all_ids: list[str] = []
         all_global_nos: list[int] = []
@@ -472,7 +478,7 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
             total_all_diags += area_total_diags
 
         self.assertEqual(len(all_ids), len(set(all_ids)), "duplicate facility IDs across areas")
-        self.assertEqual(sorted(all_global_nos), list(range(1, 251)), "global_no not contiguous 1..250")
+        self.assertEqual(sorted(all_global_nos), list(range(1, 271)), "global_no not contiguous 1..270")
 
         expected_ms = {
             "facilities_with_photos": total_fac_photos,
@@ -481,7 +487,7 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
             "total_diagrams": total_all_diags,
         }
         self.assertEqual(idx["media_summary"], expected_ms)
-        self.assertEqual(total_fac_diags, 25)
+        self.assertEqual(total_fac_diags, 27)
 
     def test_html_policies_and_ga4(self):
         html = (MDB_DIR / "index.html").read_text(encoding="utf-8")
