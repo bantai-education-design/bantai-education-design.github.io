@@ -6,22 +6,29 @@ on:
       - 'products/*/index.html'
       - 'books/*/index.html'
       - 'columns/*/index.html'
+      - 'tools/museum-database/index.html'
+      - 'databases/index.html'
       - 'scripts/update_sitemap_for_new_pages.py'
       - 'sitemap.xml'
       - 'scripts/build_split_sitemaps.py'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: sitemap-auto-update
   cancel-in-progress: false
 jobs:
   update:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: main
       - name: Python syntax and smoke tests
         run: |
           python3 -m py_compile scripts/update_sitemap_for_new_pages.py scripts/build_split_sitemaps.py
@@ -30,14 +37,48 @@ jobs:
         run: python3 scripts/update_sitemap_for_new_pages.py
       - name: Build split sitemaps and the HTML site map
         run: python3 scripts/build_split_sitemaps.py
-      - name: Commit sitemap only when changed
+      - name: Detect sitemap changes
+        id: changes
         run: |
           if git diff --quiet -- sitemap.xml sitemap-index.xml sitemaps site-map; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "サイトマップの変更なし"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Upload generated sitemap artifacts
+        if: steps.changes.outputs.changed == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: sitemap-update
+          path: |
+            sitemap.xml
+            sitemap-index.xml
+            sitemaps/
+            site-map/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Open a review PR instead of pushing to protected main
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          pending=$(gh pr list --base main --state open --limit 100 --json headRefName,url --jq '.[] | select(.headRefName | startswith("automation/sitemap-update-")) | .url')
+          if [ -n "$pending" ]; then
+            echo "既存のサイトマップ更新PRが承認待ちです。今回の生成結果はartifactから確認できます。"
+            printf '%s\n' "$pending"
             exit 0
           fi
+          # 新規の一意なブランチだけへpush。mainへの直接push、force push、自動マージは禁止。
+          branch="automation/sitemap-update-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
           git add -- sitemap.xml sitemap-index.xml sitemaps site-map
           git commit -m "検索用サイトマップへ新しい公開ページを追加"
-          git push
+          git push origin "HEAD:refs/heads/$branch"
+          if ! gh pr create --base main --head "$branch" --title '検索用サイトマップの自動更新' --body '公開HTML・正本サイトマップから再生成したサイトマップ一式です。必須検査と人による確認を経てマージしてください。'; then
+            echo "::error::サイトマップは生成済みですが自動PR作成が拒否されました。生成済みブランチまたはartifactから手動PRを作成してください（mainへの直接pushは行いません）。"
+            exit 1
+          fi
