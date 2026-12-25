@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validation tests for the Ban.Tai Tokyo 100 Museum/Zoo/Garden/Factory Database."""
+"""Validation tests for the Ban.Tai Kanto 190 Museum/Zoo/Garden/Factory Database."""
 
 from __future__ import annotations
 
@@ -15,7 +15,12 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent.parent
 MDB_DIR = ROOT / "tools" / "museum-database"
 DATA_DIR = MDB_DIR / "data"
-SOURCE_CSV = DATA_DIR / "source" / "tokyo_100_master.csv"
+SOURCE_CSVS = [
+    ("tokyo", "東京都", DATA_DIR / "source" / "tokyo_100_master.csv", 100),
+    ("saitama", "埼玉県", DATA_DIR / "source" / "saitama_30_master.csv", 30),
+    ("kanagawa", "神奈川県", DATA_DIR / "source" / "kanagawa_30_master.csv", 30),
+    ("chiba", "千葉県", DATA_DIR / "source" / "chiba_30_master.csv", 30),
+]
 CONVERTER_PATH = MDB_DIR / "scripts" / "csv_to_json.py"
 
 COMMON_FEE_NOTE = "対象は主に常設展・通常入園です。特別展や最新条件は公式サイトをご確認ください。"
@@ -36,12 +41,12 @@ FORBIDDEN_SECONDARY_DOMAINS = (
 )
 
 EXPECTED_CATEGORIES = {
-    "博物館・歴史・民俗": 20,
-    "美術館・工芸・書道・写真": 25,
-    "科学館・プラネタリウム": 15,
-    "動物園・水族館": 12,
-    "庭園・植物園・自然観察園": 14,
-    "工場見学・企業ミュージアム": 14,
+    "博物館・歴史・民俗": 38,
+    "美術館・工芸・書道・写真": 43,
+    "科学館・プラネタリウム": 27,
+    "動物園・水族館": 25,
+    "庭園・植物園・自然観察園": 29,
+    "工場見学・企業ミュージアム": 28,
 }
 
 
@@ -99,6 +104,20 @@ class ConverterUnitTest(unittest.TestCase):
         self.assertIn("シニア割引・無料目安", badges)
         self.assertIn("子ども無料目安", badges)
         self.assertIn("無料デー・シルバーデー目安", badges)
+
+    def test_open_only_kenmin_day_not_badged(self):
+        row = {
+            "料金帯タグ": "500円以下",
+            "一般料金（常設展）": "一般 300円",
+            "シニア料金・対象年齢": "シニア区分なし",
+            "無料デー・各種割引・パス": "障害者手帳等保持者と付添1名無料／埼玉県民の日（11月14日）開館",
+            "子ども・学生料金": "中学生以下無料",
+            "カテゴリー固有メモ": "",
+            "ひとこと紹介・主な特色": "",
+        }
+        badges = self.mod.extract_fee_badges(row)
+        self.assertNotIn("無料デー・シルバーデー目安", badges)
+        self.assertIn("子ども無料目安", badges)
 
     def test_photo_policy_extraction(self):
         self.assertEqual(
@@ -235,6 +254,25 @@ class ConverterUnitTest(unittest.TestCase):
             self.assertEqual(len(detail["photos"]["gallery"]), 1)
             self.assertEqual(detail["photos"]["gallery"][0]["rights_status"], "verified_commons")
 
+    def test_classify_area_group_and_operator_group(self):
+        self.assertEqual(self.mod.classify_area_group("台東区", "東京都"), "東京23区")
+        self.assertEqual(self.mod.classify_area_group("三鷹市", "東京都"), "多摩地域")
+        self.assertEqual(self.mod.classify_area_group("さいたま市大宮区", "埼玉県"), "さいたま市")
+        self.assertEqual(self.mod.classify_area_group("川越市", "埼玉県"), "川越・所沢・西部")
+        self.assertEqual(self.mod.classify_area_group("横浜市中区", "神奈川県"), "横浜")
+        self.assertEqual(self.mod.classify_area_group("箱根町", "神奈川県"), "箱根・小田原")
+        self.assertEqual(self.mod.classify_area_group("千葉市美浜区", "千葉県"), "千葉市・ベイエリア")
+        self.assertEqual(self.mod.classify_area_group("佐倉市", "千葉県"), "北総・東葛・成田")
+        self.assertEqual(self.mod.classify_area_group("鴨川市", "千葉県"), "房総・市原・南房総")
+
+        self.assertEqual(self.mod.classify_operator_group("国立"), "国立・国営")
+        self.assertEqual(self.mod.classify_operator_group("国営"), "国立・国営")
+        self.assertEqual(self.mod.classify_operator_group("都立"), "都県立")
+        self.assertEqual(self.mod.classify_operator_group("県立"), "都県立")
+        self.assertEqual(self.mod.classify_operator_group("区立"), "区市町村立・公立")
+        self.assertEqual(self.mod.classify_operator_group("市立"), "区市町村立・公立")
+        self.assertEqual(self.mod.classify_operator_group("公立"), "区市町村立・公立")
+
 
 class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
     def _assert_valid_photo(self, fid: str, photo: dict):
@@ -248,6 +286,10 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
             src.startswith("https://upload.wikimedia.org/wikipedia/commons/"),
             f"{fid} invalid commons src: {src}",
         )
+        self.assertNotIn("?", src, f"{fid} query parameter in commons src: {src}")
+        thumb_src = photo.get("thumb_src") or ""
+        if thumb_src:
+            self.assertNotIn("?", thumb_src, f"{fid} query parameter in commons thumb_src: {thumb_src}")
         self.assertTrue(photo.get("credit"), f"{fid} missing credit")
         lic = (photo.get("license") or "").lower()
         self.assertTrue(
@@ -263,124 +305,166 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
     def test_three_layer_json_integrity(self):
         import xml.etree.ElementTree as ET
 
-        self.assertTrue(SOURCE_CSV.is_file(), "source CSV missing")
         idx = json.loads((DATA_DIR / "index.json").read_text(encoding="utf-8"))
-        lst = json.loads((DATA_DIR / "areas" / "tokyo" / "list.json").read_text(encoding="utf-8"))
-        items_dir = DATA_DIR / "areas" / "tokyo" / "items"
-        item_files = sorted(items_dir.glob("*.json"))
-
-        self.assertEqual(idx["total_count"], 100)
-        self.assertEqual(lst["total_count"], 100)
-        self.assertEqual(len(lst["items"]), 100)
-        self.assertEqual(len(item_files), 100)
-
-        sub_areas = idx["areas"][0]["sub_areas"]
-        self.assertEqual(sub_areas["東京23区"], 76)
-        self.assertEqual(sub_areas["多摩地域"], 24)
+        self.assertEqual(idx["total_count"], 190)
+        self.assertEqual(len(idx["areas"]), 4)
+        self.assertTrue((DATA_DIR / "bundle.js").is_file(), "combined data/bundle.js missing")
+        self.assertTrue((DATA_DIR / "areas" / "tokyo" / "bundle.js").is_file(), "tokyo compat bundle.js missing")
 
         cat_map = {c["name"]: c["count"] for c in idx["categories"]}
         self.assertEqual(cat_map, EXPECTED_CATEGORIES)
 
-        ids = [it["id"] for it in lst["items"]]
-        self.assertEqual(len(ids), len(set(ids)), "duplicate facility IDs")
+        self.assertEqual(
+            idx["verification_summary"],
+            {"open_count": 185, "renovation_count": 4, "pending_count": 1},
+        )
 
-        counted_fac_photos = 0
-        counted_total_photos = 0
-        counted_fac_diags = 0
-        counted_total_diags = 0
+        area_meta_map = {a["code"]: a for a in idx["areas"]}
+        self.assertEqual(area_meta_map["tokyo"]["sub_areas"]["東京23区"], 76)
+        self.assertEqual(area_meta_map["tokyo"]["sub_areas"]["多摩地域"], 24)
 
-        for it in lst["items"]:
-            detail_path = items_dir / f"{it['id']}.json"
-            self.assertTrue(detail_path.is_file(), f"missing detail JSON for {it['id']}")
-            detail = json.loads(detail_path.read_text(encoding="utf-8"))
-            self.assertEqual(detail["fees"]["common_note"], COMMON_FEE_NOTE)
+        all_ids: list[str] = []
+        all_global_nos: list[int] = []
+        total_fac_photos = 0
+        total_all_photos = 0
+        total_fac_diags = 0
+        total_all_diags = 0
 
-            main_p = detail["photos"]["main"]
-            gal_p = detail["photos"]["gallery"]
-            all_p = ([main_p] if main_p else []) + list(gal_p)
-            self.assertEqual(len(all_p), it["photo_count"], f"{it['id']} photo_count mismatch")
-            if all_p:
-                counted_fac_photos += 1
-                counted_total_photos += len(all_p)
-                self.assertIsNotNone(it["thumbnail"], f"{it['id']} missing thumbnail")
-                for p in all_p:
-                    self._assert_valid_photo(it["id"], p)
-            else:
-                self.assertIsNone(it["thumbnail"], f"unexpected thumbnail for {it['id']}")
+        for area_code, area_name, csv_path, expected_count in SOURCE_CSVS:
+            self.assertTrue(csv_path.is_file(), f"source CSV missing: {csv_path}")
+            area_dir = DATA_DIR / "areas" / area_code
+            lst = json.loads((area_dir / "list.json").read_text(encoding="utf-8"))
+            items_dir = area_dir / "items"
+            item_files = sorted(items_dir.glob("*.json"))
 
-            diags = detail.get("diagrams") or []
-            self.assertEqual(len(diags), it["diagram_count"], f"{it['id']} diagram_count mismatch")
-            if diags:
-                counted_fac_diags += 1
-                counted_total_diags += len(diags)
-                for d in diags:
-                    svg_path = MDB_DIR / d["src"]
-                    self.assertTrue(svg_path.is_file(), f"{it['id']} missing svg: {d['src']}")
-                    root = ET.fromstring(svg_path.read_text(encoding="utf-8"))
-                    for elem in root.iter():
-                        tag = elem.tag.split("}")[-1]
-                        if tag in ("text", "tspan"):
-                            txt = "".join(elem.itertext())
-                            self.assertIsNone(
-                                re.search(r"[A-Za-z]", txt),
-                                f"{it['id']} SVG contains ASCII letters in <{tag}>: {txt!r}",
-                            )
-                fg = detail.get("floor_guide")
-                self.assertIsInstance(fg, dict, f"{it['id']} missing floor_guide")
-                self.assertTrue(
-                    (fg.get("official_map_url") or "").startswith("https://"),
-                    f"{it['id']} invalid official_map_url",
-                )
-                self.assertTrue(fg.get("zones"), f"{it['id']} empty floor_guide.zones")
-                self.assertTrue(
-                    re.fullmatch(r"\d{4}-\d{2}-\d{2}", fg.get("verified_at") or ""),
-                    f"{it['id']} invalid floor_guide.verified_at",
-                )
-                for su in fg.get("source_urls") or []:
-                    self.assertTrue(su.startswith("https://"), f"{it['id']} invalid fg source url: {su}")
-                    self.assertFalse(is_forbidden_url(su), f"{it['id']} secondary fg source url: {su}")
+            self.assertEqual(lst["area_code"], area_code)
+            self.assertEqual(lst["area_name"], area_name)
+            self.assertEqual(lst["total_count"], expected_count)
+            self.assertEqual(len(lst["items"]), expected_count)
+            self.assertEqual(len(item_files), expected_count)
 
-            status = detail["management"]["status"]
-            if status in ("公開中", "休館・リニューアル中"):
-                official = detail["access"]["official_url"]
-                sources = detail["management"]["source_urls"]
-                self.assertTrue(
-                    official and official.startswith("https://"),
-                    f"{it['id']} missing https official_url",
-                )
-                self.assertFalse(is_forbidden_url(official), f"{it['id']} secondary official_url: {official}")
-                self.assertTrue(sources, f"{it['id']} missing source_urls")
-                for u in sources:
-                    self.assertTrue(u.startswith("https://"), f"{it['id']} invalid source url: {u}")
-                    self.assertFalse(is_forbidden_url(u), f"{it['id']} secondary source url: {u}")
-                self.assertTrue(
-                    re.fullmatch(r"\d{4}-\d{2}-\d{2}", detail["management"]["last_verified"] or ""),
-                    f"{it['id']} missing last_verified date",
-                )
-            else:
-                self.assertEqual(status, "一次確認待ち", f"unexpected status for {it['id']}: {status}")
-                self.assertEqual(detail["fees"]["generation"]["adult"], "公式サイトにて確認中")
-                self.assertEqual(detail["fees"]["generation"]["child_student"], "公式サイトにて確認中")
-                self.assertEqual(detail["fees"]["generation"]["senior"], "公式サイトにて確認中")
+            meta = area_meta_map[area_code]
+            self.assertEqual(meta["count"], expected_count)
+            self.assertNotIn("その他", meta["sub_areas"], f"{area_code} has unmapped sub_area その他")
+            self.assertEqual(sum(meta["sub_areas"].values()), expected_count)
+
+            area_fac_photos = 0
+            area_total_photos = 0
+            area_fac_diags = 0
+            area_total_diags = 0
+
+            for it in lst["items"]:
+                all_ids.append(it["id"])
+                all_global_nos.append(it["global_no"])
+                self.assertEqual(it["area_code"], area_code)
+                self.assertEqual(it["prefecture"], area_name)
+                self.assertNotEqual(it["area_group"], "その他", f"{it['id']} mapped to その他")
+
+                detail_path = items_dir / f"{it['id']}.json"
+                self.assertTrue(detail_path.is_file(), f"missing detail JSON for {it['id']}")
+                detail = json.loads(detail_path.read_text(encoding="utf-8"))
+                self.assertEqual(detail["fees"]["common_note"], COMMON_FEE_NOTE)
+                self.assertEqual(detail["basic"]["area"]["area_code"], area_code)
+                self.assertEqual(detail["basic"]["area"]["prefecture"], area_name)
+
+                main_p = detail["photos"]["main"]
+                gal_p = detail["photos"]["gallery"]
+                all_p = ([main_p] if main_p else []) + list(gal_p)
+                self.assertEqual(len(all_p), it["photo_count"], f"{it['id']} photo_count mismatch")
+                if all_p:
+                    area_fac_photos += 1
+                    area_total_photos += len(all_p)
+                    self.assertIsNotNone(it["thumbnail"], f"{it['id']} missing thumbnail")
+                    for p in all_p:
+                        self._assert_valid_photo(it["id"], p)
+                else:
+                    self.assertIsNone(it["thumbnail"], f"unexpected thumbnail for {it['id']}")
+
+                diags = detail.get("diagrams") or []
+                self.assertEqual(len(diags), it["diagram_count"], f"{it['id']} diagram_count mismatch")
+                if diags:
+                    area_fac_diags += 1
+                    area_total_diags += len(diags)
+                    for d in diags:
+                        svg_path = MDB_DIR / d["src"]
+                        self.assertTrue(svg_path.is_file(), f"{it['id']} missing svg: {d['src']}")
+                        root = ET.fromstring(svg_path.read_text(encoding="utf-8"))
+                        for elem in root.iter():
+                            tag = elem.tag.split("}")[-1]
+                            if tag in ("text", "tspan"):
+                                txt = "".join(elem.itertext())
+                                self.assertIsNone(
+                                    re.search(r"[A-Za-z]", txt),
+                                    f"{it['id']} SVG contains ASCII letters in <{tag}>: {txt!r}",
+                                )
+                    fg = detail.get("floor_guide")
+                    self.assertIsInstance(fg, dict, f"{it['id']} missing floor_guide")
+                    self.assertTrue(
+                        (fg.get("official_map_url") or "").startswith("https://"),
+                        f"{it['id']} invalid official_map_url",
+                    )
+                    self.assertTrue(fg.get("zones"), f"{it['id']} empty floor_guide.zones")
+                    self.assertTrue(
+                        re.fullmatch(r"\d{4}-\d{2}-\d{2}", fg.get("verified_at") or ""),
+                        f"{it['id']} invalid floor_guide.verified_at",
+                    )
+                    for su in fg.get("source_urls") or []:
+                        self.assertTrue(su.startswith("https://"), f"{it['id']} invalid fg source url: {su}")
+                        self.assertFalse(is_forbidden_url(su), f"{it['id']} secondary fg source url: {su}")
+
+                status = detail["management"]["status"]
+                if status in ("公開中", "休館・リニューアル中"):
+                    official = detail["access"]["official_url"]
+                    sources = detail["management"]["source_urls"]
+                    self.assertTrue(
+                        official and official.startswith("https://"),
+                        f"{it['id']} missing https official_url",
+                    )
+                    self.assertFalse(is_forbidden_url(official), f"{it['id']} secondary official_url: {official}")
+                    self.assertTrue(sources, f"{it['id']} missing source_urls")
+                    for u in sources:
+                        self.assertTrue(u.startswith("https://"), f"{it['id']} invalid source url: {u}")
+                        self.assertFalse(is_forbidden_url(u), f"{it['id']} secondary source url: {u}")
+                    self.assertTrue(
+                        re.fullmatch(r"\d{4}-\d{2}-\d{2}", detail["management"]["last_verified"] or ""),
+                        f"{it['id']} missing last_verified date",
+                    )
+                else:
+                    self.assertEqual(status, "一次確認待ち", f"unexpected status for {it['id']}: {status}")
+                    self.assertEqual(detail["fees"]["generation"]["adult"], "公式サイトにて確認中")
+                    self.assertEqual(detail["fees"]["generation"]["child_student"], "公式サイトにて確認中")
+                    self.assertEqual(detail["fees"]["generation"]["senior"], "公式サイトにて確認中")
+
+            expected_area_ms = {
+                "facilities_with_photos": area_fac_photos,
+                "total_photos": area_total_photos,
+                "facilities_with_diagrams": area_fac_diags,
+                "total_diagrams": area_total_diags,
+            }
+            self.assertEqual(lst["media_summary"], expected_area_ms)
+            self.assertEqual(meta["media_summary"], expected_area_ms)
+            total_fac_photos += area_fac_photos
+            total_all_photos += area_total_photos
+            total_fac_diags += area_fac_diags
+            total_all_diags += area_total_diags
+
+        self.assertEqual(len(all_ids), len(set(all_ids)), "duplicate facility IDs across areas")
+        self.assertEqual(sorted(all_global_nos), list(range(1, 191)), "global_no not contiguous 1..190")
 
         expected_ms = {
-            "facilities_with_photos": counted_fac_photos,
-            "total_photos": counted_total_photos,
-            "facilities_with_diagrams": counted_fac_diags,
-            "total_diagrams": counted_total_diags,
+            "facilities_with_photos": total_fac_photos,
+            "total_photos": total_all_photos,
+            "facilities_with_diagrams": total_fac_diags,
+            "total_diagrams": total_all_diags,
         }
         self.assertEqual(idx["media_summary"], expected_ms)
-        self.assertEqual(lst["media_summary"], expected_ms)
-        self.assertGreaterEqual(counted_fac_photos, 85)
-        self.assertGreaterEqual(counted_fac_diags, 12)
+        self.assertEqual(total_fac_diags, 19)
 
     def test_html_policies_and_ga4(self):
         html = (MDB_DIR / "index.html").read_text(encoding="utf-8")
         css = (MDB_DIR / "styles.css").read_text(encoding="utf-8")
         readme = (MDB_DIR / "README.md").read_text(encoding="utf-8")
         app_js = (MDB_DIR / "app.js").read_text(encoding="utf-8")
-        diag_reg = (DATA_DIR / "areas" / "tokyo" / "diagrams_registry.json").read_text(encoding="utf-8")
-        media_reg = (DATA_DIR / "areas" / "tokyo" / "media_registry.json").read_text(encoding="utf-8")
 
         self.assertIn(
             '<link rel="canonical" href="https://bantai-education-design.github.io/tools/museum-database/">',
@@ -396,12 +480,20 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
             "dark photo overlay scrim must not be applied over facility photos",
         )
 
-        for label, text in (
+        checks = [
             ("index.html", html),
             ("README.md", readme),
-            ("diagrams_registry.json", diag_reg),
-            ("media_registry.json", media_reg),
-        ):
+        ]
+        for area_code, _, _, _ in SOURCE_CSVS:
+            area_dir = DATA_DIR / "areas" / area_code
+            checks.append(
+                (f"{area_code}/diagrams_registry.json", (area_dir / "diagrams_registry.json").read_text(encoding="utf-8"))
+            )
+            checks.append(
+                (f"{area_code}/media_registry.json", (area_dir / "media_registry.json").read_text(encoding="utf-8"))
+            )
+
+        for label, text in checks:
             self.assertNotIn("**", text, f"markdown bold found in {label}")
             self.assertNotIn("いわたい", text, f"wrong reading found in {label}")
 

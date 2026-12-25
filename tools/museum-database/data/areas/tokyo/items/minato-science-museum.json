@@ -1,11 +1,13 @@
 {
   "no": 80,
+  "global_no": 80,
   "id": "minato-science-museum",
   "basic": {
     "name": "みなと科学館",
     "kana": "みなとかがくかん",
     "area": {
       "region": "関東",
+      "area_code": "tokyo",
       "prefecture": "東京都",
       "municipality": "港区",
       "area_group": "東京23区"
@@ -13,7 +15,7 @@
     "category": "科学館・プラネタリウム",
     "genre": "科学・プラネタリウム",
     "operator_type": "区立",
-    "operator_group": "区市立・公立",
+    "operator_group": "区市町村立・公立",
     "short_summary": "「まちに息づく科学」をテーマにした体験展示と最新鋭プラネタリウムを備える区立科学館"
   },
   "access": {
@@ -39,7 +41,8 @@
     "badges": [
       "入場無料あり",
       "シニア割引・無料目安",
-      "子ども無料目安"
+      "子ども無料目安",
+      "無料デー・シルバーデー目安"
     ]
   },
   "features": {
