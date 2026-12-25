@@ -21,3 +21,12 @@
 @media(max-width:599px){.db-choice{margin:24px 0 34px}.db-choice-grid{grid-template-columns:1fr;gap:14px}.db-choice-card{padding:24px 20px 20px}}
 @media(prefers-reduced-motion:reduce){.db-choice-card{transition:none}.db-choice-card:hover{transform:none}}
 .db-choice-num--word b{font-size:clamp(2.2rem,3.6vw,2.95rem);letter-spacing:.04em}
+/* 既存の選択カード（db-primary）も同じ品のある見た目にそろえる */
+.db-shell a.db-choice-card{display:flex;flex-direction:column;padding:30px 24px 24px;border:1px solid #d9dfe6;border-top:1px solid #d9dfe6;border-radius:14px;background:#fff;text-decoration:none}
+.db-shell a.db-choice-card .db-choice-go{display:block;margin-top:auto;padding-top:0;color:#145c89;font-size:.92rem}
+.db-shell .db-primary:hover{text-decoration:none;transform:translateY(-3px)}
+.db-shell .db-primary:hover strong{text-decoration:underline}
+.db-shell .db-primary{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.db-shell .db-primary h3{font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;color:#10263d}
+@media(max-width:599px){.db-shell a.db-choice-card{padding:24px 20px 20px}}
+@media(prefers-reduced-motion:reduce){.db-shell .db-primary{transition:none}.db-shell .db-primary:hover{transform:none}}
