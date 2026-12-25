@@ -1539,7 +1539,7 @@
     const summary = indexData && indexData.verification_summary;
     if (els.headerVerifiedBadge) {
       if (!summary) {
-        els.headerVerifiedBadge.textContent = "関東1都6県250施設収録";
+        els.headerVerifiedBadge.textContent = "関東1都6県270施設収録";
       } else {
         const verified = (summary.open_count || 0) + (summary.renovation_count || 0);
         els.headerVerifiedBadge.textContent =

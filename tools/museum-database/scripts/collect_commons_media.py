@@ -309,6 +309,27 @@ WIKIPEDIA_TITLE_OVERRIDES: dict[str, str] = {
     "konnyaku-park": "こんにゃくパーク",
     "gateau-festa-harada-hq": "ガトーフェスタ・ハラダ",
     "subaru-visitor-center": "SUBARU矢島工場",
+    # 関東フラワーパーク拡張（20施設）
+    "hana-biyori": "HANA・BIYORI",
+    "shikinokaori-rose-garden": "四季の香ローズガーデン",
+    "shibuya-fureai-botanical-center": "渋谷区ふれあい植物センター",
+    "yumenoshima-tropical-greenhouse": "夢の島熱帯植物館",
+    "yono-park-rose-garden": "与野公園",
+    "ina-rose-garden": "伊奈町制施行記念公園",
+    "higashimatsuyama-botan-en": "東松山ぼたん園",
+    "kana-garden": "神奈川県立花と緑のふれあいセンター 花菜ガーデン",
+    "soleil-hill-yokosuka": "長井海の手公園 ソレイユの丘",
+    "kurihama-flower-park": "くりはま花の国",
+    "botanica-museum-inage": "千葉市花の美術館",
+    "tokyo-german-village": "東京ドイツ村",
+    "suigo-sawara-ayame-park": "水郷佐原あやめパーク",
+    "ibaraki-flower-park": "いばらきフラワーパーク",
+    "botanical-resort-rinne": "茨城県植物園",
+    "mito-botanical-park": "水戸市植物公園",
+    "nasu-flower-world": "那須フラワーワールド",
+    "nikko-hanaichimonme": "日光花いちもんめ",
+    "shikishima-park-rose-garden": "敷島公園ばら園",
+    "tambara-lavender-park": "たんばらラベンダーパーク",
 }
 
 COMMONS_CATEGORY_OVERRIDES: dict[str, str] = {
@@ -518,6 +539,27 @@ COMMONS_SEARCH_OVERRIDES: dict[str, str] = {
     "konnyaku-park": "Konnyaku Park",
     "gateau-festa-harada-hq": "Gateau Festa Harada",
     "subaru-visitor-center": "Subaru Yajima Plant",
+    # 関東フラワーパーク拡張（20施設）
+    "hana-biyori": "HANA BIYORI Yomiuriland",
+    "shikinokaori-rose-garden": "Shikinokaori Rose Garden",
+    "shibuya-fureai-botanical-center": "Shibuya Botanical Garden",
+    "yumenoshima-tropical-greenhouse": "Yumenoshima Tropical Greenhouse Dome",
+    "yono-park-rose-garden": "Yono Park",
+    "ina-rose-garden": "Ina Town Park Rose Garden",
+    "higashimatsuyama-botan-en": "Higashimatsuyama Botan-en",
+    "kana-garden": "Kana Garden Hiratsuka",
+    "soleil-hill-yokosuka": "Soleil Hill Yokosuka",
+    "kurihama-flower-park": "Kurihama Flower Park",
+    "botanica-museum-inage": "Chiba City Floral Museum",
+    "tokyo-german-village": "Tokyo German Village",
+    "suigo-sawara-ayame-park": "Suigo Sawara Aquatic Botanical Garden",
+    "ibaraki-flower-park": "Ibaraki Flower Park",
+    "botanical-resort-rinne": "Ibaraki Botanical Garden Naka",
+    "mito-botanical-park": "Mito Municipal Botanical Park",
+    "nasu-flower-world": "Nasu Flower World",
+    "nikko-hanaichimonme": "Nikko Hanaichimonme",
+    "shikishima-park-rose-garden": "Shikishima Park Rose Garden Maebashi",
+    "tambara-lavender-park": "Tambara Lavender Park",
 }
 
 # 手動で分かっている除外ファイル（関連性が低い近隣建物等）
@@ -532,6 +574,7 @@ EXACT_REJECT_TITLES = {
     "File:Kodaira City Hall.jpg",
     "File:Tokyo Science Pavilion.jpg",
     "File:170312 Ginza Tokyo Japan01s3.jpg",
+    "File:JardimBotanicoCuritiba.plantasdecuritiba.JPG",
 }
 
 ASPECT_ORDER = [
