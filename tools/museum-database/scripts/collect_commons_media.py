@@ -115,8 +115,17 @@ FACILITY_REJECT_RE: dict[str, re.Pattern] = {
     "aqua-park-shinagawa": re.compile(r"press[ _]conference|avatar", re.IGNORECASE),
     "sunshine-aquarium": re.compile(r"breeding[ _]staff", re.IGNORECASE),
     "tokyo-water-science-museum": re.compile(r"tokyo[ _]science[ _]pavilion", re.IGNORECASE),
-    "boj-currency-museum": re.compile(r"euro[ _]coins|dollar|pound", re.IGNORECASE),
+    "boj-currency-museum": re.compile(r"euro[ _]coins|dollar|pound|signboard", re.IGNORECASE),
     "suntory-musashino-brewery": re.compile(r"malts[ _]beer\.jpg$", re.IGNORECASE),
+    "kuroneko-yamato-museum": re.compile(
+        r"notice \d|power supply port|cooler box switch|cooler box lock|attempted delivery notice",
+        re.IGNORECASE,
+    ),
+    "yokohama-english-garden": re.compile(r"かかし", re.IGNORECASE),
+    "yatsuhigata-nature-center": re.compile(
+        r"aerial photograph\.19|elaphe climacophora|amusement park|banner cropped",
+        re.IGNORECASE,
+    ),
 }
 
 SKIP_SUBCAT_RE = re.compile(
@@ -336,7 +345,17 @@ COMMONS_CATEGORY_OVERRIDES: dict[str, str] = {
     "tokyo-national-museum": "Tokyo National Museum",
     "edo-tokyo-museum": "Edo-Tokyo Museum",
     "edo-tokyo-open-air-architectural-museum": "Edo-Tokyo Open Air Architectural Museum",
-    "boj-currency-museum": "Currency Museum of the Bank of Japan",
+    "boj-currency-museum": "Currency Museum, Institute for Monetary and Economic Studies, Bank of Japan",
+    "kuroneko-yamato-museum": "Collections of Kuronekoyamato Museum",
+    "higashimurayama-furusato-museum": "Higashimurayama Furusato Museum",
+    "takao-komagino-garden": "Takao Komagino Garden",
+    "shikinokaori-rose-garden": "Shikinokaori-rose-garden",
+    "shibuya-fureai-botanical-center": "Shibuya Botanical Garden Fureai",
+    "saitama-space-theater": "JACK Omiya",
+    "yokohama-english-garden": "Yokohama English Garden",
+    "nissan-yokohama-plant": "Nissan Engine Museum",
+    "yatsuhigata-nature-center": "Yatsu Higata",
+    "tochigi-flower-center": "Tochigi Flower Center",
     "intermediatheque": "Intermediatheque",
     "nmwa": "National Museum of Western Art, Tokyo",
     "national-museum-of-nature-and-science": "National Museum of Nature and Science, Tokyo",
@@ -575,6 +594,66 @@ EXACT_REJECT_TITLES = {
     "File:Tokyo Science Pavilion.jpg",
     "File:170312 Ginza Tokyo Japan01s3.jpg",
     "File:JardimBotanicoCuritiba.plantasdecuritiba.JPG",
+}
+
+# Wikimedia Commons 上で個別ファイル名が確定している権利確認済み写真
+EXACT_INCLUDE_TITLES: dict[str, list[str]] = {
+    "boj-currency-museum": ["File:Currency Museum of the Bank of Japan.jpg"],
+    "minato-science-museum": [
+        "File:Cardboard make steam locomotives in Minato Science Museum 01.jpg",
+        "File:Cardboard make steam locomotives in Minato Science Museum 02.jpg",
+    ],
+    "planetaria-tokyo": [
+        "File:Yurakucho Marion 2024.jpg",
+        "File:Yurakucho Center Building 20150915.JPG",
+    ],
+    "shibuya-fureai-botanical-center": [
+        "File:Workshop floor at Shibuya City Botanical Garden FUREAI.jpg",
+        "File:Shibuya City Botanical Garden FUREAI, after 2023 renewal.jpg",
+    ],
+    "kitamoto-nature-observation-park": [
+        "File:Kitamoto Kitamoto-Nature-Park Edohigan 1.JPG",
+    ],
+    "kirin-beer-yokohama-factory": [
+        "File:Kirin beer yokohama factory kanagawa 2009.JPG",
+    ],
+    "nissan-yokohama-plant": [
+        "File:NissanGuesthall.jpg",
+    ],
+    "yatsuhigata-nature-center": [
+        "File:谷津干潟自然観察センター20240608-P1043127.jpg",
+        "File:谷津干潟（谷津干潟自然観察センター）20240608-P1043137.jpg",
+        "File:谷津干潟（谷津干潟自然観察センター）20240608-P1043144.jpg",
+    ],
+    "ibaraki-ceramic-art-museum": [
+        "File:Ibaraki Ceramic Art Museum.JPG",
+    ],
+    "mentai-park-oarai": [
+        "File:Kanefuku Mentai Park.JPG",
+    ],
+    "asahi-super-dry-museum-ibaraki": [
+        "File:Asahi Breweries Ltd Ibaraki Brewerie.jpg",
+    ],
+    "saitama-space-theater": [
+        "File:JACK Omiya 20150211.jpg",
+        "File:JACK Ohmiya.JPG",
+        "File:Jack Omiya.jpg",
+    ],
+}
+
+# ja.wikipedia のあいまい検索で自治体・汎用記事の画像を誤混入しやすい施設
+SKIP_WIKI_CURATED_IDS: set[str] = {
+    "boj-currency-museum",
+    "minato-science-museum",
+    "saitama-space-theater",
+    "yatsuhigata-nature-center",
+    "ibaraki-ceramic-art-museum",
+}
+
+# 複合施設入居館など、外観写真のキャプションを正確に明記したい場合の固定キャプション
+EXACT_CAPTION_OVERRIDES: dict[str, str] = {
+    "planetaria-tokyo": "コニカミノルタプラネタリアTOKYOが入る有楽町マリオンの外観",
+    "saitama-space-theater": "さいたま市宇宙劇場が入るJACK大宮の外観",
 }
 
 ASPECT_ORDER = [
@@ -938,6 +1017,11 @@ def collect_for_facility(row: dict[str, str], existing_manual: dict | None = Non
     category = row["施設カテゴリー"].strip()
 
     qid, commons_cat, curated_titles = resolve_wiki_and_wikidata(fid, name)
+    if fid in SKIP_WIKI_CURATED_IDS:
+        curated_titles = []
+    exact_includes = EXACT_INCLUDE_TITLES.get(fid, [])
+    if exact_includes:
+        curated_titles = list(dict.fromkeys(exact_includes + curated_titles))
     p18_first = curated_titles[0] if curated_titles else None
 
     cat_titles: list[str] = []
@@ -949,7 +1033,7 @@ def collect_for_facility(row: dict[str, str], existing_manual: dict | None = Non
 
     candidate_titles = list(dict.fromkeys(curated_titles + cat_titles))
     search_titles: list[str] = []
-    if len(candidate_titles) < 10:
+    if len(candidate_titles) < 10 and fid not in SKIP_WIKI_CURATED_IDS and not (exact_includes and fid not in COMMONS_CATEGORY_OVERRIDES):
         sq = COMMONS_SEARCH_OVERRIDES.get(fid) or commons_cat or name
         search_titles = fetch_search_candidates(sq, limit=15)
         for st in search_titles:
@@ -1075,7 +1159,11 @@ def collect_for_facility(row: dict[str, str], existing_manual: dict | None = Non
             "date": date_str,
             "width": w,
             "height": h,
-            "caption": build_japanese_caption(name, aspect, title, desc),
+            "caption": (
+                f"{EXACT_CAPTION_OVERRIDES[fid]}"
+                if fid in EXACT_CAPTION_OVERRIDES
+                else build_japanese_caption(name, aspect, title, desc)
+            ),
             "alt": f"{name}の{aspect}の写真（Wikimedia Commons）",
             "rights_status": "verified_commons",
         })

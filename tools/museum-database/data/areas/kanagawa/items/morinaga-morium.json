@@ -67,8 +67,47 @@
     "main": null,
     "gallery": []
   },
-  "diagrams": [],
-  "floor_guide": null,
+  "diagrams": [
+    {
+      "title": "見学ツアー概念図（映像・展示・鶴見工場）",
+      "src": "assets/diagrams/kanagawa/morinaga-morium/overview.svg",
+      "alt": "森永エンゼルミュージアム モリウムの受付、映像シアター、展示コーナー、鶴見工場製造ライン見学、記念撮影・試食、ミュージアムショップの流れを示した純日本語の概念図",
+      "caption": "公式ツアー案内をもとにアテンド付き見学の流れを整理した概念図です。学校団体と一般見学の条件差などは公式サイトをご確認ください。",
+      "kind": "overview",
+      "credit": "Ban.Tai Education Design 作成（公式見学案内をもとに構成した概念図）",
+      "official_map_url": "https://www.morinaga.co.jp/factory/tsurumi/"
+    }
+  ],
+  "floor_guide": {
+    "official_map_url": "https://www.morinaga.co.jp/factory/tsurumi/",
+    "zones": [
+      {
+        "label": "受付・集合",
+        "summary": "完全インターネット予約制（開場は開始15分前、公共交通機関利用）"
+      },
+      {
+        "label": "映像シアター",
+        "summary": "3m×15mの大型スクリーンで歴史・製造工程を紹介"
+      },
+      {
+        "label": "モリウム展示コーナー",
+        "summary": "創業からの商品史・技術・巨大模型・広告資料を紹介"
+      },
+      {
+        "label": "鶴見工場製造ライン",
+        "summary": "小枝・ハイチュウプレミアム等の製造・包装工程を窓越し見学"
+      },
+      {
+        "label": "見学後エリア",
+        "summary": "キョロちゃんとの記念撮影・試食・ショップ（学校団体は試食・ショップ対象外）"
+      }
+    ],
+    "note": "概念図です。予約受付期間・休館日・対象年齢は公式サイトをご確認ください。",
+    "verified_at": "2026-12-25",
+    "source_urls": [
+      "https://www.morinaga.co.jp/factory/tsurumi/"
+    ]
+  },
   "photo_rules": {
     "policy": "確認中",
     "memo": "館内の撮影可否・三脚利用等の規定は現地案内・公式サイトをご確認ください。"
