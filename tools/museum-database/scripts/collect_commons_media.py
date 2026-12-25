@@ -14,6 +14,7 @@ tools/museum-database/data/areas/tokyo/media_registry.json を生成するスク
 
 from __future__ import annotations
 
+import argparse
 import csv
 import html
 import json
@@ -28,6 +29,12 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+AREA_CONFIG: dict[str, tuple[str, str]] = {
+    "tokyo": ("tokyo_100_master.csv", "東京都"),
+    "saitama": ("saitama_30_master.csv", "埼玉県"),
+    "kanagawa": ("kanagawa_30_master.csv", "神奈川県"),
+    "chiba": ("chiba_30_master.csv", "千葉県"),
+}
 CSV_PATH = ROOT / "data" / "source" / "tokyo_100_master.csv"
 OUT_PATH = ROOT / "data" / "areas" / "tokyo" / "media_registry.json"
 
@@ -66,6 +73,19 @@ GENERIC_BAD_CATEGORIES = {
     "Museums in Tokyo",
     "Art museums in Tokyo",
     "The University Museum, The University of Tokyo",
+    "Saitama Prefecture",
+    "Kanagawa Prefecture",
+    "Chiba Prefecture",
+    "Museums in Saitama Prefecture",
+    "Museums in Kanagawa Prefecture",
+    "Museums in Chiba Prefecture",
+    "Yokohama",
+    "Saitama",
+    "Chiba",
+    "Noda, Chiba",
+    "Sakura, Chiba",
+    "Hakone, Kanagawa",
+    "Kamakura, Kanagawa",
 }
 
 FACILITY_REJECT_RE: dict[str, re.Pattern] = {
@@ -171,6 +191,43 @@ WIKIPEDIA_TITLE_OVERRIDES: dict[str, str] = {
     "teien-art-museum": "東京都庭園美術館",
     "kasai-rinkai-aquarium": "葛西臨海水族園",
     "inokashira-park-zoo": "井の頭自然文化園",
+    # 埼玉県
+    "railway-museum-saitama": "鉄道博物館 (さいたま市)",
+    "yaoko-kawagoe-art-museum": "ヤオコー川越美術館",
+    "skip-city-visual-museum": "SKIPシティ",
+    "saitama-environmental-science-center": "埼玉県環境科学国際センター",
+    "kitamoto-nature-observation-park": "北本自然観察公園",
+    "hanata-en-koshigaya": "花田苑",
+    "mint-museum-saitama": "造幣局さいたま支局",
+    "lotte-urawa-factory": "ロッテ浦和工場",
+    "nakamuraya-chukaman-museum": "中華まんミュージアム",
+    # 神奈川県
+    "yokohama-port-museum": "横浜みなと博物館",
+    "hakone-open-air-museum": "彫刻の森美術館",
+    "moma-kamakura-hayama": "神奈川県立近代美術館",
+    "yokohama-science-center": "はまぎん こども宇宙科学館",
+    "enosui": "新江ノ島水族館",
+    "sankeien-garden": "三溪園",
+    "ofuna-botanical-garden": "神奈川県立大船フラワーセンター",
+    "cupnoodles-museum-yokohama": "安藤百福発明記念館 横浜",
+    "kirin-beer-yokohama-factory": "キリンビール横浜工場",
+    "morinaga-morium": "森永エンゼルミュージアム MORIUM",
+    "nissan-yokohama-plant": "日産自動車横浜工場",
+    # 千葉県
+    "rekihaku-national-museum": "国立歴史民俗博物館",
+    "boso-no-mura": "千葉県立房総のむら",
+    "sekiyado-castle-museum": "千葉県立関宿城博物館",
+    "chiba-modern-science-industry": "千葉県立現代産業科学館",
+    "museum-of-aeronautical-sciences": "航空科学博物館",
+    "abiko-bird-museum": "我孫子市鳥の博物館",
+    "mihama-en": "見浜園",
+    "yatsu-rose-garden": "谷津バラ園",
+    "yatsuhigata-nature-center": "谷津干潟自然観察センター",
+    "kikkoman-soy-sauce-museum": "キッコーマンもの知りしょうゆ館",
+    "glicopia-chiba": "グリコピア CHIBA",
+    "megmilk-noda-factory": "雪印メグミルク野田工場",
+    "yamasa-soy-sauce-factory": "ヤマサ醤油",
+    "hachimitsu-koubou": "はちみつ工房",
 }
 
 COMMONS_CATEGORY_OVERRIDES: dict[str, str] = {
@@ -205,6 +262,55 @@ COMMONS_CATEGORY_OVERRIDES: dict[str, str] = {
     "ishikawa-brewery-tour": "Ishikawa Brewery",
     "seiko-museum-ginza": "The Seiko Museum",
     "polar-science-museum": "Polar Science Museum",
+    # 埼玉県
+    "railway-museum-saitama": "Railway Museum (Saitama)",
+    "saitama-prefectural-museum-history-folklore": "Saitama Prefectural Museum of History and Folklore",
+    "momas-saitama": "The Museum of Modern Art, Saitama",
+    "omiya-bonsai-art-museum": "Omiya Bonsai Art Museum",
+    "kadokawa-musashino-museum": "Kadokawa Culture Museum",
+    "kawagoe-city-museum": "Kawagoe City Museum",
+    "kawagoe-art-museum": "Kawagoe City Art Museum",
+    "saitama-childrens-zoo": "Saitama Children's Zoo",
+    "tobu-zoo": "Tobu Zoo",
+    "musashi-kyuryo-forest-park": "Musashi-Kyuryo National Government Park",
+    # 神奈川県
+    "kanagawa-prefectural-museum-history": "Kanagawa Prefectural Museum of Cultural History",
+    "kanagawa-museum-natural-history": "Kanagawa Prefectural Museum of Natural History",
+    "yokohama-port-museum": "Yokohama Port Museum",
+    "kawasaki-nihon-minkaen": "Nihon Minka-en",
+    "yokohama-museum-of-art": "Yokohama Museum of Art",
+    "pola-museum-of-art": "Pola Museum of Art",
+    "hakone-open-air-museum": "Hakone Open-Air Museum",
+    "moma-kamakura-hayama": "Museum of Modern Art, Kamakura & Hayama (Hayama)",
+    "yokosuka-museum-of-art": "Yokosuka Museum of Art",
+    "fujiko-f-fujio-museum": "Fujiko F. Fujio Museum",
+    "zoorasia": "Zoorasia",
+    "nogeyama-zoo": "Nogeyama Zoo",
+    "kanazawa-zoo": "Kanazawa Zoo",
+    "enosui": "Enoshima Aquarium",
+    "hakkeijima-sea-paradise": "Yokohama Hakkeijima Sea Paradise",
+    "sankeien-garden": "Sankeien",
+    "hakone-gora-park": "Hakone Gora Park",
+    "cupnoodles-museum-yokohama": "Cupnoodles Museum Yokohama",
+    "kirin-beer-yokohama-factory": "Kirin Beer Yokohama Plant",
+    # 千葉県
+    "rekihaku-national-museum": "National Museum of Japanese History",
+    "chiba-prefectural-central-museum": "Natural History Museum and Institute, Chiba",
+    "boso-no-mura": "Boso-no-Mura",
+    "sekiyado-castle-museum": "Sekiyado Castle",
+    "chiba-prefectural-museum-of-art": "Chiba Prefectural Museum of Art",
+    "chiba-city-museum-of-art": "Chiba City Museum of Art",
+    "ichihara-lakeside-museum": "Ichihara Lakeside Museum",
+    "ichikawa-higashiyama-kaii-museum": "Kaii Higashiyama Memorial Museum",
+    "chiba-city-museum-of-science": "Chiba City Museum of Science",
+    "museum-of-aeronautical-sciences": "Museum of Aeronautical Sciences",
+    "chiba-zoological-park": "Chiba Zoological Park",
+    "kamogawa-seaworld": "Kamogawa Sea World",
+    "ichikawa-zoo": "Ichikawa City Zoo",
+    "mother-farm": "Mother Farm",
+    "funabashi-andersen-park": "Funabashi Andersen Park",
+    "keisei-rose-garden": "Keisei Rose Garden",
+    "mihama-en": "Mihama-en",
 }
 
 # Commons上で検索語を明示したい施設
@@ -232,6 +338,43 @@ COMMONS_SEARCH_OVERRIDES: dict[str, str] = {
     "higashimurayama-furusato-museum": "東村山ふるさと歴史館",
     "keio-rail-land": "Keio Rail-Land",
     "tokyo-water-science-museum": "東京都水の科学館",
+    # 埼玉県・神奈川県・千葉県
+    "railway-museum-saitama": "Railway Museum Saitama",
+    "saitama-sakitama-museum": "Sakitama Museum",
+    "saitama-museum-natural-history": "Saitama Museum of Natural History",
+    "saitama-river-museum": "Saitama Museum of Rivers",
+    "urawa-art-museum": "Urawa Art Museum",
+    "yaoko-kawagoe-art-museum": "Yaoko Kawagoe Art Museum",
+    "kawaguchi-science-museum": "Kawaguchi Science Museum",
+    "saitama-space-theater": "さいたま市宇宙劇場",
+    "saitama-aquarium": "Saitama Aquarium Hanyu",
+    "omiya-park-small-zoo": "Omiya Park Zoo",
+    "kawaguchi-green-center": "Kawaguchi Green Center",
+    "mint-museum-saitama": "造幣さいたま博物館",
+    "glicopia-east": "Glicopia East",
+    "lotte-urawa-factory": "ロッテ浦和工場",
+    "yokohama-history-museum": "Yokohama History Museum",
+    "kamakura-museum-history-culture": "Kamakura Museum of History and Culture",
+    "yokohama-science-center": "Yokohama Science Center",
+    "mitsubishi-minatomirai-industrial-museum": "Mitsubishi Minatomirai Industrial Museum",
+    "sagamihara-city-museum": "Sagamihara City Museum",
+    "kawasaki-science-museum": "かわさき宙と緑の科学館",
+    "yokohama-english-garden": "Yokohama English Garden",
+    "ofuna-botanical-garden": "Ofuna Botanical Garden",
+    "odawara-flower-garden": "Odawara Flower Garden",
+    "morinaga-morium": "MORIUM",
+    "nissan-yokohama-plant": "Nissan Yokohama Plant Engine Museum",
+    "inoh-tadataka-museum": "Inoh Tadataka Museum",
+    "urayasu-folk-museum": "Urayasu City Folk Museum",
+    "sakura-city-museum-of-art": "Sakura City Museum of Art",
+    "naritasan-calligraphy-museum": "Naritasan Museum of Calligraphy",
+    "chiba-modern-science-industry": "Chiba Museum of Science and Industry",
+    "abiko-bird-museum": "Abiko City Museum of Birds",
+    "yatsu-rose-garden": "Yatsu Rose Garden",
+    "yatsuhigata-nature-center": "Yatsuhigata",
+    "kikkoman-soy-sauce-museum": "Kikkoman Soy Sauce Museum",
+    "glicopia-chiba": "Glicopia Chiba",
+    "yamasa-soy-sauce-factory": "Yamasa Choshi",
 }
 
 # 手動で分かっている除外ファイル（関連性が低い近隣建物等）
@@ -829,16 +972,30 @@ def collect_for_facility(row: dict[str, str], existing_manual: dict | None = Non
 
 
 def main() -> int:
-    rows = list(csv.DictReader(CSV_PATH.open("r", encoding="utf-8-sig")))
-    # 特定施設IDのみ再取得する場合の引数サポート
-    only_ids = set(sys.argv[1:])
+    parser = argparse.ArgumentParser(description="Wikimedia Commons 権利確認済み写真収集スクリプト")
+    parser.add_argument(
+        "--area",
+        choices=list(AREA_CONFIG.keys()),
+        default="tokyo",
+        help="対象都県コード (tokyo / saitama / kanagawa / chiba)",
+    )
+    parser.add_argument("only_ids", nargs="*", help="特定施設IDのみ再取得する場合に指定")
+    args = parser.parse_args()
+
+    csv_name, area_name = AREA_CONFIG[args.area]
+    csv_path = ROOT / "data" / "source" / csv_name
+    out_path = ROOT / "data" / "areas" / args.area / "media_registry.json"
+
+    rows = list(csv.DictReader(csv_path.open("r", encoding="utf-8-sig")))
+    only_ids = set(args.only_ids)
 
     existing_records: dict[str, dict] = {}
-    if only_ids and OUT_PATH.is_file():
-        old = json.loads(OUT_PATH.read_text(encoding="utf-8"))
+    if only_ids and out_path.is_file():
+        old = json.loads(out_path.read_text(encoding="utf-8"))
         existing_records = old.get("facilities", {})
 
     facilities: dict[str, dict] = dict(existing_records) if only_ids else {}
+    print(f"=== {area_name} ({args.area}) 収集開始: {len(rows)}施設 ===", flush=True)
     for idx, row in enumerate(rows, 1):
         fid = row["施設ID"].strip()
         if only_ids and fid not in only_ids:
@@ -894,10 +1051,10 @@ def main() -> int:
         },
         "facilities": facilities,
     }
-    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print("\n=== 収集サマリー ===")
+    print(f"\n=== 収集サマリー ({area_name}) ===")
     print(f"写真あり施設: {with_photos}/{len(rows)} / 総写真数: {total_photos}")
     print(f"観点別内訳: {aspect_counts}")
     print(f"写真0枚 ({len(missing)}件): {missing}")

@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-24",
-  "total_count": 100,
+  "updated_at": "2026-12-25",
+  "total_count": 190,
   "verification_summary": {
-    "open_count": 95,
-    "renovation_count": 3,
-    "pending_count": 2
+    "open_count": 185,
+    "renovation_count": 4,
+    "pending_count": 1
   },
   "media_summary": {
-    "facilities_with_photos": 90,
-    "total_photos": 575,
-    "facilities_with_diagrams": 13,
-    "total_diagrams": 13
+    "facilities_with_photos": 166,
+    "total_photos": 953,
+    "facilities_with_diagrams": 19,
+    "total_diagrams": 19
   },
   "categories": [
     {
       "name": "博物館・歴史・民俗",
-      "count": 20
+      "count": 38
     },
     {
       "name": "美術館・工芸・書道・写真",
-      "count": 25
+      "count": 43
     },
     {
       "name": "科学館・プラネタリウム",
-      "count": 15
+      "count": 27
     },
     {
       "name": "動物園・水族館",
-      "count": 12
+      "count": 25
     },
     {
       "name": "庭園・植物園・自然観察園",
-      "count": 14
+      "count": 29
     },
     {
       "name": "工場見学・企業ミュージアム",
-      "count": 14
+      "count": 28
     }
   ],
   "areas": [
@@ -48,7 +48,89 @@
         "東京23区": 76,
         "多摩地域": 24
       },
+      "verification_summary": {
+        "open_count": 96,
+        "renovation_count": 3,
+        "pending_count": 1
+      },
+      "media_summary": {
+        "facilities_with_photos": 90,
+        "total_photos": 575,
+        "facilities_with_diagrams": 13,
+        "total_diagrams": 13
+      },
       "list_path": "data/areas/tokyo/list.json"
+    },
+    {
+      "code": "saitama",
+      "name": "埼玉県",
+      "region": "関東",
+      "count": 30,
+      "sub_areas": {
+        "さいたま市": 9,
+        "川越・所沢・西部": 8,
+        "川口・越谷・東部": 8,
+        "北部・秩父": 5
+      },
+      "verification_summary": {
+        "open_count": 30,
+        "renovation_count": 0,
+        "pending_count": 0
+      },
+      "media_summary": {
+        "facilities_with_photos": 24,
+        "total_photos": 119,
+        "facilities_with_diagrams": 2,
+        "total_diagrams": 2
+      },
+      "list_path": "data/areas/saitama/list.json"
+    },
+    {
+      "code": "kanagawa",
+      "name": "神奈川県",
+      "region": "関東",
+      "count": 30,
+      "sub_areas": {
+        "横浜": 16,
+        "川崎・相模原": 4,
+        "湘南・鎌倉・三浦": 5,
+        "箱根・小田原": 5
+      },
+      "verification_summary": {
+        "open_count": 30,
+        "renovation_count": 0,
+        "pending_count": 0
+      },
+      "media_summary": {
+        "facilities_with_photos": 26,
+        "total_photos": 134,
+        "facilities_with_diagrams": 2,
+        "total_diagrams": 2
+      },
+      "list_path": "data/areas/kanagawa/list.json"
+    },
+    {
+      "code": "chiba",
+      "name": "千葉県",
+      "region": "関東",
+      "count": 30,
+      "sub_areas": {
+        "千葉市・ベイエリア": 14,
+        "北総・東葛・成田": 12,
+        "房総・市原・南房総": 4
+      },
+      "verification_summary": {
+        "open_count": 29,
+        "renovation_count": 1,
+        "pending_count": 0
+      },
+      "media_summary": {
+        "facilities_with_photos": 26,
+        "total_photos": 125,
+        "facilities_with_diagrams": 2,
+        "total_diagrams": 2
+      },
+      "list_path": "data/areas/chiba/list.json"
     }
   ]
 }

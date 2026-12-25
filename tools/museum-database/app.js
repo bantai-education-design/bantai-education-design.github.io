@@ -15,9 +15,13 @@
 
   const state = {
     allItems: [],
+    indexData: null,
+    areasMeta: [],
+    idToArea: new Map(),
     updatedAt: "-",
     verificationSummary: null,
     keyword: "",
+    prefecture: "all",
     category: "all",
     areaGroup: "all",
     municipality: "",
@@ -52,6 +56,8 @@
     searchInput: document.getElementById("searchInput"),
     clearSearchBtn: document.getElementById("clearSearchBtn"),
     categoryButtons: document.getElementById("categoryButtons"),
+    prefectureButtons: document.getElementById("prefectureButtons"),
+    areaGroupWrap: document.getElementById("areaGroupWrap"),
     areaGroupButtons: document.getElementById("areaGroupButtons"),
     municipalitySelect: document.getElementById("municipalitySelect"),
     sortSelect: document.getElementById("sortSelect"),
@@ -123,7 +129,7 @@
     }
     state.bundleLoadPromise = new Promise((resolve, reject) => {
       const s = document.createElement("script");
-      s.src = "data/areas/tokyo/bundle.js";
+      s.src = "data/bundle.js";
       s.onload = () => {
         if (window.BANTAI_MUSEUM_DB_BUNDLE) resolve(window.BANTAI_MUSEUM_DB_BUNDLE);
         else reject(new Error("データの読み込みに失敗しました。"));
@@ -134,18 +140,39 @@
     return state.bundleLoadPromise;
   }
 
-  async function loadListData() {
+  async function loadAllData() {
     if (window.location.protocol === "file:") {
       const bundle = await ensureBundleLoaded();
-      return bundle.list;
+      return { index: bundle.index || null, items: (bundle.list && bundle.list.items) || [] };
     }
     try {
-      const res = await fetch("data/areas/tokyo/list.json", { cache: "no-cache" });
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      return await res.json();
+      const idxRes = await fetch("data/index.json", { cache: "no-cache" });
+      if (!idxRes.ok) throw new Error("HTTP " + idxRes.status);
+      const indexData = await idxRes.json();
+      const areas = Array.isArray(indexData.areas) && indexData.areas.length > 0
+        ? indexData.areas
+        : [{ code: "tokyo", name: "東京都", list_path: "data/areas/tokyo/list.json" }];
+      const lists = await Promise.all(
+        areas.map(async (area) => {
+          const listPath = area.list_path || `data/areas/${area.code}/list.json`;
+          const res = await fetch(listPath, { cache: "no-cache" });
+          if (!res.ok) throw new Error("HTTP " + res.status + " " + listPath);
+          const json = await res.json();
+          return { areaCode: area.code, json };
+        })
+      );
+      const mergedItems = [];
+      for (const entry of lists) {
+        const listItems = Array.isArray(entry.json.items) ? entry.json.items : [];
+        for (const it of listItems) {
+          if (!it.area_code) it.area_code = entry.areaCode;
+          mergedItems.push(it);
+        }
+      }
+      return { index: indexData, items: mergedItems };
     } catch (_err) {
       const bundle = await ensureBundleLoaded();
-      return bundle.list;
+      return { index: bundle.index || null, items: (bundle.list && bundle.list.items) || [] };
     }
   }
 
@@ -153,9 +180,13 @@
     if (state.detailCache.has(id)) {
       return state.detailCache.get(id);
     }
+    const areaCode = state.idToArea.get(id) || "tokyo";
     if (window.location.protocol !== "file:") {
       try {
-        const res = await fetch(`data/areas/tokyo/items/${encodeURIComponent(id)}.json`, { cache: "no-cache" });
+        const res = await fetch(
+          `data/areas/${encodeURIComponent(areaCode)}/items/${encodeURIComponent(id)}.json`,
+          { cache: "no-cache" }
+        );
         if (!res.ok) throw new Error("HTTP " + res.status);
         const data = await res.json();
         state.detailCache.set(id, data);
@@ -177,9 +208,102 @@
     return null;
   }
 
-  function renderCategoryButtons() {
+  function getAreaName(code) {
+    const found = state.areasMeta.find((a) => a.code === code);
+    return found ? found.name : code;
+  }
+
+  function renderPrefectureButtons() {
+    if (!els.prefectureButtons) return;
     const counts = {};
     for (const item of state.allItems) {
+      const ac = item.area_code || "tokyo";
+      counts[ac] = (counts[ac] || 0) + 1;
+    }
+    const areas = state.areasMeta.length > 0
+      ? state.areasMeta
+      : Array.from(new Set(state.allItems.map((it) => it.area_code || "tokyo"))).map((code) => ({
+          code,
+          name: (state.allItems.find((it) => (it.area_code || "tokyo") === code) || {}).prefecture || code
+        }));
+
+    const defs = [
+      { key: "all", label: "首都圏すべて", count: state.allItems.length },
+      ...areas.map((a) => ({ key: a.code, label: a.name, count: counts[a.code] || 0 }))
+    ];
+
+    els.prefectureButtons.textContent = "";
+    const frag = document.createDocumentFragment();
+    for (const d of defs) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      const active = state.prefecture === d.key;
+      btn.className = "mdb-pref-btn" + (active ? " active" : "");
+      btn.dataset.prefecture = d.key;
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+
+      const lbl = document.createElement("span");
+      lbl.textContent = d.label;
+      const cnt = document.createElement("span");
+      cnt.className = "mdb-pref-count";
+      cnt.textContent = String(d.count);
+      btn.append(lbl, cnt);
+      frag.appendChild(btn);
+    }
+    els.prefectureButtons.appendChild(frag);
+  }
+
+  function renderAreaGroupButtons() {
+    if (!els.areaGroupWrap || !els.areaGroupButtons) return;
+    if (state.prefecture === "all") {
+      els.areaGroupWrap.hidden = true;
+      els.areaGroupButtons.textContent = "";
+      return;
+    }
+    const areaMeta = state.areasMeta.find((a) => a.code === state.prefecture);
+    const subAreaNames = areaMeta && areaMeta.sub_areas
+      ? Object.keys(areaMeta.sub_areas)
+      : Array.from(
+          new Set(
+            state.allItems
+              .filter((it) => (it.area_code || "tokyo") === state.prefecture && it.area_group)
+              .map((it) => it.area_group)
+          )
+        );
+    if (subAreaNames.length === 0) {
+      els.areaGroupWrap.hidden = true;
+      els.areaGroupButtons.textContent = "";
+      return;
+    }
+
+    const prefLabel = areaMeta ? areaMeta.name : getAreaName(state.prefecture);
+    const defs = [
+      { key: "all", label: `${prefLabel}すべて` },
+      ...subAreaNames.map((name) => ({ key: name, label: name }))
+    ];
+
+    els.areaGroupWrap.hidden = false;
+    els.areaGroupButtons.textContent = "";
+    const frag = document.createDocumentFragment();
+    for (const d of defs) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      const active = state.areaGroup === d.key;
+      btn.className = "mdb-seg-btn" + (active ? " active" : "");
+      btn.dataset.area = d.key;
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+      btn.textContent = d.label;
+      frag.appendChild(btn);
+    }
+    els.areaGroupButtons.appendChild(frag);
+  }
+
+  function renderCategoryButtons() {
+    const counts = {};
+    let totalInPref = 0;
+    for (const item of state.allItems) {
+      if (state.prefecture !== "all" && (item.area_code || "tokyo") !== state.prefecture) continue;
+      totalInPref += 1;
       counts[item.category] = (counts[item.category] || 0) + 1;
     }
 
@@ -188,7 +312,7 @@
         key: "all",
         label: "すべて表示",
         color: "#c9a66a",
-        count: state.allItems.length
+        count: totalInPref
       },
       ...CATEGORY_ORDER.map((cat) => ({
         key: cat,
@@ -227,14 +351,8 @@
   }
 
   function populateMunicipalities() {
-    const set = new Set();
-    for (const item of state.allItems) {
-      if (state.areaGroup === "all" || item.area_group === state.areaGroup) {
-        if (item.municipality) set.add(item.municipality);
-      }
-    }
-    const sorted = Array.from(set).sort((a, b) => a.localeCompare(b, "ja"));
     const prev = state.municipality;
+    const validMunicipalities = new Set();
     els.municipalitySelect.textContent = "";
 
     const defaultOpt = document.createElement("option");
@@ -242,14 +360,53 @@
     defaultOpt.textContent = "すべての市区町村";
     els.municipalitySelect.appendChild(defaultOpt);
 
-    for (const m of sorted) {
-      const opt = document.createElement("option");
-      opt.value = m;
-      opt.textContent = m;
-      els.municipalitySelect.appendChild(opt);
+    if (state.prefecture === "all") {
+      const groups = new Map();
+      const order = state.areasMeta.length > 0
+        ? state.areasMeta.map((a) => ({ code: a.code, name: a.name }))
+        : Array.from(new Set(state.allItems.map((it) => it.area_code || "tokyo"))).map((code) => ({
+            code,
+            name: getAreaName(code)
+          }));
+      for (const a of order) groups.set(a.code, { name: a.name, set: new Set() });
+      for (const item of state.allItems) {
+        const ac = item.area_code || "tokyo";
+        if (!groups.has(ac)) groups.set(ac, { name: item.prefecture || ac, set: new Set() });
+        if (item.municipality) groups.get(ac).set.add(item.municipality);
+      }
+      for (const g of groups.values()) {
+        if (g.set.size === 0) continue;
+        const optgroup = document.createElement("optgroup");
+        optgroup.label = g.name;
+        const sorted = Array.from(g.set).sort((a, b) => a.localeCompare(b, "ja"));
+        for (const m of sorted) {
+          validMunicipalities.add(m);
+          const opt = document.createElement("option");
+          opt.value = m;
+          opt.textContent = m;
+          optgroup.appendChild(opt);
+        }
+        els.municipalitySelect.appendChild(optgroup);
+      }
+    } else {
+      const set = new Set();
+      for (const item of state.allItems) {
+        if ((item.area_code || "tokyo") !== state.prefecture) continue;
+        if (state.areaGroup === "all" || item.area_group === state.areaGroup) {
+          if (item.municipality) set.add(item.municipality);
+        }
+      }
+      const sorted = Array.from(set).sort((a, b) => a.localeCompare(b, "ja"));
+      for (const m of sorted) {
+        validMunicipalities.add(m);
+        const opt = document.createElement("option");
+        opt.value = m;
+        opt.textContent = m;
+        els.municipalitySelect.appendChild(opt);
+      }
     }
 
-    if (sorted.includes(prev)) {
+    if (prev && validMunicipalities.has(prev)) {
       els.municipalitySelect.value = prev;
     } else {
       state.municipality = "";
@@ -265,6 +422,7 @@
   }
 
   function matchesFilters(item) {
+    if (state.prefecture !== "all" && (item.area_code || "tokyo") !== state.prefecture) return false;
     if (state.category !== "all" && item.category !== state.category) return false;
     if (state.areaGroup !== "all" && item.area_group !== state.areaGroup) return false;
     if (state.municipality && item.municipality !== state.municipality) return false;
@@ -272,7 +430,7 @@
     if (state.keyword) {
       const tokens = normalizeForSearch(state.keyword).split(" ").filter(Boolean);
       const hay = item.search_text || normalizeForSearch(
-        [item.name, item.kana, item.municipality, item.station_access, item.short_summary].join(" ")
+        [item.name, item.kana, item.prefecture, item.municipality, item.station_access, item.short_summary].join(" ")
       );
       for (const token of tokens) {
         if (!hay.includes(token)) return false;
@@ -321,17 +479,18 @@
 
   function sortItems(items) {
     const arr = [...items];
+    const orderNum = (it) => it.global_no || it.no || 0;
     if (state.sortBy === "kana") {
       arr.sort((a, b) => (a.kana || a.name).localeCompare(b.kana || b.name, "ja"));
     } else if (state.sortBy === "category") {
       arr.sort((a, b) => {
         const diff = CATEGORY_ORDER.indexOf(a.category) - CATEGORY_ORDER.indexOf(b.category);
-        return diff !== 0 ? diff : a.no - b.no;
+        return diff !== 0 ? diff : orderNum(a) - orderNum(b);
       });
     } else if (state.sortBy === "municipality") {
-      arr.sort((a, b) => (a.municipality || "").localeCompare(b.municipality || "", "ja") || a.no - b.no);
+      arr.sort((a, b) => (a.municipality || "").localeCompare(b.municipality || "", "ja") || orderNum(a) - orderNum(b));
     } else {
-      arr.sort((a, b) => a.no - b.no);
+      arr.sort((a, b) => orderNum(a) - orderNum(b));
     }
     return arr;
   }
@@ -340,6 +499,9 @@
     const chips = [];
     if (state.keyword) {
       chips.push({ label: `キーワード：${state.keyword}`, action: "keyword" });
+    }
+    if (state.prefecture !== "all") {
+      chips.push({ label: `都道府県：${getAreaName(state.prefecture)}`, action: "prefecture" });
     }
     if (state.category !== "all") {
       chips.push({ label: `カテゴリー：${state.category}`, action: "category" });
@@ -461,10 +623,10 @@
     catDot.setAttribute("aria-hidden", "true");
     catPill.append(catDot, document.createTextNode(meta.short));
     eyebrow.appendChild(catPill);
-    if (item.municipality) {
+    if (item.prefecture || item.municipality) {
       const areaPill = document.createElement("span");
       areaPill.className = "mdb-eyebrow-area";
-      areaPill.textContent = item.municipality;
+      areaPill.textContent = [item.prefecture, item.municipality].filter(Boolean).join(" ");
       eyebrow.appendChild(areaPill);
     }
     const opLabel = [item.operator_type, item.area_group].filter(Boolean).join("・");
@@ -585,7 +747,7 @@
     bCat.textContent = detail.basic.category;
     const bArea = document.createElement("span");
     bArea.className = "mdb-area-pill";
-    bArea.textContent = `${detail.basic.area.municipality}（${detail.basic.area.area_group}）`;
+    bArea.textContent = `${detail.basic.area.prefecture} ${detail.basic.area.municipality}（${detail.basic.area.area_group}）`;
     const bOp = document.createElement("span");
     bOp.className = "mdb-op-pill";
     bOp.textContent = detail.basic.operator_type;
@@ -1084,6 +1246,7 @@
 
   function resetAllFilters() {
     state.keyword = "";
+    state.prefecture = "all";
     state.category = "all";
     state.areaGroup = "all";
     state.municipality = "";
@@ -1097,11 +1260,8 @@
     document.querySelectorAll('.mdb-search-panel input[type="checkbox"]').forEach((cb) => {
       cb.checked = false;
     });
-    els.areaGroupButtons.querySelectorAll(".mdb-seg-btn").forEach((btn) => {
-      const active = btn.dataset.area === "all";
-      btn.classList.toggle("active", active);
-      btn.setAttribute("aria-pressed", active ? "true" : "false");
-    });
+    renderPrefectureButtons();
+    renderAreaGroupButtons();
     renderCategoryButtons();
     populateMunicipalities();
     renderCards();
@@ -1131,6 +1291,23 @@
         renderCards();
       });
     });
+
+    if (els.prefectureButtons) {
+      els.prefectureButtons.addEventListener("click", (e) => {
+        const btn = e.target.closest(".mdb-pref-btn");
+        if (!btn) return;
+        const nextPref = btn.dataset.prefecture || "all";
+        if (state.prefecture === nextPref) return;
+        state.prefecture = nextPref;
+        state.areaGroup = "all";
+        state.municipality = "";
+        renderPrefectureButtons();
+        renderAreaGroupButtons();
+        renderCategoryButtons();
+        populateMunicipalities();
+        renderCards();
+      });
+    }
 
     els.categoryButtons.addEventListener("click", (e) => {
       const btn = e.target.closest(".mdb-cat-btn");
@@ -1185,16 +1362,20 @@
         state.keyword = "";
         els.searchInput.value = "";
         els.clearSearchBtn.hidden = true;
+      } else if (action === "prefecture") {
+        state.prefecture = "all";
+        state.areaGroup = "all";
+        state.municipality = "";
+        renderPrefectureButtons();
+        renderAreaGroupButtons();
+        renderCategoryButtons();
+        populateMunicipalities();
       } else if (action === "category") {
         state.category = "all";
         renderCategoryButtons();
       } else if (action === "areaGroup") {
         state.areaGroup = "all";
-        els.areaGroupButtons.querySelectorAll(".mdb-seg-btn").forEach((b) => {
-          const active = b.dataset.area === "all";
-          b.classList.toggle("active", active);
-          b.setAttribute("aria-pressed", active ? "true" : "false");
-        });
+        renderAreaGroupButtons();
         populateMunicipalities();
       } else if (action === "municipality") {
         state.municipality = "";
@@ -1354,18 +1535,18 @@
     }
   }
 
-  function updateHeaderSummary(listData) {
-    const summary = listData.verification_summary;
+  function updateHeaderSummary(indexData) {
+    const summary = indexData && indexData.verification_summary;
     if (els.headerVerifiedBadge) {
       if (!summary) {
-        els.headerVerifiedBadge.textContent = "東京都100施設収録";
+        els.headerVerifiedBadge.textContent = "首都圏4都県190施設収録";
       } else {
         const verified = (summary.open_count || 0) + (summary.renovation_count || 0);
         els.headerVerifiedBadge.textContent =
           `一次確認済 ${verified}件（公開中 ${summary.open_count || 0}・休館/改修 ${summary.renovation_count || 0}・確認待ち ${summary.pending_count || 0}）`;
       }
     }
-    const ms = listData.media_summary;
+    const ms = indexData && indexData.media_summary;
     if (els.headerMediaBadge && ms) {
       els.headerMediaBadge.textContent =
         `写真収録 ${ms.facilities_with_photos || 0}施設（${ms.total_photos || 0}枚）・構成図 ${ms.facilities_with_diagrams || 0}施設`;
@@ -1375,14 +1556,22 @@
   async function init() {
     bindEvents();
     try {
-      const listData = await loadListData();
-      state.allItems = listData.items || [];
-      state.updatedAt = listData.updated_at || "-";
-      state.verificationSummary = listData.verification_summary || null;
+      const { index, items } = await loadAllData();
+      state.indexData = index;
+      state.areasMeta = (index && Array.isArray(index.areas)) ? index.areas : [];
+      state.allItems = items || [];
+      state.idToArea = new Map();
+      for (const it of state.allItems) {
+        state.idToArea.set(it.id, it.area_code || "tokyo");
+      }
+      state.updatedAt = (index && index.updated_at) || "-";
+      state.verificationSummary = (index && index.verification_summary) || null;
       els.headerTotalCount.textContent = String(state.allItems.length);
       els.totalCount.textContent = String(state.allItems.length);
       els.updatedAt.textContent = state.updatedAt;
-      updateHeaderSummary(listData);
+      updateHeaderSummary(index);
+      renderPrefectureButtons();
+      renderAreaGroupButtons();
       renderCategoryButtons();
       populateMunicipalities();
       renderCards();

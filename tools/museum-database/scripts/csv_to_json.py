@@ -2,13 +2,17 @@
 # -*- coding: utf-8 -*-
 """
 Googleスプレッドシート（CSV書き出し）から公式HP用3層JSONデータを自動生成するスクリプト
-Ban.Tai Education Design - 東京 博物館・美術館・動物園・庭園・工場見学 総合データベース
+Ban.Tai Education Design - 首都圏 博物館・美術館・動物園・庭園・工場見学 総合データベース
 
+東京都（100施設）・埼玉県（30施設）・神奈川県（30施設）・千葉県（30施設）の計190施設に対応。
 27列形式（管理シート標準）および29列形式（末尾に「料金案内URL」「一次出典URL」を追加）の両方に対応します。
 
 使い方:
+  python3 tools/museum-database/scripts/csv_to_json.py
+  （引数省略時は首都圏4都県すべてのCSVを変換し、data/index.json・data/areas/{area}/・data/bundle.js を出力）
+
   python3 tools/museum-database/scripts/csv_to_json.py [input.csv]
-  （引数を省略すると data/source/tokyo_100_master.csv を優先探索します）
+  （単一CSV指定時は従来の東京単体互換モードで変換します）
 """
 
 from __future__ import annotations
@@ -22,10 +26,71 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import quote_plus
 
+AREA_DEFINITIONS: list[tuple[str, str, str]] = [
+    ("tokyo", "東京都", "tokyo_100_master.csv"),
+    ("saitama", "埼玉県", "saitama_30_master.csv"),
+    ("kanagawa", "神奈川県", "kanagawa_30_master.csv"),
+    ("chiba", "千葉県", "chiba_30_master.csv"),
+]
+
 WARDS_23 = {
     "千代田区", "中央区", "港区", "新宿区", "文京区", "台東区", "墨田区", "江東区",
     "品川区", "目黒区", "大田区", "世田谷区", "渋谷区", "中野区", "杉並区", "豊島区",
     "北区", "荒川区", "板橋区", "練馬区", "足立区", "葛飾区", "江戸川区",
+}
+
+SUB_AREA_ORDER: dict[str, list[str]] = {
+    "東京都": ["東京23区", "多摩地域"],
+    "埼玉県": ["さいたま市", "川越・所沢・西部", "川口・越谷・東部", "北部・秩父"],
+    "神奈川県": ["横浜", "川崎・相模原", "湘南・鎌倉・三浦", "箱根・小田原"],
+    "千葉県": ["千葉市・ベイエリア", "北総・東葛・成田", "房総・市原・南房総"],
+}
+
+SUB_AREA_MAP: dict[str, dict[str, str]] = {
+    "埼玉県": {
+        "川越市": "川越・所沢・西部",
+        "所沢市": "川越・所沢・西部",
+        "入間市": "川越・所沢・西部",
+        "坂戸市": "川越・所沢・西部",
+        "東松山市": "川越・所沢・西部",
+        "滑川町": "川越・所沢・西部",
+        "川口市": "川口・越谷・東部",
+        "越谷市": "川口・越谷・東部",
+        "宮代町": "川口・越谷・東部",
+        "加須市": "川口・越谷・東部",
+        "羽生市": "川口・越谷・東部",
+        "行田市": "北部・秩父",
+        "北本市": "北部・秩父",
+        "寄居町": "北部・秩父",
+        "長瀞町": "北部・秩父",
+    },
+    "神奈川県": {
+        "鎌倉市": "湘南・鎌倉・三浦",
+        "藤沢市": "湘南・鎌倉・三浦",
+        "葉山町": "湘南・鎌倉・三浦",
+        "横須賀市": "湘南・鎌倉・三浦",
+        "箱根町": "箱根・小田原",
+        "小田原市": "箱根・小田原",
+    },
+    "千葉県": {
+        "市川市": "千葉市・ベイエリア",
+        "船橋市": "千葉市・ベイエリア",
+        "浦安市": "千葉市・ベイエリア",
+        "習志野市": "千葉市・ベイエリア",
+        "八千代市": "千葉市・ベイエリア",
+        "佐倉市": "北総・東葛・成田",
+        "成田市": "北総・東葛・成田",
+        "野田市": "北総・東葛・成田",
+        "我孫子市": "北総・東葛・成田",
+        "栄町": "北総・東葛・成田",
+        "芝山町": "北総・東葛・成田",
+        "香取市": "北総・東葛・成田",
+        "銚子市": "北総・東葛・成田",
+        "市原市": "房総・市原・南房総",
+        "君津市": "房総・市原・南房総",
+        "富津市": "房総・市原・南房総",
+        "鴨川市": "房総・市原・南房総",
+    },
 }
 
 COMPANION_SET = {
@@ -73,6 +138,8 @@ CHILD_FREE_RE = re.compile(
 FREE_DAY_KEYWORDS = (
     "シルバーデー",
     "都民の日",
+    "県民の日",
+    "市民の日",
     "みどりの日",
     "敬老の日",
     "国際博物館の日",
@@ -80,6 +147,11 @@ FREE_DAY_KEYWORDS = (
     "こどもの日",
     "無料開園日",
     "無料観覧日",
+    "無料開放デー",
+    "無料公開",
+    "開館記念日",
+    "無料入館",
+    "無料入苑",
 )
 
 
@@ -131,22 +203,39 @@ def clean_val(val) -> str:
     return s
 
 
-def classify_area_group(municipality: str) -> str:
+def classify_area_group(municipality: str, prefecture: str = "東京都") -> str:
     if not municipality:
         return "その他"
-    parts = re.split(r"[・/／、,]", municipality)
-    if any(p.strip() in WARDS_23 for p in parts):
-        return "東京23区"
-    return "多摩地域"
+    m = municipality.strip()
+    if prefecture == "東京都":
+        parts = re.split(r"[・/／、,]", m)
+        if any(p.strip() in WARDS_23 for p in parts):
+            return "東京23区"
+        return "多摩地域"
+    if prefecture == "埼玉県":
+        if m.startswith("さいたま市"):
+            return "さいたま市"
+        return SUB_AREA_MAP["埼玉県"].get(m, "その他")
+    if prefecture == "神奈川県":
+        if m.startswith("横浜市"):
+            return "横浜"
+        if m.startswith("川崎市") or m.startswith("相模原市"):
+            return "川崎・相模原"
+        return SUB_AREA_MAP["神奈川県"].get(m, "その他")
+    if prefecture == "千葉県":
+        if m.startswith("千葉市"):
+            return "千葉市・ベイエリア"
+        return SUB_AREA_MAP["千葉県"].get(m, "その他")
+    return "その他"
 
 
 def classify_operator_group(operator: str) -> str:
     if operator in ("国立", "国営"):
         return "国立・国営"
-    if operator == "都立":
-        return "都立"
-    if operator in ("区立", "市立", "公立"):
-        return "区市立・公立"
+    if operator in ("都立", "県立"):
+        return "都県立"
+    if operator in ("区立", "市立", "町立", "村立", "公立"):
+        return "区市町村立・公立"
     if operator == "私立":
         return "私立"
     if operator == "大学":
@@ -207,6 +296,8 @@ def extract_fee_badges(row: dict) -> list[str]:
     free_day_hit = False
     for clause in split_clauses("。".join([adult, child, senior, discount])):
         if any(neg in clause for neg in ("実施いたしません", "実施なし", "実施せず", "シルバーデーなし", "無料デーなし")):
+            continue
+        if "開館" in clause and "無料" not in clause and "シルバーデー" not in clause:
             continue
         if any(kw in clause for kw in FREE_DAY_KEYWORDS):
             free_day_hit = True
@@ -285,8 +376,8 @@ def build_category_details(category: str, memo: str) -> dict:
     return details
 
 
-def load_media_registry(tokyo_dir: Path) -> dict[str, dict]:
-    reg_path = tokyo_dir / "media_registry.json"
+def load_media_registry(area_dir: Path) -> dict[str, dict]:
+    reg_path = area_dir / "media_registry.json"
     if not reg_path.is_file():
         return {}
     data = json.loads(reg_path.read_text(encoding="utf-8"))
@@ -294,33 +385,43 @@ def load_media_registry(tokyo_dir: Path) -> dict[str, dict]:
     return facs if isinstance(facs, dict) else {}
 
 
-def load_diagrams_registry(tokyo_dir: Path) -> dict[str, dict]:
-    reg_path = tokyo_dir / "diagrams_registry.json"
+def load_diagrams_registry(area_dir: Path) -> dict[str, dict]:
+    reg_path = area_dir / "diagrams_registry.json"
     if not reg_path.is_file():
         return {}
     data = json.loads(reg_path.read_text(encoding="utf-8"))
     return data if isinstance(data, dict) else {}
 
 
-def resolve_local_photo_path(csv_photo_path: str | None, fid: str, base_dir: Path) -> str | None:
+def resolve_local_photo_path(
+    csv_photo_path: str | None,
+    fid: str,
+    base_dir: Path,
+    area_code: str = "tokyo",
+) -> str | None:
     if csv_photo_path and (base_dir / csv_photo_path).is_file():
         return csv_photo_path
-    default_webp = f"assets/images/tokyo/{fid}/main.webp"
+    default_webp = f"assets/images/{area_code}/{fid}/main.webp"
     if (base_dir / default_webp).is_file():
         return default_webp
     return None
 
 
-def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -> dict:
-    data_dir = base_dir / "data"
-    tokyo_dir = data_dir / "areas" / "tokyo"
-    media_registry = load_media_registry(tokyo_dir)
-    diagrams_registry = load_diagrams_registry(tokyo_dir)
+def _build_area_records(
+    csv_path: Path,
+    base_dir: Path,
+    area_code: str,
+    area_name: str,
+    global_no_start: int = 1,
+) -> tuple[list[dict], dict[str, dict], dict[str, int], dict[str, int], dict[str, int], dict[str, int], str]:
+    area_dir = base_dir / "data" / "areas" / area_code
+    media_registry = load_media_registry(area_dir)
+    diagrams_registry = load_diagrams_registry(area_dir)
 
     items_list: list[dict] = []
     items_detail_map: dict[str, dict] = {}
     category_counts = {c: 0 for c in CATEGORY_ORDER}
-    area_group_counts = {"東京23区": 0, "多摩地域": 0}
+    area_group_counts = {g: 0 for g in SUB_AREA_ORDER.get(area_name, [])}
     status_counts = {"open_count": 0, "renovation_count": 0, "pending_count": 0}
     media_counts = {
         "facilities_with_photos": 0,
@@ -340,10 +441,11 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
 
             no_str = clean_val(row.get("No."))
             no_val = int(no_str) if no_str.isdigit() else idx
+            global_no = global_no_start + len(items_list)
             kana = clean_val(row.get("よみ"))
-            pref = clean_val(row.get("都道府県")) or "東京都"
+            pref = clean_val(row.get("都道府県")) or area_name
             municipality = clean_val(row.get("市区町村"))
-            area_group = classify_area_group(municipality)
+            area_group = classify_area_group(municipality, pref)
             category = clean_val(row.get("施設カテゴリー"))
             genre = clean_val(row.get("大ジャンル・分野"))
             operator = clean_val(row.get("運営区分"))
@@ -368,7 +470,7 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
             photo_memo = clean_val(row.get("撮影可否・ルールメモ"))
             photo_policy = extract_photo_policy(photo_memo)
             csv_photo_path = clean_val(row.get("メイン写真パス")) or None
-            local_photo_path = resolve_local_photo_path(csv_photo_path, fid, base_dir)
+            local_photo_path = resolve_local_photo_path(csv_photo_path, fid, base_dir, area_code)
             media_entry = media_registry.get(fid) or {}
             diag_entry = diagrams_registry.get(fid) or {}
 
@@ -464,9 +566,11 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
 
             list_item = {
                 "no": no_val,
+                "global_no": global_no,
                 "id": fid,
                 "name": name,
                 "kana": kana,
+                "area_code": area_code,
                 "prefecture": pref,
                 "municipality": municipality,
                 "area_group": area_group,
@@ -499,12 +603,14 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
 
             detail_item = {
                 "no": no_val,
+                "global_no": global_no,
                 "id": fid,
                 "basic": {
                     "name": name,
                     "kana": kana,
                     "area": {
                         "region": "関東",
+                        "area_code": area_code,
                         "prefecture": pref,
                         "municipality": municipality,
                         "area_group": area_group,
@@ -568,17 +674,90 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
             items_detail_map[fid] = detail_item
 
             category_counts[category] = category_counts.get(category, 0) + 1
-            if area_group in area_group_counts:
-                area_group_counts[area_group] += 1
+            area_group_counts[area_group] = area_group_counts.get(area_group, 0) + 1
 
     if not items_list:
         raise ValueError(f"有効な施設レコードが見つかりませんでした: {csv_path}")
 
-    stamp = updated_at or latest_verified or date.today().isoformat()
-    items_dir = tokyo_dir / "items"
+    return (
+        items_list,
+        items_detail_map,
+        category_counts,
+        area_group_counts,
+        status_counts,
+        media_counts,
+        latest_verified,
+    )
+
+
+def _write_area_files(
+    area_dir: Path,
+    area_code: str,
+    area_name: str,
+    stamp: str,
+    items_list: list[dict],
+    items_detail_map: dict[str, dict],
+    status_counts: dict[str, int],
+    media_counts: dict[str, int],
+) -> dict:
+    items_dir = area_dir / "items"
     items_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1. data/index.json
+    list_data = {
+        "updated_at": stamp,
+        "area_code": area_code,
+        "area_name": area_name,
+        "total_count": len(items_list),
+        "verification_summary": status_counts,
+        "media_summary": media_counts,
+        "items": items_list,
+    }
+    (area_dir / "list.json").write_text(
+        json.dumps(list_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+
+    for stale in items_dir.glob("*.json"):
+        if stale.stem not in items_detail_map:
+            stale.unlink()
+    for fid, detail in items_detail_map.items():
+        (items_dir / f"{fid}.json").write_text(
+            json.dumps(detail, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+    return list_data
+
+
+def convert_csv(
+    csv_path: Path,
+    base_dir: Path,
+    updated_at: str | None = None,
+    area_code: str = "tokyo",
+    area_name: str = "東京都",
+) -> dict:
+    """単一CSV互換変換（既存テストおよび単県手動変換用）。"""
+    data_dir = base_dir / "data"
+    area_dir = data_dir / "areas" / area_code
+    (
+        items_list,
+        items_detail_map,
+        category_counts,
+        area_group_counts,
+        status_counts,
+        media_counts,
+        latest_verified,
+    ) = _build_area_records(csv_path, base_dir, area_code, area_name, global_no_start=1)
+
+    stamp = updated_at or latest_verified or date.today().isoformat()
+    list_data = _write_area_files(
+        area_dir,
+        area_code,
+        area_name,
+        stamp,
+        items_list,
+        items_detail_map,
+        status_counts,
+        media_counts,
+    )
+
     index_data = {
         "updated_at": stamp,
         "total_count": len(items_list),
@@ -590,12 +769,14 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
         ],
         "areas": [
             {
-                "code": "tokyo",
-                "name": "東京都",
+                "code": area_code,
+                "name": area_name,
                 "region": "関東",
                 "count": len(items_list),
                 "sub_areas": area_group_counts,
-                "list_path": "data/areas/tokyo/list.json",
+                "verification_summary": status_counts,
+                "media_summary": media_counts,
+                "list_path": f"data/areas/{area_code}/list.json",
             }
         ],
     }
@@ -603,30 +784,6 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
         json.dumps(index_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
-    # 2. data/areas/tokyo/list.json
-    list_data = {
-        "updated_at": stamp,
-        "area_code": "tokyo",
-        "area_name": "東京都",
-        "total_count": len(items_list),
-        "verification_summary": status_counts,
-        "media_summary": media_counts,
-        "items": items_list,
-    }
-    (tokyo_dir / "list.json").write_text(
-        json.dumps(list_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
-    )
-
-    # 3. data/areas/tokyo/items/{id}.json
-    for stale in items_dir.glob("*.json"):
-        if stale.stem not in items_detail_map:
-            stale.unlink()
-    for fid, detail in items_detail_map.items():
-        (items_dir / f"{fid}.json").write_text(
-            json.dumps(detail, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
-        )
-
-    # 4. data/areas/tokyo/bundle.js（file://ローカル動作確認フォールバック用）
     bundle_payload = {
         "index": index_data,
         "list": list_data,
@@ -638,22 +795,160 @@ def convert_csv(csv_path: Path, base_dir: Path, updated_at: str | None = None) -
         + json.dumps(bundle_payload, ensure_ascii=False)
         + ";\n"
     )
-    (tokyo_dir / "bundle.js").write_text(bundle_js, encoding="utf-8")
+    (area_dir / "bundle.js").write_text(bundle_js, encoding="utf-8")
 
-    print(f"変換完了: {len(items_list)}施設を出力しました。")
+    print(f"変換完了 ({area_name}): {len(items_list)}施設を出力しました。")
+    return index_data
+
+
+def convert_all_areas(base_dir: Path, updated_at: str | None = None) -> dict:
+    """首都圏4都県のCSVをまとめて変換し、統合インデックスとバンドルを出力する。"""
+    source_dir = base_dir / "data" / "source"
+    data_dir = base_dir / "data"
+
+    total_cats = {c: 0 for c in CATEGORY_ORDER}
+    total_status = {"open_count": 0, "renovation_count": 0, "pending_count": 0}
+    total_media = {
+        "facilities_with_photos": 0,
+        "total_photos": 0,
+        "facilities_with_diagrams": 0,
+        "total_diagrams": 0,
+    }
+    all_items: list[dict] = []
+    all_details: dict[str, dict] = {}
+    areas_meta: list[dict] = []
+    area_lists_for_bundle: dict[str, dict] = {}
+    latest_verified = ""
+    tokyo_bundle_list = None
+    tokyo_bundle_details = None
+
+    # First pass builds records so global updated_at stamp is consistent across all files
+    built = []
+    global_no = 1
+    for area_code, area_name, csv_name in AREA_DEFINITIONS:
+        csv_path = source_dir / csv_name
+        if not csv_path.is_file():
+            raise FileNotFoundError(f"必須CSVが見つかりません: {csv_path}")
+        res = _build_area_records(csv_path, base_dir, area_code, area_name, global_no_start=global_no)
+        built.append((area_code, area_name, res))
+        global_no += len(res[0])
+        if res[6] and res[6] > latest_verified:
+            latest_verified = res[6]
+
+    stamp = updated_at or latest_verified or date.today().isoformat()
+
+    for area_code, area_name, res in built:
+        items_list, items_detail_map, cat_counts, area_group_counts, status_counts, media_counts, _ = res
+        area_dir = data_dir / "areas" / area_code
+        list_data = _write_area_files(
+            area_dir,
+            area_code,
+            area_name,
+            stamp,
+            items_list,
+            items_detail_map,
+            status_counts,
+            media_counts,
+        )
+        area_lists_for_bundle[area_code] = list_data
+        all_items.extend(items_list)
+        all_details.update(items_detail_map)
+
+        for c, n in cat_counts.items():
+            total_cats[c] = total_cats.get(c, 0) + n
+        for k, n in status_counts.items():
+            total_status[k] = total_status.get(k, 0) + n
+        for k, n in media_counts.items():
+            total_media[k] = total_media.get(k, 0) + n
+
+        areas_meta.append({
+            "code": area_code,
+            "name": area_name,
+            "region": "関東",
+            "count": len(items_list),
+            "sub_areas": area_group_counts,
+            "verification_summary": status_counts,
+            "media_summary": media_counts,
+            "list_path": f"data/areas/{area_code}/list.json",
+        })
+
+        if area_code == "tokyo":
+            tokyo_bundle_list = list_data
+            tokyo_bundle_details = items_detail_map
+
+        print(
+            f"  [{area_code}] {area_name}: {len(items_list)}施設 | "
+            f"公開中 {status_counts['open_count']} / 休館 {status_counts['renovation_count']} / 確認待ち {status_counts['pending_count']} | "
+            f"写真 {media_counts['facilities_with_photos']}施設({media_counts['total_photos']}枚) / "
+            f"構成図 {media_counts['facilities_with_diagrams']}施設"
+        )
+
+    index_data = {
+        "updated_at": stamp,
+        "total_count": len(all_items),
+        "verification_summary": total_status,
+        "media_summary": total_media,
+        "categories": [
+            {"name": cat, "count": total_cats.get(cat, 0)}
+            for cat in CATEGORY_ORDER
+        ],
+        "areas": areas_meta,
+    }
+    (data_dir / "index.json").write_text(
+        json.dumps(index_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+
+    # 首都圏統合バンドル（file://ローカル動作確認フォールバック用）
+    combined_list = {
+        "updated_at": stamp,
+        "area_code": "all",
+        "area_name": "首都圏4都県",
+        "total_count": len(all_items),
+        "verification_summary": total_status,
+        "media_summary": total_media,
+        "items": all_items,
+    }
+    combined_bundle = {
+        "index": index_data,
+        "list": combined_list,
+        "areas": area_lists_for_bundle,
+        "details": all_details,
+    }
+    (data_dir / "bundle.js").write_text(
+        "// Auto-generated local fallback bundle for file:// preview (all Kanto areas)\n"
+        "window.BANTAI_MUSEUM_DB_BUNDLE = "
+        + json.dumps(combined_bundle, ensure_ascii=False)
+        + ";\n",
+        encoding="utf-8",
+    )
+
+    # 後方互換: data/areas/tokyo/bundle.js も最新状態へ同期
+    if tokyo_bundle_list is not None and tokyo_bundle_details is not None:
+        tokyo_bundle = {
+            "index": index_data,
+            "list": tokyo_bundle_list,
+            "details": tokyo_bundle_details,
+        }
+        (data_dir / "areas" / "tokyo" / "bundle.js").write_text(
+            "// Auto-generated local fallback bundle for file:// preview (Tokyo)\n"
+            "window.BANTAI_MUSEUM_DB_BUNDLE = "
+            + json.dumps(tokyo_bundle, ensure_ascii=False)
+            + ";\n",
+            encoding="utf-8",
+        )
+
+    print(f"\n変換完了（首都圏4都県合計）: {len(all_items)}施設を出力しました。")
     print(
-        f"  一次確認状況: 公開中 {status_counts['open_count']} / "
-        f"休館・リニューアル中 {status_counts['renovation_count']} / "
-        f"一次確認待ち {status_counts['pending_count']}"
+        f"  一次確認状況: 公開中 {total_status['open_count']} / "
+        f"休館・リニューアル中 {total_status['renovation_count']} / "
+        f"一次確認待ち {total_status['pending_count']}"
     )
     print(
-        f"  メディア状況: 写真あり {media_counts['facilities_with_photos']}施設 ({media_counts['total_photos']}枚) / "
-        f"構成図あり {media_counts['facilities_with_diagrams']}施設 ({media_counts['total_diagrams']}点)"
+        f"  メディア状況: 写真あり {total_media['facilities_with_photos']}施設 ({total_media['total_photos']}枚) / "
+        f"構成図あり {total_media['facilities_with_diagrams']}施設 ({total_media['total_diagrams']}点)"
     )
     print(f"  - {data_dir / 'index.json'}")
-    print(f"  - {tokyo_dir / 'list.json'}")
-    print(f"  - {items_dir}/*.json ({len(items_detail_map)}件)")
-    print(f"  - {tokyo_dir / 'bundle.js'}")
+    print(f"  - {data_dir / 'bundle.js'}")
     return index_data
 
 
@@ -661,22 +956,9 @@ def main() -> int:
     base = Path(__file__).resolve().parent.parent
     args = sys.argv[1:]
     if args:
-        csv_file = Path(args[0])
+        convert_csv(Path(args[0]), base)
     else:
-        default_source = base / "data" / "source" / "tokyo_100_master.csv"
-        if default_source.is_file():
-            csv_file = default_source
-        else:
-            candidates = list(Path(".").glob("*.csv")) + list(base.glob("*.csv"))
-            if not candidates:
-                print(
-                    "エラー: CSVファイルを指定してください。"
-                    "例: python3 tools/museum-database/scripts/csv_to_json.py "
-                    "tools/museum-database/data/source/tokyo_100_master.csv"
-                )
-                return 1
-            csv_file = candidates[0]
-    convert_csv(csv_file, base)
+        convert_all_areas(base)
     return 0
 
 
