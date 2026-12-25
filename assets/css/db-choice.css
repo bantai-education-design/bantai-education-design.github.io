@@ -30,3 +30,26 @@
 .db-shell .db-primary h3{font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;color:#10263d}
 @media(max-width:599px){.db-shell a.db-choice-card{padding:24px 20px 20px}}
 @media(prefers-reduced-motion:reduce){.db-shell .db-primary{transition:none}.db-shell .db-primary:hover{transform:none}}
+/* 色とボタン：DBごとの色、上の帯、ボタン形式の「〜を探す」 */
+.db-choice--school{--dbc:#1d5f96;--dbc-soft:#e8f1f9}
+.db-choice--univ{--dbc:#2d6a4f;--dbc-soft:#e7f3ec}
+.db-choice--text{--dbc:#9a6516;--dbc-soft:#f8efe0}
+.db-choice--museum{--dbc:#7a3f6f;--dbc-soft:#f5ebf3}
+.db-shell a.db-choice-card[class*="db-choice--"]{border-top:6px solid var(--dbc);background:linear-gradient(180deg,var(--dbc-soft) 0,#fff 46%)}
+.db-shell a.db-choice-card[class*="db-choice--"] .db-choice-name{display:inline-block;align-self:flex-start;padding:4px 12px;border-radius:999px;background:var(--dbc);color:#fff;letter-spacing:.06em}
+.db-shell a.db-choice-card[class*="db-choice--"] .db-choice-num{color:var(--dbc)}
+.db-shell a.db-choice-card[class*="db-choice--"] .db-choice-num small{color:var(--dbc)}
+.db-shell a.db-choice-card .db-choice-go{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:10px 16px;border-radius:999px;background:var(--dbc,#145c89);color:#fff;font-size:1rem;font-weight:700;text-align:center;box-shadow:0 4px 12px rgba(20,40,64,.18);transition:filter .2s ease,box-shadow .2s ease}
+.db-shell a.db-choice-card:hover .db-choice-go{text-decoration:none;filter:brightness(1.12);box-shadow:0 8px 18px rgba(20,40,64,.26)}
+/* ほかの選択カードの「〜を見る」もボタンに */
+.db-shell a.db-primary:not(.db-choice-card) strong{display:inline-flex;align-self:flex-start;align-items:center;min-height:44px;margin-top:auto;padding:9px 18px;border-radius:999px;background:#142840;color:#fff;font-size:.95rem;box-shadow:0 3px 10px rgba(20,40,64,.18)}
+.db-shell a.db-primary:not(.db-choice-card):hover strong{text-decoration:none;background:#1f4a73}
+/* 「ほかにも」のリンクも小さなボタンに */
+.db-choice-more a{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1.5px solid #145c89;border-radius:999px;background:#fff;color:#145c89}
+.db-choice-more a:hover{text-decoration:none;background:#145c89;color:#fff}
+/* 部活動・大会のリンク一覧も押せるボタンの形に */
+.db-shell .db-links{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.db-shell .db-links li{border:0;padding:0;margin:0}
+.db-shell .db-links a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:10px 16px;border:1px solid #cfdae6;border-left:5px solid #1d5f96;border-radius:10px;background:#f3f7fb;color:#142840;font-weight:700;text-decoration:none;transition:background .2s ease,border-color .2s ease}
+.db-shell .db-links a:hover{background:#e3eef8;border-color:#9fbbd6;text-decoration:none}
+.db-shell .db-links a:focus-visible{outline:3px solid #b48e49;outline-offset:3px}
