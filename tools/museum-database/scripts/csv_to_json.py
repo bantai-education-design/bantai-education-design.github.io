@@ -4,12 +4,12 @@
 Googleスプレッドシート（CSV書き出し）から公式HP用3層JSONデータを自動生成するスクリプト
 Ban.Tai Education Design - 首都圏 博物館・美術館・動物園・庭園・工場見学 総合データベース
 
-東京都（100施設）・埼玉県（30施設）・神奈川県（30施設）・千葉県（30施設）の計190施設に対応。
+東京都（100施設）・埼玉県（30施設）・神奈川県（30施設）・千葉県（30施設）・茨城県（20施設）・栃木県（20施設）・群馬県（20施設）の計250施設に対応。
 27列形式（管理シート標準）および29列形式（末尾に「料金案内URL」「一次出典URL」を追加）の両方に対応します。
 
 使い方:
   python3 tools/museum-database/scripts/csv_to_json.py
-  （引数省略時は首都圏4都県すべてのCSVを変換し、data/index.json・data/areas/{area}/・data/bundle.js を出力）
+  （引数省略時は関東1都6県すべてのCSVを変換し、data/index.json・data/areas/{area}/・data/bundle.js を出力）
 
   python3 tools/museum-database/scripts/csv_to_json.py [input.csv]
   （単一CSV指定時は従来の東京単体互換モードで変換します）
@@ -31,6 +31,9 @@ AREA_DEFINITIONS: list[tuple[str, str, str]] = [
     ("saitama", "埼玉県", "saitama_30_master.csv"),
     ("kanagawa", "神奈川県", "kanagawa_30_master.csv"),
     ("chiba", "千葉県", "chiba_30_master.csv"),
+    ("ibaraki", "茨城県", "ibaraki_20_master.csv"),
+    ("tochigi", "栃木県", "tochigi_20_master.csv"),
+    ("gunma", "群馬県", "gunma_20_master.csv"),
 ]
 
 WARDS_23 = {
@@ -44,6 +47,9 @@ SUB_AREA_ORDER: dict[str, list[str]] = {
     "埼玉県": ["さいたま市", "川越・所沢・西部", "川口・越谷・東部", "北部・秩父"],
     "神奈川県": ["横浜", "川崎・相模原", "湘南・鎌倉・三浦", "箱根・小田原"],
     "千葉県": ["千葉市・ベイエリア", "北総・東葛・成田", "房総・市原・南房総"],
+    "茨城県": ["水戸・大洗・笠間", "つくば・守谷・県南", "県西・県北"],
+    "栃木県": ["宇都宮・壬生", "日光・那須・県北", "足利・栃木・県東"],
+    "群馬県": ["前橋・高崎", "富岡・安中・甘楽", "渋川・吾妻", "桐生・館林・太田"],
 }
 
 SUB_AREA_MAP: dict[str, dict[str, str]] = {
@@ -90,6 +96,45 @@ SUB_AREA_MAP: dict[str, dict[str, str]] = {
         "君津市": "房総・市原・南房総",
         "富津市": "房総・市原・南房総",
         "鴨川市": "房総・市原・南房総",
+    },
+    "茨城県": {
+        "水戸市": "水戸・大洗・笠間",
+        "大洗町": "水戸・大洗・笠間",
+        "笠間市": "水戸・大洗・笠間",
+        "ひたちなか市": "水戸・大洗・笠間",
+        "つくば市": "つくば・守谷・県南",
+        "守谷市": "つくば・守谷・県南",
+        "阿見町": "つくば・守谷・県南",
+        "かすみがうら市": "つくば・守谷・県南",
+        "坂東市": "県西・県北",
+        "日立市": "県西・県北",
+        "北茨城市": "県西・県北",
+    },
+    "栃木県": {
+        "宇都宮市": "宇都宮・壬生",
+        "壬生町": "宇都宮・壬生",
+        "日光市": "日光・那須・県北",
+        "那須町": "日光・那須・県北",
+        "大田原市": "日光・那須・県北",
+        "那珂川町": "日光・那須・県北",
+        "足利市": "足利・栃木・県東",
+        "栃木市": "足利・栃木・県東",
+        "益子町": "足利・栃木・県東",
+        "佐野市": "足利・栃木・県東",
+        "茂木町": "足利・栃木・県東",
+    },
+    "群馬県": {
+        "前橋市": "前橋・高崎",
+        "高崎市": "前橋・高崎",
+        "富岡市": "富岡・安中・甘楽",
+        "安中市": "富岡・安中・甘楽",
+        "甘楽町": "富岡・安中・甘楽",
+        "渋川市": "渋川・吾妻",
+        "高山村": "渋川・吾妻",
+        "中之条町": "渋川・吾妻",
+        "桐生市": "桐生・館林・太田",
+        "館林市": "桐生・館林・太田",
+        "太田市": "桐生・館林・太田",
     },
 }
 
@@ -226,6 +271,8 @@ def classify_area_group(municipality: str, prefecture: str = "東京都") -> str
         if m.startswith("千葉市"):
             return "千葉市・ベイエリア"
         return SUB_AREA_MAP["千葉県"].get(m, "その他")
+    if prefecture in ("茨城県", "栃木県", "群馬県"):
+        return SUB_AREA_MAP[prefecture].get(m, "その他")
     return "その他"
 
 
@@ -898,11 +945,11 @@ def convert_all_areas(base_dir: Path, updated_at: str | None = None) -> dict:
         json.dumps(index_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
-    # 首都圏統合バンドル（file://ローカル動作確認フォールバック用）
+    # 関東1都6県統合バンドル（file://ローカル動作確認フォールバック用）
     combined_list = {
         "updated_at": stamp,
         "area_code": "all",
-        "area_name": "首都圏4都県",
+        "area_name": "関東1都6県",
         "total_count": len(all_items),
         "verification_summary": total_status,
         "media_summary": total_media,
@@ -937,7 +984,7 @@ def convert_all_areas(base_dir: Path, updated_at: str | None = None) -> dict:
             encoding="utf-8",
         )
 
-    print(f"\n変換完了（首都圏4都県合計）: {len(all_items)}施設を出力しました。")
+    print(f"\n変換完了（関東1都6県合計）: {len(all_items)}施設を出力しました。")
     print(
         f"  一次確認状況: 公開中 {total_status['open_count']} / "
         f"休館・リニューアル中 {total_status['renovation_count']} / "

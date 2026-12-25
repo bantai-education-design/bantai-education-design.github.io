@@ -228,7 +228,7 @@
         }));
 
     const defs = [
-      { key: "all", label: "首都圏すべて", count: state.allItems.length },
+      { key: "all", label: "関東すべて", count: state.allItems.length },
       ...areas.map((a) => ({ key: a.code, label: a.name, count: counts[a.code] || 0 }))
     ];
 
@@ -1539,7 +1539,7 @@
     const summary = indexData && indexData.verification_summary;
     if (els.headerVerifiedBadge) {
       if (!summary) {
-        els.headerVerifiedBadge.textContent = "首都圏4都県190施設収録";
+        els.headerVerifiedBadge.textContent = "関東1都6県250施設収録";
       } else {
         const verified = (summary.open_count || 0) + (summary.renovation_count || 0);
         els.headerVerifiedBadge.textContent =

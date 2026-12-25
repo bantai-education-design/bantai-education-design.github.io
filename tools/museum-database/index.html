@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>博物館・美術館・動物園・庭園・工場見学 総合データベース（首都圏4都県・190施設版） | Ban.Tai Education Design</title>
-  <meta name="description" content="東京都100施設・埼玉県30施設・神奈川県30施設・千葉県30施設（全190施設）の博物館・美術館・科学館・動物園・水族館・庭園・工場見学を、条件チェックと自由検索で探せる学びとお出かけの総合データベース。学校の調べ学習から大人・シニア・家族・三世代の生涯学習まで対応。">
-  <meta property="og:title" content="博物館・美術館・動物園・庭園・工場見学 総合データベース（首都圏4都県・190施設版） | Ban.Tai Education Design">
-  <meta property="og:description" content="首都圏4都県（東京100・埼玉30・神奈川30・千葉30）計190施設の博物館・美術館・科学館・動物園・水族館・庭園・工場見学を、料金・割引・利用シーン・関連教科で絞り込める総合データベース。">
+  <title>博物館・美術館・動物園・庭園・工場見学 総合データベース（関東1都6県・250施設版） | Ban.Tai Education Design</title>
+  <meta name="description" content="東京都100・埼玉県30・神奈川県30・千葉県30・茨城県20・栃木県20・群馬県20（全250施設）の博物館・美術館・科学館・動物園・水族館・庭園・工場見学を、条件チェックと自由検索で探せる学びとお出かけの総合データベース。学校の調べ学習から大人・シニア・家族・三世代の生涯学習まで対応。">
+  <meta property="og:title" content="博物館・美術館・動物園・庭園・工場見学 総合データベース（関東1都6県・250施設版） | Ban.Tai Education Design">
+  <meta property="og:description" content="関東1都6県（東京100・埼玉30・神奈川30・千葉30・茨城20・栃木20・群馬20）計250施設の博物館・美術館・科学館・動物園・水族館・庭園・工場見学を、料金・割引・利用シーン・関連教科で絞り込める総合データベース。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bantai-education-design.github.io/tools/museum-database/">
   <link rel="canonical" href="https://bantai-education-design.github.io/tools/museum-database/">
@@ -15,13 +15,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/style.css?v=product-image-links-20260722-1">
-  <link rel="stylesheet" href="styles.css?v=20261225-2">
+  <link rel="stylesheet" href="styles.css?v=20261225-3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Dataset",
-    "name": "博物館・美術館・動物園・庭園・工場見学 総合データベース（首都圏4都県・190施設版）",
-    "description": "東京都100・埼玉県30・神奈川県30・千葉県30の計190施設の博物館・美術館・科学館・動物園・水族館・庭園・植物園・工場見学・企業ミュージアムを、学びの視点と一般向け利用シーンの両面で整理した総合データベース。",
+    "name": "博物館・美術館・動物園・庭園・工場見学 総合データベース（関東1都6県・250施設版）",
+    "description": "東京都100・埼玉県30・神奈川県30・千葉県30・茨城県20・栃木県20・群馬県20の計250施設の博物館・美術館・科学館・動物園・水族館・庭園・植物園・工場見学・企業ミュージアムを、学びの視点と一般向け利用シーンの両面で整理した総合データベース。",
     "url": "https://bantai-education-design.github.io/tools/museum-database/",
     "inLanguage": "ja",
     "creator": {
@@ -107,7 +107,7 @@
       <section class="mdb-hero" aria-labelledby="mdb-title">
         <div class="mdb-hero-badges">
           <span class="mdb-badge-gold">Ban.Tai 総合データベース</span>
-          <span class="mdb-badge-area">首都圏4都県・全<span id="headerTotalCount">190</span>施設</span>
+          <span class="mdb-badge-area">関東1都6県・全<span id="headerTotalCount">250</span>施設</span>
           <span class="mdb-badge-status" id="headerVerifiedBadge">一次確認状況を読み込み中</span>
           <span class="mdb-badge-status mdb-badge-media" id="headerMediaBadge">写真・構成図情報を読み込み中</span>
         </div>
@@ -130,7 +130,7 @@
               type="search"
               id="searchInput"
               class="mdb-search-input"
-              placeholder="例：上野 恐竜 ／ 大宮 鉄道 ／ 横浜 無料 ／ 佐倉 歴史 ／ 無料 雨の日"
+              placeholder="例：上野 恐竜 ／ 大洗 水族館 ／ 富岡 製糸場 ／ 無料 雨の日"
               autocomplete="off"
             >
             <button type="button" id="clearSearchBtn" class="mdb-clear-btn" aria-label="キーワードを消去" hidden>×</button>
@@ -139,8 +139,8 @@
             <span class="mdb-quick-label">よく探される言葉：</span>
             <button type="button" class="mdb-quick-chip" data-keyword="上野 恐竜">上野 恐竜</button>
             <button type="button" class="mdb-quick-chip" data-keyword="大宮 鉄道">大宮 鉄道</button>
-            <button type="button" class="mdb-quick-chip" data-keyword="横浜 無料">横浜 無料</button>
-            <button type="button" class="mdb-quick-chip" data-keyword="佐倉 歴史">佐倉 歴史</button>
+            <button type="button" class="mdb-quick-chip" data-keyword="大洗 水族館">大洗 水族館</button>
+            <button type="button" class="mdb-quick-chip" data-keyword="富岡 製糸場">富岡 製糸場</button>
             <button type="button" class="mdb-quick-chip" data-keyword="無料 雨の日">無料 雨の日</button>
             <button type="button" class="mdb-quick-chip" data-keyword="プラネタリウム">プラネタリウム</button>
             <button type="button" class="mdb-quick-chip" data-keyword="工場">工場見学</button>
@@ -264,7 +264,7 @@
       <section class="mdb-results-bar" aria-live="polite">
         <div class="mdb-results-count-wrap">
           <span class="mdb-results-count">該当：<strong id="matchedCount">0</strong>件</span>
-          <span class="mdb-results-total">/ 全<span id="totalCount">190</span>施設</span>
+          <span class="mdb-results-total">/ 全<span id="totalCount">250</span>施設</span>
         </div>
         <div class="mdb-results-controls">
           <label for="sortSelect" class="mdb-sub-label">並び替え：</label>
@@ -349,6 +349,6 @@
 
   <script src="/assets/site.js"></script>
   <script src="/assets/js/external-links.js?v=20261130" defer></script>
-  <script src="app.js?v=20261225-2" defer></script>
+  <script src="app.js?v=20261225-3" defer></script>
 </body>
 </html>

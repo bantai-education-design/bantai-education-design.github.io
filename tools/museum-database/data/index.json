@@ -1,41 +1,41 @@
 {
   "updated_at": "2026-12-25",
-  "total_count": 190,
+  "total_count": 250,
   "verification_summary": {
-    "open_count": 185,
+    "open_count": 245,
     "renovation_count": 4,
     "pending_count": 1
   },
   "media_summary": {
-    "facilities_with_photos": 166,
-    "total_photos": 953,
-    "facilities_with_diagrams": 19,
-    "total_diagrams": 19
+    "facilities_with_photos": 218,
+    "total_photos": 1202,
+    "facilities_with_diagrams": 25,
+    "total_diagrams": 25
   },
   "categories": [
     {
       "name": "博物館・歴史・民俗",
-      "count": 38
+      "count": 50
     },
     {
       "name": "美術館・工芸・書道・写真",
-      "count": 43
+      "count": 55
     },
     {
       "name": "科学館・プラネタリウム",
-      "count": 27
+      "count": 36
     },
     {
       "name": "動物園・水族館",
-      "count": 25
+      "count": 34
     },
     {
       "name": "庭園・植物園・自然観察園",
-      "count": 29
+      "count": 38
     },
     {
       "name": "工場見学・企業ミュージアム",
-      "count": 28
+      "count": 37
     }
   ],
   "areas": [
@@ -131,6 +131,76 @@
         "total_diagrams": 2
       },
       "list_path": "data/areas/chiba/list.json"
+    },
+    {
+      "code": "ibaraki",
+      "name": "茨城県",
+      "region": "関東",
+      "count": 20,
+      "sub_areas": {
+        "水戸・大洗・笠間": 9,
+        "つくば・守谷・県南": 8,
+        "県西・県北": 3
+      },
+      "verification_summary": {
+        "open_count": 20,
+        "renovation_count": 0,
+        "pending_count": 0
+      },
+      "media_summary": {
+        "facilities_with_photos": 15,
+        "total_photos": 79,
+        "facilities_with_diagrams": 2,
+        "total_diagrams": 2
+      },
+      "list_path": "data/areas/ibaraki/list.json"
+    },
+    {
+      "code": "tochigi",
+      "name": "栃木県",
+      "region": "関東",
+      "count": 20,
+      "sub_areas": {
+        "宇都宮・壬生": 8,
+        "日光・那須・県北": 5,
+        "足利・栃木・県東": 7
+      },
+      "verification_summary": {
+        "open_count": 20,
+        "renovation_count": 0,
+        "pending_count": 0
+      },
+      "media_summary": {
+        "facilities_with_photos": 19,
+        "total_photos": 90,
+        "facilities_with_diagrams": 2,
+        "total_diagrams": 2
+      },
+      "list_path": "data/areas/tochigi/list.json"
+    },
+    {
+      "code": "gunma",
+      "name": "群馬県",
+      "region": "関東",
+      "count": 20,
+      "sub_areas": {
+        "前橋・高崎": 6,
+        "富岡・安中・甘楽": 5,
+        "渋川・吾妻": 4,
+        "桐生・館林・太田": 5
+      },
+      "verification_summary": {
+        "open_count": 20,
+        "renovation_count": 0,
+        "pending_count": 0
+      },
+      "media_summary": {
+        "facilities_with_photos": 18,
+        "total_photos": 80,
+        "facilities_with_diagrams": 2,
+        "total_diagrams": 2
+      },
+      "list_path": "data/areas/gunma/list.json"
     }
   ]
 }
