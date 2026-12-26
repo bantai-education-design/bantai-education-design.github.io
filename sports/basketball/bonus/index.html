@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>バスケットボール完全ガイド｜読者向けWeb教材</title>
+  <meta name="description" content="バスケットボール完全ガイドの読者向けWeb教材。観戦記録、コート図早見表、戦術分析シートを、画面でも印刷でも使えます。">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://bantai-education-design.github.io/sports/basketball/bonus/">
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ban.Tai Education Design">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="バスケットボール完全ガイド｜読者向けWeb教材">
+  <meta property="og:description" content="バスケットボール完全ガイドの読者向けWeb教材。観戦記録、コート図早見表、戦術分析シートを、画面でも印刷でも使えます。">
+  <meta property="og:url" content="https://bantai-education-design.github.io/sports/basketball/bonus/">
+  <meta property="og:image" content="https://bantai-education-design.github.io/assets/images/books/sports-preview/vol-05.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="バスケットボール完全ガイド｜読者向けWeb教材">
+  <meta name="twitter:description" content="バスケットボール完全ガイドの読者向けWeb教材。観戦記録、コート図早見表、戦術分析シートを、画面でも印刷でも使えます。">
+  <meta name="twitter:image" content="https://bantai-education-design.github.io/assets/images/books/sports-preview/vol-05.webp">
+  <link rel="stylesheet" href="/sports/assets/portal.css?v=20261212-home">
+  <link rel="stylesheet" href="/sports/assets/guide.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
+  <script>
+    (function() {
+      try {
+        var url = new URL(window.location.href);
+        var adminParam = url.searchParams.get('bantai_admin');
+        if (adminParam === 'true') {
+          localStorage.setItem('bantai_admin', 'true');
+        } else if (adminParam === 'clear') {
+          localStorage.removeItem('bantai_admin');
+        }
+        if (adminParam !== null) {
+          url.searchParams.delete('bantai_admin');
+          var cleanSearch = url.searchParams.toString();
+          var newUrl = url.pathname + (cleanSearch ? '?' + cleanSearch : '') + url.hash;
+          window.history.replaceState(null, '', newUrl);
+        }
+      } catch (e) {}
+      var isLocal = window.location.hostname === 'localhost' ||
+                    window.location.hostname === '127.0.0.1' ||
+                    window.location.protocol === 'file:';
+      var isExcluded = false;
+      try {
+        isExcluded = localStorage.getItem('bantai_admin') === 'true';
+      } catch (e) {}
+      if (isLocal || isExcluded) {
+        window['ga-disable-G-KPGJ0R2KXR'] = true;
+      }
+    })();
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KPGJ0R2KXR');
+  </script>
+  <script src="/assets/js/analytics-events.js" defer></script>
+<style>
+.bk-panel{background:#fff;color:#101218;border:1px solid #b9c0c9;border-top:4px solid #1b365d;border-radius:6px;padding:clamp(1rem,3vw,1.5rem);margin:1rem 0;min-width:0}
+.bk-panel h3{margin:0 0 .7rem;font-size:1.2rem;line-height:1.45}
+.bk-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}.bk-cols>.bk-panel{margin:0}
+.bk-wide{grid-column:1/-1}
+.bk-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:.8rem}
+.bk-form label{display:flex;flex-direction:column;gap:.25rem;font-weight:700;font-size:.92rem;line-height:1.5}
+.bk input,.bk select,.bk textarea{width:100%;box-sizing:border-box;min-height:44px;padding:.5rem .6rem;border:1px solid #6b7280;border-radius:4px;font:inherit;font-weight:400;color:#101218;background:#fff}
+.bk textarea{min-height:5.2rem;line-height:1.7;resize:vertical}
+.bk-t{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.6}
+.bk-t th,.bk-t td{border:1px solid #b9c0c9;padding:.45rem .55rem;text-align:left;vertical-align:middle}
+.bk-t thead th{background:#1b365d;color:#fff}.bk-t tbody th{background:#eef2f7;font-weight:700}
+.bk-t.bk-num{table-layout:fixed}.bk-t.bk-num th:first-child{width:38%}.bk-t.bk-num td{text-align:center;padding:.3rem}.bk-t.bk-num thead th+th{text-align:center;overflow-wrap:anywhere}
+.bk-t.bk-num input{text-align:center;padding:.3rem;font-size:1.05rem}
+.bk-t tr.sum th,.bk-t tr.sum td{background:#fdebdf;font-weight:900;font-size:1.15rem}
+.bk input[type=number]{appearance:textfield;-moz-appearance:textfield}.bk input[type=number]::-webkit-inner-spin-button{appearance:none;margin:0}
+.bk-jump{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1rem}.bk-jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 .8rem;background:#fff;border:1px solid #1b365d;border-radius:4px;color:#1b365d;font-weight:700;font-size:.92rem;text-decoration:none}.bk-panel[id]{scroll-margin-top:110px}
+.bk-pair{display:flex;align-items:center;gap:.25rem}.bk-pair input{min-width:0}
+.bk-best{background:#fdebdf;font-weight:900}
+.bk-bonus{display:block;font-size:.8rem;font-weight:800;color:#9f2c12;line-height:1.4}
+.bk-scroll{overflow-x:auto}
+.bk-msg{margin:.7rem 0 0;padding:.7rem .9rem;background:#eef2f7;border-left:4px solid #1b365d;line-height:1.75}.bk-msg.warn{background:#fdebdf;border-color:#c85a17}.bk-msg:empty{display:none}
+.bk-act{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}.bk-act .button,.bk-act button{margin:0}
+.bk-act button.sub,.bk-act a.sub{background:#fff;color:#101218;border:2px solid #1b365d;border-radius:4px;padding:.7rem 1.1rem;font:inherit;font-weight:750;cursor:pointer;text-decoration:none}
+.bk-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.bk-cards a{display:block;background:#202530;border-top:4px solid var(--guide-accent);border-radius:4px;padding:1.2rem;color:#f3f4f6;text-decoration:none}.bk-cards a:hover{background:#2a3140}.bk-cards strong{display:block;font-size:1.2rem;margin:.2rem 0}
+.bk-court{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1.2rem;align-items:start}.qc{display:block;width:100%;height:auto;background:#fbf7ee}
+.bk-no{display:inline-block;min-width:1.7em;height:1.7em;line-height:1.7em;border-radius:50%;background:#1b365d;color:#fff;text-align:center;font-weight:900;margin-right:.4em}
+.bk details{border-top:1px solid #b9c0c9}.bk details summary{cursor:pointer;font-weight:800;padding:.8rem 0;min-height:28px}
+.bk-tools{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .7rem}.bk-tools button{min-height:44px;padding:.35rem .8rem;border:2px solid #1b365d;background:#fff;color:#1b365d;border-radius:4px;font:inherit;font-weight:750;cursor:pointer}
+.bk-tools button[aria-pressed=true]{background:#1b365d;color:#fff}
+.bk-tac{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1rem;align-items:start}.bk-tac>.bk-panel{margin:0}
+#board{display:block;width:100%;height:auto;max-height:86vh;background:#fbf7ee;touch-action:none;user-select:none;-webkit-user-select:none}#board .pc{cursor:grab}#board .pc:focus{outline:none}#board .pc:focus-visible circle.hit{stroke:#c85a17;stroke-width:6}
+.bk-hint{font-size:.9rem;line-height:1.7;margin:.6rem 0 0;color:#495260}
+.bk-t button{min-height:40px;padding:.2rem .6rem;border:1px solid #1b365d;border-radius:4px;background:#fff;color:#1b365d;font:inherit;font-weight:700;cursor:pointer}
+.bk-printhead{display:none}
+@media(max-width:860px){.bk-cols,.bk-court,.bk-tac,.bk-cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.bk-t.bk-num th:first-child{width:30%}.bk-t.bk-num .bk-pair{gap:.1rem}.bk-t.bk-num .bk-pair input{padding:.3rem 0}.bk-t.bk-num th{padding:.35rem}.bk-sheet3 thead{display:none}.bk-sheet3 tr{display:block;border:1px solid #b9c0c9;margin-bottom:.7rem}.bk-sheet3 th,.bk-sheet3 td{display:block;border:0}.bk-sheet3 td+td{padding-top:0}.bk-sheet3 td[data-l]:before{content:attr(data-l) "：";font-weight:800}}
+@page{size:A4;margin:10mm}
+@media print{
+body{background:#fff!important;color:#000!important;font-size:10pt}
+body>header,body>footer,.skip,.breadcrumb,.guide-local,.guide-intro,.bk-act,.bk-jump,.bk-tools,.bk-hint,.noprint{display:none!important}
+main>section{display:none!important}
+body[data-print=sheet] #sheet,body[data-print=court] #court,body[data-print=tactics] #tactics,body:not([data-print]) #sheet,body:not([data-print]) #court,body:not([data-print]) #tactics{display:block!important;padding:0!important;background:#fff!important}
+section .wrap{width:100%!important;max-width:none!important;padding:0!important;margin:0!important}
+.bk-printhead{display:block;font-size:8pt;margin:0 0 2mm}section h2{font-size:15pt;margin:0 0 2mm;color:#000}section .eyebrow{display:none}
+.bk-panel{padding:2.5mm;margin:0 0 2.5mm;break-inside:avoid;border-width:1px}.bk-panel h3{font-size:11pt;margin:0 0 1.5mm}
+.bk-cols{grid-template-columns:1fr 1fr;gap:2.5mm}.bk-court{grid-template-columns:1fr 1.2fr;gap:3mm}.bk-tac{grid-template-columns:1.2fr 1fr;gap:3mm}
+.bk input,.bk select,.bk textarea{min-height:0;border:1px solid #999;padding:1mm;font-size:9.5pt}.bk textarea{min-height:14mm}
+.bk-form{grid-template-columns:repeat(4,1fr);gap:1.5mm}.bk-tac .bk-form{grid-template-columns:1fr 1fr}
+.bk-t{font-size:8.5pt;line-height:1.45}.bk-t th,.bk-t td{padding:.8mm 1.2mm}.bk-t.bk-num input{font-size:10pt;padding:.4mm}
+.bk-t thead th,.bk-t tbody th,.bk-best,.bk-t tr.sum td,.bk-no{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.bk-msg{font-size:9pt;padding:1.5mm;margin:1.5mm 0 0}#board{max-height:125mm}}
+</style>
+</head>
+<body style="--guide-accent:#ff9c61">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="sports-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/sports/">Ban.Tai <b>SPORTS</b></a>
+      <nav class="quick-nav" aria-label="主要メニュー">
+        <a href="/sports/#sports">競技一覧</a>
+        <a href="/sports/#calendar">大会日程</a>
+        <a href="/sports/#records">大会・記録</a>
+        <a href="/sports/#books">書籍</a>
+        <a href="/books/">書籍一覧</a>
+      </nav>
+      <a class="official-home" href="/" aria-label="Ban.Tai 公式ホームページへ戻る"><span aria-hidden="true">←</span> 公式HPへ</a>
+      <details class="site-menu">
+        <summary>メニュー <span aria-hidden="true">☰</span></summary>
+        <div class="menu-panel">
+          <nav aria-label="全メニュー">
+            <div class="menu-home">
+              <a href="/sports/">スポーツHOME <span aria-hidden="true">›</span></a>
+            </div>
+            <div class="menu-groups">
+              <section aria-label="競技から探す">
+                <h2>競技から探す</h2>
+                <div class="menu-links">
+                <a href="/sports/fencing/"><span class="menu-no">01</span>フェンシング<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/sumo/"><span class="menu-no">02</span>大相撲<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/ekiden/"><span class="menu-no">03</span>駅伝<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/figure-skating/"><span class="menu-no">04</span>フィギュアスケート<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/volleyball/"><span class="menu-no">05</span>バレーボール<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/basketball/" aria-current="page"><span class="menu-no">06</span>バスケットボール<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/badminton/"><span class="menu-no">07</span>バドミントン<span aria-hidden="true" class="menu-arrow">›</span></a>
+                <a href="/sports/gymnastics/"><span class="menu-no">08</span>体操<span aria-hidden="true" class="menu-arrow">›</span></a>
+                </div>
+              </section>
+              <section aria-label="目的から探す">
+                <h2>目的から探す</h2>
+                <div class="menu-links">
+                  <a href="/sports/#features">特集・読みもの<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/#calendar">大会日程<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/#records">大会・記録<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/databases/">学校・大学DB<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/#quiz">クイズ<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/#books">スポーツ書籍<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/books/">書籍一覧<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/sports/reader-resources/">読者特典の準備状況<span aria-hidden="true" class="menu-arrow">›</span></a>
+                  <a href="/">公式HP<span aria-hidden="true" class="menu-arrow">›</span></a>
+                </div>
+              </section>
+            </div>
+          </nav>
+        </div>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    <nav class="wrap breadcrumb" aria-label="現在の位置">
+      <a href="/sports/">スポーツHOME</a><span aria-hidden="true">›</span><a href="/sports/basketball/">バスケットボール</a><span aria-hidden="true">›</span><span aria-current="page">読者向けWeb教材</span>
+    </nav>
+    <nav class="wrap guide-local" aria-label="ページ内">
+      <a href="#sheet">観戦記録</a><a href="#court">コート図早見表</a><a href="#tactics">戦術分析シート</a><a href="#files">印刷用・Excel版</a>
+    </nav>
+    <section class="guide-intro">
+      <div class="wrap guide-intro-grid">
+        <div>
+          <p class="eyebrow">BAN.TAI SPORTS SERIES 05 / READER SUPPORT</p>
+          <h1 style="font-size:clamp(1.4rem,5vw,3.5rem)">バスケットボール完全ガイド<br>読者向けWeb教材</h1>
+          <p class="lead">本で読んだことを、試合を見ながら確かめるための3つの教材です。登録もパスワードもいりません。</p>
+          <div class="bk-cards">
+            <a href="#sheet"><span class="eyebrow">01</span><strong>観戦記録</strong>得点、ファウル、4つの要素を書きとめる</a>
+            <a href="#court"><span class="eyebrow">02</span><strong>コート図早見表</strong>寸法、時間、ファウル、審判の合図を確かめる</a>
+            <a href="#tactics"><span class="eyebrow">03</span><strong>戦術分析シート</strong>コート図に動きを描き、場面を記録する</a>
+          </div>
+        </div>
+        <aside class="guide-intro-visual" aria-label="対応する本">
+          <img src="/assets/images/books/sports-preview/vol-05.webp" alt="バスケットボール完全ガイドの刊行予告表紙" width="640" height="960" decoding="async">
+          <p class="guide-intro-caption">VOL.05 刊行予定デザイン（変更となる場合があります）</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section light" id="sheet"><div class="wrap bk">
+      <p class="bk-printhead">Ban.Taiスポーツシリーズ05『バスケットボール完全ガイド』読者向けWeb教材</p>
+      <p class="eyebrow">01 / GAME RECORD</p><h2>観戦記録</h2>
+      <p class="noprint">わかるところだけ入れれば使えます。試合後に公式のボックススコアを見ながら入れると、第5章5-4の「4つの要素」が自動で計算されます。</p>
+      <div class="bk-act"><button type="button" class="button" data-print-go="sheet">印刷・PDF保存</button><button type="button" class="sub" id="recsample">本の例を入れる</button><button type="button" class="sub" id="recclear">入力を消す</button></div>
+      <form id="rec" autocomplete="off"><div class="bk-cols">
+        <div class="bk-panel bk-wide"><h3>試合</h3><div class="bk-form">
+          <label>観戦日<input type="date" name="date"></label><label>大会・リーグ<input name="league"></label><label>会場・中継<input name="venue"></label><label>席・見た場所<input name="seat"></label>
+          <label>チームA<input name="nameA" maxlength="20"></label><label>チームB<input name="nameB" maxlength="20"></label></div></div>
+        <div class="bk-panel"><h3>クォーター別の得点</h3><table class="bk-t bk-num"><thead><tr><th scope="col">時間</th><th scope="col" data-name="A">チームA</th><th scope="col" data-name="B">チームB</th></tr></thead><tbody>
+          <tr><th scope="row">第1クォーター</th><td><input type="number" inputmode="numeric" min="0" max="300" name="q1A" aria-label="第1クォーター チームA"></td><td><input type="number" inputmode="numeric" min="0" max="300" name="q1B" aria-label="第1クォーター チームB"></td></tr><tr><th scope="row">第2クォーター</th><td><input type="number" inputmode="numeric" min="0" max="300" name="q2A" aria-label="第2クォーター チームA"></td><td><input type="number" inputmode="numeric" min="0" max="300" name="q2B" aria-label="第2クォーター チームB"></td></tr><tr><th scope="row">第3クォーター</th><td><input type="number" inputmode="numeric" min="0" max="300" name="q3A" aria-label="第3クォーター チームA"></td><td><input type="number" inputmode="numeric" min="0" max="300" name="q3B" aria-label="第3クォーター チームB"></td></tr><tr><th scope="row">第4クォーター</th><td><input type="number" inputmode="numeric" min="0" max="300" name="q4A" aria-label="第4クォーター チームA"></td><td><input type="number" inputmode="numeric" min="0" max="300" name="q4B" aria-label="第4クォーター チームB"></td></tr><tr><th scope="row">延長</th><td><input type="number" inputmode="numeric" min="0" max="300" name="otA" aria-label="延長 チームA"></td><td><input type="number" inputmode="numeric" min="0" max="300" name="otB" aria-label="延長 チームB"></td></tr>
+          <tr class="sum"><th scope="row">合計</th><td id="sumA"></td><td id="sumB"></td></tr></tbody></table></div>
+        <div class="bk-panel"><h3>チームファウルとタイムアウト</h3><table class="bk-t bk-num"><thead><tr><th scope="col">項目</th><th scope="col" data-name="A">チームA</th><th scope="col" data-name="B">チームB</th></tr></thead><tbody>
+          <tr><th scope="row">ファウル 第1Q</th><td><input type="number" inputmode="numeric" min="0" max="40" name="f1A" aria-label="ファウル 第1Q チームA"><span class="bk-bonus" id="b1A"></span></td><td><input type="number" inputmode="numeric" min="0" max="40" name="f1B" aria-label="ファウル 第1Q チームB"><span class="bk-bonus" id="b1B"></span></td></tr><tr><th scope="row">ファウル 第2Q</th><td><input type="number" inputmode="numeric" min="0" max="40" name="f2A" aria-label="ファウル 第2Q チームA"><span class="bk-bonus" id="b2A"></span></td><td><input type="number" inputmode="numeric" min="0" max="40" name="f2B" aria-label="ファウル 第2Q チームB"><span class="bk-bonus" id="b2B"></span></td></tr><tr><th scope="row">ファウル 第3Q</th><td><input type="number" inputmode="numeric" min="0" max="40" name="f3A" aria-label="ファウル 第3Q チームA"><span class="bk-bonus" id="b3A"></span></td><td><input type="number" inputmode="numeric" min="0" max="40" name="f3B" aria-label="ファウル 第3Q チームB"><span class="bk-bonus" id="b3B"></span></td></tr><tr><th scope="row">ファウル 第4Q・延長</th><td><input type="number" inputmode="numeric" min="0" max="40" name="f4A" aria-label="ファウル 第4Q・延長 チームA"><span class="bk-bonus" id="b4A"></span></td><td><input type="number" inputmode="numeric" min="0" max="40" name="f4B" aria-label="ファウル 第4Q・延長 チームB"><span class="bk-bonus" id="b4B"></span></td></tr>
+          <tr><th scope="row">タイムアウト 前半（2回まで）</th><td><input type="number" inputmode="numeric" min="0" max="9" name="t1A" aria-label="タイムアウト 前半（2回まで） チームA"></td><td><input type="number" inputmode="numeric" min="0" max="9" name="t1B" aria-label="タイムアウト 前半（2回まで） チームB"></td></tr><tr><th scope="row">タイムアウト 後半（3回まで）</th><td><input type="number" inputmode="numeric" min="0" max="9" name="t2A" aria-label="タイムアウト 後半（3回まで） チームA"></td><td><input type="number" inputmode="numeric" min="0" max="9" name="t2B" aria-label="タイムアウト 後半（3回まで） チームB"></td></tr></tbody></table>
+          <p class="bk-hint">1つのクォーターで5回目からの守備のファウルは、相手にフリースロー2本です。延長戦のタイムアウトは1回ずつです。</p></div>
+        <div class="bk-panel"><h3>スタッツ（成功／試投）</h3><table class="bk-t bk-num"><thead><tr><th scope="col">項目</th><th scope="col" data-name="A">チームA</th><th scope="col" data-name="B">チームB</th></tr></thead><tbody>
+          <tr><th scope="row">FG（2点と3点）</th><td><span class="bk-pair"><input type="number" inputmode="numeric" min="0" max="300" name="fgmA" aria-label="FG（2点と3点） 成功 チームA"><span>／</span><input type="number" inputmode="numeric" min="0" max="300" name="fgaA" aria-label="FG（2点と3点） 試投 チームA"></span></td><td><span class="bk-pair"><input type="number" inputmode="numeric" min="0" max="300" name="fgmB" aria-label="FG（2点と3点） 成功 チームB"><span>／</span><input type="number" inputmode="numeric" min="0" max="300" name="fgaB" aria-label="FG（2点と3点） 試投 チームB"></span></td></tr><tr><th scope="row">3P</th><td><span class="bk-pair"><input type="number" inputmode="numeric" min="0" max="300" name="tpmA" aria-label="3P 成功 チームA"><span>／</span><input type="number" inputmode="numeric" min="0" max="300" name="tpaA" aria-label="3P 試投 チームA"></span></td><td><span class="bk-pair"><input type="number" inputmode="numeric" min="0" max="300" name="tpmB" aria-label="3P 成功 チームB"><span>／</span><input type="number" inputmode="numeric" min="0" max="300" name="tpaB" aria-label="3P 試投 チームB"></span></td></tr><tr><th scope="row">FT</th><td><span class="bk-pair"><input type="number" inputmode="numeric" min="0" max="300" name="ftmA" aria-label="FT 成功 チームA"><span>／</span><input type="number" inputmode="numeric" min="0" max="300" name="ftaA" aria-label="FT 試投 チームA"></span></td><td><span class="bk-pair"><input type="number" inputmode="numeric" min="0" max="300" name="ftmB" aria-label="FT 成功 チームB"><span>／</span><input type="number" inputmode="numeric" min="0" max="300" name="ftaB" aria-label="FT 試投 チームB"></span></td></tr><tr><th scope="row">OR（攻撃リバウンド）</th><td><input type="number" inputmode="numeric" min="0" max="300" name="orA" aria-label="OR（攻撃リバウンド） チームA"></td><td><input type="number" inputmode="numeric" min="0" max="300" name="orB" aria-label="OR（攻撃リバウンド） チームB"></td></tr><tr><th scope="row">DR（守備リバウンド）</th><td><input type="number" inputmode="numeric" min="0" max="300" name="drA" aria-label="DR（守備リバウンド） チームA"></td><td><input type="number" inputmode="numeric" min="0" max="300" name="drB" aria-label="DR（守備リバウンド） チームB"></td></tr><tr><th scope="row">TO（ターンオーバー）</th><td><input type="number" inputmode="numeric" min="0" max="300" name="toA" aria-label="TO（ターンオーバー） チームA"></td><td><input type="number" inputmode="numeric" min="0" max="300" name="toB" aria-label="TO（ターンオーバー） チームB"></td></tr></tbody></table></div>
+        <div class="bk-panel"><h3>4つの要素（自動計算）</h3><table class="bk-t bk-num"><thead><tr><th scope="col">要素</th><th scope="col" data-name="A">チームA</th><th scope="col" data-name="B">チームB</th></tr></thead><tbody>
+          <tr><th scope="row">eFG％<br><small>シュート効率</small></th><td id="efgA"></td><td id="efgB"></td></tr><tr><th scope="row">TOV％<br><small>低いほどよい</small></th><td id="tovA"></td><td id="tovB"></td></tr><tr><th scope="row">ORB％<br><small>攻撃リバウンド率</small></th><td id="orbA"></td><td id="orbB"></td></tr><tr><th scope="row">FTR<br><small>FT成功÷FG試投</small></th><td id="ftrA"></td><td id="ftrB"></td></tr><tr><th scope="row">FT％<br><small>参考</small></th><td id="ftpA"></td><td id="ftpB"></td></tr></tbody></table>
+          <p class="bk-msg" id="recsay" role="status"></p><p class="bk-msg warn" id="recwarn" role="status"></p>
+          <details class="noprint"><summary>計算のしかた</summary><p>eFG％＝（FG成功＋0.5×3P成功）÷FG試投<br>TOV％＝TO÷（FG試投＋0.44×FT試投＋TO）<br>ORB％＝OR÷（OR＋相手のDR）<br>FTR＝FT成功÷FG試投</p><p>0.44は、フリースローの本数を攻撃の回数に直すための目安の数です。公式サイトの数値とは、計算方法のちがいで少しずれることがあります。</p></details></div>
+        <div class="bk-panel"><h3><span data-name="A">チームA</span>の注目選手</h3><table class="bk-t"><thead><tr><th scope="col" style="width:38%">番号・名前</th><th scope="col">目にとまったプレー</th></tr></thead><tbody><tr><td><input name="p1A" aria-label="チームA 注目選手1"></td><td><input name="n1A" aria-label="チームA 注目選手1のメモ"></td></tr><tr><td><input name="p2A" aria-label="チームA 注目選手2"></td><td><input name="n2A" aria-label="チームA 注目選手2のメモ"></td></tr><tr><td><input name="p3A" aria-label="チームA 注目選手3"></td><td><input name="n3A" aria-label="チームA 注目選手3のメモ"></td></tr></tbody></table></div>
+        <div class="bk-panel"><h3><span data-name="B">チームB</span>の注目選手</h3><table class="bk-t"><thead><tr><th scope="col" style="width:38%">番号・名前</th><th scope="col">目にとまったプレー</th></tr></thead><tbody><tr><td><input name="p1B" aria-label="チームB 注目選手1"></td><td><input name="n1B" aria-label="チームB 注目選手1のメモ"></td></tr><tr><td><input name="p2B" aria-label="チームB 注目選手2"></td><td><input name="n2B" aria-label="チームB 注目選手2のメモ"></td></tr><tr><td><input name="p3B" aria-label="チームB 注目選手3"></td><td><input name="n3B" aria-label="チームB 注目選手3のメモ"></td></tr></tbody></table></div>
+        <div class="bk-panel bk-wide"><h3>見て気づいたこと</h3><div class="bk-form" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">
+          <label>流れが変わった場面（時間・点差・きっかけ）<textarea name="m1"></textarea></label><label>守り方やベンチの動きの変化<textarea name="m2"></textarea></label>
+          <label>残り2分の判断<textarea name="m3"></textarea></label><label>次に見たいこと・感想<textarea name="m4"></textarea></label></div></div>
+      </div></form>
+      <p class="note">入力した内容は、この端末のブラウザーの中だけに残ります。こちらには送られません。ブラウザーの設定によっては消えるため、残したい記録は印刷やPDF保存、Excel版をお使いください。</p>
+    </div></section>
+
+    <section class="section light" id="court" style="background:#e9edf2"><div class="wrap bk">
+      <p class="bk-printhead">Ban.Taiスポーツシリーズ05『バスケットボール完全ガイド』読者向けWeb教材</p>
+      <p class="eyebrow">02 / QUICK GUIDE</p><h2>コート図早見表</h2>
+      <p>第1章の内容を、試合中にすぐ引ける形にまとめました。一般5人制の2026-27年の規則にもとづき、2026年12月時点の内容です。</p>
+      <div class="bk-act"><button type="button" class="button" data-print-go="court">印刷・PDF保存</button></div>
+      <nav class="bk-jump" aria-label="早見表の中"><a href="#c1">寸法</a><a href="#c2">時間</a><a href="#c3">ファウル</a><a href="#c4">バイオレーション</a><a href="#c5">合図</a><a href="#c6">年代・リーグ</a></nav>
+      <div class="bk-panel" id="c1"><h3>コートの寸法と見どころ</h3><div class="bk-court"><div><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1014 970' role='img' aria-label='ハーフコートの寸法図。番号は表と同じ' class='qc'><clipPath id='c84_30'><rect x='82' y='28' width='904' height='844'/></clipPath><g clip-path='url(#c84_30)'><rect x='84' y='30' width='900' height='840' fill='#fff'/><rect x='387.0' y='30' width='294.0' height='348.0' fill='#F6DCC8'/><rect x='387.0' y='30' width='294.0' height='348.0' fill='none' stroke='#1B365D' stroke-width='3'/><path d='M426.0 378.0A108.0 108.0 0 0 0 642.0 378.0' fill='none' stroke='#1B365D' stroke-width='3'/><path d='M138.0 30V209.4A405.0 405.0 0 0 0 930.0 209.4V30' fill='none' stroke='#1B365D' stroke-width='3'/><line x1='480.0' y1='102.0' x2='588.0' y2='102.0' stroke='#1B365D' stroke-width='4' /><circle cx='534.0' cy='124.5' r='13.5' fill='none' stroke='#D2501A' stroke-width='3'/><path d='M459.0 102.0V124.5A75.0 75.0 0 0 0 609.0 124.5V102.0' fill='none' stroke='#1B365D' stroke-width='2'/><line x1='84' y1='870' x2='984' y2='870' stroke='#1B365D' stroke-width='3'/><circle cx='534.0' cy='870' r='108.0' fill='none' stroke='#1B365D' stroke-width='3'/><rect x='84' y='30' width='900' height='840' fill='none' stroke='#1B365D' stroke-width='5'/></g><line x1='84' y1='904' x2='984' y2='904' stroke='#D2501A' stroke-width='3' /><line x1='84' y1='895' x2='84' y2='913' stroke='#D2501A' stroke-width='3' /><line x1='984' y1='895' x2='984' y2='913' stroke='#D2501A' stroke-width='3' /><text x='534.0' y='946' font-size='30' fill='#A33A10' font-weight='800' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>横15m</text><line x1='54' y1='30' x2='54' y2='870' stroke='#D2501A' stroke-width='3' /><line x1='45' y1='30' x2='63' y2='30' stroke='#D2501A' stroke-width='3' /><line x1='45' y1='870' x2='63' y2='870' stroke='#D2501A' stroke-width='3' /><text x='0' y='0' font-size='30' fill='#A33A10' font-weight='800' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'></text><g transform='rotate(-90 38 450)'><text x='38' y='450' font-size='30' fill='#A33A10' font-weight='800' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>縦28mの半分（14m）</text></g><line x1='387.0' y1='339.0' x2='681.0' y2='339.0' stroke='#D2501A' stroke-width='3' /><line x1='387.0' y1='330.0' x2='387.0' y2='348.0' stroke='#D2501A' stroke-width='3' /><line x1='681.0' y1='330.0' x2='681.0' y2='348.0' stroke='#D2501A' stroke-width='3' /><text x='609.0' y='330.0' font-size='30' fill='#A33A10' font-weight='800' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>4.90m</text><line x1='708.0' y1='30' x2='708.0' y2='378.0' stroke='#D2501A' stroke-width='3' /><line x1='699.0' y1='30' x2='717.0' y2='30' stroke='#D2501A' stroke-width='3' /><line x1='699.0' y1='378.0' x2='717.0' y2='378.0' stroke='#D2501A' stroke-width='3' /><text x='720.0' y='234.0' font-size='30' fill='#A33A10' font-weight='800' text-anchor='start' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>5.80m</text><line x1='534.0' y1='124.5' x2='183.00000000000003' y2='326.70000000000005' stroke='#D2501A' stroke-width='3' stroke-dasharray='9 7'/><text x='285.0' y='204.0' font-size='30' fill='#A33A10' font-weight='800' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>6.75m</text><line x1='534.0' y1='67.2' x2='930.0' y2='67.2' stroke='#D2501A' stroke-width='3' /><line x1='534.0' y1='58.2' x2='534.0' y2='76.2' stroke='#D2501A' stroke-width='3' /><line x1='930.0' y1='58.2' x2='930.0' y2='76.2' stroke='#D2501A' stroke-width='3' /><text x='816.0' y='102.0' font-size='30' fill='#A33A10' font-weight='800' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>6.60m</text><circle cx='144.0' cy='804.0' r='27' fill='#1B365D' stroke='#fff' stroke-width='4'/><text x='144.0' y='814.26' font-size='31.049999999999997' fill='#fff' font-weight='900' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>1</text><circle cx='450.0' cy='99.0' r='27' fill='#1B365D' stroke='#fff' stroke-width='4'/><text x='450.0' y='109.26' font-size='31.049999999999997' fill='#fff' font-weight='900' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>2</text><circle cx='819.0' cy='411.0' r='27' fill='#1B365D' stroke='#fff' stroke-width='4'/><text x='819.0' y='421.26' font-size='31.049999999999997' fill='#fff' font-weight='900' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>3</text><circle cx='450.0' cy='276.0' r='27' fill='#1B365D' stroke='#fff' stroke-width='4'/><text x='450.0' y='286.26' font-size='31.049999999999997' fill='#fff' font-weight='900' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>4</text><circle cx='534.0' cy='378.0' r='27' fill='#1B365D' stroke='#fff' stroke-width='4'/><text x='534.0' y='388.26' font-size='31.049999999999997' fill='#fff' font-weight='900' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>5</text><circle cx='600.0' cy='171.0' r='27' fill='#1B365D' stroke='#fff' stroke-width='4'/><text x='600.0' y='181.26' font-size='31.049999999999997' fill='#fff' font-weight='900' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>6</text><circle cx='780.0' cy='870' r='27' fill='#1B365D' stroke='#fff' stroke-width='4'/><text x='780.0' y='880.26' font-size='31.049999999999997' fill='#fff' font-weight='900' text-anchor='middle' font-family='Noto Sans CJK JP,Noto Sans JP,Hiragino Sans,Yu Gothic,Meiryo,sans-serif'>7</text></svg></div><div><table class="bk-t bk-sheet3"><thead><tr><th scope="col">エリア・ライン名称</th><th scope="col">公式規格（一般5人制）</th><th scope="col">観戦時に注目したいポイント</th></tr></thead><tbody><tr><th scope="row"><span class=bk-no>1</span>コート全体</th><td data-l="公式規格（一般5人制）">縦28m×横15m</td><td data-l="観戦時に注目したいポイント">選手の広がり（スペーシング）とライン際のセーブプレー</td></tr><tr><th scope="row"><span class=bk-no>2</span>リングとボード</th><td data-l="公式規格（一般5人制）">リング高3.05m（ミニバス2.60m）</td><td data-l="観戦時に注目したいポイント">レイアップ時のボードの使い方とシュート弧の高さ</td></tr><tr><th scope="row"><span class=bk-no>3</span>3ポイントライン</th><td data-l="公式規格（一般5人制）">半径6.75m（コーナー直線部6.60m）</td><td data-l="観戦時に注目したいポイント">距離の短いコーナーへのパス展開と足元のライン踏み</td></tr><tr><th scope="row"><span class=bk-no>4</span>ペイントエリア</th><td data-l="公式規格（一般5人制）">幅4.90m×長さ5.80m</td><td data-l="観戦時に注目したいポイント">ゴール下の場所取りと3秒を避ける出入りの動き</td></tr><tr><th scope="row"><span class=bk-no>5</span>フリースローライン</th><td data-l="公式規格（一般5人制）">エンドラインから5.80m</td><td data-l="観戦時に注目したいポイント">試投時にラインを越えないこととリバウンドの飛び込み</td></tr><tr><th scope="row"><span class=bk-no>6</span>ノーチャージセミサークル</th><td data-l="公式規格（一般5人制）">リング直下から半径1.25m</td><td data-l="観戦時に注目したいポイント">守備選手の足が半円ラインを踏んでいるか否か</td></tr><tr><th scope="row"><span class=bk-no>7</span>ハーフウェイライン</th><td data-l="公式規格（一般5人制）">コート中央（バックコート扱い）</td><td data-l="観戦時に注目したいポイント">激しいプレスに対するボール運びとライン際の判断</td></tr></tbody></table></div></div></div>
+      <div class="bk-panel" id="c2"><h3>時間とタイムアウト</h3><table class="bk-t bk-sheet3"><thead><tr><th scope="col">時間制限・制度</th><th scope="col">規定時間・回数</th><th scope="col">適用される主な場面</th></tr></thead><tbody><tr><th scope="row">クォーターと延長</th><td data-l="規定時間・回数">10分×4Q（延長5分）</td><td data-l="適用される主な場面">一般5人制の試合進行（ストップクロック制）</td></tr><tr><th scope="row">ショットクロック（24秒）</th><td data-l="規定時間・回数">24秒以内</td><td data-l="適用される主な場面">新たに攻撃権を得たとき</td></tr><tr><th scope="row">ショットクロック（14秒）</th><td data-l="規定時間・回数">14秒へリセット</td><td data-l="適用される主な場面">オフェンスリバウンド後・フロントコート再開時</td></tr><tr><th scope="row">8秒ルール</th><td data-l="規定時間・回数">8秒以内</td><td data-l="適用される主な場面">バックコートからフロントコートへのボール運び</td></tr><tr><th scope="row">5秒ルール</th><td data-l="規定時間・回数">5秒以内</td><td data-l="適用される主な場面">スローイン時、および密着マークされたボール保持時</td></tr><tr><th scope="row">タイムアウト</th><td data-l="規定時間・回数">前半2回・後半3回（各60秒）</td><td data-l="適用される主な場面">流れの遮断、陣形修正、終盤のフロントコート再開</td></tr></tbody></table></div>
+      <div class="bk-panel" id="c3"><h3>ファウルの種類と罰則</h3><table class="bk-t bk-sheet3"><thead><tr><th scope="col">ファウル区分</th><th scope="col">対象となる主な行為</th><th scope="col">基本の罰則（一般5人制）</th><th scope="col">退場・カウントの扱い</th></tr></thead><tbody><tr><th scope="row">パーソナルファウル（P）</th><td data-l="対象となる主な行為">ブロッキング、プッシング、ホールディング、チャージング等の通常の不当接触</td><td data-l="基本の罰則（一般5人制）">スローイン再開（AOS中ならFT2〜3本、成功時は＋1本）</td><td data-l="退場・カウントの扱い">個人ファウルに加算。累計5回でファウルアウト</td></tr><tr><th scope="row">チームファウル・ボーナス</th><td data-l="対象となる主な行為">各クォーターでチーム累計4回を超えた後の守備側パーソナルファウル</td><td data-l="基本の罰則（一般5人制）">シュート動作外であっても相手へフリースロー2本</td><td data-l="退場・カウントの扱い">個人ファウル・チームファウル双方に加算</td></tr><tr><th scope="row">ディスラプティブファウル（DI）</th><td data-l="対象となる主な行為">2026-27新設。速攻の不当な妨害など、試合の流れを妨げる接触</td><td data-l="基本の罰則（一般5人制）">フリースロー2本＋フロントコートからの攻撃権</td><td data-l="退場・カウントの扱い">個人ファウルに加算。DI単体での失格退場はなし</td></tr><tr><th scope="row">フレグラントファウル（FL）</th><td data-l="対象となる主な行為">2026-27新設。正当なプレー外の接触、無謀・危険で過度な接触</td><td data-l="基本の罰則（一般5人制）">フリースロー2本＋フロントコートからの攻撃権</td><td data-l="退場・カウントの扱い">個人ファウルに加算。2回、またはテクニカル（カテゴリー1）と各1回で失格退場</td></tr><tr><th scope="row">テクニカルファウル（T）</th><td data-l="対象となる主な行為">カテゴリー1（審判への失礼な態度、挑発など）と、カテゴリー2（遅延行為など）</td><td data-l="基本の罰則（一般5人制）">フリースロー1本＋元の攻撃権から再開</td><td data-l="退場・カウントの扱い">選手は個人ファウルに加算。カテゴリー1が2回、またはカテゴリー1とFLが各1回で失格退場</td></tr><tr><th scope="row">ディスクォリファイングファウル（D）</th><td data-l="対象となる主な行為">暴力行為や著しく悪質な非紳士的行為</td><td data-l="基本の罰則（一般5人制）">フリースロー2本＋フロントコートからの攻撃権</td><td data-l="退場・カウントの扱い">1回で即座に失格退場（ロッカールームへ退去）</td></tr></tbody></table></div>
+      <div class="bk-panel" id="c4"><h3>バイオレーション</h3><table class="bk-t bk-sheet3"><thead><tr><th scope="col">バイオレーション名</th><th scope="col">発生する主な条件</th><th scope="col">再開方法と結果</th></tr></thead><tbody><tr><th scope="row">トラベリング</th><td data-l="発生する主な条件">ギャザーステップ（0歩）後に2歩を超えて歩く、または軸足を不正に動かす</td><td data-l="再開方法と結果">相手チームのスローイン</td></tr><tr><th scope="row">ダブルドリブル</th><td data-l="発生する主な条件">一度終えたドリブルを再び始める、または両手で同時に突く</td><td data-l="再開方法と結果">相手チームのスローイン</td></tr><tr><th scope="row">キャリング</th><td data-l="発生する主な条件">ドリブル中に手のひらを上に向けてボールを下からすくい上げる</td><td data-l="再開方法と結果">相手チームのスローイン</td></tr><tr><th scope="row">アウトオブバウンズ</th><td data-l="発生する主な条件">ボール保持者が境界線を踏む、またはボールがコート外へ出る</td><td data-l="再開方法と結果">相手チームのスローイン</td></tr><tr><th scope="row">時間制限系（24・8・5・3秒）</th><td data-l="発生する主な条件">各規定秒数以内にシュート・前進・パス・エリア離脱ができない</td><td data-l="再開方法と結果">相手チームのスローイン</td></tr><tr><th scope="row">バックコートバイオレーション</th><td data-l="発生する主な条件">フロントコートへ運んだボールを攻撃側がバックコートへ戻す</td><td data-l="再開方法と結果">相手チームのスローイン</td></tr><tr><th scope="row">ゴールテンディング／インターフェアランス</th><td data-l="発生する主な条件">落下中のシュートへの接触、またはリング・ボードへの不当な干渉</td><td data-l="再開方法と結果">守備違反なら得点認定、攻撃違反なら得点無効</td></tr></tbody></table></div>
+      <div class="bk-panel" id="c5"><h3>審判の合図</h3><table class="bk-t bk-sheet3"><thead><tr><th scope="col">ジェスチャー・合図</th><th scope="col">審判の具体的な動作</th><th scope="col">意味・判定内容</th></tr></thead><tbody><tr><th scope="row">時計停止（バイオレーション）</th><td data-l="審判の具体的な動作">片手のひらを開いて真上に挙げる</td><td data-l="意味・判定内容">接触を伴わないルール違反の発生</td></tr><tr><th scope="row">時計停止（ファウル）</th><td data-l="審判の具体的な動作">片手のこぶしを握って真上に挙げる</td><td data-l="意味・判定内容">身体接触や非紳士的行為の発生</td></tr><tr><th scope="row">3ポイント試投・成功</th><td data-l="審判の具体的な動作">試投時に片手、成功時に両手を真上に挙げる</td><td data-l="意味・判定内容">3ポイントライン外からのシュートと得点認定</td></tr><tr><th scope="row">トラベリング</th><td data-l="審判の具体的な動作">両こぶしを胸の前で前後に回転させる</td><td data-l="意味・判定内容">規定歩数を超えた移動・軸足の不正移動</td></tr><tr><th scope="row">ダブルドリブル</th><td data-l="審判の具体的な動作">両手のひらを下向きにして交互に上下させる</td><td data-l="意味・判定内容">一度終えたドリブルの再開・両手突き</td></tr><tr><th scope="row">プッシング</th><td data-l="審判の具体的な動作">両手を前方に押し出す</td><td data-l="意味・判定内容">相手選手を不当に押したパーソナルファウル</td></tr><tr><th scope="row">ホールディング</th><td data-l="審判の具体的な動作">片手でもう一方の手首を掴む</td><td data-l="意味・判定内容">相手選手を掴んで動きを妨げたファウル</td></tr><tr><th scope="row">チャージング</th><td data-l="審判の具体的な動作">こぶしを開いた手のひらに当てる（オフェンスファウル）</td><td data-l="意味・判定内容">守備位置を確立した相手へ攻撃側が突進</td></tr><tr><th scope="row">ディスラプティブファウル（DI）</th><td data-l="審判の具体的な動作">こぶしを握った腕を上げ、顔の高さで指を2本示す</td><td data-l="意味・判定内容">速攻の妨害など、流れを不当に止めた接触</td></tr><tr><th scope="row">フレグラントファウル（FL）</th><td data-l="審判の具体的な動作">頭の上で手首をつかむ</td><td data-l="意味・判定内容">無謀、危険、過度な接触</td></tr></tbody></table></div>
+      <div class="bk-panel" id="c6"><h3>年代・リーグでちがうところ</h3><div class="bk-scroll"><table class="bk-t"><thead><tr><th scope="col">項目</th><th scope="col">ミニバス（U12）</th><th scope="col">中高・大学（JBA）</th><th scope="col">Bリーグ（2026-27）</th><th scope="col">NBA</th></tr></thead><tbody><tr><th scope="row">試合時間</th><td data-l="ミニバス（U12）">6分×4Q（計24分）</td><td data-l="中高・大学（JBA）">10分×4Q（計40分）</td><td data-l="Bリーグ（2026-27）">10分×4Q（計40分）</td><td data-l="NBA">12分×4Q（計48分）</td></tr><tr><th scope="row">リングの高さ</th><td data-l="ミニバス（U12）">2.60m</td><td data-l="中高・大学（JBA）">3.05m</td><td data-l="Bリーグ（2026-27）">3.05m</td><td data-l="NBA">3.05m</td></tr><tr><th scope="row">3Pライン距離</th><td data-l="ミニバス（U12）">設定なし（すべて2点）</td><td data-l="中高・大学（JBA）">6.75m（コーナー6.60m）</td><td data-l="Bリーグ（2026-27）">6.75m（コーナー6.60m）</td><td data-l="NBA">7.24m（コーナー6.70m）</td></tr><tr><th scope="row">退場ファウル数</th><td data-l="ミニバス（U12）">5ファウル</td><td data-l="中高・大学（JBA）">5ファウル</td><td data-l="Bリーグ（2026-27）">5ファウル</td><td data-l="NBA">6ファウル</td></tr><tr><th scope="row">ボールサイズ</th><td data-l="ミニバス（U12）">5号球</td><td data-l="中高・大学（JBA）">男子7号球／女子6号球</td><td data-l="Bリーグ（2026-27）">7号球</td><td data-l="NBA">7号球（NBA公式球）</td></tr><tr><th scope="row">守備側3秒ルール</th><td data-l="ミニバス（U12）">なし</td><td data-l="中高・大学（JBA）">なし</td><td data-l="Bリーグ（2026-27）">なし</td><td data-l="NBA">あり（ディフェンシブ3秒）</td></tr><tr><th scope="row">2026-27新ファウル（DI・FL）</th><td data-l="ミニバス（U12）">JBA移行日程に準拠</td><td data-l="中高・大学（JBA）">2027年4月以降順次適用</td><td data-l="Bリーグ（2026-27）">2026年9月開幕より先行適用</td><td data-l="NBA">NBA独自区分（フレグラント1・2等）</td></tr></tbody></table></div></div>
+      <p class="note">FT＝フリースロー、AOS＝シュート動作。規則は改正されることがあります。大会ごとの決まりは、<a href="https://www.japanbasketball.jp/" target="_blank" rel="noopener noreferrer">日本バスケットボール協会</a>と主催者の発表で確かめてください。</p>
+    </div></section>
+
+    <section class="section light" id="tactics"><div class="wrap bk">
+      <p class="bk-printhead">Ban.Taiスポーツシリーズ05『バスケットボール完全ガイド』読者向けWeb教材</p>
+      <p class="eyebrow">03 / TACTICS SHEET</p><h2>戦術分析シート</h2>
+      <p class="noprint">気になった場面を1つ選び、選手の印を動かして線を描きます。右の欄に攻撃、守備、結果を入れて「この場面を記録する」を押すと、下の一覧に図ごとたまります。</p>
+      <div class="bk-tac">
+        <div class="bk-panel"><h3>コート図</h3>
+          <div class="bk-tools" role="group" aria-label="描く道具"><button type="button" data-tool="hand" aria-pressed="true">印を動かす</button><button type="button" data-tool="move" aria-pressed="false">攻撃の動き</button><button type="button" data-tool="drib" aria-pressed="false">ドリブル</button><button type="button" data-tool="pass" aria-pressed="false">パス</button><button type="button" data-tool="scr" aria-pressed="false">スクリーン</button><button type="button" data-tool="dmove" aria-pressed="false">守備の動き</button><button type="button" data-tool="erase" aria-pressed="false">線を1本消す</button></div>
+          <div class="bk-tools"><button type="button" id="undo">元に戻す</button><button type="button" id="wipe">線をすべて消す</button><button type="button" id="cth" aria-pressed="true">半面</button><button type="button" id="ctf" aria-pressed="false">全面</button></div>
+          <label class="noprint" style="display:block;font-weight:700;margin:0 0 .7rem">陣形から始める<select id="preset"><option value="">選んでください</option><option value="five">5アウト 対 マンツーマン</option><option value="four">4アウト1イン 対 マンツーマン</option><option value="pnr">ピック＆ロール 対 ドロップ</option><option value="z23">2-3ゾーンを攻める</option><option value="z32">3-2ゾーンを攻める</option><option value="z131">1-3-1ゾーンを攻める</option></select></label>
+          <svg id="board" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 912 852" aria-label="戦術を描くコート図"><g id="chalf"><clipPath id='c6_6'><rect x='4' y='4' width='904' height='844'/></clipPath><g clip-path='url(#c6_6)'><rect x='6' y='6' width='900' height='840' fill='#fff'/><rect x='309.0' y='6' width='294.0' height='348.0' fill='none' stroke='#1B365D' stroke-width='3'/><path d='M348.0 354.0A108.0 108.0 0 0 0 564.0 354.0' fill='none' stroke='#1B365D' stroke-width='3'/><path d='M60.0 6V185.4A405.0 405.0 0 0 0 852.0 185.4V6' fill='none' stroke='#1B365D' stroke-width='3'/><line x1='402.0' y1='78.0' x2='510.0' y2='78.0' stroke='#1B365D' stroke-width='4' /><circle cx='456.0' cy='100.5' r='13.5' fill='none' stroke='#D2501A' stroke-width='3'/><path d='M381.0 78.0V100.5A75.0 75.0 0 0 0 531.0 100.5V78.0' fill='none' stroke='#1B365D' stroke-width='2'/><line x1='6' y1='846' x2='906' y2='846' stroke='#1B365D' stroke-width='3'/><circle cx='456.0' cy='846' r='108.0' fill='none' stroke='#1B365D' stroke-width='3'/><rect x='6' y='6' width='900' height='840' fill='none' stroke='#1B365D' stroke-width='5'/></g></g><g id="cfull" style="display:none"><clipPath id='cf6_6'><rect x='4' y='4' width='904' height='1684'/></clipPath><g clip-path='url(#cf6_6)'><rect x='6' y='6' width='900' height='1680' fill='#fff'/><rect x='309.0' y='6' width='294.0' height='348.0' fill='none' stroke='#1B365D' stroke-width='3'/><path d='M348.0 354.0A108.0 108.0 0 0 0 564.0 354.0' fill='none' stroke='#1B365D' stroke-width='3'/><path d='M60.0 6V185.4A405.0 405.0 0 0 0 852.0 185.4V6' fill='none' stroke='#1B365D' stroke-width='3'/><line x1='402.0' y1='78.0' x2='510.0' y2='78.0' stroke='#1B365D' stroke-width='4' /><circle cx='456.0' cy='100.5' r='13.5' fill='none' stroke='#D2501A' stroke-width='3'/><path d='M381.0 78.0V100.5A75.0 75.0 0 0 0 531.0 100.5V78.0' fill='none' stroke='#1B365D' stroke-width='2'/><rect x='309.0' y='1338.0' width='294.0' height='348.0' fill='none' stroke='#1B365D' stroke-width='3'/><path d='M348.0 1338.0A108.0 108.0 0 0 1 564.0 1338.0' fill='none' stroke='#1B365D' stroke-width='3'/><path d='M60.0 1686V1506.6A405.0 405.0 0 0 1 852.0 1506.6V1686' fill='none' stroke='#1B365D' stroke-width='3'/><line x1='402.0' y1='1614.0' x2='510.0' y2='1614.0' stroke='#1B365D' stroke-width='4' /><circle cx='456.0' cy='1591.5' r='13.5' fill='none' stroke='#D2501A' stroke-width='3'/><path d='M381.0 1614.0V1591.5A75.0 75.0 0 0 1 531.0 1591.5V1614.0' fill='none' stroke='#1B365D' stroke-width='2'/><line x1='6' y1='846' x2='906' y2='846' stroke='#1B365D' stroke-width='3'/><circle cx='456.0' cy='846' r='108.0' fill='none' stroke='#1B365D' stroke-width='3'/><rect x='6' y='6' width='900' height='1680' fill='none' stroke='#1B365D' stroke-width='5'/></g></g><g id="layer"></g></svg>
+          <p class="bk-hint" style="display:block">橙の丸＝攻撃、紺の四角＝守備。実線＝動き、波線＝ドリブル、破線＝パス、太い線＝スクリーン。</p>
+          <div class="bk-act"><button type="button" class="sub" id="png">図を画像で保存</button></div></div>
+        <form class="bk-panel" id="scene" autocomplete="off"><h3>この場面</h3><div class="bk-form">
+          <label>クォーター<select name="q"><option>第1Q</option><option>第2Q</option><option>第3Q</option><option>第4Q</option><option>延長</option></select></label><label>残り時間<input name="time" placeholder="例 1:45" maxlength="8"></label><label>攻撃のチーム<input name="team" maxlength="20"></label><label>攻撃の形<select name="form"><option>5アウト</option><option>4アウト1イン</option><option>速攻</option><option>アーリーオフェンス</option><option>その他</option></select></label><label>使った連携<select name="act"><option>ピック＆ロール</option><option>ピック＆ポップ</option><option>スリップ</option><option>ハンドオフ</option><option>ドライブ＆キック</option><option>バックドアカット</option><option>オフボールスクリーン</option><option>1対1</option><option>ポストプレー</option><option>その他</option></select></label><label>守備の形<select name="def"><option>マンツーマン</option><option>2-3ゾーン</option><option>3-2ゾーン</option><option>1-3-1ゾーン</option><option>プレス</option><option>戻りの途中</option></select></label><label>スクリーンへの守り<select name="cov"><option>該当なし</option><option>ファイトオーバー</option><option>アンダー</option><option>スイッチ</option><option>ドロップ</option><option>ショウ（ヘッジ）</option><option>ブリッツ（トラップ）</option></select></label><label>結果<select name="res"><option data-p="2">2点成功</option><option data-p="3">3点成功</option><option data-p="2">フリースロー獲得</option><option data-p="0">シュート失敗</option><option data-p="0">ターンオーバー</option><option data-p="0">攻撃を継続</option></select></label><label>得点<input type="number" name="pts" min="0" max="4" value="2" inputmode="numeric"></label></div>
+          <label style="display:block;font-weight:700;margin-top:.8rem">なぜそうなったか<textarea name="memo" maxlength="300"></textarea></label>
+          <div class="bk-act"><button type="submit" class="button">この場面を記録する</button></div><p id="added" role="status" style="font-weight:800;margin:0"></p>
+          <details class="noprint"><summary>スクリーンへの守り方の見分け方</summary><table class="bk-t bk-sheet3"><thead><tr><th scope="col">守備対応の名称</th><th scope="col">具体的な動き</th><th scope="col">注意すべきリスク</th></tr></thead><tbody><tr><th scope="row">ファイトオーバー</th><td data-l="具体的な動き">スクリーンの前側を密着してすり抜け追う</td><td data-l="注意すべきリスク">ドライブで振り切られやすい</td></tr><tr><th scope="row">アンダー</th><td data-l="具体的な動き">スクリーンの後ろ側を潜り抜けて先回りする</td><td data-l="注意すべきリスク">3ポイントシュートをフリーで打たれやすい</td></tr><tr><th scope="row">スイッチ</th><td data-l="具体的な動き">担当する相手を2人で即座に入れ替える</td><td data-l="注意すべきリスク">身長差・速度差のミスマッチが生じる</td></tr><tr><th scope="row">ドロップ</th><td data-l="具体的な動き">ビッグマンがゴール下へ下がって待ち構える</td><td data-l="注意すべきリスク">ミドルジャンパーやフローターを許す</td></tr><tr><th scope="row">ショウ（ヘッジ）</th><td data-l="具体的な動き">ビッグマンが一時的に前へ飛び出して止める</td><td data-l="注意すべきリスク">ロールした相手への戻りが遅れやすい</td></tr><tr><th scope="row">ブリッツ（トラップ）</th><td data-l="具体的な動き">2人でハンドラーを強く挟み込む</td><td data-l="注意すべきリスク">パスを通されると3対4の数的不利になる</td></tr></tbody></table></details>
+          <details class="noprint"><summary>守備の形の見分け方</summary><table class="bk-t bk-sheet3"><thead><tr><th scope="col">守備陣形</th><th scope="col">基本の守り方と配置</th><th scope="col">弱点と攻撃側の攻略法</th></tr></thead><tbody><tr><th scope="row">マンツーマンディフェンス</th><td data-l="基本の守り方と配置">5人が相手5人を1対1で担当し、ヘルプサイドが連動して支える</td><td data-l="弱点と攻撃側の攻略法">1対1の能力差や連続スクリーンでずれが生じる。ピック＆ロールで崩す</td></tr><tr><th scope="row">2-3ゾーン</th><td data-l="基本の守り方と配置">前衛2人・後衛3人でペイントエリアを厚く守る</td><td data-l="弱点と攻撃側の攻略法">ハイポストと両コーナーが手薄。中央へボールを入れて収縮させて外へ展開</td></tr><tr><th scope="row">3-2ゾーン</th><td data-l="基本の守り方と配置">前衛3人・後衛2人で外周の3ポイントラインを厚く守る</td><td data-l="弱点と攻撃側の攻略法">両コーナーとゴール下が空きやすい。ベースライン沿いの連携で崩す</td></tr><tr><th scope="row">1-3-1ゾーン</th><td data-l="基本の守り方と配置">トップ1・中段3・ゴール下1の変則配置でパスを乱す</td><td data-l="弱点と攻撃側の攻略法">両コーナーが完全に空きやすい。逆サイドへの素早いスキップパスが有効</td></tr><tr><th scope="row">プレスディフェンス</th><td data-l="基本の守り方と配置">フルコートまたはハーフコートからダブルチーム等で強い圧力をかける</td><td data-l="弱点と攻撃側の攻略法">突破されると後方が数的不利になる。コート中央へ中継点を作って突破</td></tr></tbody></table></details></form>
+      </div>
+      <div class="bk-panel"><h3>記録した場面</h3><p id="lognone">まだ記録はありません。</p>
+        <div id="logwrap" hidden><table class="bk-t bk-sheet3"><thead><tr><th scope="col">場面</th><th scope="col">攻撃</th><th scope="col">守備</th><th scope="col">結果</th><th scope="col">メモ</th><th scope="col" class="noprint">操作</th></tr></thead><tbody id="logb"></tbody></table>
+        <h3 style="margin-top:1.4rem">守り方ごとの失点</h3><div class="bk-scroll"><table class="bk-t"><thead><tr><th scope="col">守備</th><th scope="col">回数</th><th scope="col">失点</th><th scope="col">1回あたり</th></tr></thead><tbody id="sumb"></tbody></table></div>
+        <p class="bk-hint">「攻撃を継続」は、その場面で攻撃が終わっていないため、回数に入れていません。数が少ないうちは、かたよりが大きく出ます。</p>
+        <div class="bk-act"><button type="button" class="sub" id="logclear">記録をすべて消す</button></div></div></div>
+      <div class="bk-act"><button type="button" class="button" data-print-go="tactics">図と一覧を印刷・PDF保存</button></div>
+    </div></section>
+
+    <section class="section" id="files"><div class="wrap">
+      <p class="eyebrow">DOWNLOAD</p><h2>印刷用・Excel版</h2>
+      <p>会場で手書きしたいときは印刷用、何試合もためたいときはExcel版が便利です。</p>
+      <div class="guide-grid">
+        <article><h3>印刷用シート（A4・5ページ）</h3><p>観戦記録、早見表2ページ、書き込み用のコート図2ページ。</p><p style="margin-top:.8rem"><a class="record-link" href="basketball-sheets.pdf">PDFを開く →</a></p></article>
+        <article><h3>Excel版</h3><p>観戦記録、戦術分析、試合の一覧。4つの要素は自動で計算します。</p><p style="margin-top:.8rem"><a class="record-link" href="basketball-sheets.xlsx" download>Excel版を保存 →</a></p></article>
+        <article><h3>観戦ガイド</h3><p>バスケットボールの見どころ、大会日程、関連する記録はこちらから。</p><p style="margin-top:.8rem"><a class="record-link" href="/sports/basketball/">競技ガイドへ →</a></p></article>
+      </div>
+      <p class="note" style="margin-top:1rem">教材は、個人の観戦や、学校・チームでの学習に印刷して使えます。販売や、内容を変えての再配布はご遠慮ください。レビューの投稿や個人情報の入力は必要ありません。公式競技団体の公認教材ではありません。</p>
+      <p class="note">最終更新：2026年12月26日</p>
+    </div></section>
+  </main>
+  <footer class="sports-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Ban.Tai <b>SPORTS</b></p>
+          <p class="footer-note">競技のルール・技・採点・歴史と学校・大学データベースをつなぎ、スポーツ観戦の入口を広げる Ban.Tai Education Design の公式スポーツポータルです。</p>
+        </div>
+        <nav class="footer-links" aria-label="フッターナビゲーション">
+          <a href="/sports/">スポーツHOME</a>
+          <a href="/books/">書籍一覧</a>
+          <a href="/sports/reader-resources/">読者特典準備</a>
+          <a href="/databases/">データベース</a>
+          <a href="/">Ban.Tai 公式HP</a>
+          <a href="/site-map/">サイトマップ</a>
+          <a href="/contact/">お問い合わせ</a>
+          <a href="/legal/">利用規約・免責事項</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© Ban.Tai Education Design.</span>
+        <a class="back-top" href="#main">ページ上部へ ↑</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+(function(){
+'use strict';
+var KEY='bantai-basketball-web-v1',$=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function load(k){try{return JSON.parse(localStorage.getItem(KEY+k))}catch(e){return null}}
+function save(k,v){try{localStorage.setItem(KEY+k,JSON.stringify(v))}catch(e){}}
+function arm(b,fn){var t=b.textContent,on=false,h;b.addEventListener('click',function(){if(!on){on=true;b.textContent='もう一度押すと消えます';h=setTimeout(function(){on=false;b.textContent=t},4000)}else{clearTimeout(h);on=false;b.textContent=t;fn()}})}
+$$('[data-print-go]').forEach(function(b){b.addEventListener('click',function(){document.body.setAttribute('data-print',b.getAttribute('data-print-go'));window.print()})});
+window.addEventListener('afterprint',function(){document.body.removeAttribute('data-print')});
+
+/* 01 観戦記録 */
+var F=$('#rec'),fields=$$('input,select,textarea',F);
+function v(n){var s=F.elements[n].value;if(s==='')return null;var x=Number(s);return isFinite(x)&&x>=0?x:null}
+function sum(a){var g=a.filter(function(x){return x!==null});return g.length?g.reduce(function(p,c){return p+c},0):null}
+function pct(x){return x===null?'':(Math.round(x*1000)/10).toFixed(1)+'％'}
+function name(t){return F.elements['name'+t].value.trim()||(t==='A'?'チームA':'チームB')}
+function calc(){
+  var W=[],R={};
+  $$('[data-name]').forEach(function(n){n.textContent=name(n.getAttribute('data-name'))});
+  ['A','B'].forEach(function(t){
+    var o=t==='A'?'B':'A',nm=name(t),g=function(k){return v(k+t)};
+    var q=sum(['q1','q2','q3','q4','ot'].map(g)),fg=g('fgm'),fga=g('fga'),tp=g('tpm'),tpa=g('tpa'),ft=g('ftm'),fta=g('fta'),or=g('or'),to=g('to'),odr=v('dr'+o);
+    var box=(fg!==null&&tp!==null&&ft!==null)?fg*2+tp+ft:null;
+    var r=R[t]={pts:q!==null?q:box,efg:fga&&fg!==null&&tp!==null?(fg+.5*tp)/fga:null,tov:null,orb:null,ftr:fga&&ft!==null?ft/fga:null,ftp:fta&&ft!==null?ft/fta:null};
+    if(to!==null&&fga!==null&&fta!==null){var d=fga+.44*fta+to;if(d)r.tov=to/d}
+    if(or!==null&&odr!==null&&or+odr>0)r.orb=or/(or+odr);
+    $('#sum'+t).textContent=r.pts===null?'':r.pts;
+    if(q!==null&&box!==null&&q!==box)W.push(nm+'：クォーターの合計'+q+'点と、シュートから計算した'+box+'点が合っていません。');
+    [[fg,fga,'FG'],[tp,tpa,'3P'],[ft,fta,'FT']].forEach(function(c){if(c[0]!==null&&c[1]!==null&&c[0]>c[1])W.push(nm+'：'+c[2]+'の成功数が試投数より多くなっています。')});
+    if(fg!==null&&tp!==null&&tp>fg)W.push(nm+'：3Pの成功数がFGの成功数より多くなっています。FGには3Pもふくめます。');
+    if(fga!==null&&tpa!==null&&tpa>fga)W.push(nm+'：3Pの試投数がFGの試投数より多くなっています。FGには3Pもふくめます。');
+    if(g('t1')>2)W.push(nm+'：前半のタイムアウトは2回までです。');
+    if(g('t2')>3)W.push(nm+'：後半のタイムアウトは3回までです。');
+    ['1','2','3','4'].forEach(function(i){var f=g('f'+i),s=$('#b'+i+t);s.textContent=f===null?'':f>=5?'相手にFT2本':f===4?'次からFT2本':''});
+  });
+  $('#recwarn').textContent=W.join(' ');
+  var win=[];
+  [['efg',1,'eFG％'],['tov',-1,'TOV％'],['orb',1,'ORB％'],['ftr',1,'FTR']].forEach(function(k){
+    var a=R.A[k[0]],b=R.B[k[0]],ca=$('#'+k[0]+'A'),cb=$('#'+k[0]+'B');ca.textContent=pct(a);cb.textContent=pct(b);ca.className=cb.className='';
+    if(a!==null&&b!==null&&Math.round(a*1000)!==Math.round(b*1000)){var w=(a-b)*k[1]>0?'A':'B';(w==='A'?ca:cb).className='bk-best';win.push(k[2]+'は'+name(w))}
+  });
+  $('#ftpA').textContent=pct(R.A.ftp);$('#ftpB').textContent=pct(R.B.ftp);
+  $('#recsay').textContent=win.length?'上回った側：'+win.join('、')+'。':'';
+}
+function recData(){var d={};fields.forEach(function(f){if(f.name)d[f.name]=f.value});return d}
+function setRec(d){fields.forEach(function(f){if(f.name)f.value=d&&d[f.name]!=null?d[f.name]:''});calc()}
+F.addEventListener('input',function(){calc();save('rec',recData())});F.addEventListener('submit',function(e){e.preventDefault()});
+arm($('#recclear'),function(){setRec(null);save('rec',recData())});
+$('#recsample').addEventListener('click',function(){
+  if(fields.some(function(f){return f.value})&&!$('#recsample').dataset.ok){$('#recsay').textContent='いま入力がある場合は、先に「入力を消す」を押してください。';return}
+  setRec({nameA:'Aチーム',nameB:'Bチーム',fgmA:29,fgaA:66,tpmA:10,tpaA:28,ftmA:10,ftaA:12,orA:11,toA:12,fgmB:26,fgaB:57,tpmB:6,tpaB:18,ftmB:16,ftaB:22,orB:8,toB:14});save('rec',recData())});
+setRec(load('rec'));
+
+/* 03 戦術ボード */
+var S=60,M=6,NS='http://www.w3.org/2000/svg',B=$('#board'),L=$('#layer'),OC='#D2501A',NC='#1B365D';
+function P5(a,t){return a.map(function(p,i){return{t:t,n:i+1,x:p[0],y:p[1]}})}
+var OUT5=[[7.5,9.4],[13,6.9],[2,6.9],[14.55,1.7],[.45,1.7]],IN4=[[7.5,9.4],[13.1,6.7],[1.9,6.7],[14.55,1.7],[5,3.4]];
+function man(o){return o.map(function(p){var dx=7.5-p[0],dy=1.575-p[1],d=Math.hypot(dx,dy),k=Math.min(1.5,d*.45)/d;return[p[0]+dx*k,p[1]+dy*k]})}
+var Z23=[[5.2,6.4],[9.8,6.4],[2.9,2.5],[7.5,3.3],[12.1,2.5]],Z32=[[7.5,7.4],[3.1,5.7],[11.9,5.7],[4.9,2.3],[10.1,2.3]],Z131=[[7.5,8.3],[2.9,5.1],[7.5,4.9],[12.1,5.1],[7.5,1.9]];
+var PR={five:[OUT5,man(OUT5)],four:[IN4,man(IN4)],z23:[IN4.slice(0,4).concat([[7.5,5]]),Z23],z32:[OUT5,Z32],z131:[OUT5,Z131],
+ pnr:[[[7.1,9.5],[13.2,6.7],[1.8,6.7],[14.55,1.7],[8.9,8]],[[7.1,8.2],[12,5.6],[3.1,5.4],[12.4,1.9],[9.3,6.4]]]};
+function preset(k){var p=PR[k]||PR.five;return P5(p[0],'o').concat(P5(p[1],'d'),[{t:'b',n:0,x:p[0][0][0]+.55,y:p[0][0][1]+.5}])}
+var st=load('board')||{full:false,pc:preset('five'),sk:[]},hist=[],tool='hand',cur=null,drag=null;
+function snap(){hist.push(JSON.stringify(st));if(hist.length>60)hist.shift()}
+function el(n,a,p){var x=document.createElementNS(NS,n);for(var k in a)x.setAttribute(k,a[k]);if(p)p.appendChild(x);return x}
+function px(m){return M+m*S}
+function smooth(p){if(p.length<3)return line(p);var q=[p[0]].concat(p,[p[p.length-1]]),o=[],n=10;for(var i=1;i<q.length-2;i++){var a=q[i-1],b=q[i],c=q[i+1],d=q[i+2];for(var k=0;k<n;k++){var t=k/n;o.push([0,1].map(function(j){return .5*(2*b[j]+(c[j]-a[j])*t+(2*a[j]-5*b[j]+4*c[j]-d[j])*t*t+(3*b[j]-a[j]-3*c[j]+d[j])*t*t*t)}))}}o.push(p[p.length-1]);return o}
+function line(p){var o=[],n=20;for(var i=0;i<=n;i++)o.push([p[0][0]+(p[1][0]-p[0][0])*i/n,p[0][1]+(p[1][1]-p[0][1])*i/n]);return o}
+function thin(p,g){var o=[p[0]];p.forEach(function(a){var b=o[o.length-1];if(Math.hypot(a[0]-b[0],a[1]-b[1])>=g)o.push(a)});var z=p[p.length-1],y=o[o.length-1];if(z!==y){if(o.length>1&&Math.hypot(z[0]-y[0],z[1]-y[1])<g*.6)o.pop();o.push(z)}return o}
+function drawStroke(s,i,g){
+  var pts=thin(s.p,.45);if(pts.length<2)return;var q=el('g',{'data-s':i},g);
+  if(s.k==='scr'){var a=s.p[0],b=s.p[s.p.length-1];el('line',{x1:px(a[0]),y1:px(a[1]),x2:px(b[0]),y2:px(b[1]),stroke:OC,'stroke-width':12,'stroke-linecap':'round'},q)}
+  else{
+    var c=s.k==='pass'||s.k==='dmove'?NC:OC,p=smooth(pts).map(function(m){return[px(m[0]),px(m[1])]}),ds=[0];for(var j=1;j<p.length;j++)ds.push(ds[j-1]+Math.hypot(p[j][0]-p[j-1][0],p[j][1]-p[j-1][1]));
+    var tot=ds[ds.length-1],hd=22,at=function(d){d=Math.max(0,Math.min(tot,d));for(var k=1;k<p.length;k++)if(ds[k]>=d){var u=(d-ds[k-1])/((ds[k]-ds[k-1])||1);return[p[k-1][0]+(p[k][0]-p[k-1][0])*u,p[k-1][1]+(p[k][1]-p[k-1][1])*u]}return p[p.length-1]};
+    if(tot<8)return;var o=[];for(var d=0;d<=tot-hd*.8;d+=2){var m=at(d),x=m[0],y=m[1];if(s.k==='drib'&&d<tot-hd*1.8){var u1=at(d-3),u2=at(d+3),l=Math.hypot(u2[0]-u1[0],u2[1]-u1[1])||1,w=Math.sin(d/7)*8;x-=(u2[1]-u1[1])/l*w;y+=(u2[0]-u1[0])/l*w}o.push(x.toFixed(1)+','+y.toFixed(1))}
+    var A={points:o.join(' '),fill:'none',stroke:c,'stroke-width':6,'stroke-linejoin':'round'};if(s.k==='pass')A['stroke-dasharray']='16 12';el('polyline',A,q);
+    var E=p[p.length-1],bb=at(tot-hd*1.4),dd=Math.hypot(E[0]-bb[0],E[1]-bb[1])||1,ux=(E[0]-bb[0])/dd,uy=(E[1]-bb[1])/dd;
+    el('polygon',{points:[E,[E[0]-ux*hd-uy*hd*.55,E[1]-uy*hd+ux*hd*.55],[E[0]-ux*hd+uy*hd*.55,E[1]-uy*hd-ux*hd*.55]].map(function(r){return r.join(',')}).join(' '),fill:c},q)}
+  el('polyline',{points:s.p.map(function(m){return px(m[0])+','+px(m[1])}).join(' '),fill:'none',stroke:'transparent','stroke-width':36,'pointer-events':tool==='erase'?'stroke':'none',style:'cursor:pointer'},q)}
+var LAB={o:'攻撃',d:'守備',b:'ボール'};
+function draw(){
+  L.textContent='';var h=st.full?1692:852;B.setAttribute('viewBox','0 0 912 '+h);$('#chalf').style.display=st.full?'none':'';$('#cfull').style.display=st.full?'':'none';
+  var g=el('g',{},L);st.sk.forEach(function(s,i){drawStroke(s,i,g)});if(cur)drawStroke(cur,-1,g);
+  st.pc.forEach(function(p,i){var q=el('g',{'class':'pc','data-p':i,tabindex:0,role:'button','aria-label':LAB[p.t]+(p.n||'')+'。矢印キーで動かせます',transform:'translate('+px(p.x)+' '+px(p.y)+')'},L);
+    el('circle',{'class':'hit',r:p.t==='b'?26:36,fill:'transparent'},q);
+    if(p.t==='b'){el('circle',{r:14,fill:'#F0A03C',stroke:NC,'stroke-width':3},q);el('path',{d:'M-14 0H14M0 -14V14',stroke:NC,'stroke-width':2},q);return}
+    if(p.t==='o')el('circle',{r:26,fill:OC,stroke:'#fff','stroke-width':3},q);else el('rect',{x:-24,y:-24,width:48,height:48,rx:6,fill:NC,stroke:'#fff','stroke-width':3},q);
+    var t=el('text',{y:11,'text-anchor':'middle','font-size':31,'font-weight':900,fill:'#fff','font-family':'sans-serif'},q);t.textContent=p.n});
+  $('#cth').setAttribute('aria-pressed',!st.full);$('#ctf').setAttribute('aria-pressed',st.full);
+}
+function commit(){draw();save('board',st)}
+function pos(e){var m=B.getScreenCTM().inverse(),p=B.createSVGPoint();p.x=e.clientX;p.y=e.clientY;p=p.matrixTransform(m);var H=st.full?28:14;return[Math.round(Math.max(0,Math.min(15,(p.x-M)/S))*100)/100,Math.round(Math.max(0,Math.min(H,(p.y-M)/S))*100)/100]}
+B.addEventListener('pointerdown',function(e){
+  if(e.button)return;var a=e.target.closest('[data-p]'),s=e.target.closest('[data-s]');
+  if(tool==='hand'){if(a){snap();drag=+a.getAttribute('data-p')}}
+  else if(tool==='erase'){if(s&&+s.getAttribute('data-s')>=0){snap();st.sk.splice(+s.getAttribute('data-s'),1);commit()}return}
+  else{cur={k:tool,p:[pos(e)]}}
+  if(drag!==null||cur){try{B.setPointerCapture(e.pointerId)}catch(x){}e.preventDefault()}});
+B.addEventListener('pointermove',function(e){if(drag!==null){var p=pos(e);st.pc[drag].x=p[0];st.pc[drag].y=p[1];draw()}else if(cur){cur.p.push(pos(e));draw()}});
+function up(){if(drag!==null){drag=null;commit()}else if(cur){var c=cur,a=c.p[0],z=c.p[c.p.length-1];cur=null;if(c.p.length>1&&Math.hypot(a[0]-z[0],a[1]-z[1])>.4){snap();st.sk.push(c)}commit()}}
+B.addEventListener('pointerup',up);B.addEventListener('pointercancel',function(){drag=null;cur=null;draw()});
+B.addEventListener('keydown',function(e){var a=e.target.closest('[data-p]'),d={ArrowLeft:[-.25,0],ArrowRight:[.25,0],ArrowUp:[0,-.25],ArrowDown:[0,.25]}[e.key];if(!a||!d)return;e.preventDefault();var i=+a.getAttribute('data-p'),p=st.pc[i];snap();p.x=Math.max(0,Math.min(15,p.x+d[0]));p.y=Math.max(0,Math.min(st.full?28:14,p.y+d[1]));commit();$('[data-p="'+i+'"]',B).focus()});
+$$('[data-tool]').forEach(function(b){b.addEventListener('click',function(){tool=b.getAttribute('data-tool');$$('[data-tool]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});draw()})});
+$('#undo').addEventListener('click',function(){if(hist.length){st=JSON.parse(hist.pop());commit()}});
+$('#wipe').addEventListener('click',function(){snap();st.sk=[];commit()});
+$('#preset').addEventListener('change',function(){if(!this.value)return;snap();st.pc=preset(this.value);st.sk=[];commit();this.value=''});
+$('#cth').addEventListener('click',function(){if(!st.full)return;snap();st.full=false;st.pc.forEach(function(p){p.y=Math.min(14,p.y)});st.sk=st.sk.filter(function(s){return s.p.every(function(p){return p[1]<=14})});commit()});
+$('#ctf').addEventListener('click',function(){if(st.full)return;snap();st.full=true;commit()});
+$('#png').addEventListener('click',function(){
+  var c=B.cloneNode(true),h=st.full?1692:852;$$('[style*="none"]',c).forEach(function(n){n.remove()});$$('.hit',c).forEach(function(n){n.remove()});c.setAttribute('width',912);c.setAttribute('height',h);c.setAttribute('xmlns',NS);
+  var im=new Image();im.onload=function(){var k=document.createElement('canvas');k.width=1824;k.height=h*2;var x=k.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,k.width,k.height);x.drawImage(im,0,0,k.width,k.height);k.toBlob(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='basketball_tactics.png';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},5000)})};
+  im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(c))});
+var G=$('#scene'),log=load('log')||[];
+G.elements.res.addEventListener('change',function(){G.elements.pts.value=this.selectedOptions[0].getAttribute('data-p')});
+function td(r,t,l){var d=document.createElement('td');d.textContent=t;if(l)d.setAttribute('data-l',l);r.appendChild(d);return d}
+function show(){
+  var b=$('#logb');b.textContent='';$('#logwrap').hidden=!log.length;$('#lognone').hidden=!!log.length;
+  log.forEach(function(s,i){var r=document.createElement('tr');td(r,[s.q,s.time].filter(Boolean).join(' '),'場面');td(r,[s.team,s.form,s.act].filter(Boolean).join('／'),'攻撃');td(r,[s.def,s.cov==='該当なし'?'':s.cov].filter(Boolean).join('／'),'守備');td(r,s.res+'（'+s.pts+'点）','結果');td(r,s.memo,'メモ');
+    var c=td(r,'');c.className='noprint';[['図を開く',function(){snap();st=JSON.parse(JSON.stringify(s.bd));commit();B.scrollIntoView({block:'center'})}],['消す',null]].forEach(function(x){var k=document.createElement('button');k.type='button';k.textContent=x[0];k.style.marginRight='.3rem';c.appendChild(k);if(x[1])k.addEventListener('click',x[1]);else arm(k,function(){log.splice(i,1);save('log',log);show()})});b.appendChild(r)});
+  var m={};log.forEach(function(s){if(s.res==='攻撃を継続')return;var k=s.def+(s.cov==='該当なし'?'':'／'+s.cov);m[k]=m[k]||[0,0];m[k][0]++;m[k][1]+=+s.pts});
+  var u=$('#sumb');u.textContent='';Object.keys(m).sort(function(a,b){return m[b][0]-m[a][0]}).forEach(function(k){var r=document.createElement('tr'),h=document.createElement('th');h.textContent=k;r.appendChild(h);td(r,m[k][0]+'回');td(r,m[k][1]+'点');td(r,(m[k][1]/m[k][0]).toFixed(2)+'点');u.appendChild(r)});
+}
+G.addEventListener('submit',function(e){e.preventDefault();var s={};$$('input,select,textarea',G).forEach(function(f){s[f.name]=f.value.trim()});s.pts=Math.max(0,Math.min(4,Number(s.pts)||0));s.bd=JSON.parse(JSON.stringify(st));log.push(s);save('log',log);G.elements.memo.value='';G.elements.time.value='';show();$('#added').textContent=log.length+'場面目を記録しました。';setTimeout(function(){$('#added').textContent=''},4000)});
+arm($('#logclear'),function(){log=[];save('log',log);show()});
+draw();show();
+})();
+</script>
+  <script src="/sports/assets/portal.js" defer></script>
+<script src="/assets/js/site-search-entry.js?v=20261220" defer></script>
+</body>
+</html>
