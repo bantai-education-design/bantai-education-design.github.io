@@ -304,7 +304,7 @@
   ]
 ];
   const dbItems = [
-    ["/tools/museum-database/", "🏛️ 博物館・美術館DB", "関東1都6県270施設（動物園・庭園・フラワーパーク・工場見学含む）"],
+    ["/tools/museum-database/", "🏛️ 博物館・美術館DB", "関東1都6県284施設（動物園・庭園・フラワーパーク・イルミネーション・工場見学含む）"],
     ["/tools/school-database/", "🏫 全国学校DB", "全国47都道府県・41,886件"],
     ["/tools/university-database/", "🎓 全国大学DB", "全国781校・エリア横断検索"],
     ["/resources/textbook-plans/", "📚 教科書会社DB", "全国16社の年間指導計画"],
