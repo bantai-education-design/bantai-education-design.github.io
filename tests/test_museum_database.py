@@ -497,7 +497,7 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
             "total_diagrams": total_all_diags,
         }
         self.assertEqual(idx["media_summary"], expected_ms)
-        self.assertEqual(total_fac_diags, 48)
+        self.assertEqual(total_fac_diags, 55)
         self.assertGreaterEqual(total_fac_photos, 263)
 
         import xml.etree.ElementTree as ET
