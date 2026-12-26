@@ -68,8 +68,44 @@
     "main": null,
     "gallery": []
   },
-  "diagrams": [],
-  "floor_guide": null,
+  "diagrams": [
+    {
+      "title": "見学順路概念図（カカオ学習と製造ライン）",
+      "src": "assets/diagrams/saitama/meiji-naruhodo-factory-sakado/overview.svg",
+      "alt": "明治なるほどファクトリー坂戸の受付・安全案内、モノづくり紹介シアター、カカオ農園イメージ見学通路、板チョコ世界観の見学通路、アポロ見学ライン、見学時の確認事項を順路矢印で結んだ純日本語の概念図",
+      "caption": "公式見学会案内をもとに見学の流れを整理した概念図です。予約枠・休館日・来場方法制限は公式サイトをご確認ください。",
+      "kind": "tour_route",
+      "credit": "Ban.Tai Education Design 作成（明治公式工場見学案内をもとに構成した概念図）",
+      "official_map_url": "https://www.meiji.co.jp/learned/factory/sakado/"
+    }
+  ],
+  "floor_guide": {
+    "official_map_url": "https://www.meiji.co.jp/learned/factory/sakado/",
+    "zones": [
+      {
+        "label": "受付・モノづくり紹介シアター",
+        "summary": "無料・完全予約制（所要約80分）。原料研究や品質管理へのこだわりを映像紹介"
+      },
+      {
+        "label": "カカオ農園イメージ見学通路",
+        "summary": "カカオ豆の現物観察、カカオマスの香り体験、歴史・栄養を学習"
+      },
+      {
+        "label": "板チョコ世界観の見学通路",
+        "summary": "ミルクチョコレートやツインクルチョコレートの製造ラインを間近に見学"
+      },
+      {
+        "label": "アポロ見学ライン",
+        "summary": "月面・宇宙探検の世界観演出でアポロの製造工程を見学"
+      }
+    ],
+    "note": "概念図です。車・バイク・自転車来場不可、土日休館等の条件は必ず公式サイトをご確認ください。",
+    "verified_at": "2026-12-26",
+    "source_urls": [
+      "https://www.meiji.co.jp/learned/factory/sakado/",
+      "https://www.meiji.co.jp/learned/factory/sakado/visit.html"
+    ]
+  },
   "photo_rules": {
     "policy": "撮影不可",
     "memo": "撮影不可（見学通路は撮影禁止）"

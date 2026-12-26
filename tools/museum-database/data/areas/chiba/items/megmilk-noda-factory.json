@@ -67,8 +67,39 @@
     "main": null,
     "gallery": []
   },
-  "diagrams": [],
-  "floor_guide": null,
+  "diagrams": [
+    {
+      "title": "見学順路概念図（製造ラインと牛乳試飲）",
+      "src": "assets/diagrams/chiba/megmilk-noda-factory/overview.svg",
+      "alt": "雪印メグミルク 野田工場の守衛所受付、工場概要説明、牛乳・飲料の紙パック製造ライン、フルーツヨーグルト等の製造工程、牛乳の試飲コーナー、階段や売店なし等の主な注意点を示した純日本語の概念図",
+      "caption": "公式工場見学案内をもとに見学の流れと主な注意点を整理した概念図です。予約枠・稼働状況・休館日は公式サイトをご確認ください。",
+      "kind": "tour_route",
+      "credit": "Ban.Tai Education Design 作成（雪印メグミルク公式案内をもとに構成した概念図）",
+      "official_map_url": "https://www.meg-snow.com/fun/factory/noda/"
+    }
+  ],
+  "floor_guide": {
+    "official_map_url": "https://www.meg-snow.com/fun/factory/noda/",
+    "zones": [
+      {
+        "label": "守衛所受付・概要説明",
+        "summary": "完全予約制・開始10分前集合。検温・確認書記入後、自動化工場の概要説明"
+      },
+      {
+        "label": "牛乳・ヨーグルト製造ライン",
+        "summary": "紙パック牛乳・飲料やフルーツヨーグルト等の充填・包装工程を見学"
+      },
+      {
+        "label": "試飲コーナー・注意点",
+        "summary": "牛乳試飲あり（所要約80分・無料）。階段100段以上・売店やレストランなし・ベビーカー不可"
+      }
+    ],
+    "note": "概念図です。15:15の回は団体のみ受付、水・土・祝日休館など最新条件は公式サイトをご確認ください。",
+    "verified_at": "2026-12-26",
+    "source_urls": [
+      "https://www.meg-snow.com/fun/factory/noda/"
+    ]
+  },
   "photo_rules": {
     "policy": "一部OK",
     "memo": "一部OK（指定場所以外撮影・録音禁止）"

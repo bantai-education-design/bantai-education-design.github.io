@@ -69,8 +69,44 @@
     "main": null,
     "gallery": []
   },
-  "diagrams": [],
-  "floor_guide": null,
+  "diagrams": [
+    {
+      "title": "見学順路概念図（公式4ゾーン・試食・売店）",
+      "src": "assets/diagrams/saitama/nakamuraya-chukaman-museum/overview.svg",
+      "alt": "新宿中村屋 中華まんミュージアムの吹き抜けエントランス、第1ゾーンのシアター、第2ゾーンの約400メートル工場見学、第3ゾーンのおいしさゾーン、第4ゾーンのキッチン試食、ショップ・利用案内を順路で結んだ純日本語の概念図",
+      "caption": "公式プレスリリース・施設案内をもとに4ゾーン構成と順路を整理した概念図です。夏期休業期間や予約再開日は公式サイトをご確認ください。",
+      "kind": "tour_route",
+      "credit": "Ban.Tai Education Design 作成（新宿中村屋公式案内をもとに構成した概念図）",
+      "official_map_url": "https://www.nakamuraya.co.jp/factory/"
+    }
+  ],
+  "floor_guide": {
+    "official_map_url": "https://www.nakamuraya.co.jp/factory/",
+    "zones": [
+      {
+        "label": "エントランス・第1ゾーン（シアター）",
+        "summary": "巨大中華まんオブジェで記念撮影後、ニックとアンの映像で歴史を学習"
+      },
+      {
+        "label": "第2ゾーン（工場見学・約400m）",
+        "summary": "具材・生地づくり・包餡・発酵・蒸し・包装・検査をガラス越しに見学"
+      },
+      {
+        "label": "第3ゾーン（おいしさゾーン）",
+        "summary": "具材パズルや手包み体感ゲーム、オリジナル中華まん壁面メディアアート"
+      },
+      {
+        "label": "第4ゾーン（キッチン）・ショップ",
+        "summary": "武蔵工場製の出来立て肉まん試食と限定グッズ販売"
+      }
+    ],
+    "note": "概念図です。季節休業（例年4月中旬〜8月中旬予定）や対象年齢条件は公式サイトをご確認ください。",
+    "verified_at": "2026-12-26",
+    "source_urls": [
+      "https://www.nakamuraya.co.jp/factory/",
+      "https://www.nakamuraya.co.jp/company/pdf/info_20190114.pdf"
+    ]
+  },
   "photo_rules": {
     "policy": "確認中",
     "memo": "撮影不可（一部指定箇所を除き撮影・録音・録画禁止）"

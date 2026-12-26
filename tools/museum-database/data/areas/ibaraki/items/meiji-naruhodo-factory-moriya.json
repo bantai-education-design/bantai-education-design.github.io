@@ -68,8 +68,40 @@
     "main": null,
     "gallery": []
   },
-  "diagrams": [],
-  "floor_guide": null,
+  "diagrams": [
+    {
+      "title": "見学順路概念図（乳酸菌学習と製造ライン）",
+      "src": "assets/diagrams/ibaraki/meiji-naruhodo-factory-moriya/overview.svg",
+      "alt": "明治なるほどファクトリー守谷の施設入口・受付案内、モノづくり紹介シアター、乳酸菌の働き・研究コーナー、4面マルチスクリーンとヨーグルト製造ライン、ブルガリアヨーグルト記念撮影、見学時の確認事項を順路で結んだ純日本語の概念図",
+      "caption": "公式見学会案内をもとに見学の流れを整理した概念図です。対象年齢（4歳以上）・予約枠・売店なし等の条件は公式サイトをご確認ください。",
+      "kind": "tour_route",
+      "credit": "Ban.Tai Education Design 作成（明治公式工場見学案内をもとに構成した概念図）",
+      "official_map_url": "https://www.meiji.co.jp/learned/factory/moriya/"
+    }
+  ],
+  "floor_guide": {
+    "official_map_url": "https://www.meiji.co.jp/learned/factory/moriya/",
+    "zones": [
+      {
+        "label": "施設入口・紹介シアター",
+        "summary": "無料・完全予約制（所要70分・15分前入館）。原料や品質管理を映像紹介"
+      },
+      {
+        "label": "乳酸菌研究・4面マルチスクリーン",
+        "summary": "乳酸菌の働きを学び、CGと実写の大画面映像と合わせて製造ラインを見学"
+      },
+      {
+        "label": "記念撮影・確認事項",
+        "summary": "ブルガリアヨーグルトのフォトスポット。4歳未満は入場不可・館内売店なし"
+      }
+    ],
+    "note": "概念図です。1名・11名以上は電話予約、2〜10名はWEB予約など最新条件は公式サイトをご確認ください。",
+    "verified_at": "2026-12-26",
+    "source_urls": [
+      "https://www.meiji.co.jp/learned/factory/moriya/",
+      "https://www.meiji.co.jp/learned/factory/moriya/visit.html"
+    ]
+  },
   "photo_rules": {
     "policy": "確認中",
     "memo": "フォトスポットあり。製造エリア等の撮影ルールは案内スタッフの指示に従ってください"
