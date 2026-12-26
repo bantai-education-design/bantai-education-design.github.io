@@ -145,6 +145,12 @@ FACILITY_REJECT_RE: dict[str, re.Pattern] = {
         re.IGNORECASE,
     ),
     "nikko-botanical-garden": re.compile(r"futarasan[ _]shrine|koishikawa", re.IGNORECASE),
+    "yomiuriland": re.compile(r"precure|pokepark|poké|kisss|logo|character|anime|keio-yomiuri|stone[ _]sign|sekkoku|-sta|がんばろう|復興|6964240757|keioguchi", re.IGNORECASE),
+    "tokyo-mega-illumi": re.compile(r"1989|fanfare|ファンファーレ|jockey|horse[ _]race|betting|馬券|ボックス|ウマタセーヌ|ticket|station", re.IGNORECASE),
+    "seibuen-amusement-park": re.compile(r"競輪|keirin|sanrio|station|seibu[ _]101", re.IGNORECASE),
+    "chiba-port-park": re.compile(r"baseball", re.IGNORECASE),
+    "mahoba-no-mori": re.compile(r"banner|tano[ _]banner", re.IGNORECASE),
+    "laran-fujioka": re.compile(r"\.pdf$|ndl|新聞", re.IGNORECASE),
 }
 
 SKIP_SUBCAT_RE = re.compile(
@@ -358,6 +364,21 @@ WIKIPEDIA_TITLE_OVERRIDES: dict[str, str] = {
     "nikko-hanaichimonme": "日光花いちもんめ",
     "shikishima-park-rose-garden": "敷島公園ばら園",
     "tambara-lavender-park": "たんばらラベンダーパーク",
+    # 関東イルミネーションパーク拡張（14施設）
+    "yomiuriland": "よみうりランド",
+    "tokyo-mega-illumi": "大井競馬場",
+    "moominvalley-park": "ムーミンバレーパーク",
+    "seibuen-amusement-park": "西武園ゆうえんち",
+    "enoshima-samuel-cocking-garden": "江の島サムエル・コッキング苑",
+    "sagamiko-mori-mori": "さがみ湖MORI MORI",
+    "chiba-port-park": "千葉ポートパーク",
+    "oyama-senmaida": "大山千枚田",
+    "kawachi-fureai-park": "河内町",
+    "kasumigaura-sogo-park": "霞ヶ浦総合公園",
+    "grimm-no-mori": "グリムの森",
+    "wakayama-farm-bamboo-forest": "若山農場",
+    "mahoba-no-mori": "上野スカイブリッジ",
+    "laran-fujioka": "道の駅ららん藤岡",
 }
 
 COMMONS_CATEGORY_OVERRIDES: dict[str, str] = {
@@ -496,6 +517,13 @@ COMMONS_CATEGORY_OVERRIDES: dict[str, str] = {
     "gunma-insect-world": "Gunma Insect World",
     "gunma-flower-park": "Gunma Flower Park",
     "akagi-nature-park": "Akagi Nature Park",
+    # 関東イルミネーションパーク拡張
+    "yomiuriland": "Yomiuriland",
+    "tokyo-mega-illumi": "Oi Racecourse",
+    "seibuen-amusement-park": "Seibuen Amusement Park",
+    "enoshima-samuel-cocking-garden": "Enoshima Samuel Cocking Garden",
+    "chiba-port-park": "Chiba Port Park",
+    "oyama-senmaida": "Oyama Senmaida",
 }
 
 # Commons上で検索語を明示したい施設
@@ -727,6 +755,31 @@ EXACT_INCLUDE_TITLES: dict[str, list[str]] = {
         "File:バラ園 - panoramio.jpg",
         "File:前橋敷島公園 - panoramio.jpg",
     ],
+    "tokyo-mega-illumi": [
+        "File:大井競馬場のイルミネーション「journey-illumination～光の世界を旅する～」と「スタークルージング」（2015年12月31日）.JPG",
+    ],
+    "yomiuriland": [
+        "File:Yomiuriland-20100411.jpg",
+        "File:Yomiuriland Sky shuttle 2021-11-25 01.jpg",
+        "File:Yomiuriland Sky shuttle 2021-11-25 02.jpg",
+        "File:Yomiuriland Sky shuttle 2021-11-25 03.jpg",
+    ],
+    "moominvalley-park": [
+        "File:Moominvalley Park 2019a.jpg",
+        "File:Moominvalley Park 2019b.jpg",
+        "File:Moominvalley Park 2019c.jpg",
+        "File:Moominvalley Park 2019d.jpg",
+        "File:Moominvalley Park 2019e.jpg",
+    ],
+    "mahoba-no-mori": [
+        "File:Ueno-skybridge zenkei.JPG",
+        "File:Ueno Skybridge2.jpg",
+        "File:Ueno Skybridge1.jpg",
+        "File:Ueno Skybridge3.jpg",
+    ],
+    "laran-fujioka": [
+        "File:Michinoeki fujioka.jpg",
+    ],
 }
 
 # Wikipedia側画像や広域Commonsカテゴリの誤混入を防ぎ、EXACT_INCLUDE_TITLESのみを採用する施設
@@ -741,6 +794,11 @@ EXACT_ONLY_IDS: set[str] = {
     "bato-hiroshige-museum",
     "kiryugaoka-zoo",
     "shikishima-park-rose-garden",
+    "moominvalley-park",
+    "mahoba-no-mori",
+    "laran-fujioka",
+    "kawachi-fureai-park",
+    "yomiuriland",
 }
 
 # ja.wikipedia のあいまい検索で自治体・汎用記事の画像を誤混入しやすい施設
@@ -762,6 +820,15 @@ SKIP_WIKI_CURATED_IDS: set[str] = {
     "bato-hiroshige-museum",
     "kiryugaoka-zoo",
     "nikko-botanical-garden",
+    "moominvalley-park",
+    "mahoba-no-mori",
+    "laran-fujioka",
+    "kawachi-fureai-park",
+    "kasumigaura-sogo-park",
+    "grimm-no-mori",
+    "wakayama-farm-bamboo-forest",
+    "sagamiko-mori-mori",
+    "yomiuriland",
 }
 
 # 複合施設入居館など、外観写真のキャプションを正確に明記したい場合の固定キャプション
