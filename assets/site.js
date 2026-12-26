@@ -44,6 +44,16 @@
   if (document.currentScript?.hasAttribute("data-menu-only")) return;
   const excludeSelector = "button, input, select, textarea, label, summary, [role='button'], a.image-source-link, a[download], a[target='_blank']";
 
+  const navigateCard = href => {
+    let url;
+    try { url = new URL(href, location.href); } catch (_) { return; }
+    if (/^https?:$/.test(url.protocol) && url.origin !== location.origin && url.hostname !== 'bantai-education-design.github.io') {
+      window.open(url.href, '_blank', 'noopener');
+    } else {
+      window.location.href = href;
+    }
+  };
+
   const getTargetHref = (container) => {
     if (!container) return null;
     if (container.dataset && container.dataset.href) return container.dataset.href;
@@ -85,7 +95,7 @@
     }
 
     event.preventDefault();
-    window.location.href = href;
+    navigateCard(href);
   });
 
   document.addEventListener("keydown", (event) => {
@@ -99,7 +109,7 @@
       const href = getTargetHref(card);
       if (href && !href.startsWith("#") && !href.startsWith("javascript:")) {
         event.preventDefault();
-        window.location.href = href;
+        navigateCard(href);
       }
     }
   });
