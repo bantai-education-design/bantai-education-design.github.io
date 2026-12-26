@@ -116,7 +116,7 @@ FACILITY_REJECT_RE: dict[str, re.Pattern] = {
     "sunshine-aquarium": re.compile(r"breeding[ _]staff", re.IGNORECASE),
     "tokyo-water-science-museum": re.compile(r"tokyo[ _]science[ _]pavilion", re.IGNORECASE),
     "boj-currency-museum": re.compile(r"euro[ _]coins|dollar|pound|signboard", re.IGNORECASE),
-    "suntory-musashino-brewery": re.compile(r"malts[ _]beer\.jpg$", re.IGNORECASE),
+    "suntory-musashino-brewery": re.compile(r"malts[ _]beer\.jpg$|fuchu\.okashi", re.IGNORECASE),
     "kuroneko-yamato-museum": re.compile(
         r"notice \d|power supply port|cooler box switch|cooler box lock|attempted delivery notice",
         re.IGNORECASE,
@@ -130,6 +130,21 @@ FACILITY_REJECT_RE: dict[str, re.Pattern] = {
         r"20211219botanical[ _]garden[ _]fureai[ _]18",
         re.IGNORECASE,
     ),
+    "fujiko-f-fujio-museum": re.compile(
+        r"kawasakicitybus|登戶車站|ジャイアン|ラーメン|任意門|lawson|noborito|station[ _]board",
+        re.IGNORECASE,
+    ),
+    "chiba-city-museum-of-science": re.compile(r"vhd[ _]media", re.IGNORECASE),
+    "nikko-natural-science-museum": re.compile(r"government[ _]officials", re.IGNORECASE),
+    "bato-hiroshige-museum": re.compile(
+        r"tokaido[ _]hiroshige|shizuoka|yui,\s*shimizu",
+        re.IGNORECASE,
+    ),
+    "kiryugaoka-zoo": re.compile(
+        r"banner|遊園地|amusement[ _]park|c12[ _]49|モノレール",
+        re.IGNORECASE,
+    ),
+    "nikko-botanical-garden": re.compile(r"futarasan[ _]shrine|koishikawa", re.IGNORECASE),
 }
 
 SKIP_SUBCAT_RE = re.compile(
@@ -377,7 +392,7 @@ COMMONS_CATEGORY_OVERRIDES: dict[str, str] = {
     "tonogayato-garden": "Tonogayato Garden",
     "teien-art-museum": "Tokyo Metropolitan Teien Art Museum",
     "tokyo-metro-museum": "Tokyo Metro Museum",
-    "suntory-musashino-brewery": "Suntory Musashino Brewery",
+    "suntory-musashino-brewery": "Suntory Brewery Musashino Factory",
     "jal-sky-museum": "JAL Sky Museum",
     "ana-blue-hangar-tour": "ANA Blue Hangar Tour",
     "tamarokuto-science-center": "Tamarokuto Science Center",
@@ -408,7 +423,7 @@ COMMONS_CATEGORY_OVERRIDES: dict[str, str] = {
     "hakone-open-air-museum": "Hakone Open-Air Museum",
     "moma-kamakura-hayama": "Museum of Modern Art, Kamakura & Hayama (Hayama)",
     "yokosuka-museum-of-art": "Yokosuka Museum of Art",
-    "fujiko-f-fujio-museum": "Fujiko F. Fujio Museum",
+    "fujiko-f-fujio-museum": "Fujiko･F･Fujio Museum",
     "zoorasia": "Zoorasia",
     "nogeyama-zoo": "Nogeyama Zoo",
     "kanazawa-zoo": "Kanazawa Zoo",
@@ -427,7 +442,7 @@ COMMONS_CATEGORY_OVERRIDES: dict[str, str] = {
     "chiba-city-museum-of-art": "Chiba City Museum of Art",
     "ichihara-lakeside-museum": "Ichihara Lakeside Museum",
     "ichikawa-higashiyama-kaii-museum": "Kaii Higashiyama Memorial Museum",
-    "chiba-city-museum-of-science": "Chiba City Museum of Science",
+    "chiba-city-museum-of-science": "Qiball",
     "museum-of-aeronautical-sciences": "Museum of Aeronautical Sciences",
     "chiba-zoological-park": "Chiba Zoological Park",
     "kamogawa-seaworld": "Kamogawa Sea World",
@@ -446,7 +461,7 @@ COMMONS_CATEGORY_OVERRIDES: dict[str, str] = {
     "tenshin-memorial-museum-of-art": "Tenshin Memorial Museum of Art, Ibaraki",
     "tsukuba-expo-center": "Tsukuba Expo Center",
     "jaxa-tsukuba-space-center": "Tsukuba Space Center",
-    "geological-museum-tsukuba": "Geological Museum (Tsukuba)",
+    "geological-museum-tsukuba": "Geological Museum Tsukuba",
     "aquaworld-oarai": "Aqua World Ibaraki Prefecture Oarai Aquarium",
     "hitachi-kamine-zoo": "Kamine Zoo",
     "kairakuen-mito": "Kairaku-en",
@@ -455,11 +470,11 @@ COMMONS_CATEGORY_OVERRIDES: dict[str, str] = {
     "tochigi-prefectural-museum": "Tochigi Prefectural Museum",
     "oya-history-museum": "Oya History Museum",
     "ashikaga-gakko": "Ashikaga Gakko",
-    "nikko-natural-science-museum": "Nikko Natural Science Museum",
+    "nikko-natural-science-museum": "Tochigi Prefectural Nikko Natural Science Museum",
     "tochigi-prefectural-museum-of-fine-arts": "Tochigi Prefectural Museum of Fine Arts",
     "utsunomiya-museum-of-art": "Utsunomiya Museum of Art",
     "mashiko-museum-of-ceramic-art": "Mashiko Museum of Ceramic Art",
-    "bato-hiroshige-museum": "Bato Hiroshige Museum of Art",
+    "bato-hiroshige-museum": "Nakagawa-machi Bato Hiroshige Museum of Art",
     "nasu-animal-kingdom": "Nasu Animal Kingdom",
     "nakagawa-aquatic-park": "Nakagawa Aquatic Park",
     "utsunomiya-zoo": "Utsunomiya Zoo",
@@ -477,9 +492,10 @@ COMMONS_CATEGORY_OVERRIDES: dict[str, str] = {
     "mukai-chiaki-science-museum": "Mukai Chiaki Children's Science Museum",
     "gunma-astronomical-observatory": "Gunma Astronomical Observatory",
     "gunma-safari-park": "Gunma Safari Park",
-    "kiryugaoka-zoo": "Kiryugaoka Zoo",
+    "kiryugaoka-zoo": "Kiryugaoka Amusement Park and Zoo",
     "gunma-insect-world": "Gunma Insect World",
     "gunma-flower-park": "Gunma Flower Park",
+    "akagi-nature-park": "Akagi Nature Park",
 }
 
 # Commons上で検索語を明示したい施設
@@ -610,6 +626,9 @@ EXACT_INCLUDE_TITLES: dict[str, list[str]] = {
     "planetaria-tokyo": [
         "File:Yurakucho Marion 2024.jpg",
         "File:Yurakucho Center Building 20150915.JPG",
+        "File:Yurakucho Marion 2.jpg",
+        "File:Yurakucho Marion.jpg",
+        "File:Seiko Mullion Clock.jpg",
     ],
     "shibuya-fureai-botanical-center": [
         "File:Workshop floor at Shibuya City Botanical Garden FUREAI.jpg",
@@ -653,6 +672,75 @@ EXACT_INCLUDE_TITLES: dict[str, list[str]] = {
         "File:English Garden roses (39791059151).jpg",
         "File:English Garden roses (39791068601).jpg",
     ],
+    "suntory-musashino-brewery": [
+        "File:Suntory.musashino.beer.brewery.fuchu.tokyo 01.jpg",
+        "File:Suntory.musashino.beer.fuchu.jpg",
+        "File:FuchuTokyoJapan011.jpg",
+    ],
+    "kodaira-suzuki-site-museum": [
+        "File:Suzuki Remains Museum.JPG",
+    ],
+    "morinaga-morium": [
+        "File:Morinaga Tsurumi Factory -01.jpg",
+    ],
+    "kewpie-mayo-terrace": [
+        "File:Sengawa Kewport 1.jpg",
+        "File:キユーピー仙川工場.JPG",
+        "File:Kewpie clocks at Sengawa.jpg",
+        "File:Sengawa kewpie (48393276671).jpg",
+    ],
+    "kikkoman-soy-sauce-museum": [
+        "File:Kikkoman monoshiri syouyukan 2024.jpg",
+        "File:Kikkoman Noda Goyogura.jpg",
+        "File:Kikkoman Noda 01.jpg",
+        "File:Kikkoman Noda 02.jpg",
+        "File:KIKKOMAN Corporation head office.jpg",
+    ],
+    "yamasa-soy-sauce-factory": [
+        "File:Yamasa Corporation Choshi Plant 1 in Kitaogawacho, Choshi, Chiba - Jul 8, 2023.jpg",
+        "File:Yamasa Corporation head office 01.jpg",
+        "File:Yamasa Corporation head office.JPG",
+    ],
+    "mihama-en": [
+        "File:Mihamaen.jpg",
+        "File:Mihama-en, Makuhari Seaside Park, Chiba - Jul 11, 2008 (1).jpg",
+    ],
+    "bato-hiroshige-museum": [
+        "File:Bato Hiroshige Museum of Art 20260315.jpg",
+        "File:Bato Hiroshige Museum 2009.jpg",
+        "File:Briefly Abridged Calendar of 1873, Hiroshige Museum of Art.JPG",
+        "File:Calendar for 1907, Nakai Tokujiro (Pub.), Hiroshige Museum of Art.JPG",
+        "File:Daisho for 1789, Hiroshige Museum of Art.JPG",
+        "File:Daishō by Utagawa Kuniyasu, 1828, Hiroshige Museum of Art.JPG",
+    ],
+    "kiryugaoka-zoo": [
+        "File:桐生が岡動物園 - panoramio.jpg",
+        "File:桐生が岡動物園のペンギン - panoramio.jpg",
+        "File:Zoo monkey.jpg",
+        "File:桐生が岡動物園猿山のサル - panoramio.jpg",
+        "File:桐生が岡動物園入り口売店 - panoramio (1).jpg",
+        "File:桐生が岡動物園入り口売店 - panoramio (2).jpg",
+    ],
+    "shikishima-park-rose-garden": [
+        "File:敷島バラ園 - panoramio - u-ra.jpg",
+        "File:敷島バラ園 - panoramio.jpg",
+        "File:バラ園 - panoramio.jpg",
+        "File:前橋敷島公園 - panoramio.jpg",
+    ],
+}
+
+# Wikipedia側画像や広域Commonsカテゴリの誤混入を防ぎ、EXACT_INCLUDE_TITLESのみを採用する施設
+EXACT_ONLY_IDS: set[str] = {
+    "suntory-musashino-brewery",
+    "kodaira-suzuki-site-museum",
+    "morinaga-morium",
+    "kewpie-mayo-terrace",
+    "kikkoman-soy-sauce-museum",
+    "yamasa-soy-sauce-factory",
+    "mihama-en",
+    "bato-hiroshige-museum",
+    "kiryugaoka-zoo",
+    "shikishima-park-rose-garden",
 }
 
 # ja.wikipedia のあいまい検索で自治体・汎用記事の画像を誤混入しやすい施設
@@ -663,12 +751,24 @@ SKIP_WIKI_CURATED_IDS: set[str] = {
     "yatsuhigata-nature-center",
     "ibaraki-ceramic-art-museum",
     "nissan-yokohama-plant",
+    "kodaira-suzuki-site-museum",
+    "morinaga-morium",
+    "kikkoman-soy-sauce-museum",
+    "yamasa-soy-sauce-factory",
+    "suntory-musashino-brewery",
+    "kewpie-mayo-terrace",
+    "fujiko-f-fujio-museum",
+    "mihama-en",
+    "bato-hiroshige-museum",
+    "kiryugaoka-zoo",
+    "nikko-botanical-garden",
 }
 
 # 複合施設入居館など、外観写真のキャプションを正確に明記したい場合の固定キャプション
 EXACT_CAPTION_OVERRIDES: dict[str, str] = {
     "planetaria-tokyo": "コニカミノルタプラネタリアTOKYOが入る有楽町マリオンの外観",
     "saitama-space-theater": "さいたま市宇宙劇場が入るJACK大宮の外観",
+    "morinaga-morium": "森永エンゼルミュージアム MORIUMが併設される森永製菓鶴見工場の外観",
 }
 
 ASPECT_ORDER = [
@@ -1035,20 +1135,21 @@ def collect_for_facility(row: dict[str, str], existing_manual: dict | None = Non
     if fid in SKIP_WIKI_CURATED_IDS:
         curated_titles = []
     exact_includes = EXACT_INCLUDE_TITLES.get(fid, [])
-    if exact_includes:
-        curated_titles = list(dict.fromkeys(exact_includes + curated_titles))
+    if fid in EXACT_ONLY_IDS:
+        curated_titles = list(exact_includes)
+        cat_titles = []
+    else:
+        if exact_includes:
+            curated_titles = list(dict.fromkeys(exact_includes + curated_titles))
+        cat_titles = fetch_category_candidates(commons_cat) if commons_cat else []
     p18_first = curated_titles[0] if curated_titles else None
-
-    cat_titles: list[str] = []
-    if commons_cat:
-        cat_titles = fetch_category_candidates(commons_cat)
 
     curated_set = set(curated_titles)
     cat_set = set(cat_titles)
 
     candidate_titles = list(dict.fromkeys(curated_titles + cat_titles))
     search_titles: list[str] = []
-    if len(candidate_titles) < 10 and fid not in SKIP_WIKI_CURATED_IDS and not (exact_includes and fid not in COMMONS_CATEGORY_OVERRIDES):
+    if fid not in EXACT_ONLY_IDS and len(candidate_titles) < 10 and fid not in SKIP_WIKI_CURATED_IDS and not (exact_includes and fid not in COMMONS_CATEGORY_OVERRIDES):
         sq = COMMONS_SEARCH_OVERRIDES.get(fid) or commons_cat or name
         search_titles = fetch_search_candidates(sq, limit=15)
         for st in search_titles:

@@ -492,7 +492,7 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
         }
         self.assertEqual(idx["media_summary"], expected_ms)
         self.assertEqual(total_fac_diags, 44)
-        self.assertGreaterEqual(total_fac_photos, 250)
+        self.assertGreaterEqual(total_fac_photos, 253)
 
         import xml.etree.ElementTree as ET
         for area_code, _, _, _ in SOURCE_CSVS:
