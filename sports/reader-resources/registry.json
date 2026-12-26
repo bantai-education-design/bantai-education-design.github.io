@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-26",
   "accessPolicy": "draft entries are not downloadable; public materials must be explicitly marked public; buyer-only resources require server-side authorization, never client-side passwords",
   "sports": [
     {
@@ -160,19 +160,27 @@
       "resources": [
         {
           "id": "basketball-1",
-          "title": "戦術観察シート",
-          "status": "planned",
-          "access": "undecided",
-          "url": null,
-          "edition": null
+          "title": "戦術分析シート",
+          "status": "approved",
+          "access": "public",
+          "url": "/sports/basketball/bonus/#tactics",
+          "edition": "2026-12-26"
         },
         {
           "id": "basketball-2",
-          "title": "得点記録表",
-          "status": "planned",
-          "access": "undecided",
-          "url": null,
-          "edition": null
+          "title": "観戦記録",
+          "status": "approved",
+          "access": "public",
+          "url": "/sports/basketball/bonus/#sheet",
+          "edition": "2026-12-26"
+        },
+        {
+          "id": "basketball-3",
+          "title": "コート図早見表",
+          "status": "approved",
+          "access": "public",
+          "url": "/sports/basketball/bonus/#court",
+          "edition": "2026-12-26"
         }
       ]
     },
