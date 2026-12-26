@@ -58,7 +58,7 @@
 .home-index a:focus-visible { outline: 3px solid #c5953c; outline-offset: -3px; }
 
 /* 目次タブで飛んだとき、見出しがヘッダーと目次に隠れないように */
-#featured-education-planning, #columns, #school-address-db, #products, #books, #about, #faq {
+#featured-education-planning, #columns, #school-address-db, #products, #books, #book-spotlight, #about, #faq {
   scroll-margin-top: calc(var(--home-header-h, 72px) + 52px);
 }
 

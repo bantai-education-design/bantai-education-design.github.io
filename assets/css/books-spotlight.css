@@ -1,0 +1,31 @@
+/* いま注目の3冊（1位 駅伝、2位 大相撲、3位 フィギュアスケート） */
+.book-spotlight{padding:52px 0 60px;background:radial-gradient(circle at 15% 0%,#1d4a7a 0%,#0c1e38 55%,#081529 100%);color:#fff}
+.book-spotlight .bs-head{text-align:center;margin:0 auto 28px;max-width:760px}
+.book-spotlight .bs-kicker{display:inline-block;padding:4px 16px;border-radius:999px;background:#f2b632;color:#1b2430;font-size:.85rem;font-weight:800;letter-spacing:.12em}
+.book-spotlight h2{margin:12px 0 8px;color:#fff;font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(1.7rem,3.4vw,2.4rem)}
+.book-spotlight .bs-lead{margin:0;color:#d3e0ee;line-height:1.8}
+.bs-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;align-items:stretch}
+.bs-side{display:grid;gap:22px}
+.bs-card{position:relative;display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;padding:20px;border-radius:16px;background:#fffdf8;color:#1b2430;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+.bs-card img{width:100%;height:auto;border-radius:6px;box-shadow:0 8px 18px rgba(0,0,0,.28)}
+.bs-card--main{grid-template-columns:220px minmax(0,1fr);padding:28px;border:3px solid #f2b632;background:linear-gradient(160deg,#fffdf6 0%,#fff6dd 100%)}
+.bs-rank{position:absolute;top:-14px;left:16px;display:inline-flex;align-items:center;gap:6px;padding:5px 14px;border-radius:999px;background:#c8102e;color:#fff;font-weight:800;font-size:.85rem;letter-spacing:.06em;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.bs-card--main .bs-rank{background:#c8102e;font-size:.95rem;padding:6px 18px}
+.bs-card:not(.bs-card--main) .bs-rank{background:#1d4a73}
+.bs-tag{display:block;margin-top:4px;color:#5a6b80;font-size:.8rem;font-weight:700}
+.bs-card h3{margin:4px 0 6px;font-size:1.15rem;line-height:1.45;color:#10263d}
+.bs-card--main h3{font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(1.5rem,2.6vw,2rem)}
+.bs-hook{margin:0 0 8px;color:#a3121f;font-weight:800;font-size:.95rem}
+.bs-card--main .bs-hook{font-size:1.15rem}
+.bs-desc{margin:0 0 12px;font-size:.9rem;line-height:1.75;color:#2b3a4b}
+.bs-card--main .bs-desc{font-size:.98rem}
+.bs-price{margin:0 0 12px;font-weight:700;color:#10263d;font-size:.9rem}
+.bs-actions{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.bs-buy{display:inline-flex;align-items:center;min-height:46px;padding:10px 20px;border-radius:999px;background:#ff9900;color:#1b2430;font-weight:800;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.2);transition:transform .2s ease,filter .2s ease}
+.bs-buy:hover{transform:translateY(-2px);filter:brightness(1.05);text-decoration:none}
+.bs-card--main .bs-buy{min-height:52px;padding:12px 26px;font-size:1.05rem}
+.bs-more{color:#145c89;font-weight:700;font-size:.9rem}
+.bs-buy:focus-visible,.bs-more:focus-visible{outline:3px solid #f2b632;outline-offset:3px}
+@media(max-width:960px){.bs-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.bs-card,.bs-card--main{grid-template-columns:1fr;justify-items:start}.bs-card img{max-width:150px}.bs-card--main img{max-width:200px}.bs-card--main{padding:24px 18px}}
+@media(prefers-reduced-motion:reduce){.bs-buy{transition:none}.bs-buy:hover{transform:none}}
