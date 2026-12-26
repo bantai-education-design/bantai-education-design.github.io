@@ -487,7 +487,28 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
             "total_diagrams": total_all_diags,
         }
         self.assertEqual(idx["media_summary"], expected_ms)
-        self.assertEqual(total_fac_diags, 27)
+        self.assertEqual(total_fac_diags, 33)
+        self.assertGreaterEqual(total_fac_photos, 250)
+
+        import xml.etree.ElementTree as ET
+        for area_code, _, _, _ in SOURCE_CSVS:
+            reg_path = DATA_DIR / "areas" / area_code / "diagrams_registry.json"
+            reg = json.loads(reg_path.read_text(encoding="utf-8"))
+            for fid, entry in reg.items():
+                for diag in entry.get("diagrams") or []:
+                    svg_path = MDB_DIR / diag["src"]
+                    self.assertTrue(svg_path.is_file(), f"missing diagram SVG: {svg_path}")
+                    svg_text = svg_path.read_text(encoding="utf-8")
+                    self.assertNotIn("**", svg_text, f"markdown bold found in {svg_path}")
+                    root = ET.fromstring(svg_text)
+                    for elem in root.iter():
+                        tag = elem.tag.split("}")[-1]
+                        if tag in ("text", "tspan"):
+                            txt = "".join(elem.itertext())
+                            self.assertIsNone(
+                                re.search(r"[A-Za-z]", txt),
+                                f"ASCII letter found in <{tag}> of {svg_path}: {txt!r}",
+                            )
 
     def test_html_policies_and_ga4(self):
         html = (MDB_DIR / "index.html").read_text(encoding="utf-8")
