@@ -68,8 +68,41 @@
     "main": null,
     "gallery": []
   },
-  "diagrams": [],
-  "floor_guide": null,
+  "diagrams": [
+    {
+      "title": "体験順路概念図（養蜂・採蜜・醸造・試食）",
+      "src": "assets/diagrams/chiba/hachimitsu-koubou/overview.svg",
+      "alt": "はちみつとミードのはちみつ工房の店内集合場所、ミツバチ見学と養蜂解説、採蜜とはちみつ瓶詰め工程、ミード専門醸造所、はちみつ試食とミード試飲、直売ショップとソフトクリームの構成を示した純日本語の概念図",
+      "caption": "公式ページおよび君津市公式観光情報をもとに体験ツアーの構成を整理した概念図です。ツアー時間・営業日は公式サイトをご確認ください。",
+      "kind": "tour_route",
+      "credit": "Ban.Tai Education Design 作成（はちみつ工房・君津市公式案内をもとに構成した概念図）",
+      "official_map_url": "https://hachimitsu-koubou.com/"
+    }
+  ],
+  "floor_guide": {
+    "official_map_url": "https://hachimitsu-koubou.com/",
+    "zones": [
+      {
+        "label": "店内集合場所・ミツバチ観察",
+        "summary": "1〜14名は予約不要・無料で参加可能。養蜂家がミツバチの生態を紹介"
+      },
+      {
+        "label": "採蜜・ミード醸造工程",
+        "summary": "純粋はちみつの採蜜・瓶詰めや、はちみつ酒「ミード」の専門醸造所を見学"
+      },
+      {
+        "label": "試食・試飲・直売ショップ",
+        "summary": "搾りたてはちみつ試食やミード試飲、名物はちみつソフト、館内撮影自由"
+      }
+    ],
+    "note": "概念図です。個人向けツアースケジュールは2週間ごとに変動するため公式サイトをご確認ください。",
+    "verified_at": "2026-12-26",
+    "source_urls": [
+      "https://hachimitsu-koubou.com/",
+      "https://www.city.kimitsu.lg.jp/site/kanko/40802.html",
+      "https://shop.hachimitsu-koubou.com/pages/about-factory"
+    ]
+  },
   "photo_rules": {
     "policy": "確認中",
     "memo": "館内の撮影可否・三脚利用等の規定は現地案内・公式サイトをご確認ください。"

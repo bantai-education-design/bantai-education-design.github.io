@@ -71,8 +71,46 @@
     "main": null,
     "gallery": []
   },
-  "diagrams": [],
-  "floor_guide": null,
+  "diagrams": [
+    {
+      "title": "階層・展示構成概念図（2階科学館・1階共用）",
+      "src": "assets/diagrams/gunma/takasaki-youth-science-center/overview.svg",
+      "alt": "高崎市少年科学館の2階にある直径21メートル水平式プラネタリウム、40席サイエンスシアター、無料常設科学展示、特別展示・企画展、教室・ワークショップ、および1階の高崎市文化会館併設正面玄関・エレベーターを示した純日本語の概念図",
+      "caption": "公式サイトの展示・プラネタリウム・よくある質問案内をもとに階層構成を整理した概念図です。番組スケジュール等は公式サイトをご確認ください。",
+      "kind": "floor_plan",
+      "credit": "Ban.Tai Education Design 作成（高崎市少年科学館公式案内をもとに構成した概念図）",
+      "official_map_url": "https://www.takasaki-foundation.or.jp/t-kagakukan/exhibit.php"
+    }
+  ],
+  "floor_guide": {
+    "official_map_url": "https://www.takasaki-foundation.or.jp/t-kagakukan/exhibit.php",
+    "zones": [
+      {
+        "label": "2階 プラネタリウム・シアター",
+        "summary": "直径21m水平式ドーム（一般320円、中学生以下・65歳以上無料）。40席サイエンスシアター併設"
+      },
+      {
+        "label": "2階 常設・特別科学展示",
+        "summary": "入館無料。ロボット・電気・鏡・音の体験展示や季節ごとの企画展・巡回展示を開催"
+      },
+      {
+        "label": "2階 教室・授乳室設備",
+        "summary": "科学教室・工作会を実施。男女トイレ・授乳室にベビーシート完備"
+      },
+      {
+        "label": "1階 共用入口・エレベーター",
+        "summary": "高崎市文化会館と同建物。正面エレベーターで2階へ移動可、館内飲食スペースなし"
+      }
+    ],
+    "note": "概念図です。プラネタリウム投映時間や企画展内容・撮影可否は公式サイトをご確認ください。",
+    "verified_at": "2026-12-26",
+    "source_urls": [
+      "https://www.takasaki-foundation.or.jp/t-kagakukan/",
+      "https://www.takasaki-foundation.or.jp/t-kagakukan/exhibit.php",
+      "https://www.takasaki-foundation.or.jp/t-kagakukan/planet.php",
+      "https://www.takasaki-foundation.or.jp/t-kagakukan/news-detail.php?sid=35&id=19"
+    ]
+  },
   "photo_rules": {
     "policy": "確認中",
     "memo": "プラネタリウム投影中は撮影不可。展示室は現地案内をご確認ください"
