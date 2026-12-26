@@ -444,8 +444,8 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
                 status = detail["management"]["status"]
                 if status in ("公開中", "休館・リニューアル中"):
                     self.assertTrue(
-                        it["photo_count"] > 0 or it["diagram_count"] > 0,
-                        f"{it['id']} ({status}) has neither photo nor diagram",
+                        it["photo_count"] >= 2 or it["diagram_count"] >= 1,
+                        f"{it['id']} ({status}) lacks both 2+ photos and diagram",
                     )
                     official = detail["access"]["official_url"]
                     sources = detail["management"]["source_urls"]
@@ -497,7 +497,7 @@ class MuseumDatabaseDataAndHtmlTest(unittest.TestCase):
             "total_diagrams": total_all_diags,
         }
         self.assertEqual(idx["media_summary"], expected_ms)
-        self.assertEqual(total_fac_diags, 55)
+        self.assertEqual(total_fac_diags, 65)
         self.assertGreaterEqual(total_fac_photos, 263)
 
         import xml.etree.ElementTree as ET

@@ -82,8 +82,44 @@
     },
     "gallery": []
   },
-  "diagrams": [],
-  "floor_guide": null,
+  "diagrams": [
+    {
+      "title": "館内・館外展示構成概念図（観測・昭和基地・オーロラ）",
+      "src": "assets/diagrams/tokyo/polar-science-museum/overview.svg",
+      "alt": "国立極地研究所 南極・北極科学館の館外展示、導入、気水圏・宙空圏、昭和基地・歴史展示、オーロラシアター、地圏・生物圏の構成を示した純日本語の概念図",
+      "caption": "国立極地研究所 南極・北極科学館の公式フロア案内をもとに館内外の展示構成を整理した概念図です。",
+      "kind": "overview",
+      "credit": "Ban.Tai Education Design 作成（公式案内をもとに構成した概念図）",
+      "official_map_url": "https://www.nipr.ac.jp/science-museum/exhibitions/"
+    }
+  ],
+  "floor_guide": {
+    "official_map_url": "https://www.nipr.ac.jp/science-museum/exhibitions/",
+    "zones": [
+      {
+        "label": "館外・導入",
+        "summary": "蜂の巣岩・カラフト犬像・初代しらせスクリューと、南極の氷に触れられる導入展示"
+      },
+      {
+        "label": "気水圏・宙空圏",
+        "summary": "氷床掘削ドリル・自動気象観測装置・大型大気レーダーなど観測実機を展示"
+      },
+      {
+        "label": "昭和基地・歴史",
+        "summary": "基地ライブ映像・越冬隊員用個室・南極点往復の雪上車実車・犬ぞり"
+      },
+      {
+        "label": "シアター・地圏生物圏",
+        "summary": "直径4メートルのオーロラシアター、南極隕石・月隕石・火星隕石、極域生態系"
+      }
+    ],
+    "note": "概念図です。最新の開館カレンダー・企画展・団体予約条件は公式サイトをご確認ください。",
+    "verified_at": "2026-12-26",
+    "source_urls": [
+      "https://www.nipr.ac.jp/science-museum/exhibitions/",
+      "https://www.nipr.ac.jp/science-museum/guide/"
+    ]
+  },
   "photo_rules": {
     "policy": "一部OK",
     "memo": "オーロラシアター内以外は撮影可（公式FAQより）"
