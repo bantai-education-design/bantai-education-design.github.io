@@ -126,6 +126,10 @@ FACILITY_REJECT_RE: dict[str, re.Pattern] = {
         r"aerial photograph\.19|elaphe climacophora|amusement park|banner cropped",
         re.IGNORECASE,
     ),
+    "shibuya-fureai-botanical-center": re.compile(
+        r"20211219botanical[ _]garden[ _]fureai[ _]18",
+        re.IGNORECASE,
+    ),
 }
 
 SKIP_SUBCAT_RE = re.compile(
@@ -639,6 +643,16 @@ EXACT_INCLUDE_TITLES: dict[str, list[str]] = {
         "File:JACK Ohmiya.JPG",
         "File:Jack Omiya.jpg",
     ],
+    "shikinokaori-rose-garden": [
+        "File:色彩のローズガーデン(ブロッチ・ガーデン).jpg",
+        "File:香りのローズガーデン.jpg",
+    ],
+    "yokohama-english-garden": [
+        "File:Arch - Flickr - ai3310X.jpg",
+        "File:English Garden roses (39081056484).jpg",
+        "File:English Garden roses (39791059151).jpg",
+        "File:English Garden roses (39791068601).jpg",
+    ],
 }
 
 # ja.wikipedia のあいまい検索で自治体・汎用記事の画像を誤混入しやすい施設
@@ -648,6 +662,7 @@ SKIP_WIKI_CURATED_IDS: set[str] = {
     "saitama-space-theater",
     "yatsuhigata-nature-center",
     "ibaraki-ceramic-art-museum",
+    "nissan-yokohama-plant",
 }
 
 # 複合施設入居館など、外観写真のキャプションを正確に明記したい場合の固定キャプション
