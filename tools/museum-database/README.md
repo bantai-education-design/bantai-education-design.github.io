@@ -23,6 +23,7 @@ Ban.Tai Education Design（運営・著者表記：磐 田井［よみ：ばん 
 - scripts/generate_north_kanto_diagrams.py：茨城・栃木・群馬の主要施設（各2施設・計6施設）の純日本語SVG構成図および diagrams_registry.json を生成するスクリプト
 - scripts/generate_flower_park_diagrams.py：関東フラワーパーク拡張の主要2施設（HANA・BIYORI／いばらきフラワーパーク）の純日本語SVG構成図を生成し、各都県の diagrams_registry.json へマージするスクリプト
 - scripts/generate_illumination_park_diagrams.py：関東イルミネーションパーク拡張のうち写真未収録施設の純日本語SVG構成図を生成し、各都県の diagrams_registry.json へマージするスクリプト
+- scripts/generate_factory_tour_diagrams.py：写真1枚のみの人気工場見学6施設および道の駅ららん藤岡（計7施設）の純日本語SVG構成図を生成し、各都県の diagrams_registry.json へマージするスクリプト
 - assets/images/{tokyo,saitama,kanagawa,chiba,ibaraki,tochigi,gunma}/：自作写真・許諾済み写真（WebP形式）の保存先（存在時はCommons写真より最優先）
 - assets/diagrams/{tokyo,saitama,kanagawa,chiba,ibaraki,tochigi,gunma}/：純日本語SVG構成図・配置図・見学動線図の保存先
 
