@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "accessPolicy": "draft entries are not downloadable; public materials must be explicitly marked public; buyer-only resources require server-side authorization, never client-side passwords",
   "sports": [
     {
@@ -283,6 +283,46 @@
         }
       ],
       "planSource": "体操大全 巻末資料 v02 20261208・出版計画 v01（候補段階）"
+    },
+    {
+      "id": "judo",
+      "name": "柔道",
+      "guideUrl": null,
+      "book": null,
+      "resources": [
+        {
+          "id": "judo-1",
+          "title": "技・ルール早見表",
+          "status": "approved",
+          "access": "public",
+          "url": "/sports/judo/bonus/#hayami",
+          "edition": "2026-12-27"
+        },
+        {
+          "id": "judo-2",
+          "title": "技の見分け方図鑑",
+          "status": "approved",
+          "access": "public",
+          "url": "/sports/judo/bonus/#zukan",
+          "edition": "2026-12-27"
+        },
+        {
+          "id": "judo-3",
+          "title": "大会・優勝記録データベース",
+          "status": "approved",
+          "access": "public",
+          "url": "/sports/judo/bonus/#kiroku",
+          "edition": "2026-12-27"
+        },
+        {
+          "id": "judo-4",
+          "title": "観戦記録シート",
+          "status": "approved",
+          "access": "public",
+          "url": "/sports/judo/bonus/#sheet",
+          "edition": "2026-12-27"
+        }
+      ]
     }
   ]
 }
