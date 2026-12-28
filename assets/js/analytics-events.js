@@ -310,7 +310,7 @@
     if (/B0HVXLYC37/i.test(url)) return '駅伝完全ガイド';
     if (/B0HX1QZFCH/i.test(url)) return '大相撲大全';
     if (/B0HVBWG8FM/i.test(url)) return '体操大全&観戦ガイド';
-    if (url.includes('B0HLSZPLPQ')) {
+    if (url.includes('B0HY1VPSGN') || url.includes('B0HLSZPLPQ')) {
       return '学校の時間割が変わる。';
     }
     if (url.includes('B0HLQCX3GJ') || url.includes('B0HNBS2XCD')) {
