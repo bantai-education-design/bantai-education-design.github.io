@@ -10,6 +10,10 @@
 
 sitemap.xml は今までどおり scripts/update_sitemap_for_new_pages.py が更新する。
 このスクリプトは sitemap.xml を読むだけで、書き換えない。
+
+data/site-map-html-only.xml に書いたページ（大学データベースの個別ページ detail.html?id=… など）は、
+HTMLのサイトマップページにだけ載せ、Googleに送る XML のサイトマップには入れない。
+同じ1つのファイルを番号で切り替えるページを大量に送ると、サイトマップ全体が後回しにされやすいため（2026-12-28）。
 """
 from __future__ import annotations
 
@@ -29,8 +33,19 @@ TEMPLATE_PAGE = ROOT / "privacy" / "index.html"
 TITLE_SUFFIX_RE = re.compile(r"\s*[|｜]\s*Ban\.Tai(?: Education Design)?\s*$")
 
 
-def read_entries() -> list[dict]:
-    tree = ET.parse(ROOT / "sitemap.xml")
+HTML_ONLY = ROOT / "data" / "site-map-html-only.xml"
+
+
+def is_query_detail(loc: str) -> bool:
+    """番号で中身を切り替えるページ（detail.html?id=… など）。XMLのサイトマップには入れない。"""
+    return bool(urlparse(loc).query)
+
+
+def read_entries(path: Path | None = None) -> list[dict]:
+    path = path or (ROOT / "sitemap.xml")
+    if not path.is_file():
+        return []
+    tree = ET.parse(path)
     out = []
     for url in tree.getroot().findall("sm:url", NS):
         loc = (url.findtext("sm:loc", default="", namespaces=NS) or "").strip()
@@ -239,15 +254,20 @@ def build_html(entries: list[dict]) -> str:
 
 def main() -> int:
     entries = read_entries()
+    xml_entries = [e for e in entries if not is_query_detail(e["loc"])]
+    if len(xml_entries) != len(entries):
+        print(f"注意：sitemap.xml に番号付きのページが {len(entries) - len(xml_entries)} 件あります。分割サイトマップには入れません。")
     groups: "OrderedDict[str, list[dict]]" = OrderedDict((k, []) for k in ("pages", "universities", "schools"))
-    for e in entries:
+    for e in xml_entries:
         groups[group_of(e["loc"])].append(e)
     for name, lst in groups.items():
         write_urlset(ROOT / "sitemaps" / f"{name}.xml", lst)
     write_index(groups)
     out = ROOT / "site-map" / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(build_html(entries), encoding="utf-8")
+    seen = {e["loc"] for e in entries}
+    html_entries = entries + [e for e in read_entries(HTML_ONLY) if e["loc"] not in seen]
+    out.write_text(build_html(html_entries), encoding="utf-8")
     print(json.dumps({k: len(v) for k, v in groups.items()}, ensure_ascii=False))
     return 0
 
