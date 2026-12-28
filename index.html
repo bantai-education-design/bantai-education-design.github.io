@@ -9,7 +9,8 @@
   <link rel="icon" type="image/png" href="/assets/images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="/assets/images/astra-classroom.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/astra-classroom-mobile.webp" media="(max-width: 680px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/astra-classroom.webp" media="(min-width: 680.02px)" fetchpriority="high">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="/assets/style.css?v=20261121-thumb-contain">
@@ -17,7 +18,7 @@
   <link rel="stylesheet" href="/assets/css/audience-hubs.css?v=20260815-visual1">
   <link rel="stylesheet" href="/assets/css/visual-depth.css?v=20260815-1">
   <link rel="stylesheet" href="/assets/css/visual-depth-phase3.css?v=20260815-1">
-  <link rel="stylesheet" href="/assets/css/column-carousel.css?v=20261205-btn">
+  <link rel="stylesheet" href="/assets/css/column-carousel.css?v=20261229">
   <link rel="stylesheet" href="/assets/css/admin-entry.css?v=20261130-discovery">
   <link rel="stylesheet" href="/assets/css/editorial-featured.css?v=20261120">
   <link rel="stylesheet" href="/assets/css/home-hero-desk.css?v=20261205-green">
@@ -124,8 +125,8 @@
 }
   </script>
 <link rel="stylesheet" href="/assets/css/astra-nav.css?v=20261225-dbmenu">
-  <link rel="stylesheet" href="/assets/css/astra-home.css?v=20261223">
-  <script defer src="/assets/js/astra-flight.js?v=2"></script>
+  <link rel="stylesheet" href="/assets/css/astra-home.css?v=20261229">
+  <script defer src="/assets/js/astra-flight.js?v=3"></script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="教員向け校務支援アプリ・教育データベース・教育書籍 | Ban.Tai Education Design">
   <meta property="og:description" content="小学校の先生向けの校務支援アプリ、年間指導計画、全国学校・大学データベース、教育実務書やスポーツ観戦ガイドを提供するBan.Tai Education Designの公式サイト。">
@@ -140,7 +141,7 @@
   <header class="site-header">
     <div class="container nav">
       <a class="brand" href="/">
-        <img src="/assets/images/brand-logo.png" width="46" height="46" decoding="async" alt="Ban.Tai Education Design">
+        <img src="/assets/images/brand-logo-small.webp" width="46" height="46" decoding="async" alt="Ban.Tai Education Design">
         <span>Ban.Tai Education Design</span>
       </a>
       <button
@@ -177,7 +178,7 @@
 
   <main>
     <div id="bt-home">
-      <section class="astra-hero" aria-labelledby="hero-desk-title"><img alt="" width="2061" height="763" fetchpriority="high" src="/assets/images/astra-classroom.webp" decoding="async">
+      <section class="astra-hero" aria-labelledby="hero-desk-title"><picture><source media="(max-width: 680px)" srcset="/assets/images/astra-classroom-mobile.webp" width="1266" height="469"><img class="astra-scene" alt="" width="2061" height="763" fetchpriority="high" src="/assets/images/astra-classroom.webp" decoding="async"></picture>
       <canvas aria-hidden="true"></canvas>
       <button class="flight" type="button" hidden><i aria-hidden="true"></i><span>動きを再生</span></button>
       <div class="astra-wrap">

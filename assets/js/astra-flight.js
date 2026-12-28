@@ -6,7 +6,9 @@ function createFlight(paper,makeCanvas) {
   // Rebuild the small patch behind the printed plane from nearby wall textures once per scene.
   const wall=makeCanvas(172,116), w=wall.getContext('2d');
   w.save();w.translate(86,58);w.rotate(-.28);
-  w.drawImage(paper,962,85,144,84,-106,-74,212,148);
+  // Phones receive a smaller copy of the same artwork, so scale the source rectangle.
+  const s=paper.naturalWidth/2061;
+  w.drawImage(paper,962*s,85*s,144*s,84*s,-106,-74,212,148);
   const tint=w.createLinearGradient(-86,0,86,0);
   tint.addColorStop(0,'rgba(8,46,71,.16)');tint.addColorStop(.58,'rgba(69,99,100,.45)');tint.addColorStop(1,'rgba(111,124,104,.78)');
   w.fillStyle=tint;w.fillRect(-110,-81,220,162);

@@ -5,7 +5,7 @@
 #bt-home .btns,#bt-home .astra-row,#bt-home .short a{display:flex;align-items:center}
 #bt-home .astra-row{justify-content:space-between}
 #bt-home .astra-hero p,#bt-home .astra-hero h1{color:#fff}
-#bt-home .astra-hero>img{border-radius:0;max-width:none}
+#bt-home .astra-hero .astra-scene{border-radius:0;max-width:none}
 #bt-home .astra-hero .btns a:not(:hover):last-child{color:white}
 #bt-home .astra-hero .btns a:hover{color:#102b43}
 #bt-home .astra-cover img{width:auto}
@@ -14,7 +14,7 @@
 #products .hero-desk h3{color:white;font-size:clamp(24px,3vw,38px);line-height:1.5;margin:16px 0}
 #products .hero-desk .hero-desk__stats{padding:0}
 #bt-home .astra-hero{position:relative;isolation:isolate;background:#031a36;color:white;overflow:hidden}
-#bt-home .astra-hero>img,#bt-home .astra-hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 52%;z-index:-2}
+#bt-home .astra-hero .astra-scene,#bt-home .astra-hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 52%;z-index:-2}
 #bt-home .astra-hero:after{content:'';z-index:-1;background:linear-gradient(90deg,#02193966 0%,#04193444 29%,transparent 57%)}
 #bt-home .astra-hero .astra-wrap{padding:clamp(45px,4vw,100px) 0 clamp(91px,7vw,154px)}
 #bt-home .astra-eyebrow{font:13px/1.2 Georgia,serif;letter-spacing:.21em;color:#f6d99f;display:flex;align-items:center;gap:13px}
@@ -52,7 +52,7 @@
 @media(max-width:1100px){#bt-home .astra-wrap{width:91%}
 #bt-home .short a{padding:4px 6%}
 #bt-home .short i{display:none}
-#bt-home .astra-hero>img{object-position:48% 50%}
+#bt-home .astra-hero .astra-scene{object-position:48% 50%}
 #bt-home .astra-hero:after{background:linear-gradient(90deg,#041831a8 0%,#04183166 40%,transparent 63%)}
 }
 @media(max-width:925px){#bt-home .short{grid-template-columns:1fr 1fr;row-gap:16px}
@@ -61,10 +61,10 @@
 #bt-home .short i{display:block}
 #bt-home .short small{font-size:12px}
 #bt-home .shelf{grid-template-columns:1fr 1fr}
-#bt-home .astra-hero>img{object-position:42% 50%}
+#bt-home .astra-hero .astra-scene{object-position:42% 50%}
 #bt-home .astra-hero:after{background:linear-gradient(90deg,#021835e6,#02183577 49%,transparent 80%)}
 }
-@media(max-width:680px){#bt-home .astra-hero>img{top:auto;height:clamp(245px,65vw,345px);object-position:88% center}
+@media(max-width:680px){#bt-home .astra-hero .astra-scene{top:auto;height:clamp(245px,65vw,345px);object-position:88% center}
 #bt-home .astra-hero{background:radial-gradient(ellipse at 70% 45%,#123858,#031b36 68%)}
 #bt-home .astra-hero:after{background:linear-gradient(to top,transparent 0,transparent clamp(166px,44vw,248px),#031b36 clamp(246px,65.2vw,346px),transparent 85%)}
 #bt-home .astra-hero .astra-wrap{padding:38px 0 clamp(221px,57vw,315px);width:88%}
