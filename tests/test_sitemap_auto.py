@@ -70,5 +70,32 @@ class SitemapAutoTest(unittest.TestCase):
         self.assertEqual(sitemap_auto.generate(self.root, sitemap, True), 2)
         self.assertEqual(sitemap.read_text(encoding="utf-8"), EMPTY)
 
+class PublishedColumnTest(unittest.TestCase):
+    def test_article_links_match(self):
+        # The push job runs before regeneration. Validate its output in the PR.
+        import os
+        import xml.etree.ElementTree as ET
+        from html.parser import HTMLParser
+        from urllib.parse import urlsplit
+        if os.getenv("GITHUB_EVENT_NAME") in ("push", "workflow_dispatch"):
+            self.skipTest("Pre-generation run")
+        root = MODULE.parents[1]
+        def columns(path):
+            paths = [urlsplit(e.text).path for e in ET.parse(root / path).findall(".//{*}loc")]
+            return [p for p in paths if p.startswith("/columns/") and p != "/columns/"]
+        canonical = columns("sitemap.xml")
+        self.assertTrue(canonical)
+        self.assertEqual(len(canonical), len(set(canonical)))
+        self.assertCountEqual(canonical, columns("sitemaps/pages.xml"))
+        links = set()
+        class Index(HTMLParser):
+            def handle_starttag(self, tag, attrs):
+                if tag == "a":
+                    links.add(dict(attrs).get("href"))
+        Index().feed((root / "site-map/index.html").read_text(encoding="utf-8"))
+        for path in canonical:
+            self.assertIn(path, links)
+            self.assertTrue((root / path.lstrip("/") / "index.html").is_file(), path)
+
 if __name__ == "__main__":
     unittest.main()

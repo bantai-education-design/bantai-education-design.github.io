@@ -136,6 +136,17 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="光の差す教室の机に開かれた本">
   <meta name="twitter:card" content="summary_large_image">
+<style>
+#bt-home .teacher-tasks{margin:24px auto 32px}
+#bt-home .teacher-tasks h2{font-size:clamp(1.2rem,2vw,1.55rem);margin-bottom:14px}
+#bt-home .task-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#bt-home .task-links a{display:grid;align-content:start;gap:4px;padding:14px 18px;background:#f3f7f6;border-left:3px solid #387266;color:#18394a;line-height:1.55}
+#bt-home .task-links a[data-book-detail-link]{background:#faf6ed;border-color:#a37b37}
+#bt-home .task-links span{font-size:.93rem}
+#bt-home .task-links small{font-size:.88rem;color:#175b69;text-decoration:underline;text-underline-offset:3px}
+#bt-home .task-links a:is(:hover,:focus-visible){outline:2px solid #285f66;outline-offset:1px}
+@media(max-width:680px){#bt-home .task-links{grid-template-columns:1fr}#bt-home .task-links a{padding:11px 12px}}
+</style>
 </head>
 <body>
   <header class="site-header">
@@ -200,6 +211,31 @@
       <label for="bt-home-q">サイト内を検索</label>
       <div class="bt-home-search-row"><input id="bt-home-q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="書籍・コラム・製品・データベースをまとめて検索"><button type="submit">検索</button></div>
       </form>
+      <section class="astra-wrap teacher-tasks" aria-labelledby="teacher-tasks-title">
+        <h2 id="teacher-tasks-title">先生の困りごとから探す</h2>
+        <div class="task-links">
+          <a href="/products/education-planning/" data-task-product>
+            <strong>週案と授業時数をまとめたい</strong>
+            <span>小学校教育計画運営システム</span>
+            <small>操作画面と無料モニター版を見る →</small>
+          </a>
+          <a href="/products/houganshi/" data-task-product>
+            <strong>授業に合う方眼紙を印刷したい</strong>
+            <span>方眼紙メーカー（Windows）</span>
+            <small>10日間の無料体験と製品版の違いを見る →</small>
+          </a>
+          <a href="/books/hogosha-bunrei/#sample" data-book-detail-link="hogosha">
+            <strong>保護者への伝え方に迷ったら</strong>
+            <span>『その一言、保護者にどう届く？』</span>
+            <small>文例を試し読みする →</small>
+          </a>
+          <a href="/books/tannin-handbook/#preview" data-book-detail-link="tannin-handbook">
+            <strong>子どもへの声かけを見直したい</strong>
+            <span>『担任の実務ハンドブック』</span>
+            <small>本文を試し読みする →</small>
+          </a>
+        </div>
+      </section>
       <section class="astra-wrap library" id="bt-selection">
       <div class="astra-eyebrow">BOOK SELECTION</div>
       <div class="astra-row">
