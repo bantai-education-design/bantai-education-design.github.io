@@ -14,15 +14,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="/assets/style.css?v=20261121-thumb-contain">
-  <link rel="stylesheet" href="/assets/css/books-spotlight.css?v=20261226a">
-  <link rel="stylesheet" href="/assets/css/audience-hubs.css?v=20260815-visual1">
-  <link rel="stylesheet" href="/assets/css/visual-depth.css?v=20260815-1">
-  <link rel="stylesheet" href="/assets/css/visual-depth-phase3.css?v=20260815-1">
-  <link rel="stylesheet" href="/assets/css/column-carousel.css?v=20261229">
+
+
+
+
+
   <link rel="stylesheet" href="/assets/css/admin-entry.css?v=20261130-discovery">
-  <link rel="stylesheet" href="/assets/css/editorial-featured.css?v=20261120">
-  <link rel="stylesheet" href="/assets/css/home-hero-desk.css?v=20261205-green">
-  <link rel="stylesheet" href="/assets/css/home-sections.css?v=20261226b">
+
+
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
   <script>
@@ -70,37 +70,9 @@
 <style>
 #global-menu .db-menu-entry{background:#173450;color:#fff;border:1px solid #b99b63;border-radius:6px;padding:9px 14px;white-space:nowrap}
 #global-menu .db-menu-entry:hover,#global-menu .db-menu-entry:focus-visible{background:#294f68;color:#fff}
-.home-culture-entry{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:#f7f3e8;color:#142840;border-radius:12px;border-left:4px solid #b99b63;padding:24px;margin:0 0 20px}
-.home-culture-entry h3{font-family:"Noto Serif JP","Yu Mincho",serif;color:#142840;font-size:clamp(1.2rem,2.3vw,1.65rem);margin:6px 0;line-height:1.5}
-.home-culture-entry p{margin:0;color:#526477;line-height:1.7}.home-culture-entry p:first-child{font-size:.72rem;letter-spacing:.12em;color:#785b29;font-weight:700}
-.home-culture-links{display:flex;flex-wrap:wrap;gap:8px}.home-culture-links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid #b99b63;border-radius:6px;color:#142840;text-decoration:none;font-weight:700;background:#fff}
-.home-culture-links a:hover{background:#f0e3c8}.home-culture-links a:focus-visible{outline:3px solid #1766a1;outline-offset:3px}
-@media(min-width:861px){.site-header .nav{gap:14px}.site-header .menu{gap:12px;font-size:.85rem}}
-@media(max-width:640px){.home-culture-entry{padding:18px}.home-culture-links{width:100%}.home-culture-links a{flex:1 1 100%}}
+
 </style>
-  <style>.column-card-link{color:inherit;text-decoration:none}.column-card-link:hover,.column-card-link:focus-visible{text-decoration:underline}</style>
-  <style>
-    /* ホームは要点と入口だけ：スマホでは製品カードを横長の小型にする */
-    @media (max-width:640px){
-      #products .products-grid-v2{gap:12px}
-      #products .product-card-v2{display:grid;grid-template-columns:96px 1fr;align-items:center}
-      #products .product-card-v2 .card-image-box{height:100%;min-height:96px;aspect-ratio:auto}
-      #products .product-card-v2 .card-image-box img{height:100%;object-fit:cover}
-      #products .product-card-body-v2{padding:12px 14px}
-      #products .product-card-body-v2 > p,#products .target-users-row{display:none}
-      #products .product-card-v2 h3{font-size:1rem;margin:4px 0 8px}
-      #products .product-actions{gap:6px}
-      #products .product-card-v2 .product-actions .btn{padding:7px 12px;font-size:.82rem;min-height:0}
-      .hero-actions-v2 .btn-hero-light{display:none}
-      #school-address-db .db-points{display:none}
-    }
-    @media (min-width:1081px) and (max-width:1440px){.nav .menu a.mini{display:none}.nav .menu{gap:10px}.nav .menu a{font-size:13px;letter-spacing:0}}
-    @media (min-width:1081px) and (max-width:1300px){.nav .menu{flex-wrap:wrap;justify-content:flex-end;row-gap:2px;min-width:0;flex:1 1 auto}.nav{min-width:0}}
-    .contact-details > summary{list-style:none;display:inline-flex;cursor:pointer;margin:4px 0 8px}
-    .contact-details > summary::-webkit-details-marker{display:none}
-    .contact-details[open] > summary{display:none}
-  </style>
-  <script type="application/ld+json">
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -147,6 +119,7 @@
 #bt-home .task-links a:is(:hover,:focus-visible){outline:2px solid #285f66;outline-offset:1px}
 @media(max-width:680px){#bt-home .task-links{grid-template-columns:1fr}#bt-home .task-links a{padding:11px 12px}}
 </style>
+<link rel="stylesheet" href="/assets/css/astra-directory.css">
 </head>
 <body>
   <header class="site-header">
@@ -199,7 +172,7 @@
 <p>学校現場での40年の経験をもとに、<br>先生の毎日に役立つアプリと本を届けます。</p>
 
       <div class="btns">
-      <a href="#products">校務アプリを探す <span class="arr">→</span></a>
+      <a href="/products/">校務アプリを探す <span class="arr">→</span></a>
       <a href="#bt-selection">書籍を見る <span class="arr">→</span></a>
       <a class="card-entry" href="/kisetsu-card/">🎁 季節のイベントカードを作る <span class="arr">→</span></a></div></div></section>
       <div class="astra-wrap short">
@@ -211,10 +184,22 @@
       <label for="bt-home-q">サイト内を検索</label>
       <div class="bt-home-search-row"><input id="bt-home-q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="書籍・コラム・製品・データベースをまとめて検索"><button type="submit">検索</button></div>
       </form>
-      <section class="astra-wrap teacher-tasks" aria-labelledby="teacher-tasks-title">
+      <section class="astra-wrap focus-band" id="book-spotlight" data-review-on="2027-01-04" aria-labelledby="focus-heading">
+        <div class="astra-row"><h2 id="focus-heading">冬の観戦案内</h2><a href="/sports/">スポーツ一覧 →</a></div>
+        <div class="focus-links">
+          <a id="ekiden-guide" href="/sports/ekiden/hakone-2027/"><small>箱根駅伝 2027</small><strong>区間エントリーと全10区の見どころ</strong></a>
+          <a href="/tools/university-database/ekiden/"><small>大学駅伝データベース</small><strong>応援する大学の歴代成績を調べる</strong></a>
+          <a href="/books/#sumo-guide"><small>大相撲大全</small><strong>初場所を前に、取組の見方を知る</strong></a>
+        </div>
+      </section>
+      <section class="astra-wrap front-news" id="columns" aria-labelledby="news-heading">
+        <div class="astra-row"><h2 id="news-heading">最新コラム</h2><a href="/columns/">コラム一覧 →</a></div>
+        <div id="home-columns-grid" class="front-stories"><a href="/columns/">コラムを読む →</a></div>
+      </section>
+      <section id="products" class="astra-wrap teacher-tasks" aria-labelledby="teacher-tasks-title">
         <h2 id="teacher-tasks-title">先生の困りごとから探す</h2>
         <div class="task-links">
-          <a href="/products/education-planning/" data-task-product>
+          <a id="featured-education-planning" href="/products/education-planning/" data-task-product>
             <strong>週案と授業時数をまとめたい</strong>
             <span>小学校教育計画運営システム</span>
             <small>操作画面と無料モニター版を見る →</small>
@@ -232,14 +217,15 @@
           <a href="/books/tannin-handbook/#preview" data-book-detail-link="tannin-handbook">
             <strong>子どもへの声かけを見直したい</strong>
             <span>『担任の実務ハンドブック』</span>
-            <small>本文を試し読みする →</small>
+            <small>初版の紙面を見る →</small>
           </a>
         </div>
+        <div class="task-tail"><a href="/products/">アプリ・教材の一覧 →</a><a href="/monitor/">無料モニターのご案内 →</a></div>
       </section>
       <section class="astra-wrap library" id="bt-selection">
       <div class="astra-eyebrow">BOOK SELECTION</div>
       <div class="astra-row">
-      <h2>今、読みたい一冊</h2>
+      <h2 id="books">おすすめの本</h2>
       <a href="/books/">書籍一覧へ　→</a></div>
       <div class="shelf">
       <div class="astra-book">
@@ -263,848 +249,22 @@
       <h3>駅伝完全ガイド</h3></a><p>箱根駅伝をもっと楽しむために。</p>
       <a class="buy" href="https://www.amazon.co.jp/dp/B0HVXLYC37" aria-label="駅伝完全ガイドをAmazonで見る">Amazonで見る　↗</a></div>
 </div></section>
+      <section class="astra-wrap front-directory" id="school-address-db" aria-labelledby="directory-heading">
+        <div class="astra-row"><h2 id="directory-heading">調べる・学ぶ</h2><a href="/databases/">データベース一覧 →</a></div>
+        <div class="directory-links">
+          <a href="/resources/textbook-plans/">学年別の学習内容</a>
+          <a href="/tools/university-database/">全国大学</a>
+          <a href="/tools/school-database/">全国学校</a>
+          <a href="/tools/school-database/analytics/">地域統計</a>
+          <a href="/tools/museum-database/">博物館・美術館など</a>
+          <a href="/tools/school-database/culture-guide/">文化部・伝統文化</a>
+        </div>
+      </section>
     </div>
-
-    <!-- このページの目次（章タブ） -->
-    <nav class="home-index" aria-label="このページの目次">
-      <div class="container home-index__inner">
-        <span class="home-index__label">目次</span>
-        <a href="#featured-education-planning"><b>01</b>特集</a>
-        <a href="#columns"><b>02</b>コラム</a>
-        <a href="#school-address-db"><b>03</b>データベース</a>
-        <a href="#products"><b>04</b>アプリ</a>
-        <a href="#book-spotlight"><b>05</b>本</a>
-        <a href="#about"><b>06</b>私たちについて</a>
-        <a href="#faq"><b>07</b>よくある質問</a>
-      </div>
-    </nav>
-
-
-    <!-- ==================================================
-      関東（1都6県）全272大学収録 告知バナー
-    =================================================== -->
-    <section class="shutoken-db-banner-section" aria-label="全国大学データベース 関東1都6県全272大学収録のお知らせ" style="background: linear-gradient(135deg, #10253f 0%, #193654 100%); color: #fff; padding: 20px 0; border-bottom: 2px solid #c5953c;">
-      <div class="container" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;">
-        <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
-          <span style="background: #d4a348; color: #10253f; font-size: 0.8rem; font-weight: 800; padding: 4px 12px; border-radius: 999px; letter-spacing: 0.05em; white-space: nowrap;">関東 全272大学 収録</span>
-          <div>
-            <div style="font-size: 1.12rem; font-weight: 700; color: #fff; margin-bottom: 2px;">
-              全国大学データベースに茨城・栃木・群馬の35大学を加え、関東1都6県の全272大学を収録しました
-            </div>
-            <div style="font-size: 0.86rem; color: #dbe7f5;">
-              東京都145・神奈川県36・埼玉県28・千葉県28・群馬県15・茨城県11・栃木県9校。北関東3県は学部・学科・キャンパスから公開し、写真・最寄り駅・資格は順次追加します
-            </div>
-          </div>
-        </div>
-        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
-          <a href="/tools/university-database/" style="display: inline-flex; align-items: center; gap: 6px; background: #d4a348; color: #10253f; padding: 10px 18px; border-radius: 6px; font-weight: 800; text-decoration: none; font-size: 0.9rem; box-shadow: 0 2px 6px rgba(0,0,0,0.22);">
-            <span>全国大学DBを開く</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="/columns/shutoken-university-db-237-20261121/" style="display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.34); color: #fff; padding: 10px 16px; border-radius: 6px; font-weight: 600; text-decoration: none; font-size: 0.9rem;">
-            <span>検索の特徴・告知コラムを読む</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================================================
-      新製品リリース告知バナー（みんなのクラス・キャンバス）
-    =================================================== -->
-    <section class="new-release-banner-section" style="background: linear-gradient(135deg, #0f2b48 0%, #1e3a5f 100%); color: #fff; padding: 22px 0; border-bottom: 1px solid rgba(255,255,255,0.15);">
-      <div class="container" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;">
-        <div style="display: flex; align-items: center; gap: 16px;">
-          <span style="background: #d97706; color: #fff; font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 4px; letter-spacing: 0.05em; white-space: nowrap;">新登場・先行公開</span>
-          <div>
-            <div style="font-size: 1.15rem; font-weight: 700; color: #fff; margin-bottom: 2px;">
-              学級経営支援システム「みんなのクラス・キャンバス」先行モニター版
-            </div>
-            <div style="font-size: 0.88rem; color: #cbd5e1;">
-              席替え・グループ編成・名簿管理を直感的に。10日間無料お試し版・公式マニュアルPDF公開中
-            </div>
-          </div>
-        </div>
-        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
-          <a href="/downloads/minnano_class_canvas_v0.16.3.zip" download="" style="display: inline-flex; align-items: center; gap: 6px; background: #047857; color: #fff; padding: 10px 20px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.92rem; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
-            <span>📥 無料お試し版（ZIP）</span>
-          </a>
-          <a href="/products/class-canvas/" style="display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: #fff; padding: 10px 18px; border-radius: 6px; font-weight: 600; text-decoration: none; font-size: 0.92rem;">
-            <span>詳細を見る</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================================================
-      主力製品 特集紹介（案A：静かな書斎・教育誌スタイル）
-      小学校教育計画作成・運営システム — 実画面紹介・ご購入案内
-    =================================================== -->
-    <section id="featured-education-planning" class="ed-featured-section" aria-labelledby="ed-featured-heading">
-      <div class="container">
-        <p class="home-chapter"><span class="home-chapter__no">01</span><span class="home-chapter__name">特集</span></p>
-        <div class="ed-intro-grid">
-          <div class="ed-intro-copy">
-            <p class="ed-kicker">FEATURED SYSTEM — 小学校 教務・担任向け</p>
-            <h2 id="ed-featured-heading">
-              年間計画から週案、授業時数、<span style="display:inline-block">提出書類まで。</span><br>学校の一年を、ひとつの流れに。
-            </h2>
-            <p class="ed-intro-lead">
-              表計算ソフトや紙の台帳で何度も書き写していた作業を、専用システムで一本化しました。
-              教務主任が整えた年間計画・行事・基本時間割を担任の週案へそのまま引き継ぎ、日々の授業実績から教科別の時数集計・過不足確認・提出書類の出力まで自動でつながります。
-            </p>
-            <ul class="ed-spec-strip" aria-label="動作・購入の基本条件">
-              <li>Windows 10・11 対応</li>
-              <li>認証後はオフライン利用可</li>
-              <li>買い切り（月額費用なし）</li>
-              <li>操作マニュアルPDF同梱</li>
-            </ul>
-            <div class="ed-cta-row">
-              <a class="ed-btn ed-btn-primary" href="/products/education-planning/">
-                <span>画面・プランを詳しく見る</span>
-              </a>
-              <a class="ed-btn ed-btn-outline" href="/products/education-planning/monitor-download/">
-                <span>まずは無料モニター版を試す</span>
-              </a>
-            </div>
-          </div>
-
-          <figure class="ed-hero-figure">
-            <img src="/assets/images/education-hero.webp" alt="小学校教育計画作成・運営システムの全体イメージ（教務支援システムと週案システムの連携）" loading="lazy" width="1672" height="941" decoding="async">
-            <figcaption>小学校教育計画作成・運営システム（教務支援＋週案連携）</figcaption>
-          </figure>
-        </div>
-
-      </div>
-
-
-    </section>
-
-    <!-- ==================================================
-      新着お知らせ・最新コラム バナー (Top Notification Bar)
-    =================================================== -->
-    <section class="top-news-bar-section">
-      <div class="container">
-        <div class="top-news-card">
-          <div class="top-news-badge">
-            <span class="pulse-dot-red"></span>
-            <span>【新刊・コラム】</span>
-          </div>
-          <a class="top-news-title-link" href="/books/tannin-handbook/">
-            <span class="top-news-date">2026.11.27</span>
-            <span class="top-news-title">新刊『担任の実務ハンドブック』を実ページ画像で紹介｜B5フルカラー全302頁の実務備忘録</span>
-            <span class="top-news-arrow">読む &rarr;</span>
-          </a>
-          <a class="top-news-all-link" href="/columns/">コラム一覧を見る &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================================================
-      コラム紹介 自動スライド（全コラム・4秒ごとに1枚ずつ横へ送る）
-    =================================================== -->
-    <section id="columns" class="column-carousel-section" aria-labelledby="column-carousel-heading">
-      <div class="container">
-        <p class="home-chapter"><span class="home-chapter__no">02</span><span class="home-chapter__name">コラム</span></p>
-        <div class="column-carousel-head">
-          <div>
-            <span class="section-kicker-gold">COLUMNS</span>
-            <h2 id="column-carousel-heading">Ban.Tai のコラム</h2>
-          </div>
-          <a class="column-carousel-all" href="/columns/">すべてのコラムを見る &rarr;</a>
-        </div>
-        <div id="home-column-carousel" class="column-carousel" aria-roledescription="カルーセル" aria-label="コラム紹介">
-          <!-- Dynamic rendering by assets/js/columns.js (initHomeCarousel) -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================================================
-      教育データベース・情報検索 (教科書会社DB・大学DB・学校DB・地域統計データ 4大データ基盤)
-    =================================================== -->
-    <section id="school-address-db" style="background:linear-gradient(135deg,#051326 0%,#0a192f 50%,#112240 100%); padding:72px 0; border-bottom:3px solid var(--warm-gold-500);">
-      <div class="container">
-        <p class="home-chapter"><span class="home-chapter__no">03</span><span class="home-chapter__name">データベース</span></p>
-
-        <!-- Header -->
-        <div style="text-align:center; max-width:860px; margin:0 auto 44px;">
-          <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(245,158,11,0.15); border:1px solid rgba(245,158,11,0.4); color:#fde68a; padding:6px 18px; border-radius:99px; font-size:0.82rem; font-weight:800; letter-spacing:0.06em; margin-bottom:14px;">
-            <span>🔍</span>
-            <span>Ban.Tai 教育データベース・情報検索 Hub</span>
-          </div>
-          <h2 style="color:#fff; font-size:clamp(1.6rem,3.2vw,2.3rem); font-weight:700; margin:0 0 14px; font-family:'Noto Serif JP',serif; line-height:1.35;">
-            目的から選ぶ 5つの教育・生涯学習データベース
-          </h2>
-          <p style="color:rgba(248,250,252,0.85); font-size:0.95rem; line-height:1.8; margin:0;">
-            全国学校・全国大学・教科書会社・地域統計の4基盤に加え、東京都106・埼玉県35・神奈川県35・千葉県35・茨城県25・栃木県24・群馬県24の計284施設の博物館・美術館・動物園・庭園・フラワーパーク・イルミネーションパーク・工場見学データベースへ、TOPページから一発アクセスできます。
-          </p>
-        </div>
-
-        <style>
-          .db-cards-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-            margin-bottom: 36px;
-          }
-          @media (max-width: 1080px) {
-            .db-cards-grid {
-              grid-template-columns: repeat(2, 1fr);
-            }
-          }
-          @media (max-width: 640px) {
-            .db-cards-grid {
-              grid-template-columns: 1fr;
-            }
-          }
-        </style>
-
-        <!-- 4 Cards Grid -->
-        <div class="db-cards-grid">
-
-          <!-- Card 1: 教科書会社DB -->
-          <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(245,158,11,0.35); border-radius:18px; padding:26px 20px; display:flex; flex-direction:column; justify-content:space-between; transition:transform 0.25s, border-color 0.25s; box-shadow:0 12px 32px rgba(0,0,0,0.3);" onmouseover="this.style.borderColor='#f59e0b';this.style.transform='translateY(-4px)'" onmouseout="this.style.borderColor='rgba(245,158,11,0.35)';this.style.transform='none'">
-            <div>
-              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-bottom:16px;">
-                <span style="background:linear-gradient(135deg,#d97706,#b45309); color:#fff; font-size:0.72rem; font-weight:800; padding:4px 10px; border-radius:99px; letter-spacing:0.04em; white-space:nowrap;">📚 教科書会社DB</span>
-                <span style="color:#fde68a; font-size:0.72rem; font-weight:700; background:rgba(255,255,255,0.08); padding:4px 8px; border-radius:99px; white-space:nowrap;">主要20+社 網羅</span>
-              </div>
-              <h3 style="color:#fff; font-size:1.15rem; font-weight:700; margin:0 0 10px; font-family:'Noto Serif JP',serif; line-height:1.4;">教科書会社・指導計画 DB</h3>
-              <p style="color:rgba(248,250,252,0.8); font-size:0.84rem; line-height:1.7; margin:0 0 16px;">
-                東京書籍、光村図書、教育出版、啓林館、日本文教出版、帝国書院などの公式年間指導計画・評価計画・指導資料へのダイレクトリンク集。
-              </p>
-              <div class="db-points" style="background:rgba(0,0,0,0.25); border-radius:12px; padding:13px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.06);">
-                <div style="color:#fde68a; font-size:0.76rem; font-weight:700; margin-bottom:6px;">主な活用ポイント:</div>
-                <ul style="margin:0; padding-left:16px; color:rgba(255,255,255,0.85); font-size:0.76rem; line-height:1.65;">
-                  <li>令和6年度最新版の年間指導計画・単元配列</li>
-                  <li>国語・算数/数学・理科・社会・英語・道徳等</li>
-                  <li>Ban.Tai週案・教育計画システムと連携</li>
-                </ul>
-              </div>
-            </div>
-            <a href="/resources/textbook-plans/" style="display:flex; align-items:center; justify-content:center; gap:8px; background:linear-gradient(135deg,#f59e0b,#d97706); color:#071326; font-weight:800; font-size:0.9rem; padding:12px; border-radius:12px; text-decoration:none; transition:opacity 0.2s;">
-              <span>教科書会社DBを開く</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-          </div>
-
-          <!-- Card 2: 全国大学DB -->
-          <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(59,130,246,0.4); border-radius:18px; padding:26px 20px; display:flex; flex-direction:column; justify-content:space-between; transition:transform 0.25s, border-color 0.25s; box-shadow:0 12px 32px rgba(0,0,0,0.3);" onmouseover="this.style.borderColor='#60a5fa';this.style.transform='translateY(-4px)'" onmouseout="this.style.borderColor='rgba(59,130,246,0.4)';this.style.transform='none'">
-            <div>
-              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-bottom:16px;">
-                <span style="background:linear-gradient(135deg,#2563eb,#1d4ed8); color:#fff; font-size:0.72rem; font-weight:800; padding:4px 10px; border-radius:99px; letter-spacing:0.04em; white-space:nowrap;">🎓 全国大学DB</span>
-                <span style="color:#93c5fd; font-size:0.72rem; font-weight:700; background:rgba(255,255,255,0.08); padding:4px 8px; border-radius:99px; white-space:nowrap;">関東1都6県 全272校収録</span>
-              </div>
-              <h3 style="color:#fff; font-size:1.15rem; font-weight:700; margin:0 0 10px; font-family:'Noto Serif JP',serif; line-height:1.4;">全国大学データベース</h3>
-              <p style="color:rgba(248,250,252,0.8); font-size:0.84rem; line-height:1.7; margin:0 0 16px;">
-                東京都145・埼玉県28・神奈川県36・千葉県28・茨城県11・栃木県9・群馬県15の国公立・私立全272校を収録。学部・学科、取れる資格、最寄り駅、写真、最大4校の横並び比較に対応しています。
-              </p>
-              <div class="db-points" style="background:rgba(0,0,0,0.25); border-radius:12px; padding:13px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.06);">
-                <div style="color:#93c5fd; font-size:0.76rem; font-weight:700; margin-bottom:6px;">主な活用ポイント:</div>
-                <ul style="margin:0; padding-left:16px; color:rgba(255,255,255,0.85); font-size:0.76rem; line-height:1.65;">
-                  <li>関東1都6県の全272大学を一次資料ベースで収録</li>
-                  <li>分野・資格・最寄り駅・案内型検索＆最大4校比較</li>
-                  <li>キャンパス写真・地図連携・進路指導対応</li>
-                </ul>
-              </div>
-            </div>
-            <div style="display:flex; flex-direction:column; gap:8px;">
-              <a href="/tools/university-database/" style="display:flex; align-items:center; justify-content:center; gap:8px; background:linear-gradient(135deg,#3b82f6,#2563eb); color:#fff; font-weight:800; font-size:0.9rem; padding:12px; border-radius:12px; text-decoration:none; transition:opacity 0.2s;">
-                <span>全国大学DBを開く</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-              <a href="/columns/shutoken-university-db-237-20261121/" style="display:block; text-align:center; color:#fde68a; font-size:0.78rem; font-weight:700; text-decoration:underline; padding:2px 0;">首都圏237大学網羅・特徴紹介コラムを読む →</a>
-            </div>
-          </div>
-
-          <!-- Card 3: 全国学校DB -->
-          <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(16,185,129,0.4); border-radius:18px; padding:26px 20px; display:flex; flex-direction:column; justify-content:space-between; transition:transform 0.25s, border-color 0.25s; box-shadow:0 12px 32px rgba(0,0,0,0.3);" onmouseover="this.style.borderColor='#34d399';this.style.transform='translateY(-4px)'" onmouseout="this.style.borderColor='rgba(16,185,129,0.4)';this.style.transform='none'">
-            <div>
-              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-bottom:16px;">
-                <span style="background:linear-gradient(135deg,#059669,#047857); color:#fff; font-size:0.72rem; font-weight:800; padding:4px 10px; border-radius:99px; letter-spacing:0.04em; white-space:nowrap;">🏫 全国学校DB</span>
-                <span style="color:#6ee7b7; font-size:0.72rem; font-weight:700; background:rgba(255,255,255,0.08); padding:4px 8px; border-radius:99px; white-space:nowrap;">全国 41,000+校</span>
-              </div>
-              <h3 style="color:#fff; font-size:1.15rem; font-weight:700; margin:0 0 10px; font-family:'Noto Serif JP',serif; line-height:1.4;">全国学校データベース</h3>
-              <p style="color:rgba(248,250,252,0.8); font-size:0.84rem; line-height:1.7; margin:0 0 16px;">
-                全国47都道府県の小・中・高校・特別支援学校の住所・電話・宛名コピー・CSVダウンロード・Google Maps連携。
-              </p>
-              <div class="db-points" style="background:rgba(0,0,0,0.25); border-radius:12px; padding:13px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.06);">
-                <div style="color:#6ee7b7; font-size:0.76rem; font-weight:700; margin-bottom:6px;">主な活用ポイント:</div>
-                <ul style="margin:0; padding-left:16px; color:rgba(255,255,255,0.85); font-size:0.76rem; line-height:1.65;">
-                  <li>東京都（3,509校）をはじめ全国47都道府県</li>
-                  <li>封筒印刷用宛名一括コピー＆CSV出力</li>
-                  <li>Google Maps連携＆自治体・学校種絞り込み</li>
-                </ul>
-              </div>
-            </div>
-            <a href="/tools/school-database/" style="display:flex; align-items:center; justify-content:center; gap:8px; background:linear-gradient(135deg,#10b981,#059669); color:#fff; font-weight:800; font-size:0.9rem; padding:12px; border-radius:12px; text-decoration:none; transition:opacity 0.2s;">
-              <span>全国学校DBを開く</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-          </div>
-
-          <!-- Card 4: 地域・統計データ -->
-          <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(139,92,246,0.4); border-radius:18px; padding:26px 20px; display:flex; flex-direction:column; justify-content:space-between; transition:transform 0.25s, border-color 0.25s; box-shadow:0 12px 32px rgba(0,0,0,0.3);" onmouseover="this.style.borderColor='#a78bfa';this.style.transform='translateY(-4px)'" onmouseout="this.style.borderColor='rgba(139,92,246,0.4)';this.style.transform='none'">
-            <div>
-              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-bottom:16px;">
-                <span style="background:linear-gradient(135deg,#7c3aed,#6d28d9); color:#fff; font-size:0.72rem; font-weight:800; padding:4px 10px; border-radius:99px; letter-spacing:0.04em; white-space:nowrap;">📊 地域・統計DB</span>
-                <span style="color:#c4b5fd; font-size:0.72rem; font-weight:700; background:rgba(255,255,255,0.08); padding:4px 8px; border-radius:99px; white-space:nowrap;">47都道府県 比較</span>
-              </div>
-              <h3 style="color:#fff; font-size:1.15rem; font-weight:700; margin:0 0 10px; font-family:'Noto Serif JP',serif; line-height:1.4;">教育・地域統計比較DB</h3>
-              <p style="color:rgba(248,250,252,0.8); font-size:0.84rem; line-height:1.7; margin:0 0 16px;">
-                文科省・国勢調査の確定値に基づく全国47都道府県の学齢人口、1校あたり生徒数、不登校率、最新人口動態の多角的な比較分析。
-              </p>
-              <div class="db-points" style="background:rgba(0,0,0,0.25); border-radius:12px; padding:13px; margin-bottom:18px; border:1px solid rgba(255,255,255,0.06);">
-                <div style="color:#c4b5fd; font-size:0.76rem; font-weight:700; margin-bottom:6px;">主な活用ポイント:</div>
-                <ul style="margin:0; padding-left:16px; color:rgba(255,255,255,0.85); font-size:0.76rem; line-height:1.65;">
-                  <li>文部科学省・国勢調査の確定公式統計</li>
-                  <li>学齢人口推移・1校あたり規模・不登校比率</li>
-                  <li>教育施策研究・学校経営の根拠データに直結</li>
-                </ul>
-              </div>
-            </div>
-            <a href="/tools/school-database/analytics/" style="display:flex; align-items:center; justify-content:center; gap:8px; background:linear-gradient(135deg,#8b5cf6,#6d28d9); color:#fff; font-weight:800; font-size:0.9rem; padding:12px; border-radius:12px; text-decoration:none; transition:opacity 0.2s;">
-              <span>地域・統計DBを開く</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-          </div>
-
-        </div>
-
-        <section class="home-museum-entry" aria-label="博物館・美術館・動物園・庭園・工場見学 総合データベース" style="background:rgba(255,255,255,0.05); border:1px solid rgba(201,166,106,0.55); border-left:4px solid #c9a66a; border-radius:14px; padding:22px 24px; margin:0 0 22px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:18px; box-shadow:0 12px 32px rgba(0,0,0,0.28);">
-          <div style="flex:1 1 320px; min-width:0;">
-            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
-              <span style="background:linear-gradient(135deg,#c9a66a,#b48e49); color:#0c1b33; font-size:0.72rem; font-weight:800; padding:3px 10px; border-radius:99px; white-space:nowrap;">🏛️ 新設・総合DB</span>
-              <span style="color:#fde68a; font-size:0.72rem; font-weight:700; background:rgba(255,255,255,0.08); padding:3px 9px; border-radius:99px; white-space:nowrap;">関東1都6県 284施設（6カテゴリー）</span>
-            </div>
-            <h3 style="color:#fff; font-family:'Noto Serif JP',serif; font-size:clamp(1.12rem,2.1vw,1.45rem); line-height:1.45; margin:0 0 6px;">博物館・美術館・動物園・庭園・工場見学 総合データベース</h3>
-            <p style="color:rgba(248,250,252,0.85); font-size:0.86rem; line-height:1.75; margin:0;">
-              東京106・埼玉35・神奈川35・千葉35・茨城25・栃木24・群馬24の計284施設（フラワーパーク・イルミネーションパーク等含む）を、料金・割引・予約区分・利用シーン・関連教科で横断検索。学校の調べ学習から、大人・シニア世代・家族連れ・三世代のお出かけや生涯学習まで幅広く使えます。
-            </p>
-          </div>
-          <a href="/tools/museum-database/" style="display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; background:linear-gradient(135deg,#efd39a,#c9a66a); color:#0c1b33; font-weight:800; font-size:0.9rem; padding:12px 22px; border-radius:10px; text-decoration:none; white-space:nowrap;">
-            <span>博物館・美術館DBを開く</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </section>
-
-        <section class="home-culture-entry" aria-label="日本の伝統文化"><div><p>JAPANESE CULTURE</p><h3>和太鼓・箏曲 ― 日本から世界へ</h3><p>学校・大学の伝統文化活動、全国大会、海外公演を知る。</p></div><div class="home-culture-links"><a href="/tools/school-database/culture-guide/#wadaiko">学校の和太鼓</a><a href="/tools/school-database/culture-guide/#traditional-koto">学校の箏曲・邦楽</a><a href="/tools/university-database/music/#traditional-music">大学の伝統文化</a></div></section>
-        <section class="home-culture-entry home-sports-entry" aria-label="Ban.Tai SPORTS"><div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;flex:1 1 320px;min-width:0"><img src="/assets/images/books/sports-preview/series-logo-optimized.webp" alt="Ban.Tai SPORTS SERIES 公式ロゴ" width="1270" height="424" loading="lazy" style="width:168px;max-width:100%;height:auto;clip-path:inset(2px 0 0 0);border-radius:6px;flex:0 0 auto" decoding="async"><div style="min-width:0;flex:1 1 220px"><p>BAN.TAI SPORTS</p><h3>8競技の観戦ガイドと書籍シリーズ</h3><p>フェンシング・大相撲・駅伝・フィギュアスケート・バレー・バスケ・バドミントン・体操の見どころと記録を案内。</p></div></div><div class="home-culture-links"><a href="/sports/">スポーツサイトを見る</a><a href="/sports/gymnastics/">体操ガイド・キャラクター</a><a href="/books/#sports-preview">刊行ラインアップ</a></div></section>
-        <!-- Bottom Gateway Bar -->
-        <div class="db-discovery-feature" style="background:linear-gradient(115deg,#f7f3e8,#e6d2a5);border:1px solid #c7a465;border-radius:16px;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;">
-          <div style="flex:1 1 280px;min-width:0">
-            <p style="color:#725320;font-size:.75rem;font-weight:800;letter-spacing:.12em;margin:0 0 7px;">DISCOVER EDUCATION</p>
-            <h3 style="color:#142840;font-family:'Noto Serif JP',serif;font-size:clamp(1.3rem,2.5vw,1.85rem);line-height:1.5;margin:0 0 8px;">学びを探す。未来をひらく。</h3>
-            <p style="color:#35495b;font-size:.9rem;line-height:1.75;margin:0;">学校・大学選びや博物館・美術館探しから、部活動、全国大会、伝統文化、教育統計まで。知りたい情報を目的別に探せます。</p>
-          </div>
-          <a href="/databases/" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;color:#fff;background:#142840;padding:12px 24px;border-radius:8px;text-decoration:none;font-size:.95rem;font-weight:800;">教育情報DBを開く &rarr;</a>
-        </div>
-
-      </div>
-    </section>
-
-    
-
-    
-
-    <!-- ==================================================
-      PRODUCTS セクション (Refactored Unified Grid)
-    =================================================== -->
-    <section id="products" class="products-section-v2">
-      <div class="container">
-        <p class="home-chapter"><span class="home-chapter__no">04</span><span class="home-chapter__name">アプリ</span></p>
-        <div class="section-heading">
-          <div class="sub" style="margin-bottom:8px;">PRODUCTS</div>
-          <h2 style="font-family:'Noto Serif JP',serif; font-size:clamp(1.8rem,3vw,2.4rem);">公開中・準備中の教育支援アプリ</h2>
-          <p class="section-lead">現場の「困った」から生まれた、Windowsアプリとブラウザで使えるツールです。</p>
-        </div>
-
-    <section class="hero-desk" aria-label="校務アプリの画面とモニター案内">
-      <div class="hero-desk__inner">
-        <div class="hero-desk__text">
-          <span class="hero-desk__kicker">✏️ 先生のための校務アプリと教育データベース</span>
-          <h3>校務アプリを、画面で見る。</h3>
-          <p class="hero-desk__lead">教育経験40年の実務知から生まれた、<wbr><span class="nowrap">校務アプリ・本・データベース。</span></p>
-          <div class="hero-desk__actions">
-            <a class="hero-desk__btn hero-desk__btn--main" href="/products/">製品一覧を見る <span aria-hidden="true">→</span></a>
-            <a class="hero-desk__btn hero-desk__btn--sub" href="/monitor/">無料で試す</a>
-          </div>
-          <ul class="hero-desk__stats">
-            <li><b data-count="40">40</b>年の現場経験</li>
-            <li><a href="/tools/university-database/" style="color:inherit;text-decoration:none"><b data-count="272">272</b>大学を収録</a></li>
-            <li><a href="#books" style="color:inherit;text-decoration:none"><b data-count="3">3</b>冊の実務書</a></li>
-          </ul>
-        </div>
-        <div class="hero-desk__scene">
-          <div class="hero-desk__laptop" data-desk-slides>
-            <span class="hero-desk__tag" aria-live="polite">時数管理がひと目で</span>
-            <div class="hero-desk__screen">
-              <a class="hero-desk__slide is-active" href="/products/education-planning/" data-tag="時数管理がひと目で"><img src="/assets/images/education-hero.webp" width="1672" height="941" alt="小学校教育計画作成・運営システムの画面" loading="lazy" decoding="async"></a>
-              <a class="hero-desk__slide hero-desk__slide--whole" href="/products/education-planning/adjusted/" data-tag="調整授業時数の対照表" tabindex="-1" aria-hidden="true"><img src="/assets/images/education-planning-adjusted/adjusted-table.webp" width="1400" height="688" alt="調整授業時数対応版の授業時数対照表の画面" loading="lazy" decoding="async" fetchpriority="low"></a>
-              <a class="hero-desk__slide" href="/products/staff-paper/" data-tag="五線紙を自由に設計" tabindex="-1" aria-hidden="true"><img src="/assets/images/staff-paper-v13-card.jpg" width="1279" height="720" alt="楽譜・五線紙 作成メーカーの紹介画像" loading="lazy" decoding="async" fetchpriority="low"></a>
-              <a class="hero-desk__slide" href="/products/kanji-practice/" data-tag="その子に合うマス目で" tabindex="-1" aria-hidden="true"><img src="/assets/images/kanji-practice/card-thumbnail.png" width="1600" height="900" alt="漢字練習帳メーカーの紹介画像" loading="lazy" decoding="async" fetchpriority="low"></a>
-            </div>
-            <div class="hero-desk__dots" role="group" aria-label="表示する製品を選ぶ">
-              <button type="button" aria-label="教育計画システム" aria-pressed="true"></button>
-              <button type="button" aria-label="調整授業時数対応版" aria-pressed="false"></button>
-              <button type="button" aria-label="楽譜・五線紙 作成メーカー" aria-pressed="false"></button>
-              <button type="button" aria-label="漢字練習帳メーカー" aria-pressed="false"></button>
-            </div>
-          </div>
-          <a class="hero-desk__book hero-desk__book--1" href="/books/school-schedule-changes/"><img loading="lazy" decoding="async" fetchpriority="low" src="/assets/images/books/school-schedule-changes-cover.png" width="282" height="413" alt="書籍『学校の時間割が変わる。』の表紙"></a>
-          <a class="hero-desk__book hero-desk__book--2" href="/books/tannin-handbook/"><img loading="lazy" decoding="async" fetchpriority="low" src="/assets/images/books/tannin-handbook-cover.webp?v=20261224" width="900" height="1272" alt="書籍『担任の実務ハンドブック』の表紙"></a>
-          <a class="hero-desk__book hero-desk__book--3" href="/books/hogosha-bunrei/"><img loading="lazy" decoding="async" fetchpriority="low" src="/assets/images/books/hogosha-bunrei-cover.jpg?v=20261219" width="800" height="1200" alt="書籍『その一言、保護者にどう届く？』の表紙"></a>
-          <a class="hero-desk__note" href="/monitor/">無料モニター版<br>公開中！<small>2027年3月31日まで</small></a>
-        </div>
-      </div>
-    </section>
-
-        <div class="products-grid-v2">
-          <!-- Product 1 -->
-          <article class="product-card-v2" data-href="/products/education-planning/" tabindex="0" role="link" aria-label="小学校教育計画運営システムの詳細を見る">
-            <div class="card-image-box">
-              <img src="/assets/images/education-hero.webp" alt="小学校教育計画運営システム" class="card-img" loading="lazy" decoding="async" width="1672" height="941">
-            </div>
-            <div class="product-card-body-v2">
-              <div class="product-card-header-meta">
-                <span class="badge-recommend">主力製品</span>
-                <span class="badge-status">無料モニター版あり</span>
-              </div>
-              <h3>小学校教育計画運営システム</h3>
-              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">教務担当</span><span class="user-tag">小学校教員</span></div>
-              <p>年間計画・週案・時数管理を一元化。長年教務を担ってきた経験から、ひとつの流れへ整理しました。</p>
-              <div class="product-actions">
-                <a class="btn btn-secondary" href="/products/education-planning/">詳しく見る</a>
-                <a class="btn btn-primary" href="/monitor/">無料モニター版を見る</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Free: Banner Studio -->
-          <article class="product-card-v2" data-href="/products/banner-studio/" tabindex="0" role="link" aria-label="Ban.Tai バナースタジオの詳細を見る">
-            <div class="card-image-box">
-              <img src="/assets/images/banner-studio-screenshot.jpg" alt="Ban.Tai バナースタジオ" class="card-img" loading="lazy" decoding="async">
-            </div>
-            <div class="product-card-body-v2">
-              <div class="product-card-header-meta">
-                <span class="badge-status">無料ソフト</span>
-              </div>
-              <h3>Ban.Tai バナースタジオ v3.0.0</h3>
-              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">学校HP担当</span><span class="user-tag">note・ブログ</span></div>
-              <p>学校HPやnoteの見出し画像を、サイズ確認と安全領域ガイドを見ながらその場で作れます。</p>
-              <div class="product-actions">
-                <a class="btn btn-secondary" href="/products/banner-studio/">詳しく見る</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Free: Class Roster Maker -->
-          <article class="product-card-v2" data-href="/products/class-roster/" tabindex="0" role="link" aria-label="学級名簿メーカーの詳細を見る">
-            <div class="card-image-box">
-              <img src="/assets/images/class-roster-maker-thumbnail.svg" alt="学級名簿メーカー" class="card-img" loading="lazy" decoding="async">
-            </div>
-            <div class="product-card-body-v2">
-              <div class="product-card-header-meta">
-                <span class="badge-status">無料ソフト</span>
-              </div>
-              <h3>学級名簿メーカー</h3>
-              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">学級担任</span></div>
-              <p>出席番号順・五十音順・誕生日順の学級名簿を、選ぶだけですぐ用意できます。</p>
-              <div class="product-actions">
-                <a class="btn btn-secondary" href="/products/class-roster/">詳しく見る</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 2 -->
-          <article class="product-card-v2" data-href="/products/first-staff-paper/" tabindex="0" role="link" aria-label="Ban.Tai はじめての五線紙メーカーの詳細を見る">
-            <div class="card-image-box">
-              <img src="/assets/images/first-staff-paper-card.jpg" alt="Ban.Tai はじめての五線紙メーカー" class="card-img" loading="lazy" decoding="async">
-            </div>
-            <div class="product-card-body-v2">
-              <div class="product-card-header-meta">
-                <span class="badge-recommend">おすすめ</span>
-                <span class="badge-status">10日間無料体験</span>
-              </div>
-              <h3>Ban.Tai はじめての五線紙メーカー</h3>
-              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">幼児・児童</span><span class="user-tag">保護者・音楽教室</span></div>
-              <p>初めて楽譜に触れる子どものために、なぞり書きと五線の幅を自由に調整。ピッタリの一枚を印刷できます。</p>
-              <div class="product-actions">
-                <a class="btn btn-secondary" href="/products/first-staff-paper/">詳しく見る</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 3 -->
-          <article class="product-card-v2" data-href="/products/staff-paper/" tabindex="0" role="link" aria-label="楽譜・五線紙 作成メーカーの詳細を見る">
-            <div class="card-image-box">
-              <img src="/assets/images/staff-paper-v13-card.jpg" alt="楽譜・五線紙 作成メーカー" class="card-img" loading="lazy" decoding="async" width="1279" height="720">
-            </div>
-            <div class="product-card-body-v2">
-              <div class="product-card-header-meta">
-                <span class="badge-status">一時休止中</span>
-              </div>
-              <h3>楽譜・五線紙 作成メーカー</h3>
-              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">音楽教員</span><span class="user-tag">一般利用者</span></div>
-              <p>現在、通常版楽譜作成メーカーはバージョンアップ準備のため、一時的にご案内を休止しています。</p>
-              <div class="product-actions">
-                <a class="btn btn-secondary" href="/products/staff-paper/">詳しく見る</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 4 -->
-          <article class="product-card-v2" data-href="/products/kanji-practice/" tabindex="0" role="link" aria-label="漢字練習帳メーカーの詳細を見る">
-            <div class="card-image-box">
-              <img src="/assets/images/kanji-practice/card-thumbnail.png" alt="漢字練習帳メーカー" class="card-img" loading="lazy" decoding="async" width="1600" height="900">
-            </div>
-            <div class="product-card-body-v2">
-              <div class="product-card-header-meta">
-                <span class="badge-status">10日間無料体験</span>
-              </div>
-              <h3>漢字練習帳メーカー</h3>
-              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">小学校教員</span><span class="user-tag">保護者</span></div>
-              <p>マス目1〜50、余白、線の色と濃さまで調整して、その子に合う漢字プリントをすぐ印刷。家庭学習にも。</p>
-              <div class="product-actions">
-                <a class="btn btn-secondary" href="/products/kanji-practice/">詳しく見る</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 5 -->
-          <article class="product-card-v2" data-href="/products/houganshi/" tabindex="0" role="link" aria-label="方眼紙メーカーの詳細を見る">
-            <div class="card-image-box">
-              <img src="/assets/images/houganshi/card-thumbnail.png" alt="方眼紙メーカー" class="card-img" loading="lazy" decoding="async">
-            </div>
-            <div class="product-card-body-v2">
-              <div class="product-card-header-meta">
-                <span class="badge-status">10日間無料体験</span>
-              </div>
-              <h3>方眼紙メーカー</h3>
-              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">小学校教員</span><span class="user-tag">一般利用者</span></div>
-              <p>算数や理科、図工にも使える実寸方眼紙を、使いたいマス目サイズでその場ですぐ印刷できます。</p>
-              <div class="product-actions">
-                <a class="btn btn-secondary" href="/products/houganshi/">詳しく見る</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 6 -->
-          <article class="product-card-v2" data-href="/products/observation-card/" tabindex="0" role="link" aria-label="絵日記・観察カード作成メーカーの詳細を見る">
-            <div class="card-image-box">
-              <img src="/assets/images/observation-card/card-thumbnail.png" alt="絵日記・観察カード作成メーカー" class="card-img" loading="lazy" decoding="async">
-            </div>
-            <div class="product-card-body-v2">
-              <div class="product-card-header-meta">
-                <span class="badge-status">10日間無料体験</span>
-              </div>
-              <h3>絵日記・観察カード作成メーカー</h3>
-              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">生活科・理科</span><span class="user-tag">教員</span></div>
-              <p>絵の広さとマス目・横罫線・縦罫線を組み合わせて、絵日記や観察カードをすぐ印刷。A4から四つ切まで対応。</p>
-              <div class="product-actions">
-                <a class="btn btn-secondary" href="/products/observation-card/">詳しく見る</a>
-                <a class="btn btn-primary" href="/downloads/trials/bantai_observation_card_trial_v1.3.0.zip" download>試用版DL</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 7 -->
-          <article class="product-card-v2" data-href="/products/resume-generator/" tabindex="0" role="link" aria-label="スマート履歴書ジェネレーターの詳細を見る">
-            <div class="card-image-box">
-              <img src="/assets/images/resume-generator/booth-1-main.webp" alt="スマート履歴書ジェネレーター" class="card-img" loading="lazy" decoding="async">
-            </div>
-            <div class="product-card-body-v2">
-              <div class="product-card-header-meta">
-                <span class="badge-status">10日間無料体験</span>
-              </div>
-              <h3>スマート履歴書ジェネレーター</h3>
-              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">一般利用者</span></div>
-              <p>厚生労働省様式の履歴書と、職務経歴書・送付状をまとめて作成。表裏PDFやA3見開きPDFで仕上げられます。</p>
-              <div class="product-actions">
-                <a class="btn btn-secondary" href="/products/resume-generator/">詳しく見る</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 8 -->
-          <article class="product-card-v2" data-href="/products/text-overlay/" tabindex="0" role="link" aria-label="画像文字入れくんの詳細を見る">
-            <div class="card-image-box">
-              <img src="/assets/images/text-tool-features-light.jpg" alt="画像文字入れくん" class="card-img" loading="lazy" decoding="async">
-            </div>
-            <div class="product-card-body-v2">
-              <div class="product-card-header-meta">
-                <span class="badge-status">10日間無料体験</span>
-              </div>
-              <h3>画像文字入れくん</h3>
-              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">小学校教員</span><span class="user-tag">一般利用者</span></div>
-              <p>学級だよりや掲示物、学校HP用の画像に、迷わず文字を入れて美しく仕上げられます。</p>
-              <div class="product-actions">
-                <a class="btn btn-secondary" href="/products/text-overlay/">詳しく見る</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 9 -->
-          <article class="product-card-v2" data-href="/products/id-photo/" tabindex="0" role="link" aria-label="証明写真メーカーの詳細を見る">
-            <div class="card-image-box">
-              <img src="/assets/images/id-photo/id-photo-hero-pc-workflow.webp" alt="証明写真メーカー" class="card-img" loading="lazy" decoding="async">
-            </div>
-            <div class="product-card-body-v2">
-              <div class="product-card-header-meta">
-                <span class="badge-status">販売中</span>
-              </div>
-              <h3>証明写真メーカー</h3>
-              <div class="target-users-row" style="margin-bottom:10px;"><span class="user-tag">一般利用者</span></div>
-              <p>自宅で規格に合わせて背景調整からサイズ切り出し、印刷レイアウトまで手軽に整えられます。</p>
-              <div class="product-actions">
-                <a class="btn btn-secondary" href="/products/id-photo/">詳しく見る</a>
-                <a class="btn btn-primary" href="https://bantai3.booth.pm/items/8467855" target="_blank" rel="noopener noreferrer">BOOTHで購入</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================================================
-      BOOKS (書籍)
-    =================================================== -->
-    <section id="book-spotlight" class="book-spotlight" aria-labelledby="book-spotlight-title">
-      <div class="container">
-        <div class="bs-head">
-          <span class="bs-kicker">いま注目の3冊</span>
-          <h2 id="book-spotlight-title">お正月のスポーツを、もっと面白く。</h2>
-          <p class="bs-lead">箱根駅伝、大相撲初場所、フィギュアスケート。図解と記録で観戦が深まる、Ban.Tai SPORTS SERIESです。</p>
-        </div>
-        <div class="bs-grid">
-          <article class="bs-card bs-card--main">
-            <span class="bs-rank">いちばんのおすすめ　No.1</span>
-            <img src="/assets/images/books/ekiden-202612/cover.webp" alt="『駅伝完全ガイド』の表紙" width="1024" height="1536" loading="lazy" decoding="async">
-            <div>
-              <span class="bs-tag">Ban.Tai SPORTS SERIES　VOL.03</span>
-              <h3>駅伝完全ガイド</h3>
-              <p class="bs-hook">正月の箱根、どこで仕掛ける？</p>
-              <p class="bs-desc">2027年1月2日・3日、第103回箱根駅伝。山を登る5区と、駆け下りる6区。監督はなぜ、この選手にこの区間を託したのか。往復217.1km、全10区間の起伏と作戦を図解でたどります。</p>
-              <p class="bs-price">Kindle版　1,480円</p>
-              <div class="bs-actions">
-                <a class="bs-buy" href="https://www.amazon.co.jp/dp/B0HVXLYC37" target="_blank" rel="noopener noreferrer">AmazonでKindle版を買う ↗</a>
-                <a class="bs-more" href="/sports/ekiden/">本文図版と見どころを見る →</a>
-              </div>
-            </div>
-          </article>
-          <div class="bs-side">
-            <article class="bs-card">
-              <span class="bs-rank">No.2</span>
-              <img src="/assets/images/books/sumo-202701/cover.webp" alt="『大相撲大全』の表紙" width="640" height="960" loading="lazy" decoding="async">
-              <div>
-                <span class="bs-tag">VOL.02　2027年1月1日発売・予約受付中</span>
-                <h3>大相撲大全</h3>
-                <p class="bs-hook">同じ「押し出し」。勝負が決まったのは、どの一歩？</p>
-                <p class="bs-price">Kindle版　1,480円</p>
-                <div class="bs-actions">
-                  <a class="bs-buy" href="https://www.amazon.co.jp/dp/B0HX1QZFCH" target="_blank" rel="noopener noreferrer">予約する ↗</a>
-                  <a class="bs-more" href="/books/#sumo-guide">試し読み →</a>
-                </div>
-              </div>
-            </article>
-            <article class="bs-card">
-              <span class="bs-rank">No.3</span>
-              <img src="/assets/images/books/figure-skating-cover.webp" alt="『フィギュアスケート完全ガイド』の表紙" width="800" height="1280" loading="lazy" decoding="async">
-              <div>
-                <span class="bs-tag">VOL.06</span>
-                <h3>フィギュアスケート完全ガイド</h3>
-                <p class="bs-hook">同じジャンプでも、なぜ点差がつくのでしょうか。</p>
-                <p class="bs-price">Kindle版　1,480円</p>
-                <div class="bs-actions">
-                  <a class="bs-buy" href="https://www.amazon.co.jp/dp/B0HVWVLB7R" target="_blank" rel="noopener noreferrer">Kindle版を買う ↗</a>
-                  <a class="bs-more" href="/books/#figure-skating-guide">紹介を見る →</a>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="books" class="section" style="background:#f7f3ea; padding:72px 0;">
-      <div class="container home-books-head">
-        <p class="home-chapter"><span class="home-chapter__no">05</span><span class="home-chapter__name">本</span></p>
-        <h2>磐田井の本</h2>
-        <p>教育現場の実務書から、スポーツ観戦を楽しむガイドまで。</p>
-<span id="ekiden-guide" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(18px,4vw,46px);max-width:1060px;margin:28px auto;padding:clamp(18px,4vw,46px);background:linear-gradient(125deg,#081932,#123964);border-radius:18px;box-sizing:border-box;text-align:left;color:white;line-height:1.8;scroll-margin-top:95px"><img src="/assets/images/books/ekiden-202612/cover.webp" alt="赤いたすきを次の走者へ渡す『駅伝完全ガイド』正式表紙" width="1024" height="1536" loading="lazy" style="width:min(225px,80%);height:auto;margin:0;box-shadow:0 12px 26px #0006" decoding="async"><span style="flex:1 1 400px;min-width:0;color:white;font-size:16px"><strong style="display:block;color:#ffda79;font-size:17px">書籍紹介</strong><span style="color:#c7e1ff;font-size:13px">Ban.Tai SPORTS SERIES　VOL.03</span><strong style="display:block;color:white;font-size:clamp(26px,4vw,40px);line-height:1.4;margin:6px 0">駅伝完全ガイド</strong><span style="color:#e1edff">磐 田井 著　｜　Kindle版</span><strong style="display:block;color:white;font-size:20px;margin:16px 0 6px">正月の箱根、どこで仕掛ける？</strong>2027年1月2日・3日、第103回箱根駅伝。山を登る5区と、駆け下りる6区。監督はなぜ、この選手にこの区間を託したのか。往復217.1km、全10区間の起伏と作戦を図解でたどります。<a href="/sports/ekiden/#books" style="display:block;width:fit-content;margin-top:18px;padding:10px 18px;border-radius:7px;color:#091e3b;background:#ffda79;font-weight:bold;text-decoration:none">本文図版と見どころを見る →</a><a href="https://www.amazon.co.jp/dp/B0HVXLYC37" target="_blank" rel="noopener noreferrer" data-book-name="駅伝完全ガイド" style="display:block;width:fit-content;margin-top:10px;color:white;text-decoration:underline">AmazonでKindle版を購入する（1,480円） ↗</a></span></span>
-      </div>
-      <div class="container" style="display:flex; flex-wrap:wrap; gap:40px; align-items:center; justify-content:center; margin-bottom:56px; padding-bottom:48px; border-bottom:1px solid rgba(8,33,54,0.12);">
-        <a href="/books/tannin-handbook/" style="flex:0 0 auto;">
-          <img src="/assets/images/books/tannin-handbook-cover.webp?v=20261224" alt="書籍 小学校学級経営『担任の実務ハンドブック〔改訂版〕』の表紙" loading="lazy" style="width:230px; max-width:60vw; height:auto; border-radius:6px; box-shadow:0 12px 32px rgba(8,33,54,.22);" width="900" height="1272" decoding="async">
-        </a>
-        <div style="flex:1 1 320px; max-width:560px;">
-          <div class="sub" style="letter-spacing:.1em; color:#c93714; font-weight:700;">BOOKS　改訂版　Kindle版 発売／ペーパーバック 12月27日発売</div>
-          <h2 style="font-family:'Noto Serif JP',serif; font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.4; margin:8px 0 10px;">小学校学級経営『担任の実務ハンドブック〔改訂版〕』</h2>
-          <p style="font-weight:700; color:#082136; margin:0 0 12px;">日々の声かけ・記録・家庭連携を忘れないための実務備忘録</p>
-          <p style="margin:0 0 20px;">「ちゃんとしなきゃ」を手放して、子どもとともに創る。提出箱の前で列が止まったら、声かけを増やす前に置き場所を一つ変えてみる。子どもの姿から明日の手立てを考える視点で、学級開きから1〜6年の年間経営、学級の立て直しまでを全6章に組み直しました。巻末にはQ&amp;A30問と記入様式12種を収めています。</p>
-          <div class="actions" style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a class="btn btn-primary" href="/books/tannin-handbook/">本の紹介・目次を見る</a>
-            <a class="btn btn-secondary" href="https://www.amazon.co.jp/dp/B0H95MJHBM" target="_blank" rel="noopener noreferrer">AmazonでKindle版を見る</a>
-          </div>
-        </div>
-      </div>
-      <div class="container" style="display:flex; flex-wrap:wrap; gap:40px; align-items:center; justify-content:center; margin-bottom:56px; padding-bottom:48px; border-bottom:1px solid rgba(8,33,54,0.12);">
-        <a href="/books/meiwanai-github/" style="flex:0 0 auto;">
-          <img src="/assets/images/books/meiwanai-github-cover.webp" alt="書籍『迷わないGitHub』の表紙" loading="lazy" style="width:220px; max-width:60vw; height:auto; border-radius:6px; box-shadow:0 12px 32px rgba(8,33,54,.25);" width="900" height="1276" decoding="async">
-        </a>
-        <div style="flex:1 1 320px; max-width:560px;">
-          <div class="sub" style="letter-spacing:.1em; color:#13305a; font-weight:700;">BOOKS　新刊　ペーパーバック・Kindle版 発売中</div>
-          <h2 style="font-family:'Noto Serif JP',serif; font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.4; margin:8px 0 10px;">迷わないGitHub</h2>
-          <p style="font-weight:700; color:#082136; margin:0 0 12px;">英語と専門用語の壁を越える、初心者のための実践ガイド</p>
-          <p style="margin:0 0 20px;">見出しの色を直しただけなのに、説明の一文が消えていた。そんなとき、直す前と後を並べて確かめられるのがGitHubです。英語ばかりの画面を、日本語の説明と実際の画面、図解で一つずつ。自分のページを作って公開するところまで、案内役のギットくんと進みます。AIに直してもらったファイルを、自分の目で確かめたい人にも。</p>
-          <div class="actions" style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a class="btn btn-primary" href="/books/meiwanai-github/">本の紹介・試し読み</a>
-            <a class="btn btn-secondary" href="https://www.amazon.co.jp/dp/B0HX9ZSC2L" target="_blank" rel="noopener noreferrer">Amazonでペーパーバックを見る</a>
-            <a class="btn btn-secondary" href="https://www.amazon.co.jp/dp/B0HXB3919S" target="_blank" rel="noopener noreferrer">AmazonでKindle版を見る</a>
-          </div>
-        </div>
-      </div>
-      <div class="container" style="display:flex; flex-wrap:wrap; gap:40px; align-items:center; justify-content:center;">
-        <a href="/books/hogosha-bunrei/" style="flex:0 0 auto;">
-          <img src="/assets/images/books/hogosha-bunrei-cover.jpg?v=20261219" alt="書籍『その一言、保護者にどう届く？』の表紙" loading="lazy" style="width:220px; max-width:60vw; height:auto; border-radius:6px; box-shadow:0 10px 30px rgba(0,0,0,.18);" width="800" height="1200" decoding="async">
-        </a>
-        <div style="flex:1 1 320px; max-width:560px;">
-          <div class="sub" style="letter-spacing:.1em; color:var(--warm-gold-500, #b8903a); font-weight:700;">BOOKS　発売中（Kindle版）</div>
-          <h2 style="font-family:'Noto Serif JP',serif; font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.4; margin:8px 0 12px;">その一言、保護者にどう届く？</h2>
-          <p style="font-weight:600; margin:0 0 12px;">連絡帳・電話・面談で迷ったときの 121場面の文例集</p>
-          <p style="margin:0 0 20px;">連絡帳・電話・面談で迷ったときの121場面を、本文76場面と付録45場面に分けて収録。安全や組織対応を優先すべき場面も扱い、言葉を直す理由を具体的に解説します。読者特典は改訂原稿との整合を順次確認しています。</p>
-          <div class="actions" style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a class="btn btn-primary" href="https://www.amazon.co.jp/dp/B0HLQCX3GJ" target="_blank" rel="noopener noreferrer">Kindle版をAmazonで見る</a>
-            <a class="btn btn-secondary" href="/books/hogosha-bunrei/">本の紹介を見る</a>
-            <a class="btn btn-secondary" href="/books/hogosha-bunrei/tokuten/">読者特典のダウンロード</a>
-          </div>
-        </div>
-      </div>
-      <div class="container" style="display:flex; flex-wrap:wrap; gap:40px; align-items:center; justify-content:center; margin-top:56px;">
-        <a href="/books/school-schedule-changes/" style="flex:0 0 auto;">
-          <img src="/assets/images/books/school-schedule-changes-cover.png" alt="書籍『学校の時間割が変わる。』の表紙" loading="lazy" style="width:220px; max-width:60vw; height:auto; border-radius:6px; box-shadow:0 10px 30px rgba(0,0,0,.18);" width="282" height="413" decoding="async">
-        </a>
-        <div style="flex:1 1 320px; max-width:560px;">
-          <div class="sub" style="letter-spacing:.1em; color:var(--warm-gold-500, #b8903a); font-weight:700;">BOOKS　発売中（Kindle版）</div>
-          <h2 style="font-family:'Noto Serif JP',serif; font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.4; margin:8px 0 12px;">学校の時間割が変わる。</h2>
-          <p style="font-weight:600; margin:0 0 12px;">調整授業時数を現場でどう理解し、どう準備するか</p>
-          <p style="margin:0 0 20px;">調整授業時数制度を「知る」だけでなく、学校で「実際に動かす」ところまで。制度を年間計画・時間割・週案・実績へ落とし込む実務を、教育現場40年の経験から具体的に整理した本です。</p>
-          <div class="actions" style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a class="btn btn-primary" href="https://www.amazon.co.jp/dp/B0HY1VPSGN" target="_blank" rel="noopener noreferrer">Amazonで購入する</a>
-            <a class="btn btn-secondary" href="/books/school-schedule-changes/">本の紹介を見る</a>
-          </div>
-        </div>
-      </div>
-      <div class="container" style="display:flex; flex-wrap:wrap; gap:40px; align-items:center; justify-content:center; margin-top:56px; padding-top:48px; border-top:1px solid rgba(8,33,54,0.12);">
-        <a href="/books/#gymnastics-guide" style="flex:0 0 auto;">
-          <img src="/assets/images/books/gymnastics-guide-cover.webp" alt="書籍『体操大全&amp;観戦ガイド』の表紙" loading="lazy" style="width:220px; max-width:60vw; height:auto; border-radius:6px; box-shadow:0 10px 30px rgba(0,0,0,.18);" decoding="async">
-        </a>
-        <div style="flex:1 1 320px; max-width:560px;">
-          <div class="sub" style="letter-spacing:.1em; color:var(--warm-gold-500, #b8903a); font-weight:700;">Ban.Tai SPORTS SERIES 08　発売中（Kindle版）</div>
-          <h2 style="font-family:'Noto Serif JP',serif; font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.4; margin:8px 0 12px;">体操大全&amp;観戦ガイド</h2>
-          <p style="font-weight:600; margin:0 0 12px;">2025-2028新採点規則対応・観戦決定版</p>
-          <p style="margin:0 0 20px;">難度と出来栄えの違い、着地の加点、男女10種目の代表技を図解でわかりやすく整理。公式採点表の見方から五輪・世界選手権などの記録、観戦中に引ける用語辞典まで収録しています。</p>
-          <div class="actions" style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a class="btn btn-primary" href="https://www.amazon.co.jp/dp/B0HVBWG8FM" target="_blank" rel="noopener noreferrer">AmazonでKindle版を見る</a>
-            <a class="btn btn-secondary" href="/books/#gymnastics-guide">書籍シリーズを見る</a>
-            <a class="btn btn-secondary" href="/sports/gymnastics/">無料の体操観戦ガイド</a>
-            <a class="btn btn-secondary" href="/sports/">Ban.Tai SPORTS へ</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 無料ツール＆学級名簿メーカー -->
-    
-
-    <!-- 学級名簿メーカー & 学級座席デザイナー -->
-    
-
-    <!-- 教育計画システム 無料モニター・製品版案内 -->
-    <section class="section home-monitor-section">
-      <div class="container monitor-panel" style="max-width:800px; margin:0 auto; padding:48px 36px; text-align:center; background:linear-gradient(135deg,#071326 0%,#0f172a 100%); border-radius:24px; border:1px solid rgba(245,158,11,0.3);">
-        <div class="hero-kicker-pill" style="margin-bottom:16px;">MONITOR & PRODUCT</div>
-        <h2 style="color:#fff; margin-bottom:20px; font-family:'Noto Serif JP',serif;">無料モニター版をVectorで公開中</h2>
-        <p style="margin-bottom:30px; color:rgba(248,250,252,0.92); line-height:1.8;">
-          「小学校教育計画運営システム」（教務用・週案用の2本）を無料でお試しいただけます。<br>
-          モニター版は登録・シリアル入力不要で、2027年3月31日まで利用できます。
-        </p>
-        <p class="vector-note" style="margin:-14px auto 26px; max-width:620px; padding:10px 16px; border-radius:10px; background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.16); color:rgba(248,250,252,0.85); font-size:0.88rem; line-height:1.7; text-align:left;"><strong style="color:#fde68a;">Vectorとは？</strong> Vector（ベクター）は、Windows用のソフトを数多く集めた、日本で古くから続くソフト配布サイトです。会員登録なしでダウンロードできます。</p>
-        <div class="actions" style="justify-content:center;">
-          <a class="btn-hero-primary" href="https://www.vector.co.jp/soft/winnt/edu/se528971.html" target="_blank" rel="noopener noreferrer">教務支援モニターをVectorで入手</a>
-          <a class="btn-hero-primary" href="https://www.vector.co.jp/soft/winnt/edu/se528974.html" target="_blank" rel="noopener noreferrer">週案モニターをVectorで入手</a>
-          <a class="btn-hero-secondary" href="/products/education-planning/">製品版・詳しい案内を見る</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================================================
-      About Us (Ban.Tai Education Design について)
-    =================================================== -->
-    <section id="about" class="about-us-section">
-      <div class="container">
-        <p class="home-chapter"><span class="home-chapter__no">06</span><span class="home-chapter__name">私たちについて</span></p>
-        <div class="about-us-grid">
-          <div class="about-us-copy">
-            <span class="section-kicker-gold" style="color:var(--gold2); border-color:rgba(237,217,150,0.3); background:rgba(237,217,150,0.1);">ABOUT US</span>
-            <h2>Ban.Tai Education Design について</h2>
-            <p>
-              私たちは、学校現場の先生方が直面する「教材作成・事務負担の増大」という課題に対し、実践的で高品質なデジタルソリューションを提供する教育支援専門チームです。
-            </p>
-            <p>
-              「先生の教材作成の手間をゼロに」「子どもたちの主体的・対話的で深い学びをサポート」を二大ミッションに掲げ、現場のリアルな声を反映したツール開発と情報発信を行っています。
-            </p>
-            <div class="value-box">
-              <h4>私たちの提供価値とこだわり</h4>
-              <ul>
-                <li><strong>端末内処理を重視：</strong> 学校業務データはできるだけ利用者のPC内で扱い、外部通信が必要な場面は製品ごとに明示します。</li>
-                <li><strong>無料ツールと製品版を分かりやすく：</strong> 登録不要で使える無料ツール、無料体験・モニター版、買い切り製品版を用途に応じて提供します。</li>
-                <li><strong>高品質・現場目線：</strong> 五線紙作成、年間指導計画整理、学級名簿作成など痒い所に手が届く設計。</li>
-              </ul>
-            </div>
-          </div>
-          <div class="about-us-info">
-            <h3 style="font-family:'Noto Serif JP',serif; color:#fff; margin-bottom:16px;">団体概要</h3>
-            <table class="about-table">
-              <tbody>
-                <tr>
-                  <th>団体名</th>
-                  <td>Ban.Tai Education Design (バンタイ エデュケーション デザイン)</td>
-                </tr>
-                <tr>
-                  <th>活動目的</th>
-                  <td>教育関係者の業務効率化支援、デジタル教材・校務支援ツールの開発および普及</td>
-                </tr>
-                <tr>
-                  <th>主要製品</th>
-                  <td>Ban.Tai バナースタジオ, 学級名簿メーカー, ファースト五線紙メーカー, 証明写真メーカー 他</td>
-                </tr>
-                <tr>
-                  <th>セキュリティ</th>
-                  <td>完全ローカル/ブラウザ内処理原則、個人情報非保持ポリシー徹底</td>
-                </tr>
-                <tr>
-                  <th>お問い合わせ</th>
-                  <td>ban.tai3educationdesign@gmail.com</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================================================
-      FAQ (よくある質問)
-    =================================================== -->
-    <section id="faq" class="faq-section">
-      <div class="container">
-        <p class="home-chapter"><span class="home-chapter__no">07</span><span class="home-chapter__name">よくある質問</span></p>
-        <div class="section-header-column">
-          <span class="section-kicker-gold">FAQ</span>
-          <h2 class="section-title-column">よくある質問</h2>
-        </div>
+    <div class="container front-help" id="faq">
+      <details><summary>よくある質問</summary>
         <div class="faq-list">
-          <details class="faq-item" open>
+          <details class="faq-item">
             <summary class="faq-summary">教材やツールは無料で使えますか？</summary>
             <div class="faq-answer">
               製品によって異なります。登録不要で使える無料ツール、無料体験・無料モニター版、買い切りの製品版があります。教育計画システムの無料モニター版はVectorからダウンロードでき、2027年3月31日まで利用できます。
@@ -1135,22 +295,8 @@
             </div>
           </details>
         </div>
-      </div>
-    </section>
-
-    <!-- ==================================================
-      Contact (お問い合わせ・フィードバック)
-    =================================================== -->
-    <section id="contact" class="contact-section">
-      <div class="container">
-        <div class="contact-card">
-          <div class="section-header-column" style="margin-bottom:24px;">
-            <span class="section-kicker-gold">CONTACT & FEEDBACK</span>
-            <h2 class="section-title-column">お問い合わせ・フィードバック</h2>
-            <p style="color:var(--muted); font-size:0.95rem; margin-top:8px;">
-              ツールの不具合報告、新しい教材・機能のリクエスト、取材や連携のご相談など、お気軽にお寄せください。
-            </p>
-          </div>
+      </details>
+      <div id="contact">
           <details class="contact-details">
           <summary class="btn btn-primary contact-details-open">お問い合わせフォームを開く</summary>
           <form id="contact-form" class="contact-form" novalidate>
@@ -1196,15 +342,14 @@
             <button type="button" id="contact-copy-body" class="btn btn-light">本文をコピー</button>
           </div>
           </details>
-        </div>
       </div>
-    </section>
+    </div>
   </main>
 
   <footer class="footer">
     <div class="container footer-grid">
       <div>
-        <h2>Ban.Tai Education Design</h2>
+        <h2 id="about"><a href="/about/">Ban.Taiについて →</a></h2>
         <p>教育現場の実務を知る立場から、先生方の日常事務を少しでも軽くするためのアプリ開発を進めています。</p>
       </div>
       <div>
@@ -1216,8 +361,8 @@
   </footer>
   <script src="/assets/site.js?v=20261225-dbmenu"></script>
   <script src="/assets/js/contact-form.js" defer></script>
-  <script defer src="/assets/js/columns.js?v=schoolyard-outdoor-play-20261229"></script>
-<script src="/assets/js/home-hero-desk.js?v=20261217-visible" defer></script>
+  <script defer src="/assets/js/columns.js?v=compact-20261230"></script>
+
   <script src="/assets/js/external-links.js?v=20261130" defer></script>
 </body>
 </html>
