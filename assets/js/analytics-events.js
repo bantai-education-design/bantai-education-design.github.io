@@ -31,7 +31,7 @@
                     window.location.protocol === 'file:';
     let isExcluded = false;
     try {
-      isExcluded = localStorage.getItem('bantai_admin') === 'true';
+      isExcluded = localStorage.getItem('bantai_admin') === 'true' || localStorage.getItem('bantai_ga_disable') === 'true';
     } catch (e) {}
 
     return isLocal || isExcluded;
@@ -85,6 +85,42 @@
     }
   }
 
+  // 個別コラム用。一覧のモーダルは columns.js で計測する。
+  const article = window.location.pathname.match(/^\/columns\/([a-z0-9-]+)\/(?:index\.html)?$/i);
+  if (article) {
+    document.addEventListener('DOMContentLoaded', () => {
+      const main = document.querySelector('main');
+      if (!main) return;
+      // 旧モーダルと個別ページで同じ記事IDを使う。
+      const legacyIds = {
+        "print-gocco-ginza-itoya-20261219": "column-print-gocco-20261219",
+        "skating-dignity-international-governance-20261217": "column-skating-dignity-20261217",
+        "first-music-staff-method": "column-first-music-staff",
+        "roster-management-tips": "column-roster-management"
+      };
+      const column_id = legacyIds[article[1]] || 'column-' + article[1];
+      sendGA4Event('column_view', { column_id, column_title: document.title });
+      main.addEventListener('click', (event) => {
+        const link = event.target.closest('a[href]');
+        if (!link) return;
+        let target;
+        try { target = new URL(link.getAttribute('href'), window.location.href); }
+        catch { return; }
+        if (target.origin !== window.location.origin) return;
+        const path = target.pathname;
+        let action_type;
+        if (path === '/sports/ekiden/' && target.hash === '#books') action_type = 'book';
+        else if (path.startsWith('/books/')) action_type = 'book';
+        else if (path.startsWith('/products/')) action_type = 'product';
+        else if (/^\/columns\/[a-z0-9-]+\/$/i.test(path) && path !== '/columns/' + article[1] + '/') action_type = 'related_column';
+        else if (path.startsWith('/sports/')) action_type = 'sports';
+        else if (path.startsWith('/tools/') || path.startsWith('/databases/')) action_type = 'database';
+        else return;
+        sendGA4Event('column_next_action', { column_id, action_type, link_url: sanitizeUrl(link.href) });
+      });
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     const interactiveElements = document.querySelectorAll('a, button');
 
@@ -134,6 +170,8 @@
           sendKarteEvent('click_action', { item_name: `${bookName} - Amazon遷移` });
           sendGA4Event('amazon_click', {
             book_name: bookName,
+            source_type: window.location.pathname.startsWith('/tools/') ? 'database' :
+              article ? 'column' : window.location.pathname.startsWith('/sports/') ? 'sports' : 'other',
             link_url: cleanHref,
             page_path: window.location.pathname
           });
@@ -180,6 +218,7 @@
 
       // --- 4. 製品詳細ページへの遷移判定（画像・パネルリンク） ---
       else if (
+        element.hasAttribute('data-task-product') ||
         element.classList.contains('showcase-panel-link') ||
         element.classList.contains('category-card-media-link') ||
         element.classList.contains('feature-image-link') ||
