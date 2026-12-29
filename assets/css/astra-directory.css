@@ -34,3 +34,12 @@
   #bt-home .astra-book .astra-cover{height:47vw}
   #bt-home .astra-book .astra-cover img{max-width:100%;object-fit:contain}
 }
+
+/* Reserve only the actual logo width so the admin shortcut fits in Japanese. */
+@media(min-width:1180px){
+  .bt-header .bt-bar .brand{min-width:max-content;width:auto}
+  .bt-header .bt-bar .brand small{letter-spacing:.09em}
+}
+@media(min-width:1400px) and (max-width:1550px){
+  .bt-bar #global-menu .bt-link,.bt-bar .bt-more summary{padding-inline:9px;gap:5px}
+}

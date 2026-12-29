@@ -149,6 +149,13 @@ def sitemap_dates():
 def build():
     rows = []
     lastmod = sitemap_dates()
+    # Article keywords can be outside the text excerpt (e.g. a footer hashtag).
+    meta = ROOT / "data" / "columns.json"
+    tags = {}
+    if meta.is_file():
+        for item in json.loads(meta.read_text(encoding="utf-8")):
+            key = item.get("url") or "/columns/" + item.get("slug", "") + "/"
+            tags[key] = [t.strip() for t in item.get("tags", []) if isinstance(t, str) and t.strip()]
     for rel, path in pages():
         p = Extract()
         p.feed(path.read_text(encoding="utf-8", errors="ignore"))
@@ -162,13 +169,17 @@ def build():
         if date and not p.date:
             y, m, d = re.split(r"[./-]", date)
             date = f"{y}-{int(m):02d}-{int(d):02d}"
+        excerpt = text[:TEXT_LIMIT]
+        extra = " ".join(tag for tag in tags.get(url_of(rel), []) if tag not in excerpt)
+        if extra:
+            excerpt = (excerpt[:max(0, TEXT_LIMIT - len(extra) - 1)] + " " + extra).strip()[:TEXT_LIMIT]
         rows.append({
             "u": url_of(rel),
             "t": title,
             "d": squash(p.desc),
             "c": category(rel),
             "h": [h for h in (p.h1[1:] + p.heads) if h != title][:40],
-            "x": text[:TEXT_LIMIT],
+            "x": excerpt,
             "dt": date or lastmod.get(url_of(rel), ""),
         })
     urls = [r["u"] for r in rows]
