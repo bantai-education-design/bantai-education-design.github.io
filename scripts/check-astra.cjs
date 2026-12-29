@@ -178,6 +178,29 @@ fs.mkdirSync(dir,{recursive:true});
     console.log('checked long-reading controls',width);
    }catch(e){errors.push(['long-reading',width,e.message.slice(0,300)]);await screen('reading-issue-'+width)}
   }
+  for(const width of [360,1280]){
+    await page.setViewportSize({width,height:850});
+    for(const [path,id] of [['/sports/ekiden/hakone-2027/','book'],['/columns/national-assessment-cbt-2027/','family-explanation'],['/tools/university-database/ekiden/','race-reading']]){
+      await page.goto(origin+path+'#'+id,{waitUntil:'load'});
+      const heading=page.locator('#'+id);
+      await heading.waitFor();
+      if(id==='race-reading'){
+        const output=page.locator('#gap-demo output');
+        const input=page.locator('#gap-demo input').last();
+        for(const [value,expected] of [['12','33秒縮まりました。'],['50','5秒広がりました。'],['45','差は変わりません。'],['','0〜9999の整数を入力してください。'],['12','33秒縮まりました。']]){
+          await input.fill(value);
+          assert.equal(await output.textContent(),expected);
+        }
+      }
+      if(id==='family-explanation'){
+        assert.equal(await page.locator('a[data-task-product]').count(),1);
+        assert.equal(await page.locator('a[href="/books/tannin-handbook/#preview"]').count(),1);
+      }
+      await heading.evaluate(el=>el.scrollIntoView({behavior:'instant'}));
+      await screen('reader-'+id+'-'+width);
+      console.log('reader verified',path,width);
+    }
+  }
  }finally{await browser.close()}
  fs.writeFileSync(dir+'/results.json', JSON.stringify(errors,null,2));
  assert.deepEqual(errors,[]);

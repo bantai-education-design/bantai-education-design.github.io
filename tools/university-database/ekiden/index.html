@@ -104,7 +104,7 @@
     </ol>
   </section>
 
-  <section class="section ekiden-guide-entry" aria-labelledby="hakone-2027-title"><div class="container"><h2 id="hakone-2027-title">箱根駅伝2027｜観戦中に開きたい記録と区間ガイド</h2><p><a href="/sports/ekiden/hakone-2027/">箱根駅伝2027（第103回）観戦ガイド｜日程・出場校・全10区間の見どころ</a></p><p><a href="/sports/ekiden/hakone-2027/#legs">全10区間の距離と見どころ</a>　<a href="#race-reading">時間差の読み方を8区の図で見る</a></p><div style="display:flex;flex-wrap:wrap;gap:12px"><a href="./?tab=race&amp;series=hakone#finder">箱根駅伝の歴代大会成績</a><a href="./?tab=record#finder">歴代優勝校・優勝回数</a><a href="./?tab=basics#basics-guide">コース・区間・ルール</a><a href="https://www.hakone-ekiden.jp/" target="_blank" rel="noopener noreferrer">大会公式サイト：最新エントリー・開催要項</a></div><p><a href="/sports/ekiden/hakone-2027/#teams">応援する大学の区間エントリーを見る（12月29日発表）</a>。登録後の選手変更は、<a href="https://www.hakone-ekiden.jp/topics/">大会公式の最新情報</a>で確認できます。</p></div></section>
+  <section class="section ekiden-guide-entry" aria-labelledby="hakone-2027-title"><div class="container"><h2 id="hakone-2027-title">箱根駅伝2027｜観戦中に開きたい記録と区間ガイド</h2><p><a href="/sports/ekiden/hakone-2027/">箱根駅伝2027（第103回）観戦ガイド｜日程・出場校・全10区間の見どころ</a></p><p><a href="/sports/ekiden/hakone-2027/#legs">全10区間の距離と見どころ</a>　<a href="#race-reading">8区の図で見る・タイム差を計算する</a></p><div style="display:flex;flex-wrap:wrap;gap:12px"><a href="./?tab=race&amp;series=hakone#finder">箱根駅伝の歴代大会成績</a><a href="./?tab=record#finder">歴代優勝校・優勝回数</a><a href="./?tab=basics#basics-guide">コース・区間・ルール</a><a href="https://www.hakone-ekiden.jp/" target="_blank" rel="noopener noreferrer">大会公式サイト：最新エントリー・開催要項</a></div><p><a href="/sports/ekiden/hakone-2027/#teams">応援する大学の区間エントリーを見る（12月29日発表）</a>。登録後の選手変更は、<a href="https://www.hakone-ekiden.jp/topics/">大会公式の最新情報</a>で確認できます。</p></div></section>
   <section class="section ekiden-entry" aria-labelledby="ekiden-entry-title">
     <div class="entry-heading">
       <span class="section-kicker">男子・女子の大学駅伝</span>
@@ -211,7 +211,29 @@
   <div>
     <h3>8区、順位が変わらなくても差は縮まった？</h3>
     <p>例えば、応援する大学が平塚では前の大学と45秒差、戸塚では12秒差。両中継所で総合11位なら、順位を保ちながら10位に33秒迫ったことになります。</p>
-    <p>図を開いて、海沿いから遊行寺の坂までをたどってみましょう。どこで差が動いたか、中継映像と記録を重ねて見るのが楽しみになります。</p>
+    <div id="gap-demo" hidden>
+      <p>同じ2校の総合タイム差を秒で入力してください。途中で順位が入れ替わらない場合の比較です。</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px">
+        <label>平塚 <input type="number" min="0" max="9999" inputmode="numeric" value="45" style="width:5em;padding:7px;font-size:16px"> 秒</label>
+        <label>戸塚 <input type="number" min="0" max="9999" inputmode="numeric" value="12" style="width:5em;padding:7px;font-size:16px"> 秒</label>
+      </div>
+      <p><output aria-live="polite" style="font-weight:bold"></output></p>
+    </div>
+    <script>
+    (() => {
+      const demo = document.getElementById('gap-demo');
+      const fields = [...demo.querySelectorAll('input')];
+      function update() {
+        const [a,b] = fields.map(input => input.valueAsNumber);
+        const invalid = fields.some(input => !Number.isInteger(input.valueAsNumber) || !input.validity.valid);
+        demo.querySelector('output').textContent = invalid ? '0〜9999の整数を入力してください。'
+          : a === b ? '差は変わりません。' : a > b ? (a-b)+'秒縮まりました。' : (b-a)+'秒広がりました。';
+      }
+      demo.addEventListener('input', update);
+      update();
+      demo.hidden = false;
+    })();
+    </script>
     <a href="/sports/ekiden/#books" data-book-detail-link="ekiden-guide">『駅伝完全ガイド』の5区・8区の図版を見る</a><p><a href="https://www.amazon.co.jp/dp/B0HVXLYC37" target="_blank" rel="noopener noreferrer" data-book-name="駅伝完全ガイド">AmazonでKindle版を見る ↗</a></p>
   </div>
 </div>
