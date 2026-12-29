@@ -117,7 +117,7 @@
   // Load column data from /data/columns.json
   async function fetchColumns() {
     try {
-      const response = await fetch('/data/columns.json?v=hakone-2027-tsurumi-20261228');
+      const response = await fetch('/data/columns.json?v=20261230');
       if (!response.ok) throw new Error('Failed to fetch columns data');
       allColumns = await response.json();
       initTopNewsTicker();
@@ -153,7 +153,7 @@
       linkEl.style.transform = 'translateY(-4px)';
 
       setTimeout(() => {
-        linkEl.href = `/columns/?article=${article.id}`;
+        linkEl.href = article.url || `/columns/?article=${article.id}`;
         linkEl.setAttribute('onclick', `if(window.openColumnModal){event.preventDefault();window.openColumnModal('${article.id}');}`);
 
         const dateEl = linkEl.querySelector('.top-news-date');
@@ -598,8 +598,8 @@
     const item = allColumns.find(c => c.id === id);
     if (!item) return;
 
-    // Standalone articles have a URL but no modal body; open the full article page.
-    if (!item.content && item.url) {
+    // Prefer the canonical article, including for legacy entries with modal text.
+    if (item.url) {
       window.location.href = item.url;
       return;
     }
