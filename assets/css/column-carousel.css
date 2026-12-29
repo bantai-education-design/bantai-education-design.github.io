@@ -1,5 +1,8 @@
 /* トップページ：新着コラムのカードを横に流すスライド（assets/js/columns.js の initHomeCarousel が描画） */
 .column-carousel-section {
+  /* 画面に近づくまで中のカードを描かない（表示を速くする）。780px は描く前に空けておく高さ */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 780px;
   background: linear-gradient(180deg, #f7f3ea 0%, #fbfaf7 100%);
   padding: 48px 0 56px;
   border-bottom: 1px solid var(--line);
