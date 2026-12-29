@@ -38,6 +38,19 @@ fs.mkdirSync(dir,{recursive:true});
     await page.evaluate(()=>document.fonts.ready);
     if(['/','/books/','/tools/school-database/'].includes(path))await screen(slug+'-wide');
     const check=async(width)=>{
+      if(path==='/' && [390,1440].includes(width)){
+        await page.waitForLoadState('load');
+        await page.evaluate(async()=>{
+          for(const image of document.querySelectorAll('main img:not([data-clone] img)')){
+            if(!image.closest('.column-carousel-track')) image.loading='eager';
+          }
+          await Promise.all([...document.querySelectorAll('main img[loading=eager]')].map(img=>img.decode().catch(()=>{})));
+          await document.fonts.ready;
+        });
+        const size=await page.evaluate(()=>({width:innerWidth,height:document.documentElement.scrollHeight,sections:document.querySelectorAll('main section').length}));
+        console.log('HOME_METRICS',JSON.stringify(size));
+        await page.screenshot({path:dir+'/home-full-'+width+'.png',fullPage:true});
+      }
       const overflow=await page.evaluate(()=>[...document.querySelectorAll('.bt-bar,.bt-bar a,.bt-bar button,#bt-home a,#bt-home h1')].filter(el=>{
        const r=el.getBoundingClientRect();return r.width>0 && (r.left< -2 || r.right>innerWidth+2 || el.scrollWidth>el.clientWidth+3 && el.clientWidth>0)
       }).map(el=>el.textContent.trim().slice(0,32)));
