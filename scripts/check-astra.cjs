@@ -12,6 +12,18 @@ fs.mkdirSync(dir,{recursive:true});
   const page=await browser.newPage({locale:'ja-JP',reducedMotion:'no-preference'});
   page.setDefaultTimeout(5000);
   await page.route('**/*',route=>new URL(route.request().url()).origin===origin?route.continue():route.abort());
+  async function useJapaneseFont(){
+     const fontDir=process.env.NODE_PATH?.split(':')[0];
+     if(fontDir){
+       const family='noto-sans-jp';
+       const file=fontDir+'/@fontsource/'+family+'/files/'+family+'-japanese-400-normal.woff2';
+       if(fs.existsSync(file)){
+         const data=fs.readFileSync(file).toString('base64');
+         await page.addStyleTag({content:`@font-face{font-family:TestJP;src:url(data:font/woff2;base64,${data})}body,body *{font-family:TestJP,sans-serif!important}`});
+         await page.evaluate(()=>document.fonts.load('16px TestJP','日本語'));
+       }
+     }
+  }
   const screen=name=>page.screenshot({path:dir+'/'+name+'.png'});
   const nav=page.locator('#global-menu');
   const toggle=page.locator('.bt-bar .menu-toggle');
@@ -81,16 +93,7 @@ fs.mkdirSync(dir,{recursive:true});
     if(path==='/'){
      // The runner has no system Japanese fonts. Embed the installed test fonts
      // only on this page, keeping the public build and network isolation intact.
-     const fontDir=process.env.NODE_PATH?.split(':')[0];
-     if(fontDir){
-       const family='noto-sans-jp';
-       const file=fontDir+'/@fontsource/'+family+'/files/'+family+'-japanese-400-normal.woff2';
-       if(fs.existsSync(file)){
-         const data=fs.readFileSync(file).toString('base64');
-         await page.addStyleTag({content:`@font-face{font-family:TestJP;src:url(data:font/woff2;base64,${data})}body,body *{font-family:TestJP,sans-serif!important}`});
-         await page.evaluate(()=>document.fonts.load('16px TestJP','日本語'));
-       }
-     }
+     await useJapaneseFont();
      for(const width of [390,1440]){
        await page.setViewportSize({width,height:870});
        await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
@@ -182,6 +185,7 @@ fs.mkdirSync(dir,{recursive:true});
     await page.setViewportSize({width,height:850});
     for(const [path,id] of [['/sports/ekiden/hakone-2027/','book'],['/columns/national-assessment-cbt-2027/','family-explanation'],['/tools/university-database/ekiden/','race-reading']]){
       await page.goto(origin+path+'#'+id,{waitUntil:'load'});
+      await useJapaneseFont();
       const heading=page.locator('#'+id);
       await heading.waitFor();
       if(id==='race-reading'){
