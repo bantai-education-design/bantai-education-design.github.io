@@ -101,6 +101,7 @@ def main() -> int:
     results: list[tuple[str, bool, str]] = [check_json_and_sitemap()]
 
     commands = [
+        ("Reader links and publication dates", [sys.executable, "scripts/check_reader_pages.py"]),
         ("Static Internal Link Audit Tests", [sys.executable, "-m", "unittest", "discover", "-s", "scripts", "-p", "test_audit_sitemap_links.py", "-v"]),
         ("Static Internal Link Audit", [sys.executable, "scripts/audit_sitemap_links.py"]),
         ("Sitemap Auto-Registration Tests", [sys.executable, "-m", "unittest", "discover", "-s", "tests", "-p", "test_sitemap_auto.py", "-v"]),

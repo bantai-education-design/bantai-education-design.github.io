@@ -52,7 +52,7 @@ fs.mkdirSync(dir,{recursive:true});
         assert.equal(await page.locator('main a[href^="#"]').evaluateAll(links=>links.filter(a=>!document.getElementById(a.hash.slice(1))).length),0);
         const size=await page.evaluate(()=>({width:innerWidth,height:document.documentElement.scrollHeight,sections:document.querySelectorAll('main section').length}));
         console.log('HOME_METRICS',JSON.stringify(size));
-        await page.screenshot({path:dir+'/home-full-'+width+'.png',fullPage:true});
+
       }
       const overflow=await page.evaluate(()=>[...document.querySelectorAll('.bt-bar,.bt-bar a,.bt-bar button,#bt-home a,#bt-home h1')].filter(el=>{
        const r=el.getBoundingClientRect();return r.width>0 && (r.left< -2 || r.right>innerWidth+2 || el.scrollWidth>el.clientWidth+3 && el.clientWidth>0)
@@ -78,6 +78,26 @@ fs.mkdirSync(dir,{recursive:true});
       }
     }
     if(path==='/'){
+     // The runner has no system Japanese fonts. Embed the installed test fonts
+     // only on this page, keeping the public build and network isolation intact.
+     const fontDir=process.env.NODE_PATH?.split(':')[0];
+     if(fontDir){
+       const family='noto-sans-jp';
+       const file=fontDir+'/@fontsource/'+family+'/files/'+family+'-japanese-400-normal.woff2';
+       if(fs.existsSync(file)){
+         const data=fs.readFileSync(file).toString('base64');
+         await page.addStyleTag({content:`@font-face{font-family:TestJP;src:url(data:font/woff2;base64,${data})}body,body *{font-family:TestJP,sans-serif!important}`});
+         await page.evaluate(()=>document.fonts.load('16px TestJP','日本語'));
+       }
+     }
+     for(const width of [390,1440]){
+       await page.setViewportSize({width,height:870});
+       await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+       await page.evaluate(()=>document.fonts.ready);
+       await check(width);
+       console.log('HOME_REVIEW',width,await page.evaluate(()=>document.documentElement.scrollHeight));
+       await page.screenshot({path:dir+'/home-full-'+width+'.png',fullPage:true});
+     }
      await page.emulateMedia({reducedMotion:'reduce'});
      await page.waitForSelector('button.flight[data-mode=paused]',{state:'attached'});
      await page.emulateMedia({reducedMotion:'no-preference'});
