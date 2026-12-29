@@ -8,6 +8,7 @@ fs.mkdirSync(dir,{recursive:true});
  const browser=await chromium.launch({channel:'chrome'});
  const errors=[];
  try {
+  await require('./check-reader-clicks.cjs')(browser);
   const page=await browser.newPage({locale:'ja-JP',reducedMotion:'no-preference'});
   page.setDefaultTimeout(5000);
   await page.route('**/*',route=>new URL(route.request().url()).origin===origin?route.continue():route.abort());

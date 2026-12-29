@@ -85,6 +85,22 @@
     }
   }
 
+  // トップからの移動は一覧・書影・メニューも含め、行き先別に集計する。
+  // 詳細ページ専用イベントとは別の指標。両方の件数を足さない。
+  const isHome = ['/', '/index.html'].includes(window.location.pathname);
+  if (isHome) {
+    document.addEventListener('click', event => {
+      const link = event.target.closest('a[href]');
+      if (!link) return;
+      let url;
+      try { url = new URL(link.href); } catch { return; }
+      if (url.origin !== window.location.origin) return;
+      const name = url.pathname.startsWith('/books/') ? 'home_book_click' :
+        url.pathname.startsWith('/products/') ? 'home_product_click' : null;
+      if (name) sendGA4Event(name, {page_path: '/', link_url: sanitizeUrl(link.href)});
+    }, true);
+  }
+
   // 個別コラム用。一覧のモーダルは columns.js で計測する。
   const article = window.location.pathname.match(/^\/columns\/([a-z0-9-]+)\/(?:index\.html)?$/i);
   if (article) {
@@ -170,7 +186,7 @@
           sendKarteEvent('click_action', { item_name: `${bookName} - Amazon遷移` });
           sendGA4Event('amazon_click', {
             book_name: bookName,
-            source_type: window.location.pathname.startsWith('/tools/') ? 'database' :
+            source_type: isHome ? 'home' : window.location.pathname.startsWith('/tools/') ? 'database' :
               article ? 'column' : window.location.pathname.startsWith('/sports/') ? 'sports' : 'other',
             link_url: cleanHref,
             page_path: window.location.pathname
@@ -219,6 +235,8 @@
       // --- 4. 製品詳細ページへの遷移判定（画像・パネルリンク） ---
       else if (
         element.hasAttribute('data-task-product') ||
+        (window.location.pathname === '/products/' && /^\/products\/[\w-]+\/$/.test(href) &&
+          (element.classList.contains('catalog-card-hit-area') || element.classList.contains('catalog-btn'))) ||
         element.classList.contains('showcase-panel-link') ||
         element.classList.contains('category-card-media-link') ||
         element.classList.contains('feature-image-link') ||
@@ -343,6 +361,7 @@
    * @returns {string} 推測されたアプリ名
    */
   function getBookNameFromAmazonUrl(url) {
+    if (/B0HX9ZSC2L/i.test(url)) return '迷わないGitHub';
     if (/B0HT3VVJY3|B0H95MJHBM/i.test(url)) return '担任の実務ハンドブック';
     if (/B0HT5QPSXY|B0HSC8S4XD/i.test(url)) return '言葉からわかるAI入門';
     if (/B0HVWVLB7R/i.test(url)) return 'フィギュアスケート完全ガイド';
@@ -360,6 +379,10 @@
 
   function getAppNameFromContext(url, text) {
     const lowerUrl = url.toLowerCase();
+    if (lowerUrl.includes('/items/9191154')) return 'みんなのクラス・キャンバス';
+    if (lowerUrl.includes('/items/8893762')) return '教務支援システム';
+    if (lowerUrl.includes('/items/8893534')) return '週案システム';
+    if (lowerUrl.includes('/items/8893790')) return '教育計画統合版';
     if (lowerUrl.includes('bannerstudio') || lowerUrl.includes('banner-studio')) {
       return 'Ban.Tai バナースタジオ';
     }
