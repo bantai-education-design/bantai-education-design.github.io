@@ -196,6 +196,16 @@
     if (!container) return;
 
     const topColumns = allColumns.slice(0, 3);
+    if (container.classList.contains('front-stories')) {
+      container.innerHTML = topColumns.map(item => {
+        const url = item.url || '/columns/?article=' + encodeURIComponent(item.id);
+        return `<a href="${escapeHtml(url)}">
+          <img loading="lazy" decoding="async" src="${escapeHtml(item.thumbnail)}" alt="">
+          <span><time datetime="${escapeHtml(item.date.replace(/\./g, '-'))}">${escapeHtml(item.date)}</time>
+          <strong>${escapeHtml(item.title)}</strong></span></a>`;
+      }).join('');
+      return;
+    }
     container.innerHTML = topColumns.map((column, idx) => renderColumnCard(column, idx)).join('');
   }
 
