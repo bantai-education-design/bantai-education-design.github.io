@@ -336,7 +336,8 @@ fs.mkdirSync(dir,{recursive:true});
     await page.goto(origin+'/databases/',{waitUntil:'domcontentloaded'});
     await useJapaneseFont();
     const scenes=page.locator('.db-choice-visual img[src$="-scene.webp"]');
-    assert.equal(await scenes.count(),3);
+    assert.equal(await scenes.count(),6);
+    assert.equal(await scenes.count(),await page.locator('.db-choice-visual img').count());
     for(const img of await scenes.all()){
       await img.scrollIntoViewIfNeeded();
       await img.evaluate(el=>el.decode());
@@ -345,6 +346,10 @@ fs.mkdirSync(dir,{recursive:true});
     }
     await scenes.first().evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
     await screen('database-art-'+width);
+    for(const index of (width===390?[1,2,3,4,5]:[3])){
+      await scenes.nth(index).evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+      await screen('database-art-'+index+'-'+width);
+    }
   }
   const seasonScript=fs.readFileSync('assets/js/season-2027.js','utf8');
   for(const [date,before,after] of [['2026-12-31T14:59:59Z',true,false],['2026-12-31T15:00:00Z',false,false],['2027-01-03T15:00:00Z',false,true]]){
