@@ -234,6 +234,9 @@
   } else if (path.startsWith("/tools/museum-database/")) {
     addCrumb("DB・情報検索", "/databases/");
     addCrumb(path === "/tools/museum-database/" ? "博物館・美術館DB" : pageTitle || "博物館・美術館DB", null);
+  } else if (path.startsWith("/tools/kyosai-database/")) {
+    addCrumb("DB・情報検索", "/databases/");
+    addCrumb(path === "/tools/kyosai-database/" ? "全国教員採用試験DB" : pageTitle || "全国教員採用試験DB", null);
   } else if (path.startsWith("/resources/textbook-plans/")) {
     addCrumb("DB・情報検索", "/databases/");
     addCrumb(pageTitle || "教科書会社DB", null);
@@ -308,7 +311,8 @@
     ["/tools/school-database/", "🏫 全国学校DB", "全国47都道府県・41,886件"],
     ["/tools/university-database/", "🎓 全国大学DB", "全国781校・エリア横断検索"],
     ["/resources/textbook-plans/", "📚 教科書会社DB", "全国16社の年間指導計画"],
-    ["/tools/school-database/analytics/", "📊 教育・地域統計DB", "47都道府県の公式統計比較"]
+    ["/tools/school-database/analytics/", "📊 教育・地域統計DB", "47都道府県の公式統計比較"],
+    ["/tools/kyosai-database/", "📝 教員採用試験DB", "主要6都市先行版・公式要項と制度特徴を比較"]
   ];
   const extraItems = [
     ["/kisetsu-card/", "🎁 季節のイベントカード"],
@@ -359,7 +363,7 @@
     const dbPanel = document.createElement('div');
     dbPanel.id = 'bt-db-submenu';
     dbPanel.className = 'bt-sub-panel';
-    dbPanel.append(makeHeading('5つの主要データベース', false));
+    dbPanel.append(makeHeading('6つの主要データベース', false));
     const dbList = document.createElement('div');
     dbList.className = 'bt-sub-list';
     for (const [href, label, desc] of dbItems) {

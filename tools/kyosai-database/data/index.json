@@ -1,0 +1,189 @@
+{
+  "version": "1.0.0",
+  "phase": "主要6都市先行版（MVP）",
+  "title": "全国教員採用試験データベース（主要6都市先行版）",
+  "updatedAt": "2026-12-30",
+  "disclaimer": "最新かつ正確な情報は必ず各教育委員会の公式実施要項でご確認ください。",
+  "sourceMeta": {
+    "driveFolder": "全国教員採用試験DB",
+    "spreadsheetName": "全国教員採用試験DB_主要6都市管理表",
+    "spreadsheetId": "1IJWqMCXImJ4W85T45jjGP_HYGkSI_OD3ZGW8rO6v8xo",
+    "spreadsheetModifiedTime": "2026-12-30T05:18:54.784Z"
+  },
+  "flagLabels": {
+    "earlyExam": "大学3年生・前倒し",
+    "autumnExam": "秋試験・複数回",
+    "exemption": "経験・免許免除",
+    "adultTrack": "社会人選考",
+    "onlineIct": "オンライン・ICT"
+  },
+  "regions": [
+    "北海道・東北",
+    "関東",
+    "中部",
+    "近畿",
+    "中国・四国",
+    "九州・沖縄"
+  ],
+  "items": [
+    {
+      "id": "city-01100",
+      "name": "札幌市",
+      "kana": "さっぽろし",
+      "region": "北海道・東北",
+      "type": "政令指定都市（北海道・札幌市共同）",
+      "typeKey": "designated_city",
+      "officialUrl": "https://www.city.sapporo.jp/kodomo-kyouiku/gakkoukyouiku/boshuu-saiyou/saiyoannai/kyoinsaiyokensa_r9/index.html",
+      "examWindow": "確認中（要項参照）",
+      "fiscalYear": "令和9年度（2027年度）",
+      "sourceStatus": "公式要項確認済み",
+      "flags": {
+        "earlyExam": "要確認",
+        "autumnExam": "要確認",
+        "exemption": "要確認",
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "北海道・札幌市共同実施、障がい者特別選考あり",
+      "scheduleMemo": "第2次合格者数は北海道教育委員会HPで公表。",
+      "fieldNote": "共同実施の枠組みを踏まえ、道内・市内の異動や希望エリアを確認しておくと整理しやすい。",
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "city-04100",
+      "name": "仙台市",
+      "kana": "せんだいし",
+      "region": "北海道・東北",
+      "type": "政令指定都市",
+      "typeKey": "designated_city",
+      "officialUrl": "https://www.city.sendai.jp/kyoshokuinninyo/kyousai_sendai.html",
+      "examWindow": "令和9年7月10日（筆記）・11日（実技）予定",
+      "fiscalYear": "令和9年度・令和10年度予定",
+      "sourceStatus": "公式要項確認済み",
+      "flags": {
+        "earlyExam": "要確認",
+        "autumnExam": "要確認",
+        "exemption": "要確認",
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "令和10年度（令和9年実施）第1次筆記は共同実施。東京会場の利用など受験しやすい工夫あり。",
+      "scheduleMemo": "令和9年7月10日（土・筆記）、11日（日・実技）予定。",
+      "fieldNote": "東京会場など遠方からの受験負担を減らす配慮があり、県外志望者にも検討しやすい。",
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-13",
+      "name": "東京都",
+      "kana": "とうきょうと",
+      "region": "関東",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "officialUrl": "https://www.kyoinsaiyopr.metro.tokyo.lg.jp/",
+      "examWindow": "1次：7月上旬目安",
+      "fiscalYear": "令和9年度・2026-2027説明会",
+      "sourceStatus": "ポータル確認済み",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
+      },
+      "specialTracks": "幅広い特別選考や前倒し受験の仕組みあり。2026年11月〜2027年2月にオンライン説明会を開催。",
+      "scheduleMemo": "ポータルサイトにて随時公開。",
+      "fieldNote": "区分が多く併願計画を立てやすい。まずはオンライン説明会で最新方針を掴むのがおすすめ。",
+      "relatedTools": [
+        {
+          "label": "担任の実務ハンドブック",
+          "url": "/books/tannin-handbook/"
+        },
+        {
+          "label": "五線紙メーカー",
+          "url": "/products/staff-paper/"
+        }
+      ],
+      "verifiedByNote": "2026-12-30確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "city-23100",
+      "name": "名古屋市",
+      "kana": "なごやし",
+      "region": "中部",
+      "type": "政令指定都市",
+      "typeKey": "designated_city",
+      "officialUrl": "https://www.city.nagoya.jp/shisei/saiyou/1004301/1004438/1034986.html",
+      "examWindow": "令和10年度採用（2027年実施）：6月12日（土）予定",
+      "fiscalYear": "令和8年12月公表／令和10年度予定",
+      "sourceStatus": "公式ページ確認済み",
+      "flags": {
+        "earlyExam": "要確認",
+        "autumnExam": "要確認",
+        "exemption": "要確認",
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "過去問は市民情報センターで閲覧・交付。",
+      "scheduleMemo": "令和8年12月上旬に選考結果を通知・公表。令和10年度採用（2027年実施）の一次試験は2027年6月12日（土）予定（参考情報）。",
+      "fieldNote": "愛知県との区分・試験日程の違いを整理しておくと志望先を選びやすくなる。",
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "city-27100",
+      "name": "大阪市",
+      "kana": "おおさかし",
+      "region": "近畿",
+      "type": "政令指定都市",
+      "typeKey": "designated_city",
+      "officialUrl": "https://www.city.osaka.lg.jp/contents/wdu230/kyousai/index.html",
+      "examWindow": "確認中（要項参照）",
+      "fiscalYear": "随時更新（ポータル）",
+      "sourceStatus": "ポータル確認済み",
+      "flags": {
+        "earlyExam": "要確認",
+        "autumnExam": "要確認",
+        "exemption": "要確認",
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大阪市教員採用ポータルサイトにて受験案内・配点・評価の観点・筆答テスト問題と解答を公開。SNSでも発信。",
+      "scheduleMemo": "ポータルサイトにて随時公開。",
+      "fieldNote": "配点や評価の観点が公開されているため、模擬授業や面接の準備を具体的に進めやすい。",
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "city-40130",
+      "name": "福岡市",
+      "kana": "ふくおかし",
+      "region": "九州・沖縄",
+      "type": "政令指定都市",
+      "typeKey": "designated_city",
+      "officialUrl": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/kyoshokuin/ed/kyouinn01.html",
+      "examWindow": "確認中（要項参照）",
+      "fiscalYear": "随時更新（公式HP）",
+      "sourceStatus": "公式ページ確認済み",
+      "flags": {
+        "earlyExam": "要確認",
+        "autumnExam": "要確認",
+        "exemption": "要確認",
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "連携・協力協定締結大学の学生で教育実習を実施した者を対象とする特別選考などを実施。",
+      "scheduleMemo": "公式HPにて随時公開。",
+      "fieldNote": "大学との連携枠など特色ある選考がある。福岡県・北九州市との日程比較もあわせて確認したい。",
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30確認",
+      "updatedAt": "2026-12-30"
+    }
+  ]
+}
