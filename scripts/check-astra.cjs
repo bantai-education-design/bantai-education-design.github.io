@@ -369,10 +369,14 @@ fs.mkdirSync(dir,{recursive:true});
       }
       assert.equal(await card.locator('.kdb-official-btn').getAttribute('href'),item.officialUrl);
     }
-    assert.equal(logoCount,24);
+    assert.equal(logoCount,37);
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
     await cards.first().evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));
     await screen('kyosai-logos-'+width);
+    await page.locator('[data-region="中部"]').click();
+    assert.equal(await cards.count(),14);
+    await cards.first().evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));
+    await screen('kyosai-chubu-'+width);
     await page.locator('[data-region="関東"]').click();
     assert.equal(await cards.count(),11);
     assert.equal(await page.locator('#compareQuickPicks button').count(),11);

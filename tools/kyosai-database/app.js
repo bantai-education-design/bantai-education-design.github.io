@@ -1,4 +1,4 @@
-/* 全国教員採用試験データベース（北海道・東北・関東＋主要都市版）UIロジック */
+/* 全国教員採用試験データベース（北海道・東北・関東・中部＋主要都市版）UIロジック */
 /* XSS対策として、JSONやURL由来の値はすべて textContent で描画する */
 (function () {
   'use strict';
@@ -37,6 +37,19 @@
     "city-14100": [["city-14100", "横浜市", "バラ"]],
     "city-14130": [["city-14130", "川崎市", "ツツジ"]],
     "city-14150": [["city-14150", "相模原市", "アジサイ"]],
+    "pref-15": [["pref-15", "新潟県", "チューリップ"]],
+    "city-15100": [["city-15100", "新潟市", "チューリップ"]],
+    "pref-16": [["pref-16", "富山県", "チューリップ"]],
+    "pref-17": [["pref-17", "石川県", "クロユリ"]],
+    "pref-18": [["pref-18", "福井県", "スイセン"]],
+    "pref-19": [["pref-19", "山梨県", "フジザクラ"]],
+    "pref-20": [["pref-20", "長野県", "リンドウ"]],
+    "pref-21": [["pref-21", "岐阜県", "レンゲソウ"]],
+    "pref-22": [["pref-22", "静岡県", "ツツジ"]],
+    "city-22100": [["city-22100", "静岡市", "タチバナ"]],
+    "city-22130": [["city-22130", "浜松市", "ミカンの花"]],
+    "pref-23": [["pref-23", "愛知県", "カキツバタ"]],
+    "pref-24": [["pref-24", "三重県", "ハナショウブ"]],
     "city-23100": [["city-23100", "名古屋市", "ユリ"]],
     "city-27100": [["city-27100", "大阪市", "サクラ"]],
     "city-40130": [["city-40130", "福岡市", "コスモス"]]
@@ -1469,7 +1482,9 @@
         });
 
         el.errorState.hidden = true;
-        if (new URLSearchParams(location.search).get('region') === 'kanto') state.region = '関東';
+        const requestedRegion = new URLSearchParams(location.search).get('region');
+        if (requestedRegion === 'kanto') state.region = '関東';
+        if (requestedRegion === 'chubu') state.region = '中部';
         renderSummary();
         renderRegionTabs();
         renderResults();
