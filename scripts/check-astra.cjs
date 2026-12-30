@@ -351,8 +351,29 @@ fs.mkdirSync(dir,{recursive:true});
       await screen('database-art-'+index+'-'+width);
     }
     await page.locator('.db-choice--kyosai').click();
-    await page.locator('[data-region="関東"]').click();
     const cards=page.locator('#cardsGrid .kdb-card');
+    await cards.first().waitFor();
+    const examItems=JSON.parse(fs.readFileSync('tools/kyosai-database/data/index.json','utf8')).items;
+    assert.equal(await cards.count(),examItems.length);
+    let logoCount=0;
+    for(const item of examItems){
+      const card=page.locator('#cardsGrid .kdb-card[data-item-id="'+item.id+'"]');
+      const ids=item.id==='pref-12'?[item.id,'pref-12-city']:[item.id];
+      assert.equal(await card.locator('.kdb-municipal-logo').count(),ids.length,item.name);
+      for(const id of ids){
+        const img=card.locator('img[src="./assets/logos/'+id+'.png"]');
+        await img.scrollIntoViewIfNeeded();
+        await img.evaluate(el=>el.decode());
+        assert(await img.evaluate(el=>el.naturalWidth===640&&el.naturalHeight===640));
+        logoCount++;
+      }
+      assert.equal(await card.locator('.kdb-official-btn').getAttribute('href'),item.officialUrl);
+    }
+    assert.equal(logoCount,24);
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    await cards.first().evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));
+    await screen('kyosai-logos-'+width);
+    await page.locator('[data-region="関東"]').click();
     assert.equal(await cards.count(),11);
     assert.equal(await page.locator('#compareQuickPicks button').count(),11);
     await page.locator('#typeSelect').selectOption('designated_city');
@@ -361,6 +382,9 @@ fs.mkdirSync(dir,{recursive:true});
     await page.waitForFunction(()=>document.querySelectorAll('#cardsGrid .kdb-card').length===1);
     await page.locator('.kdb-card .kdb-detail-btn').click();
     assert.match(await page.locator('#detailDialog[open]').innerText(),/千葉県・千葉市/);
+    assert.equal(await page.locator('#dialogEmblems img').count(),2);
+    for(const img of await page.locator('#dialogEmblems img').all()) await img.evaluate(el=>el.decode());
+    await screen('kyosai-joint-logos-'+width);
     await page.locator('#dialogCloseBtn').click();
     await page.goto(origin+'/',{waitUntil:'domcontentloaded'});
     await page.locator('a[href*="region=kanto"]').first().click();
@@ -377,6 +401,11 @@ fs.mkdirSync(dir,{recursive:true});
     await page.locator('#compareDialog[open]').waitFor();
     for(const name of ['神奈川県','横浜市','川崎市','相模原市']) assert((await page.locator('#compareDialog').innerText()).includes(name));
     assert.match(await page.locator('.kdb-date-alert').innerText(),/横浜市・相模原市/);
+    for(const id of ['pref-14','city-14100','city-14130','city-14150']){
+      const img=page.locator('#compareTableWrap img[src="./assets/logos/'+id+'.png"]');
+      assert.equal(await img.count(),1);
+      await img.evaluate(el=>el.decode());
+    }
     await screen('kyosai-compare-'+width);
     await page.locator('#compareCloseBtn').click();
   }
