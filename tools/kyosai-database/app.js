@@ -1,4 +1,4 @@
-/* 全国教員採用試験データベース（北海道・東北・関東・中部＋主要都市版）UIロジック */
+/* 全国教員採用試験データベース（北海道・東北・関東・中部・近畿＋主要都市版）UIロジック */
 /* XSS対策として、JSONやURL由来の値はすべて textContent で描画する */
 (function () {
   'use strict';
@@ -51,6 +51,15 @@
     "pref-23": [["pref-23", "愛知県", "カキツバタ"]],
     "pref-24": [["pref-24", "三重県", "ハナショウブ"]],
     "city-23100": [["city-23100", "名古屋市", "ユリ"]],
+    "pref-25": [["pref-25", "滋賀県", "シャクナゲ"]],
+    "pref-26": [["pref-26", "京都府", "シダレザクラ"]],
+    "city-26100": [["city-26100", "京都市", "ツバキ"]],
+    "pref-27": [["pref-27", "大阪府", "サクラソウ"]],
+    "city-27140": [["city-27140", "堺市", "ハナショウブ"]],
+    "pref-28": [["pref-28", "兵庫県", "ノジギク"]],
+    "city-28100": [["city-28100", "神戸市", "アジサイ"]],
+    "pref-29": [["pref-29", "奈良県", "ナラノヤエザクラ"]],
+    "pref-30": [["pref-30", "和歌山県", "ウメ"]],
     "city-27100": [["city-27100", "大阪市", "サクラ"]],
     "city-40130": [["city-40130", "福岡市", "コスモス"]]
   });
@@ -1485,6 +1494,7 @@
         const requestedRegion = new URLSearchParams(location.search).get('region');
         if (requestedRegion === 'kanto') state.region = '関東';
         if (requestedRegion === 'chubu') state.region = '中部';
+        if (requestedRegion === 'kinki') state.region = '近畿';
         renderSummary();
         renderRegionTabs();
         renderResults();
