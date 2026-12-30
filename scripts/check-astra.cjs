@@ -276,6 +276,36 @@ fs.mkdirSync(dir,{recursive:true});
       }catch(e){errors.push([key,e.message.slice(0,340)]);await screen(key+'-issue')}
     }
   }
+  for(const width of [360,1280]){
+    await page.setViewportSize({width,height:850});
+    for(const [from,to,asin] of [
+      ['/sports/ekiden/hakone-2027/','/sports/ekiden/#ekiden-sample','B0HVXLYC37'],
+      ['/sports/sumo/','/books/#sumo-sample','B0HX1QZFCH']
+    ]){
+      const id=to.split('#')[1];
+      try{
+        await page.goto(origin+from);
+        await page.locator('a[href="'+to+'"]').first().click();
+        await page.waitForURL(origin+to);
+        await useJapaneseFont();
+        const sample=page.locator('#'+id);
+        await sample.waitFor();
+        if(id==='sumo-sample'){
+          await page.waitForSelector('#sumo-sample[open] h4');
+        }else{
+          assert.equal(await page.locator('#ekiden-sample + p + div figure').count(),2);
+        }
+        await screen(id+'-'+width);
+        assert(await sample.evaluate(el=>{
+          const r=el.getBoundingClientRect();
+          return r.top>=0 && r.top<innerHeight/2 && r.right<=innerWidth+1;
+        }));
+        const buy=page.locator('a[href="https://www.amazon.co.jp/dp/'+asin+'"]').last();
+        assert(await buy.evaluate((el,id)=>!!(document.getElementById(id).compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING),id));
+        assert(await buy.isVisible());
+      }catch(e){errors.push([id,width,e.message.slice(0,320)]);await screen(id+'-issue-'+width)}
+    }
+  }
   const seasonScript=fs.readFileSync('assets/js/season-2027.js','utf8');
   for(const [date,before,after] of [['2026-12-31T14:59:59Z',true,false],['2026-12-31T15:00:00Z',false,false],['2027-01-03T15:00:00Z',false,true]]){
     const label={textContent:'Kindle版'},race={textContent:''},recap={hidden:true};

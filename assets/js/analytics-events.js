@@ -195,10 +195,11 @@
       }
 
       // --- 2c. コラムから書籍紹介ページへ進んだクリック ---
-      else if (element.hasAttribute('data-book-detail-link') && (href.startsWith('/books/') || href === '/sports/ekiden/#books')) {
+      else if (element.hasAttribute('data-book-detail-link') && (href.startsWith('/books/') || href === '/sports/ekiden/#books' || href === '/sports/ekiden/#ekiden-sample')) {
         const bookId = element.getAttribute('data-book-detail-link');
         element.addEventListener('click', () => {
           sendGA4Event('book_detail_click', {
+            detail_type: href.endsWith('-sample') ? 'sample' : 'overview',
             book_id: bookId,
             link_url: cleanHref,
             page_path: window.location.pathname
