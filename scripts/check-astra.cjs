@@ -46,7 +46,7 @@ fs.mkdirSync(dir,{recursive:true});
      assert.equal(await page.locator('.astra-book a.buy').count(),4);
      assert.equal(await page.locator('h1').count(),1);
      assert.equal(await page.locator('.astra-hero img').evaluate(i=>i.naturalWidth),2061);
-     await page.evaluate(()=>document.querySelector('.admin-entry').hidden=false);
+     assert.equal(await page.locator('.admin-entry,a[href="/admin/"]').count(),0);
     }
     await page.evaluate(()=>document.fonts.ready);
     if(['/','/books/','/tools/school-database/'].includes(path))await screen(slug+'-wide');

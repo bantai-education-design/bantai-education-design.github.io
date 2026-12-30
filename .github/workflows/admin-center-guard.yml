@@ -4,11 +4,17 @@ on:
   pull_request:
     paths:
       - 'admin/**'
+      - 'tools/university-database/tokyo/photo-admin/**'
+      - 'scripts/local-admin.cjs'
+      - 'index.html'
       - '.github/workflows/admin-center-guard.yml'
   push:
     branches: [main]
     paths:
       - 'admin/**'
+      - 'tools/university-database/tokyo/photo-admin/**'
+      - 'scripts/local-admin.cjs'
+      - 'index.html'
       - '.github/workflows/admin-center-guard.yml'
 
 permissions:
@@ -24,6 +30,7 @@ jobs:
           test ! -e admin
           test ! -e tools/university-database/tokyo/photo-admin
           git fetch --no-tags --depth=1 origin b031a7a6086b6276d997fa04167b6b94adc395cf
+          node scripts/local-admin.cjs --check
           git restore --source=b031a7a6086b6276d997fa04167b6b94adc395cf --worktree -- admin tools/university-database/tokyo/photo-admin
       - name: Verify admin center structure and safety
         run: |
