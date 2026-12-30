@@ -80,7 +80,7 @@ queueMicrotask(()=>{assignFirstUniversityToUnassigned();syncFirstUniversityFromR
   });
 
   (async()=>{
-    const ownerMode=new URLSearchParams(location.search).get('mode')==='owner';
+    const ownerMode=location.hostname==='127.0.0.1' && new URLSearchParams(location.search).get('mode')==='owner';
     await loadScript('university-ime-selection-fix','university-ime-selection-fix.js?v=20260824-1817');
     addStyle('simple-register-flow','simple-register-flow.css?v=20260825-1056');
     await loadScript('simple-register-flow','simple-register-flow.js?v=20260825-1056');

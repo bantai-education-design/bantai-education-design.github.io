@@ -19,6 +19,12 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+      - name: Verify published tree and restore archived UI only in the test workspace
+        run: |
+          test ! -e admin
+          test ! -e tools/university-database/tokyo/photo-admin
+          git fetch --no-tags --depth=1 origin b031a7a6086b6276d997fa04167b6b94adc395cf
+          git restore --source=b031a7a6086b6276d997fa04167b6b94adc395cf --worktree -- admin tools/university-database/tokyo/photo-admin
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
