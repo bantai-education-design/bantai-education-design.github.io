@@ -156,6 +156,24 @@ class KyosaiDatabaseNavigationTest(unittest.TestCase):
         site_js = (ROOT / "assets" / "site.js").read_text(encoding="utf-8")
         self.assertIn('"/tools/kyosai-database/"', site_js)
         self.assertIn("6つの主要データベース", site_js)
+        self.assertIn("is-hover", site_js)
+        self.assertIn("hoverCloseTimer", site_js)
+        self.assertIn("/assets/css/astra-nav.css?v=20261230-dbnav2", site_js)
+
+        nav_css = (ROOT / "assets" / "css" / "astra-nav.css").read_text(encoding="utf-8")
+        sub_panel_match = re.search(r"\.bt-bar \.bt-sub-panel\{([^}]+)\}", nav_css)
+        self.assertIsNotNone(sub_panel_match)
+        assert sub_panel_match is not None
+        self.assertIn("top:100%", sub_panel_match.group(1))
+        self.assertNotIn("calc(100% + 6px)", sub_panel_match.group(1))
+        self.assertIn(".bt-db-group.is-hover>.bt-sub-panel", nav_css)
+        self.assertIn(".bt-db-group.is-hover::after", nav_css)
+
+        self.assertNotIn("audience-hubs.css", db_hub)
+        self.assertNotIn("databases-gateway-visual.jpg", db_hub)
+        self.assertNotIn("choice-school.webp", db_hub)
+        self.assertIn('href="/tools/university-database/tokyo/photo-submit/?v=20260904-1500"', db_hub)
+        self.assertIn("db-choice--kyosai", db_hub)
 
         analytics = (ROOT / "assets" / "js" / "analytics-events.js").read_text(encoding="utf-8")
         self.assertIn("/tools/kyosai-database/", analytics)

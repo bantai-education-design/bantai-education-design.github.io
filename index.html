@@ -95,7 +95,7 @@
   ]
 }
   </script>
-<link rel="stylesheet" href="/assets/css/astra-nav.css?v=20261225-dbmenu">
+<link rel="stylesheet" href="/assets/css/astra-nav.css?v=20261230-dbnav2">
   <link rel="stylesheet" href="/assets/css/astra-home.css?v=20261229">
   <script defer src="/assets/js/astra-flight.js?v=3"></script>
   <meta property="og:type" content="website">
@@ -116,7 +116,13 @@
 #bt-home .task-links span{font-size:.93rem}
 #bt-home .task-links small{font-size:.88rem;color:#175b69;text-decoration:underline;text-underline-offset:3px}
 #bt-home .task-links a:is(:hover,:focus-visible){outline:2px solid #285f66;outline-offset:1px}
-@media(max-width:680px){#bt-home .task-links{grid-template-columns:1fr}#bt-home .task-links a{padding:11px 12px}}
+#bt-home .bt-home-db-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:14px auto 4px;padding:10px 14px;background:#eef4f8;border:1px solid #c5d7e5;border-left:4px solid #1a4d6e;border-radius:10px;box-sizing:border-box}
+#bt-home .bt-home-db-badge{display:inline-block;padding:2px 9px;border-radius:999px;background:#1a4d6e;color:#fff;font-size:.76rem;font-weight:700;white-space:nowrap}
+#bt-home .bt-home-db-main{font-size:.94rem;font-weight:700;color:#102b43;text-decoration:underline;text-underline-offset:3px;min-height:32px;display:inline-flex;align-items:center}
+#bt-home .bt-home-db-all{margin-left:auto;font-size:.86rem;font-weight:700;color:#1a4d6e;white-space:nowrap;text-decoration:none}
+#bt-home .bt-home-db-all:hover{text-decoration:underline}
+#bt-home .bt-home-db-bar a:focus-visible{outline:2px solid #b48e49;outline-offset:2px;border-radius:4px}
+@media(max-width:680px){#bt-home .task-links{grid-template-columns:1fr}#bt-home .task-links a{padding:11px 12px}#bt-home .bt-home-db-all{margin-left:0}#bt-home .bt-home-db-main{font-size:.88rem}}
 </style>
 <link rel="stylesheet" href="/assets/css/astra-directory.css">
 </head>
@@ -176,12 +182,17 @@
       <div class="astra-wrap short">
       <a href="/products/"><svg viewBox="0 0 48 48" fill="none" stroke="#9B7135" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 7h36v26H6z M2 39h44 M13 14h8v11h-8z M26 15h9m-9 5h9m-9 5h6"/></svg><span><strong>校務アプリ</strong><small>年間計画・週案・時数</small></span><i>›</i></a>
       <a href="/books/"><svg viewBox="0 0 48 48" fill="none" stroke="#9B7135" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M24 13Q15 6 3 9v28q11-3 21 3 10-6 21-3V9q-12-3-21 4v27 M9 17l9 2m-9 5 9 2m12-7 9-2m-9 9 9-2"/></svg><span><strong>書籍・読者特典</strong><small>実務書・観戦ガイド</small></span><i>›</i></a>
-      <a href="/databases/"><svg viewBox="0 0 48 48" fill="none" stroke="#9B7135" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 17L24 5l21 12H3z M8 22v13m11-13v13m10-13v13m11-13v13M5 36h38M2 42h44"/></svg><span><strong>教育データベース</strong><small>学校・大学・博物館・統計</small></span><i>›</i></a>
+      <a href="/databases/"><svg viewBox="0 0 48 48" fill="none" stroke="#9B7135" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 17L24 5l21 12H3z M8 22v13m11-13v13m10-13v13m11-13v13M5 36h38M2 42h44"/></svg><span><strong>教育データベース</strong><small>学校・大学・教採・博物館</small></span><i>›</i></a>
       <a href="/columns/"><svg viewBox="0 0 48 48" fill="none" stroke="#9B7135" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 42l5-12L36 5l7 7-25 25-12 5zM11 30l7 7m12-26 7 7M24 42h20"/></svg><span><strong>教育コラム</strong><small>教室からの便り</small></span><i>›</i></a></div>
       <form class="astra-wrap bt-home-search" role="search" action="/search/" method="get" aria-label="サイト内検索">
       <label for="bt-home-q">サイト内を検索</label>
       <div class="bt-home-search-row"><input id="bt-home-q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="書籍・コラム・製品・データベースをまとめて検索"><button type="submit">検索</button></div>
       </form>
+      <div class="astra-wrap bt-home-db-bar" role="region" aria-label="新着データベースの案内">
+        <span class="bt-home-db-badge">新着DB</span>
+        <a class="bt-home-db-main" href="/tools/kyosai-database/">全国教員採用試験データベース（主要6都市先行版）を開く →</a>
+        <a class="bt-home-db-all" href="/databases/">主要6データベース一覧 →</a>
+      </div>
       <section class="astra-wrap focus-band" id="book-spotlight" data-review-on="2027-01-04" aria-labelledby="focus-heading">
         <div class="astra-row"><h2 id="focus-heading">冬の観戦案内</h2><a href="/sports/">スポーツ一覧 →</a></div>
         <div class="focus-links">
@@ -358,7 +369,7 @@
     </div>
     <div class="container copyright">© Ban.Tai Education Design. All Rights Reserved.</div>
   </footer>
-  <script src="/assets/site.js?v=20261230-kyosai"></script>
+  <script src="/assets/site.js?v=20261230-dbnav2"></script>
   <script src="/assets/js/contact-form.js" defer></script>
   <script defer src="/assets/js/columns.js?v=compact-20261230"></script>
 
