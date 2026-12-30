@@ -307,12 +307,12 @@
   ]
 ];
   const dbItems = [
-    ["/tools/museum-database/", "🏛️ 博物館・美術館DB", "関東1都6県284施設（動物園・庭園・フラワーパーク・イルミネーション・工場見学含む）"],
     ["/tools/school-database/", "🏫 全国学校DB", "全国47都道府県・41,886件"],
     ["/tools/university-database/", "🎓 全国大学DB", "全国781校・エリア横断検索"],
-    ["/resources/textbook-plans/", "📚 教科書会社DB", "全国16社の年間指導計画"],
-    ["/tools/school-database/analytics/", "📊 教育・地域統計DB", "47都道府県の公式統計比較"],
-    ["/tools/kyosai-database/", "📝 教員採用試験DB", "主要6都市先行版・公式要項と制度特徴を比較"]
+    ["/tools/kyosai-database/", "📝 教員採用試験DB", "主要6都市先行版・公式要項と制度特徴を比較"],
+    ["/tools/museum-database/", "🏛️ 博物館・美術館DB", "関東1都6県・284施設を条件検索"],
+    ["/resources/textbook-plans/", "📚 教科書・年間指導計画", "全国16社の年間指導計画"],
+    ["/tools/school-database/analytics/", "📊 教育・地域統計DB", "47都道府県の公式統計比較"]
   ];
   const extraItems = [
     ["/kisetsu-card/", "🎁 季節のイベントカード"],
@@ -440,8 +440,19 @@
     }
     bar.classList.add('bt-bar');
     bar.parentElement.classList.add('bt-header');
+    dbToggle.title = 'データベース一覧を開閉';
+    let hoverCloseTimer = null;
+    const isDesktopNav = () => !matchMedia('(max-width: 1179px)').matches;
+    function clearHoverTimer() {
+      if (hoverCloseTimer !== null) {
+        clearTimeout(hoverCloseTimer);
+        hoverCloseTimer = null;
+      }
+    }
     function setDbOpen(open) {
+      clearHoverTimer();
       dbGroup.classList.toggle('is-open', open);
+      if (!open) dbGroup.classList.remove('is-hover');
       dbToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
       dbToggle.setAttribute('aria-label', open ? 'データベース一覧を閉じる' : 'データベース一覧を開く');
       if (open) {
@@ -452,13 +463,25 @@
     dbToggle.addEventListener('click', () => {
       setDbOpen(!dbGroup.classList.contains('is-open'));
     });
+    dbGroup.addEventListener('mouseenter', () => {
+      if (!isDesktopNav() || dbGroup.classList.contains('is-dismissed')) return;
+      clearHoverTimer();
+      dbGroup.classList.add('is-hover');
+    });
     dbGroup.addEventListener('mouseleave', () => {
       dbGroup.classList.remove('is-dismissed');
+      if (!isDesktopNav() || dbGroup.classList.contains('is-open')) return;
+      clearHoverTimer();
+      hoverCloseTimer = setTimeout(() => {
+        dbGroup.classList.remove('is-hover');
+        hoverCloseTimer = null;
+      }, 320);
     });
     more.addEventListener('toggle', () => {
       if (more.open) setDbOpen(false);
     });
     function close() {
+      clearHoverTimer();
       more.open = false;
       setDbOpen(false);
       if (toggle.getAttribute('aria-expanded') === 'true') toggle.click();
@@ -476,7 +499,7 @@
     });
     document.addEventListener('keydown', e => {
       if (e.key !== 'Escape') return;
-      if (dbGroup.classList.contains('is-open') || dbGroup.matches(':hover')) {
+      if (dbGroup.classList.contains('is-open') || dbGroup.classList.contains('is-hover')) {
         setDbOpen(false);
         dbGroup.classList.add('is-dismissed');
         if (getComputedStyle(dbToggle).display !== 'none' && dbGroup.contains(document.activeElement)) dbToggle.focus();
@@ -491,7 +514,7 @@
     });
     matchMedia('(max-width: 1179px)').addEventListener('change', close);
   }
-  const url = '/assets/css/astra-nav.css?v=20261225-header1366';
+  const url = '/assets/css/astra-nav.css?v=20261230-dbnav2';
   const css = document.querySelector('link[href="' + url + '"]');
   if (css && css.sheet) mount();
   else if (css) css.addEventListener('load', mount, {once:true});
