@@ -331,6 +331,21 @@ fs.mkdirSync(dir,{recursive:true});
       await page.locator('h1').first().waitFor();
     }
   }
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:850});
+    await page.goto(origin+'/databases/',{waitUntil:'domcontentloaded'});
+    await useJapaneseFont();
+    const scenes=page.locator('.db-choice-visual img[src$="-scene.webp"]');
+    assert.equal(await scenes.count(),3);
+    for(const img of await scenes.all()){
+      await img.scrollIntoViewIfNeeded();
+      await img.evaluate(el=>el.decode());
+      assert(await img.evaluate(el=>el.naturalWidth===896 && el.naturalHeight===364 &&
+        Math.abs(el.clientHeight-el.clientWidth*130/320)<2 && el.getBoundingClientRect().right<=innerWidth+1));
+    }
+    await scenes.first().evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+    await screen('database-art-'+width);
+  }
   const seasonScript=fs.readFileSync('assets/js/season-2027.js','utf8');
   for(const [date,before,after] of [['2026-12-31T14:59:59Z',true,false],['2026-12-31T15:00:00Z',false,false],['2027-01-03T15:00:00Z',false,true]]){
     const label={textContent:'Kindle版'},race={textContent:''},recap={hidden:true};
