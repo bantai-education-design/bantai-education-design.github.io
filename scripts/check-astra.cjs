@@ -205,6 +205,40 @@ fs.mkdirSync(dir,{recursive:true});
       console.log('reader verified',path,width);
     }
   }
+  for(const width of [360,1280]){
+    await page.setViewportSize({width,height:870});
+    for(const grade of [1,2,3,4,5,6]){
+      await page.goto(origin+'/resources/textbook-plans/grade-'+grade+'/',{waitUntil:'domcontentloaded'});
+      await useJapaneseFont();
+      const box=page.locator('.plan-teacher');
+      assert.deepEqual(await box.locator('a').evaluateAll(nodes=>nodes.map(a=>a.getAttribute('href'))),[
+        '/products/education-planning/#official-pv','/products/education-planning/monitor-download/#normal']);
+      assert(await box.evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+      if(grade===4){
+        await box.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+        await screen('plans-grade-'+width);
+      }
+    }
+    for(const [path,section] of [['/products/education-planning/','download'],['/products/education-planning/monitor-download/','normal']]){
+      await page.goto(origin+path,{waitUntil:'domcontentloaded'});
+      await useJapaneseFont();
+      if(section==='download'){
+        assert.equal(await page.locator('#official-pv video').count(),1);
+        assert.equal(await page.locator('#download a[href*="booth.pm"]').count(),3);
+      }
+      await page.locator('#'+section).evaluate(el=>el.scrollIntoView({behavior:'instant'}));
+      await screen('plans-'+section+'-'+width);
+    }
+  }
+  const seasonScript=fs.readFileSync('assets/js/season-2027.js','utf8');
+  for(const [date,before,after] of [['2026-12-31T14:59:59Z',true,false],['2026-12-31T15:00:00Z',false,false],['2027-01-03T15:00:00Z',false,true]]){
+    const label={textContent:'Kindle版'},race={textContent:''},recap={hidden:true};
+    require('node:vm').runInNewContext(seasonScript,{Date:{now:()=>Date.parse(date),parse:Date.parse},document:{
+      querySelector:()=>race,querySelectorAll:q=>q==='[data-before-release]'?[label]:[recap]}});
+    assert.equal(label.textContent.includes('発売予定'),before);
+    assert.equal(race.textContent.includes('振り返る'),after);
+    assert.equal(recap.hidden,!after);
+  }
  }finally{await browser.close()}
  fs.writeFileSync(dir+'/results.json', JSON.stringify(errors,null,2));
  assert.deepEqual(errors,[]);
