@@ -2100,3 +2100,31 @@ body.kdb-page:has(dialog.kdb-dialog[open]) > nav.bt-reading-nav {
 #jumpResults { display:inline-block; margin-left:.75em; color:#075887; text-decoration:underline; text-underline-offset:3px; }
 #emptyState { scroll-margin-top:100px; }
 .kdb-date-alert{position:sticky;left:0;max-width:100%;box-sizing:border-box;padding:10px 14px;border-left:4px solid #af5711;background:#fff4df;color:#64320d;line-height:1.6;white-space:normal}
+
+/* 自治体別ロゴ（元画像の比率と透明部分を維持） */
+.kdb-municipal-logo {
+  display: block;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid #e2cfa4;
+  border-radius: 11px;
+  padding: 2px;
+}
+.kdb-municipal-logo--card { width: 72px; height: 72px; }
+.kdb-municipal-logo--detail { width: 88px; height: 88px; }
+.kdb-municipal-logo--compare { width: 56px; height: 56px; }
+.kdb-municipal-logo--quick { width: 24px; height: 24px; border-radius: 5px; padding: 0; }
+.kdb-card-emblems:has(.kdb-municipal-logo:nth-child(2)) .kdb-municipal-logo {
+  width: 52px;
+  height: 52px;
+}
+@media (max-width: 600px) {
+  .kdb-municipal-logo--card { width: 64px; height: 64px; }
+  .kdb-card-emblems:has(.kdb-municipal-logo:nth-child(2)) .kdb-municipal-logo {
+    width: 44px;
+    height: 44px;
+  }
+  .kdb-municipal-logo--detail { width: 72px; height: 72px; }
+}

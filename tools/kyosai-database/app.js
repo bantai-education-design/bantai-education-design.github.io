@@ -14,6 +14,34 @@
   const SAMPLE_COMPARE_IDS = ['pref-01', 'city-01100'];
   const MAX_COMPARE_COUNT = 6;
 
+  // Drive「公式HP / 都道府県」の自治体別ロゴ。試験データを再生成しても保持する。
+  // 各配列は [ロゴファイル名（拡張子なし）, 自治体名, 花のモチーフ]。
+  const MUNICIPAL_LOGOS = Object.freeze({
+    "pref-01": [["pref-01", "北海道", "ハマナス"]],
+    "city-01100": [["city-01100", "札幌市", "ライラック"]],
+    "pref-02": [["pref-02", "青森県", "リンゴの花"]],
+    "pref-03": [["pref-03", "岩手県", "キリの花"]],
+    "pref-04": [["pref-04", "宮城県", "ミヤギノハギ"]],
+    "city-04100": [["city-04100", "仙台市", "ハギ"]],
+    "pref-05": [["pref-05", "秋田県", "フキノトウ"]],
+    "pref-06": [["pref-06", "山形県", "ベニバナ"]],
+    "pref-07": [["pref-07", "福島県", "ネモトシャクナゲ"]],
+    "pref-08": [["pref-08", "茨城県", "バラ"]],
+    "pref-09": [["pref-09", "栃木県", "ヤシオツツジ"]],
+    "pref-10": [["pref-10", "群馬県", "レンゲツツジ"]],
+    "pref-11": [["pref-11", "埼玉県", "サクラソウ"]],
+    "city-11100": [["city-11100", "さいたま市", "サクラソウ"]],
+    "pref-12": [["pref-12", "千葉県", "ナノハナ"], ["pref-12-city", "千葉市", "オオガハス"]],
+    "pref-13": [["pref-13", "東京都", "ソメイヨシノ"]],
+    "pref-14": [["pref-14", "神奈川県", "ヤマユリ"]],
+    "city-14100": [["city-14100", "横浜市", "バラ"]],
+    "city-14130": [["city-14130", "川崎市", "ツツジ"]],
+    "city-14150": [["city-14150", "相模原市", "アジサイ"]],
+    "city-23100": [["city-23100", "名古屋市", "ユリ"]],
+    "city-27100": [["city-27100", "大阪市", "サクラ"]],
+    "city-40130": [["city-40130", "福岡市", "コスモス"]]
+  });
+
   const state = {
     data: null,
     items: [],
@@ -68,8 +96,7 @@
     openCompareTrayBtn: document.getElementById('openCompareTrayBtn'),
     clearCompareTrayBtn: document.getElementById('clearCompareTrayBtn'),
     dialog: document.getElementById('detailDialog'),
-    dialogSilhouette: document.getElementById('dialogSilhouette'),
-    dialogFlowerImg: document.getElementById('dialogFlowerImg'),
+    dialogEmblems: document.getElementById('dialogEmblems'),
     dialogBadges: document.getElementById('dialogBadges'),
     dialogPrefecture: document.getElementById('dialogPrefecture'),
     dialogTitle: document.getElementById('dialogTitle'),
@@ -185,6 +212,43 @@
     return frame;
   }
 
+  function municipalLogos(item) {
+    return Object.prototype.hasOwnProperty.call(MUNICIPAL_LOGOS, item.id) ? MUNICIPAL_LOGOS[item.id] : [];
+  }
+
+  function logoCaption(item) {
+    const logos = municipalLogos(item);
+    if (!logos.length) return item.flowerLabel || '';
+    return logos.map(function (logo) {
+      return logos.length > 1 ? logo[1] + '：' + logo[2] : '花のモチーフ：' + logo[2];
+    }).join(' ／ ');
+  }
+
+  function createLogoImage(logo, sizePx, sizeClass) {
+    const img = document.createElement('img');
+    img.className = 'kdb-municipal-logo kdb-municipal-logo--' + sizeClass;
+    img.src = './assets/logos/' + logo[0] + '.png';
+    img.alt = logo[1] + '（' + logo[2] + 'のモチーフ）';
+    img.width = sizePx;
+    img.height = sizePx;
+    img.loading = sizeClass === 'card' ? 'lazy' : 'eager';
+    img.decoding = 'async';
+    return img;
+  }
+
+  function appendEmblems(container, item, sizePx, sizeClass) {
+    const logos = municipalLogos(item);
+    if (logos.length) {
+      logos.forEach(function (logo) {
+        container.append(createLogoImage(logo, sizePx, sizeClass));
+      });
+      return;
+    }
+    // 今後追加される自治体に専用ロゴがまだない場合は従来の表示を維持する。
+    const legacySize = sizeClass === 'detail' ? 'lg' : sizeClass === 'compare' ? 'xs' : 'sm';
+    container.append(createSilhouetteBadge(item.silhouetteUrl, legacySize), createFlowerBadge(item, legacySize === 'lg' ? 56 : legacySize === 'xs' ? 32 : 40, legacySize));
+  }
+
   function createBulletList(items, className) {
     const ul = createEl('ul', className || 'kdb-bullet-list');
     if (Array.isArray(items)) {
@@ -215,6 +279,7 @@
       item.prefectureName,
       item.flowerName,
       item.flowerLabel,
+      logoCaption(item),
       item.region,
       item.type,
       item.examWindow,
@@ -332,16 +397,26 @@
       btn.setAttribute('aria-pressed', active ? 'true' : 'false');
       if (active) btn.classList.add('is-selected');
 
-      const flowerUrl = safeAssetPath(item.flowerIconUrl);
-      if (flowerUrl) {
-        const icon = document.createElement('img');
-        icon.className = 'kdb-quick-pick-flower';
-        icon.src = flowerUrl;
-        icon.alt = '';
-        icon.width = 20;
-        icon.height = 20;
-        icon.setAttribute('aria-hidden', 'true');
-        btn.append(icon);
+      const logos = municipalLogos(item);
+      if (logos.length) {
+        logos.forEach(function (logo) {
+          const icon = createLogoImage(logo, 24, 'quick');
+          icon.alt = '';
+          icon.setAttribute('aria-hidden', 'true');
+          btn.append(icon);
+        });
+      } else {
+        const flowerUrl = safeAssetPath(item.flowerIconUrl);
+        if (flowerUrl) {
+          const icon = document.createElement('img');
+          icon.className = 'kdb-quick-pick-flower';
+          icon.src = flowerUrl;
+          icon.alt = '';
+          icon.width = 20;
+          icon.height = 20;
+          icon.setAttribute('aria-hidden', 'true');
+          btn.append(icon);
+        }
       }
 
       const labelText = !item.jointCity && item.prefectureName && item.prefectureName !== item.name
@@ -592,19 +667,17 @@
     const card = createEl('div', cardClass);
     card.dataset.itemId = item.id;
 
-    // 都道府県タイトルバナー（シルエット＋花＋自治体名＋比較トグル）
+    // 自治体タイトルバナー（自治体別ロゴ＋自治体名＋比較トグル）
     const titlebar = createEl('div', 'kdb-card-titlebar');
     const emblems = createEl('div', 'kdb-card-emblems');
-    emblems.append(
-      createSilhouetteBadge(item.silhouetteUrl, 'sm'),
-      createFlowerBadge(item, 40, 'sm')
-    );
+    appendEmblems(emblems, item, 72, 'card');
 
     const headingBlock = createEl('div', 'kdb-card-heading-block');
     const prefLine = createEl('div', 'kdb-card-pref-line');
     prefLine.append(createEl('span', 'kdb-card-pref-name', item.prefectureName || item.region));
-    if (item.flowerLabel) {
-      prefLine.append(createEl('span', 'kdb-card-flower-caption', item.flowerLabel));
+    const caption = logoCaption(item);
+    if (caption) {
+      prefLine.append(createEl('span', 'kdb-card-flower-caption', caption));
     }
 
     const headRow = createEl('div', 'kdb-card-head');
@@ -773,24 +846,10 @@
     state.currentDetailItem = item;
     state.lastTrigger = triggerEl || document.activeElement;
 
-    // タイトル画面：都道府県シルエット＋県の花＋基本ラベル
-    if (el.dialogSilhouette) {
-      const silUrl = safeAssetPath(item.silhouetteUrl);
-      if (silUrl) {
-        el.dialogSilhouette.style.setProperty('--silhouette-url', 'url("' + silUrl + '")');
-      } else {
-        el.dialogSilhouette.style.removeProperty('--silhouette-url');
-      }
-    }
-    if (el.dialogFlowerImg) {
-      const flowerUrl = safeAssetPath(item.flowerIconUrl);
-      if (flowerUrl) {
-        el.dialogFlowerImg.src = flowerUrl;
-        el.dialogFlowerImg.alt = (item.prefectureName ? item.prefectureName + 'の花 ' : '') + (item.flowerName || '');
-        el.dialogFlowerImg.hidden = false;
-      } else {
-        el.dialogFlowerImg.hidden = true;
-      }
+    // 各自治体のロゴを表示する。共同選考は2自治体分。
+    if (el.dialogEmblems) {
+      el.dialogEmblems.textContent = '';
+      appendEmblems(el.dialogEmblems, item, 88, 'detail');
     }
 
     el.dialogBadges.textContent = '';
@@ -808,12 +867,13 @@
 
     if (el.dialogFlowerMeta) {
       el.dialogFlowerMeta.textContent = '';
-      if (item.flowerLabel) {
-        el.dialogFlowerMeta.append(createEl('span', 'kdb-dialog-flower-label', item.flowerLabel));
+      const caption = logoCaption(item);
+      if (caption) {
+        el.dialogFlowerMeta.append(createEl('span', 'kdb-dialog-flower-label', caption));
       }
       const symUrl = safeExternalUrl(item.flowerOfficialUrl);
       if (symUrl) {
-        const a = createEl('a', 'kdb-dialog-flower-link', '公式シンボル案内 ↗');
+        const a = createEl('a', 'kdb-dialog-flower-link', (item.prefectureName || '都道府県') + 'の公式シンボル案内 ↗');
         a.href = symUrl;
         a.target = '_blank';
         a.rel = 'noopener noreferrer';
@@ -1039,16 +1099,13 @@
 
       const headInner = createEl('div', 'kdb-compare-col-inner');
       const emblems = createEl('div', 'kdb-compare-emblems');
-      emblems.append(
-        createSilhouetteBadge(item.silhouetteUrl, 'xs'),
-        createFlowerBadge(item, 32, 'xs')
-      );
+      appendEmblems(emblems, item, 56, 'compare');
 
       const copy = createEl('div', 'kdb-compare-col-copy');
       copy.append(
         createEl('span', 'kdb-compare-col-pref', item.prefectureName || item.region),
         createEl('strong', 'kdb-compare-col-name', item.name),
-        createEl('span', 'kdb-compare-col-flower', item.flowerLabel || '')
+        createEl('span', 'kdb-compare-col-flower', logoCaption(item))
       );
 
       const removeBtn = createEl('button', 'kdb-compare-remove', '外す ×');
