@@ -261,6 +261,7 @@
         href.includes('/tools/school-database/') ||
         href.includes('/tools/university-database/') ||
         href.includes('/tools/museum-database/') ||
+        href.includes('/tools/kyosai-database/') ||
         href.includes('/databases/')
       ) {
         let dbName = 'データベースポータル';
@@ -272,6 +273,8 @@
           dbName = '大学データベース';
         } else if (href.includes('/tools/museum-database/')) {
           dbName = '博物館・美術館総合データベース';
+        } else if (href.includes('/tools/kyosai-database/')) {
+          dbName = '全国教員採用試験データベース';
         }
 
         element.addEventListener('click', () => {
