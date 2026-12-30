@@ -701,6 +701,8 @@
     if (jump) {
       jump.textContent = results.length ? '検索結果' + results.length + '件へ ↓' : '該当なし';
       jump.href = results.length ? '#cardsGrid' : '#emptyState';
+      if (results.length && results.length !== state.items.length) el.cardsGrid.setAttribute('aria-label', '検索結果' + results.length + '件');
+      else el.cardsGrid.setAttribute('aria-label', '検索結果の自治体一覧');
     }
 
     if (el.matchedCount) el.matchedCount.textContent = String(results.length);
@@ -1001,13 +1003,27 @@
 
     const selected = state.compareIds.map(findItemById).filter(Boolean);
     if (el.compareDialogSub) {
-      el.compareDialogSub.textContent = selected.length + '自治体を選択中：' + selected.map(function (i) { return i.name; }).join('・');
+      el.compareDialogSub.textContent = selected.length + '件を選択中：' + selected.map(function (i) { return i.name; }).join('・');
     }
 
     if (selected.length === 0) {
       el.compareTableWrap.append(createEl('p', 'kdb-modal-paragraph', '比較する自治体を選択してください。'));
       return;
     }
+
+    const dates = new Map();
+    selected.forEach(function (item) {
+      const day = (item.nextFirst || '').split('（')[0];
+      if (!day) return;
+      if (!dates.has(day)) dates.set(day, []);
+      dates.get(day).push(item.name);
+    });
+    dates.forEach(function (names, day) {
+      if (names.length > 1) {
+        el.compareTableWrap.append(createEl('p', 'kdb-date-alert',
+          '1次試験の予定日が重なります。' + day + '：' + names.join('・') + '。受験区分ごとの日程を公式要項で確認してください。'));
+      }
+    });
 
     const table = createEl('table', 'kdb-compare-table');
     const thead = document.createElement('thead');

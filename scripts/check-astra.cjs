@@ -370,11 +370,13 @@ fs.mkdirSync(dir,{recursive:true});
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
     await page.locator('#choose').evaluate(el=>el.scrollIntoView({behavior:'instant'}));
     await screen('kyosai-filter-'+width);
-    await cards.first().evaluate(el=>el.scrollIntoView({behavior:'instant'}));
+    await page.locator('#jumpResults').click();
+    await page.waitForFunction(()=>document.querySelector('#cardsGrid').getBoundingClientRect().top<115 && document.querySelector('#cardsGrid').getBoundingClientRect().top>75);
     await screen('kyosai-cards-'+width);
     await page.locator('[data-sample-ids^="pref-14,"]').click();
     await page.locator('#compareDialog[open]').waitFor();
     for(const name of ['神奈川県','横浜市','川崎市','相模原市']) assert((await page.locator('#compareDialog').innerText()).includes(name));
+    assert.match(await page.locator('.kdb-date-alert').innerText(),/横浜市・相模原市/);
     await screen('kyosai-compare-'+width);
     await page.locator('#compareCloseBtn').click();
   }
