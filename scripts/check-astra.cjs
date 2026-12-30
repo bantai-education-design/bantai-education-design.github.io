@@ -230,6 +230,52 @@ fs.mkdirSync(dir,{recursive:true});
       await screen('plans-'+section+'-'+width);
     }
   }
+  // The nationwide and Kanto pages both need a keyboard route into and out of results.
+  for(const width of [360,1280,320]){
+    await page.setViewportSize({width,height:800});
+    for(const mode of ['search','tokyo']){
+      const national=mode==='search', base='/tools/university-database/'+mode+'/';
+      const query=national?'#xs-q':'#tokyo-search-input';
+      const grid=national?'#xs-list':'#tokyo-grid';
+      const title=national?'#xs-count':'#db-found';
+      const key='uni-'+mode+'-'+width;
+      try{
+        await page.goto(origin+base);
+        await useJapaneseFont();
+        await page.waitForSelector(grid+'[aria-busy="false"]',{timeout:15000});
+        await screen(key);
+        assert.match(await page.innerText(title),national?/781校/:/272校/);
+        if(width<620){
+          await page.click('.db-toggle');
+          assert(await page.isVisible('.dbnav a[href$="/north/"]'));
+          await page.click('.db-skip');
+          assert(!await page.isVisible('.dbnav a[href$="/north/"]'));
+          assert(await page.locator(query).evaluate(e=>e===document.activeElement));
+        }
+        await page.fill(query,'東京大学');
+        await page.press(query,'Enter');
+        await page.waitForSelector(grid+' >> text=東京大学',{timeout:3500});
+        await screen(key+'-found');
+        assert(await page.locator(title).evaluate(e=>e===document.activeElement && e.getBoundingClientRect().top>=0 && e.getBoundingClientRect().bottom<innerHeight));
+        await page.click('.db-return');
+        await page.fill(query,'該当なし確認xyz987');
+        await page.click(national?'.xs-entry button[type=submit]':'#tokyo-search button[type=submit]');
+        assert.match(await page.innerText(title),/(^| )0校/);
+        await page.click('.db-return');
+        if(national){
+          if(width<620)await page.click('#xs-options summary');
+          await page.click('#xs-reset');
+          await page.click('#xs-region [data-value="関東"]');
+          await page.click('#xs-show');
+        }else{
+          await page.click('#clear-filters');
+          await page.click('#db-show');
+        }
+        assert.match(await page.innerText(title),/272校/);
+        assert(await page.locator(title).evaluate(e=>e===document.activeElement));
+      }catch(e){errors.push([key,e.message.slice(0,340)]);await screen(key+'-issue')}
+    }
+  }
   const seasonScript=fs.readFileSync('assets/js/season-2027.js','utf8');
   for(const [date,before,after] of [['2026-12-31T14:59:59Z',true,false],['2026-12-31T15:00:00Z',false,false],['2027-01-03T15:00:00Z',false,true]]){
     const label={textContent:'Kindle版'},race={textContent:''},recap={hidden:true};
