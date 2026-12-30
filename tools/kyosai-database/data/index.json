@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "phase": "北海道・東北＋主要都市版（13自治体）",
-  "title": "全国教員採用試験データベース（北海道・東北＋主要都市版）",
+  "version": "1.3.0",
+  "phase": "北海道・東北・関東＋主要都市（24自治体・23件）",
+  "title": "全国教員採用試験データベース（北海道・東北・関東＋主要都市版）",
   "updatedAt": "2026-12-30",
   "disclaimer": "最新かつ正確な情報は必ず各教育委員会の公式実施要項でご確認ください。",
   "attribution": {
@@ -795,6 +795,505 @@
       "updatedAt": "2026-12-30"
     },
     {
+      "id": "pref-08",
+      "name": "茨城県",
+      "kana": "いばらきけん",
+      "region": "関東",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "08",
+      "prefectureName": "茨城県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/08-ibaraki.svg",
+      "flowerName": "バラ",
+      "flowerLabel": "県の花：バラ",
+      "flowerIconUrl": "./assets/flowers/08-kanto.svg",
+      "flowerOfficialUrl": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/profile/symbol.html",
+      "officialUrl": "https://kyoiku.pref.ibaraki.jp/post-38265/",
+      "examWindow": "2026年 1次 5/10・2次 7/11・12、特別支援は7/18・19",
+      "fiscalYear": "令和9年度採用（2026年実施）",
+      "sourceStatus": "公式資料で確認",
+      "nextFirst": "",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生の前倒し選考通過者は同一区分で1次免除。外部試験（SPI3）は別日程。",
+      "scheduleMemo": "2026年 1次 5/10・2次 7/11・12、特別支援は7/18・19",
+      "fieldNote": "特別支援を志望する方は、模擬授業と集団活動のどちらを準備するか、区分を確かめましょう。",
+      "examDetails": {
+        "basisFiscalYear": "茨城県・令和9年度採用（2026年実施）",
+        "examSummaryTags": [
+          "専門教科・科目",
+          "2026年実施分"
+        ],
+        "recruitmentCategories": "小・中・高・特別支援・養護・栄養",
+        "applicationMethod": "電子申請（大学等推薦は別手続き）2/24〜3/24",
+        "finalResultWindow": "2026年 8/7",
+        "firstExam": {
+          "schedule": "2026年 5/10",
+          "format": "専門教科・科目",
+          "subjects": [
+            "専門教科・科目"
+          ],
+          "notes": "特別支援を志望する方は、模擬授業と集団活動のどちらを準備するか、区分を確かめましょう。"
+        },
+        "secondExam": {
+          "schedule": "2026年 7/11・12、特別支援は7/18・19",
+          "focusLabel": "模擬授業・個人面接（特別支援は集団活動・個人面接）",
+          "subjects": [
+            "模擬授業",
+            "個人面接",
+            "対象教科の実技・口述",
+            "特別支援は集団活動と個人面接"
+          ],
+          "practicalSubjects": "実技・口述の対象は中高の英語・音楽・美術・技術・家庭・保健体育と高校の書道。",
+          "notes": ""
+        },
+        "exemptionsAndBonus": [
+          "大学3年生の前倒し選考通過者は同一区分で1次免除。外部試験（SPI3）は別日程。"
+        ],
+        "upcomingNotice": "",
+        "sources": [
+          {
+            "label": "試験日程",
+            "url": "https://kyoiku.pref.ibaraki.jp/post-38265/"
+          },
+          {
+            "label": "実施要項（PDF）",
+            "url": "https://kyoiku.pref.ibaraki.jp/wp-content/uploads/2026/02/youkou.pdf"
+          },
+          {
+            "label": "模擬授業のテーマ",
+            "url": "https://kyoiku.pref.ibaraki.jp/post-40138/"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 教育委員会の公表資料で確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-09",
+      "name": "栃木県",
+      "kana": "とちぎけん",
+      "region": "関東",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "09",
+      "prefectureName": "栃木県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/09-tochigi.svg",
+      "flowerName": "ヤシオツツジ",
+      "flowerLabel": "県の花：ヤシオツツジ",
+      "flowerIconUrl": "./assets/flowers/09-kanto.svg",
+      "flowerOfficialUrl": "https://www.pref.tochigi.lg.jp/c05/intro/kids/page/syoukai08.html",
+      "officialUrl": "https://www.pref.tochigi.lg.jp/m03/saiyou/houdou/r9saiyou/r9saiyo.html",
+      "examWindow": "2026年 1次 7/5・2次 8/20〜22の指定日、実技8/23",
+      "fiscalYear": "令和9年度採用（2026年実施）",
+      "sourceStatus": "公式資料で確認",
+      "nextFirst": "2027年6月12日（予定）",
+      "flags": {
+        "earlyExam": "要確認",
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "一般教養免除の対象区分あり。次回の1次は共通問題を使用。",
+      "scheduleMemo": "2026年 1次 7/5・2次 8/20〜22の指定日、実技8/23",
+      "fieldNote": "面接は2回。自分の強みを伝える例と、授業や生活指導での具体的な対応例を用意しましょう。",
+      "examDetails": {
+        "basisFiscalYear": "栃木県・令和9年度採用（2026年実施）",
+        "examSummaryTags": [
+          "個人面接2回",
+          "次回1次 6月12日"
+        ],
+        "recruitmentCategories": "小・中・高・特別支援・養護など",
+        "applicationMethod": "電子申請後、必要書類を郵送（4/3〜5/7）",
+        "finalResultWindow": "2026年 9月下旬予定",
+        "firstExam": {
+          "schedule": "2026年 7/5",
+          "format": "一般教養・教職教養・専門科目",
+          "subjects": [
+            "一般教養・教職教養",
+            "専門科目"
+          ],
+          "notes": ""
+        },
+        "secondExam": {
+          "schedule": "2026年 8/20〜22の指定日、実技8/23",
+          "focusLabel": "個人面接①・②・高校・特別支援・養護（高・特）は論作文",
+          "subjects": [
+            "個人面接①・②",
+            "高校・特別支援・養護（高・特）は論作文",
+            "対象教科の実技"
+          ],
+          "practicalSubjects": "中学は美術・技術、中高は音楽・保健体育・家庭・英語、高校は情報・電気・機械・建築。",
+          "notes": ""
+        },
+        "exemptionsAndBonus": [
+          "一般教養免除の対象区分あり。次回の1次は共通問題を使用。"
+        ],
+        "upcomingNotice": "令和10年度採用の1次試験は2027年6月12日（予定）。科目や手続きは新年度の要項で確認してください。",
+        "sources": [
+          {
+            "label": "日程・出願手続き",
+            "url": "https://www.pref.tochigi.lg.jp/m03/saiyou/houdou/r9saiyou/r9saiyo.html"
+          },
+          {
+            "label": "選考基準（PDF）",
+            "url": "https://www.pref.tochigi.lg.jp/m03/saiyou/houdou/r9saiyou/documents/20260331200849.pdf"
+          },
+          {
+            "label": "2027年の共通問題と試験日",
+            "url": "https://www.pref.tochigi.lg.jp/m04/r10kyouin-saiyou2.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 教育委員会の公表資料で確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-10",
+      "name": "群馬県",
+      "kana": "ぐんまけん",
+      "region": "関東",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "10",
+      "prefectureName": "群馬県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/10-gunma.svg",
+      "flowerName": "レンゲツツジ",
+      "flowerLabel": "県の花：レンゲツツジ",
+      "flowerIconUrl": "./assets/flowers/10-kanto.svg",
+      "flowerOfficialUrl": "https://www.pref.gunma.jp/site/gunma-gaiyo/136052.html",
+      "officialUrl": "https://www.pref.gunma.jp/uploaded/attachment/693278.pdf",
+      "examWindow": "2026年 1次 7/5・2次 実技8/22、面接8/24〜9/4の指定日",
+      "fiscalYear": "令和9年度採用（2026年実施）",
+      "sourceStatus": "公式資料で確認",
+      "nextFirst": "2027年7月4日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生等は一般教養・教職のみ。所有免許・資格の加点あり。特別選考は専門科目から受験。",
+      "scheduleMemo": "2026年 1次 7/5・2次 実技8/22、面接8/24〜9/4の指定日",
+      "fieldNote": "集団面接では、他の人の意見を受けて自分ならどうするか、短く伝える練習を。",
+      "examDetails": {
+        "basisFiscalYear": "群馬県・令和9年度採用（2026年実施）",
+        "examSummaryTags": [
+          "個人・集団面接",
+          "次回1次 7月4日"
+        ],
+        "recruitmentCategories": "小・中・高・特別支援・養護など",
+        "applicationMethod": "電子申請と書類の簡易書留または持参（4/16〜5/15）",
+        "finalResultWindow": "2026年 10/2",
+        "firstExam": {
+          "schedule": "2026年 7/5",
+          "format": "一般教養・教職・専門科目",
+          "subjects": [
+            "一般教養・教職",
+            "専門科目"
+          ],
+          "notes": ""
+        },
+        "secondExam": {
+          "schedule": "2026年 実技8/22、面接8/24〜9/4の指定日",
+          "focusLabel": "個人面接・集団面接",
+          "subjects": [
+            "個人面接",
+            "集団面接",
+            "対象教科の実技"
+          ],
+          "practicalSubjects": "中学は音楽・美術・保健体育・技術・家庭・英語、高校は音楽・美術・保健体育・英語。",
+          "notes": ""
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等は一般教養・教職のみ。所有免許・資格の加点あり。特別選考は専門科目から受験。"
+        ],
+        "upcomingNotice": "令和10年度採用の1次試験は2027年7月4日（予定）。科目や手続きは新年度の要項で確認してください。",
+        "sources": [
+          {
+            "label": "教員募集要項（PDF）",
+            "url": "https://www.pref.gunma.jp/uploaded/attachment/693278.pdf"
+          },
+          {
+            "label": "配点と選考基準",
+            "url": "https://www.pref.gunma.jp/site/kyouiku/754644.html"
+          },
+          {
+            "label": "2027年の試験日",
+            "url": "https://www.pref.gunma.jp/site/kyouiku/779322.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 教育委員会の公表資料で確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-11",
+      "name": "埼玉県",
+      "kana": "さいたまけん",
+      "region": "関東",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "11",
+      "prefectureName": "埼玉県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/11-saitama.svg",
+      "flowerName": "サクラソウ",
+      "flowerLabel": "県の花：サクラソウ",
+      "flowerIconUrl": "./assets/flowers/11-kanto.svg",
+      "flowerOfficialUrl": "https://www.pref.saitama.lg.jp/a0314/saitama-profile/saitama-symbol.html",
+      "officialUrl": "https://www.pref.saitama.lg.jp/f2210/r9kyouinsaiyou/r9top.html",
+      "examWindow": "2026年 1次 7/5・2次 8/8ほか（小・中等。区分別に確認）",
+      "fiscalYear": "令和9年度採用（2026年実施）",
+      "sourceStatus": "公式資料で確認",
+      "nextFirst": "2027年7月4日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": "要確認",
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生等チャレンジ選考あり。通過後も受験が必要な科目を要項で確認。",
+      "scheduleMemo": "2026年 1次 7/5・2次 8/8ほか（小・中等。区分別に確認）",
+      "fieldNote": "場面指導では、子どもへの最初の一言を声に出してみましょう。県と市では、2次の討論と面接の違いにも注目です。",
+      "examDetails": {
+        "basisFiscalYear": "埼玉県・令和9年度採用（2026年実施）",
+        "examSummaryTags": [
+          "場面指導",
+          "次回1次 7月4日"
+        ],
+        "recruitmentCategories": "小・中・養護・栄養を中心に掲載。高校・特別支援は別区分",
+        "applicationMethod": "県の電子申請・届出サービス（4/3〜5/8）",
+        "finalResultWindow": "2026年 9/30",
+        "firstExam": {
+          "schedule": "2026年 7/5",
+          "format": "一般教養・教職科目・専門分野・集団面接",
+          "subjects": [
+            "一般教養・教職科目",
+            "専門分野",
+            "集団面接"
+          ],
+          "notes": ""
+        },
+        "secondExam": {
+          "schedule": "2026年 8/8ほか（小・中等。区分別に確認）",
+          "focusLabel": "個人面接（場面指導を含む）・集団討論",
+          "subjects": [
+            "個人面接（場面指導を含む）",
+            "集団討論",
+            "論文",
+            "適性検査",
+            "対象教科の実技"
+          ],
+          "practicalSubjects": "中学校等の理科・音楽・美術・保健体育・技術・家庭・英語。高校・特別支援は別の選考方針を参照。",
+          "notes": ""
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等チャレンジ選考あり。通過後も受験が必要な科目を要項で確認。"
+        ],
+        "upcomingNotice": "令和10年度採用の1次試験は2027年7月4日（予定）。科目や手続きは新年度の要項で確認してください。",
+        "sources": [
+          {
+            "label": "試験案内・次回日程",
+            "url": "https://www.pref.saitama.lg.jp/f2210/r9kyouinsaiyou/r9top.html"
+          },
+          {
+            "label": "試験要項（PDF）",
+            "url": "https://www.pref.saitama.lg.jp/documents/274218/r9youkou.pdf"
+          },
+          {
+            "label": "小・中学校等の選考方針（PDF）",
+            "url": "https://www.pref.saitama.lg.jp/documents/274218/r9sennkouhousin-gimu.pdf"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 教育委員会の公表資料で確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "city-11100",
+      "name": "さいたま市",
+      "kana": "さいたまし",
+      "region": "関東",
+      "type": "政令指定都市",
+      "typeKey": "designated_city",
+      "prefectureCode": "11",
+      "prefectureName": "埼玉県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/11-saitama.svg",
+      "flowerName": "サクラソウ",
+      "flowerLabel": "県の花：サクラソウ",
+      "flowerIconUrl": "./assets/flowers/11-kanto.svg",
+      "flowerOfficialUrl": "https://www.pref.saitama.lg.jp/a0314/saitama-profile/saitama-symbol.html",
+      "officialUrl": "https://www.city.saitama.lg.jp/006/001/001/002/p128214.html",
+      "examWindow": "2026年 1次 7/5・2次 8/8・9の両日と、8/22・23のうち1日",
+      "fiscalYear": "令和9年度採用（2026年実施）",
+      "sourceStatus": "公式資料で確認",
+      "nextFirst": "2027年7月4日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生Step Up選考や大学推薦特別など。1次免除の対象を区分別に確認。",
+      "scheduleMemo": "2026年 1次 7/5・2次 8/8・9の両日と、8/22・23のうち1日",
+      "fieldNote": "2次の集団面接は別日です。8月後半の予定も空けておきましょう。",
+      "examDetails": {
+        "basisFiscalYear": "さいたま市・令和9年度採用（2026年実施）",
+        "examSummaryTags": [
+          "2次は複数日",
+          "次回1次 7月4日"
+        ],
+        "recruitmentCategories": "市立小学校・中学校・高等学校など",
+        "applicationMethod": "市の電子申請・届出サービス（4/6〜5/7）",
+        "finalResultWindow": "2026年 9/30",
+        "firstExam": {
+          "schedule": "2026年 7/5",
+          "format": "教科等専門分野・一般教養・教職科目・集団面接",
+          "subjects": [
+            "教科等専門分野",
+            "一般教養・教職科目",
+            "集団面接"
+          ],
+          "notes": ""
+        },
+        "secondExam": {
+          "schedule": "2026年 8/8・9の両日と、8/22・23のうち1日",
+          "focusLabel": "論文・個人面接",
+          "subjects": [
+            "論文",
+            "個人面接",
+            "集団面接",
+            "対象区分の実技"
+          ],
+          "practicalSubjects": "小学校の音専特別・英語特別、中学・高校・中等教育学校の音楽・美術・保健体育・技術・家庭・グローバル・スタディ、養護。",
+          "notes": ""
+        },
+        "exemptionsAndBonus": [
+          "大学3年生Step Up選考や大学推薦特別など。1次免除の対象を区分別に確認。"
+        ],
+        "upcomingNotice": "令和10年度採用の1次試験は2027年7月4日（予定）。科目や手続きは新年度の要項で確認してください。",
+        "sources": [
+          {
+            "label": "市の採用試験案内",
+            "url": "https://www.city.saitama.lg.jp/006/001/001/002/p128214.html"
+          },
+          {
+            "label": "実施要項（PDF）",
+            "url": "https://www.city.saitama.lg.jp/006/001/001/002/p128214_d/fil/R9_youkou.pdf"
+          },
+          {
+            "label": "2027年の1次試験日",
+            "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/006/p133634.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 教育委員会の公表資料で確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-12",
+      "name": "千葉県・千葉市",
+      "kana": "ちばけん・ちばし",
+      "region": "関東",
+      "type": "県・政令市共同",
+      "typeKey": "prefecture",
+      "jointCity": "千葉市",
+      "prefectureCode": "12",
+      "prefectureName": "千葉県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/12-chiba.svg",
+      "flowerName": "菜の花",
+      "flowerLabel": "県の花：菜の花",
+      "flowerIconUrl": "./assets/flowers/12-kanto.svg",
+      "flowerOfficialUrl": "https://www.pref.chiba.lg.jp/kouhou/profile/symbol.html",
+      "officialUrl": "https://www.pref.chiba.lg.jp/kyouiku/syokuin/ninyo/r09/saiyousenkou-annai.html",
+      "examWindow": "2026年 1次 7/5・2次 小学校は8/22〜24、その他は原則8/16〜18の指定日",
+      "fiscalYear": "令和9年度採用（2026年実施）",
+      "sourceStatus": "公式資料で確認",
+      "nextFirst": "",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": true,
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "ちば夢チャレンジ通過者は翌年度の一般選考で教職教養・専門教科を免除。秋・冬選考は対象者限定。",
+      "scheduleMemo": "2026年 1次 7/5・2次 小学校は8/22〜24、その他は原則8/16〜18の指定日",
+      "fieldNote": "県と市は共同で実施します。社会人特別選考では模擬授業に代えてプレゼンテーションを行います。",
+      "examDetails": {
+        "basisFiscalYear": "千葉県・千葉市・令和9年度採用（2026年実施）",
+        "examSummaryTags": [
+          "県・市共同",
+          "2026年実施分"
+        ],
+        "recruitmentCategories": "県・市共同選考。小・中・高・特別支援・養護など",
+        "applicationMethod": "ちば電子申請サービス。特例等は必要書類の郵送も確認",
+        "finalResultWindow": "2026年 9/29",
+        "firstExam": {
+          "schedule": "2026年 7/5",
+          "format": "教職教養・専門教科・集団面接・小論文（対象区分）",
+          "subjects": [
+            "教職教養",
+            "専門教科",
+            "集団面接",
+            "小論文（対象区分）"
+          ],
+          "notes": ""
+        },
+        "secondExam": {
+          "schedule": "2026年 小学校は8/22〜24、その他は原則8/16〜18の指定日",
+          "focusLabel": "個別面接・模擬授業",
+          "subjects": [
+            "個別面接",
+            "模擬授業",
+            "適性検査",
+            "対象教科の実技"
+          ],
+          "practicalSubjects": "中学の技術、中高共通の音楽・美術・保健体育・家庭・英語、高校の書道・農業・工業・水産・福祉など。",
+          "notes": ""
+        },
+        "exemptionsAndBonus": [
+          "ちば夢チャレンジ通過者は翌年度の一般選考で教職教養・専門教科を免除。秋・冬選考は対象者限定。"
+        ],
+        "upcomingNotice": "",
+        "sources": [
+          {
+            "label": "県・市共同の選考案内",
+            "url": "https://www.pref.chiba.lg.jp/kyouiku/syokuin/ninyo/r09/saiyousenkou-annai.html"
+          },
+          {
+            "label": "実施要項（PDF）",
+            "url": "https://www.pref.chiba.lg.jp/kyouiku/syokuin/ninyo/r09/documents/01r9youkou.pdf"
+          },
+          {
+            "label": "配点と選考方針（PDF）",
+            "url": "https://www.pref.chiba.lg.jp/kyouiku/syokuin/ninyo/r09/documents/r9senkouhousin.pdf"
+          },
+          {
+            "label": "第2次選考の案内",
+            "url": "https://www.pref.chiba.lg.jp/kyouiku/syokuin/ninyo/r09/senkou-2ji-jissi.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 教育委員会の公表資料で確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
       "id": "pref-13",
       "name": "東京都",
       "kana": "とうきょうと",
@@ -809,8 +1308,8 @@
       "flowerIconUrl": "./assets/flowers/13-tokyo-someiyoshino.svg",
       "flowerOfficialUrl": "https://www.metro.tokyo.lg.jp/tosei/tokyoto/profile/gaiyo/monsho",
       "officialUrl": "https://www.kyoinsaiyopr.metro.tokyo.lg.jp/",
-      "examWindow": "R9：1次 7月5日／2次 8月15〜17日（面接）・8月23日（実技）",
-      "fiscalYear": "令和9年度・2026-2027説明会",
+      "examWindow": "2026年 1次 7月5日／2次 8月15〜17日（面接）・8月23日（実技）",
+      "fiscalYear": "令和9年度採用（2026年実施）",
       "sourceStatus": "公式要項確認済み",
       "flags": {
         "earlyExam": true,
@@ -828,7 +1327,8 @@
           "1次：SPI3選択可",
           "論文70分",
           "大学3年前倒し",
-          "2次：個人面接"
+          "2次：個人面接",
+          "次回1次 7月4日"
         ],
         "recruitmentCategories": "小学校全科（英語コース含む）、中高共通、小中共通、小中高共通、中学校（技術）、高等学校（情報・商業・工業・農業・福祉・水産）、特別支援学校（小学部・中学部・高等部・自立活動）、養護教諭（採用見込計3,405名）",
         "applicationMethod": "マイページ登録＋オンライン受験申込み（R9受付：3月27日〜5月7日）",
@@ -860,7 +1360,7 @@
           "社会人特例⑥等では免許取得期間猶予制度を活用可能",
           "大学推薦、東京教師養成塾生、国際貢献活動経験者、障害のある人を対象とした選考を実施"
         ],
-        "upcomingNotice": "2026年11月〜2027年2月にオンライン説明会を開催。最新年度の要綱はポータルサイトで公表。",
+        "upcomingNotice": "令和10年度採用の第一次選考は2027年7月4日予定。2026年11月〜2027年2月にオンライン説明会を開催。最新年度の要綱はポータルサイトで公表。",
         "sources": [
           {
             "label": "令和8年度東京都公立学校教員採用候補者選考（9年度採用）実施要綱プレス発表",
@@ -869,6 +1369,10 @@
           {
             "label": "東京都公立学校教員採用ポータルサイト（選考情報）",
             "url": "https://www.kyoinsaiyopr.metro.tokyo.lg.jp/recruit/information.html"
+          },
+          {
+            "label": "令和10年度採用の第一次選考予定日",
+            "url": "https://www.kyoiku.metro.tokyo.lg.jp/information/press/2026/09/2026093001"
           }
         ]
       },
@@ -883,6 +1387,330 @@
         }
       ],
       "verifiedByNote": "2026-12-30 公式実施要綱・ポータル確認",
+      "updatedAt": "2026-12-30",
+      "nextFirst": "2027年7月4日（予定）"
+    },
+    {
+      "id": "pref-14",
+      "name": "神奈川県",
+      "kana": "かながわけん",
+      "region": "関東",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "14",
+      "prefectureName": "神奈川県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/14-kanagawa.svg",
+      "flowerName": "ヤマユリ",
+      "flowerLabel": "県の花：ヤマユリ",
+      "flowerIconUrl": "./assets/flowers/14-kanto.svg",
+      "flowerOfficialUrl": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780105.html",
+      "officialUrl": "https://www.pref.kanagawa.jp/documents/133280/r8jisshiyoukou.pdf",
+      "examWindow": "2026年 1次 7/5・2次 面接等8/3〜14、実技8/10〜17の別日",
+      "fiscalYear": "令和9年度採用（2026年実施）",
+      "sourceStatus": "公式資料で確認",
+      "nextFirst": "",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": true,
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生等早期チャレンジ・社会人経験者教員免許取得チャレンジあり。特別選考⑧は論文免除。",
+      "scheduleMemo": "2026年 1次 7/5・2次 面接等8/3〜14、実技8/10〜17の別日",
+      "fieldNote": "論文は2次の評価ですが、書くのは1次当日です。筆記と並行して論文も準備しましょう。",
+      "examDetails": {
+        "basisFiscalYear": "神奈川県・令和9年度採用（2026年実施） 夏実施",
+        "examSummaryTags": [
+          "論文は1次当日",
+          "2026年実施分"
+        ],
+        "recruitmentCategories": "県の夏期試験。小・中・高・特別支援・養護・栄養など",
+        "applicationMethod": "e-kanagawa電子申請（4/15〜5/7）",
+        "finalResultWindow": "2026年 9/17",
+        "firstExam": {
+          "schedule": "2026年 7/5",
+          "format": "教科専門・一般教養・教職専門",
+          "subjects": [
+            "教科専門",
+            "一般教養・教職専門"
+          ],
+          "notes": "論文は2次の評価ですが、書くのは1次当日です。筆記と並行して論文も準備しましょう。"
+        },
+        "secondExam": {
+          "schedule": "2026年 面接等8/3〜14、実技8/10〜17の別日",
+          "focusLabel": "論文（1次当日に実施）・模擬授業",
+          "subjects": [
+            "論文（1次当日に実施）",
+            "模擬授業",
+            "個人面接",
+            "対象教科の実技"
+          ],
+          "practicalSubjects": "中高の音楽・美術・保健体育・家庭・英語、中学の技術。",
+          "notes": ""
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等早期チャレンジ・社会人経験者教員免許取得チャレンジあり。特別選考⑧は論文免除。"
+        ],
+        "upcomingNotice": "",
+        "sources": [
+          {
+            "label": "夏期試験実施要項（PDF）",
+            "url": "https://www.pref.kanagawa.jp/documents/133280/r8jisshiyoukou.pdf"
+          },
+          {
+            "label": "募集人員等",
+            "url": "https://www.pref.kanagawa.jp/docs/y4g/cnt/f7272/20260403/r0117688.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 教育委員会の公表資料で確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "city-14100",
+      "name": "横浜市",
+      "kana": "よこはまし",
+      "region": "関東",
+      "type": "政令指定都市",
+      "typeKey": "designated_city",
+      "prefectureCode": "14",
+      "prefectureName": "神奈川県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/14-kanagawa.svg",
+      "flowerName": "ヤマユリ",
+      "flowerLabel": "県の花：ヤマユリ",
+      "flowerIconUrl": "./assets/flowers/14-kanto.svg",
+      "flowerOfficialUrl": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780105.html",
+      "officialUrl": "https://www.city.yokohama.lg.jp/kosodate-kyoiku/kyoiku/bosyusaiyou/seiki/kyouinsaiyou/shiken_gaiyou.html",
+      "examWindow": "2026年 1次 7/5・2次 原則8/3〜14の指定日（特別選考⑧は9/1〜3）",
+      "fiscalYear": "令和9年度採用（2026年実施）",
+      "sourceStatus": "公式資料で確認",
+      "nextFirst": "2027年7月4日（夏・予定）",
+      "flags": {
+        "earlyExam": "要確認",
+        "autumnExam": true,
+        "exemption": true,
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "春実施と夏実施あり。1次免除でも論文の受験が必要な区分があります。",
+      "scheduleMemo": "2026年 1次 7/5・2次 原則8/3〜14の指定日（特別選考⑧は9/1〜3）",
+      "fieldNote": "模擬授業の発問を考えるときは、子どもから予想外の答えが出た場合の返し方も用意しましょう。",
+      "examDetails": {
+        "basisFiscalYear": "横浜市・令和9年度採用（2026年実施） 夏実施",
+        "examSummaryTags": [
+          "夏実施",
+          "次回1次 7月4日"
+        ],
+        "recruitmentCategories": "夏実施の一般選考。小・中・高・特別支援・養護",
+        "applicationMethod": "インターネット申込み。特別選考の一部は書類郵送も必要",
+        "finalResultWindow": "2026年 9/30",
+        "firstExam": {
+          "schedule": "2026年 7/5",
+          "format": "教養・専門",
+          "subjects": [
+            "教養",
+            "専門"
+          ],
+          "notes": "模擬授業の発問を考えるときは、子どもから予想外の答えが出た場合の返し方も用意しましょう。"
+        },
+        "secondExam": {
+          "schedule": "2026年 原則8/3〜14の指定日（特別選考⑧は9/1〜3）",
+          "focusLabel": "個人面接・模擬授業（養護は模擬対応）",
+          "subjects": [
+            "個人面接",
+            "模擬授業（養護は模擬対応）",
+            "論文（1次当日に実施）",
+            "対象教科の実技"
+          ],
+          "practicalSubjects": "中学・高校の実技対象教科は、2次の評価に実技が15％含まれます。",
+          "notes": ""
+        },
+        "exemptionsAndBonus": [
+          "春実施と夏実施あり。1次免除でも論文の受験が必要な区分があります。"
+        ],
+        "upcomingNotice": "令和10年度採用の1次試験は2027年7月4日（夏・予定）。科目や手続きは新年度の要項で確認してください。",
+        "sources": [
+          {
+            "label": "試験概要",
+            "url": "https://www.city.yokohama.lg.jp/kosodate-kyoiku/kyoiku/bosyusaiyou/seiki/kyouinsaiyou/shiken_gaiyou.html"
+          },
+          {
+            "label": "第2次試験の選考基準（PDF）",
+            "url": "https://www.city.yokohama.lg.jp/kosodate-kyoiku/kyoiku/bosyusaiyou/seiki/kyouinsaiyou/forexaminee2.files/0078_20260929.pdf"
+          },
+          {
+            "label": "2027年の夏実施日程",
+            "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/kyoiku/2026/0930kyoinsaiyou.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 教育委員会の公表資料で確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "city-14130",
+      "name": "川崎市",
+      "kana": "かわさきし",
+      "region": "関東",
+      "type": "政令指定都市",
+      "typeKey": "designated_city",
+      "prefectureCode": "14",
+      "prefectureName": "神奈川県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/14-kanagawa.svg",
+      "flowerName": "ヤマユリ",
+      "flowerLabel": "県の花：ヤマユリ",
+      "flowerIconUrl": "./assets/flowers/14-kanto.svg",
+      "flowerOfficialUrl": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780105.html",
+      "officialUrl": "https://www.city.kawasaki.jp/880/page/0000183976.html",
+      "examWindow": "2026年 1次 7/5・2次 実技8/4、面接8/6〜21の指定日",
+      "fiscalYear": "令和9年度採用（2026年実施）",
+      "sourceStatus": "公式資料で確認",
+      "nextFirst": "",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": true,
+        "exemption": "要確認",
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "小学校の英語資格や複数免許等で加点あり。申込時に希望を登録。大学3年次在籍者推薦あり。",
+      "scheduleMemo": "2026年 1次 7/5・2次 実技8/4、面接8/6〜21の指定日",
+      "fieldNote": "一般選考の小学校では教科専門を課しません。小論文Bは1次当日に書き、2次で評価されます。",
+      "examDetails": {
+        "basisFiscalYear": "川崎市・令和9年度採用（2026年実施）",
+        "examSummaryTags": [
+          "場面指導",
+          "2026年実施分"
+        ],
+        "recruitmentCategories": "小・中・高・特別支援・養護・栄養",
+        "applicationMethod": "電子申請（3/27〜5/7）",
+        "finalResultWindow": "2026年 9/17",
+        "firstExam": {
+          "schedule": "2026年 7/5",
+          "format": "一般教養・教職専門・教科専門（一般選考の小学校を除く）",
+          "subjects": [
+            "一般教養・教職専門",
+            "教科専門（一般選考の小学校を除く）"
+          ],
+          "notes": "一般選考の小学校では教科専門を課しません。小論文Bは1次当日に書き、2次で評価されます。"
+        },
+        "secondExam": {
+          "schedule": "2026年 実技8/4、面接8/6〜21の指定日",
+          "focusLabel": "場面指導・個人面接",
+          "subjects": [
+            "場面指導",
+            "個人面接",
+            "小論文B（1次当日に実施）",
+            "対象教科の実技"
+          ],
+          "practicalSubjects": "一般選考では中学・高校の音楽・美術・保健体育・英語。",
+          "notes": ""
+        },
+        "exemptionsAndBonus": [
+          "小学校の英語資格や複数免許等で加点あり。申込時に希望を登録。大学3年次在籍者推薦あり。"
+        ],
+        "upcomingNotice": "",
+        "sources": [
+          {
+            "label": "受験申込",
+            "url": "https://www.city.kawasaki.jp/880/page/0000183976.html"
+          },
+          {
+            "label": "受験案内・科目と配点（PDF）",
+            "url": "https://www.city.kawasaki.jp/880/cmsfiles/contents/0000183/183977/R08_kawasaki_juken_annai.pdf"
+          },
+          {
+            "label": "試験日程（PDF）",
+            "url": "https://www.city.kawasaki.jp/templates/prs/cmsfiles/contents/0000187/187859/R8kyouinsaiyousokuhou.pdf"
+          },
+          {
+            "label": "秋期選考",
+            "url": "https://www.city.kawasaki.jp/880/page/0000188130.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 教育委員会の公表資料で確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "city-14150",
+      "name": "相模原市",
+      "kana": "さがみはらし",
+      "region": "関東",
+      "type": "政令指定都市",
+      "typeKey": "designated_city",
+      "prefectureCode": "14",
+      "prefectureName": "神奈川県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/14-kanagawa.svg",
+      "flowerName": "ヤマユリ",
+      "flowerLabel": "県の花：ヤマユリ",
+      "flowerIconUrl": "./assets/flowers/14-kanto.svg",
+      "flowerOfficialUrl": "https://www.pref.kanagawa.jp/docs/ie2/cnt/f530001/p780105.html",
+      "officialUrl": "https://www.city.sagamihara.kanagawa.jp/shisei/1026815/shokuin_annai/school/1005283.html",
+      "examWindow": "2026年 1次 7/5・2次 8/10〜16の指定日",
+      "fiscalYear": "令和9年度採用（2026年実施）",
+      "sourceStatus": "公式資料で確認",
+      "nextFirst": "2027年7月4日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": "要確認",
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生等早期チャレンジや市内勤務経験者向けの区分があります。",
+      "scheduleMemo": "2026年 1次 7/5・2次 8/10〜16の指定日",
+      "fieldNote": "模擬授業の後に授業の意図を尋ねられたときのために、発問とねらいの関係を説明できるようにしましょう。",
+      "examDetails": {
+        "basisFiscalYear": "相模原市・令和9年度採用（2026年実施）",
+        "examSummaryTags": [
+          "模擬授業",
+          "次回1次 7月4日"
+        ],
+        "recruitmentCategories": "市立学校の小学校・中学校など",
+        "applicationMethod": "市の電子申請（4/3〜5/26）",
+        "finalResultWindow": "2026年 9/18",
+        "firstExam": {
+          "schedule": "2026年 7/5",
+          "format": "教科専門・一般教養・教職専門",
+          "subjects": [
+            "教科専門",
+            "一般教養・教職専門"
+          ],
+          "notes": ""
+        },
+        "secondExam": {
+          "schedule": "2026年 8/10〜16の指定日",
+          "focusLabel": "模擬授業・個人面接",
+          "subjects": [
+            "模擬授業",
+            "個人面接",
+            "対象教科の実技"
+          ],
+          "practicalSubjects": "中学校の音楽・美術・保健体育・英語。",
+          "notes": ""
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等早期チャレンジや市内勤務経験者向けの区分があります。"
+        ],
+        "upcomingNotice": "令和10年度採用の1次試験は2027年7月4日（予定）。科目や手続きは新年度の要項で確認してください。",
+        "sources": [
+          {
+            "label": "市の実施要項・次回予定",
+            "url": "https://www.city.sagamihara.kanagawa.jp/shisei/1026815/shokuin_annai/school/1005283.html"
+          },
+          {
+            "label": "試験科目・日程と面接の概要（PDF）",
+            "url": "https://www.city.sagamihara.kanagawa.jp/_res/projects/default_project/_page_/001/005/283/r08/schoolteacher.pdf"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 教育委員会の公表資料で確認",
       "updatedAt": "2026-12-30"
     },
     {

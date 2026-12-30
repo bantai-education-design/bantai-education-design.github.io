@@ -350,6 +350,35 @@ fs.mkdirSync(dir,{recursive:true});
       await scenes.nth(index).evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
       await screen('database-art-'+index+'-'+width);
     }
+    await page.locator('.db-choice--kyosai').click();
+    await page.locator('[data-region="関東"]').click();
+    const cards=page.locator('#cardsGrid .kdb-card');
+    assert.equal(await cards.count(),11);
+    assert.equal(await page.locator('#compareQuickPicks button').count(),11);
+    await page.locator('#typeSelect').selectOption('designated_city');
+    assert.equal(await cards.count(),5);
+    await page.locator('#searchInput').fill('千葉市');
+    await page.waitForFunction(()=>document.querySelectorAll('#cardsGrid .kdb-card').length===1);
+    await page.locator('.kdb-card .kdb-detail-btn').click();
+    assert.match(await page.locator('#detailDialog[open]').innerText(),/千葉県・千葉市/);
+    await page.locator('#dialogCloseBtn').click();
+    await page.goto(origin+'/',{waitUntil:'domcontentloaded'});
+    await page.locator('a[href*="region=kanto"]').first().click();
+    await page.locator('[data-region="関東"][aria-pressed="true"]').waitFor();
+    await useJapaneseFont();
+    assert.equal(await cards.count(),11);
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    await page.locator('#choose').evaluate(el=>el.scrollIntoView({behavior:'instant'}));
+    await screen('kyosai-filter-'+width);
+    await page.locator('#jumpResults').click();
+    await page.waitForFunction(()=>document.querySelector('#cardsGrid').getBoundingClientRect().top<115 && document.querySelector('#cardsGrid').getBoundingClientRect().top>75);
+    await screen('kyosai-cards-'+width);
+    await page.locator('[data-sample-ids^="pref-14,"]').click();
+    await page.locator('#compareDialog[open]').waitFor();
+    for(const name of ['神奈川県','横浜市','川崎市','相模原市']) assert((await page.locator('#compareDialog').innerText()).includes(name));
+    assert.match(await page.locator('.kdb-date-alert').innerText(),/横浜市・相模原市/);
+    await screen('kyosai-compare-'+width);
+    await page.locator('#compareCloseBtn').click();
   }
   const seasonScript=fs.readFileSync('assets/js/season-2027.js','utf8');
   for(const [date,before,after] of [['2026-12-31T14:59:59Z',true,false],['2026-12-31T15:00:00Z',false,false],['2027-01-03T15:00:00Z',false,true]]){

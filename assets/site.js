@@ -310,7 +310,7 @@
     ["/tools/museum-database/", "🏛️ 博物館・美術館DB", "関東1都6県・284施設を条件検索"],
     ["/tools/school-database/", "🏫 全国学校DB", "全国47都道府県・41,886件"],
     ["/tools/university-database/", "🎓 全国大学DB", "全国781校・エリア横断検索"],
-    ["/tools/kyosai-database/", "📝 教員採用試験DB", "北海道・東北＋主要都市13自治体・試験詳細と比較"],
+    ["/tools/kyosai-database/", "📝 教員採用試験DB", "北海道・東北・関東＋主要都市24自治体を比較"],
     ["/resources/textbook-plans/", "📚 教科書・年間指導計画", "全国16社の年間指導計画"],
     ["/tools/school-database/analytics/", "📊 教育・地域統計DB", "47都道府県の公式統計比較"]
   ];

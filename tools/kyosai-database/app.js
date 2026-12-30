@@ -1,4 +1,4 @@
-/* 全国教員採用試験データベース（北海道・東北＋主要都市版）UIロジック */
+/* 全国教員採用試験データベース（北海道・東北・関東＋主要都市版）UIロジック */
 /* XSS対策として、JSONやURL由来の値はすべて textContent で描画する */
 (function () {
   'use strict';
@@ -218,6 +218,7 @@
       item.region,
       item.type,
       item.examWindow,
+      item.nextFirst,
       item.fiscalYear,
       item.sourceStatus,
       item.specialTracks,
@@ -251,7 +252,7 @@
   function renderSummary() {
     const items = state.items;
     const prefCount = items.filter(function (item) { return item.typeKey === 'prefecture'; }).length;
-    const cityCount = items.filter(function (item) { return item.typeKey === 'designated_city'; }).length;
+    const cityCount = items.filter(function (item) { return item.typeKey === 'designated_city' || item.jointCity; }).length;
     let confirmedSlots = 0;
     let pendingSlots = 0;
     items.forEach(function (item) {
@@ -268,7 +269,7 @@
     }
     if (el.heroUpdatedAt) el.heroUpdatedAt.textContent = updatedAt;
     if (el.footerUpdatedAt) el.footerUpdatedAt.textContent = updatedAt;
-    if (el.kpiTotal) el.kpiTotal.textContent = items.length + '自治体';
+    if (el.kpiTotal) el.kpiTotal.textContent = items.length + '件';
     if (el.kpiTypes) el.kpiTypes.textContent = '都道府県' + prefCount + ' ／ 政令市' + cityCount;
     if (el.kpiConfirmed) el.kpiConfirmed.textContent = '確認済み' + confirmedSlots + '項目 ／ 要確認' + pendingSlots + '項目';
     if (el.kpiUpdatedAt) el.kpiUpdatedAt.textContent = updatedAt;
@@ -319,11 +320,11 @@
     });
   }
 
-  function renderCompareQuickPicks() {
+  function renderCompareQuickPicks(results) {
     if (!el.compareQuickPicks) return;
     el.compareQuickPicks.textContent = '';
 
-    state.items.forEach(function (item) {
+    results.forEach(function (item) {
       const btn = createEl('button', 'kdb-quick-pick');
       btn.type = 'button';
       btn.dataset.compareId = item.id;
@@ -343,7 +344,7 @@
         btn.append(icon);
       }
 
-      const labelText = item.prefectureName && item.prefectureName !== item.name
+      const labelText = !item.jointCity && item.prefectureName && item.prefectureName !== item.name
         ? item.name + '（' + item.prefectureName + '）'
         : item.name;
       btn.append(createEl('span', '', labelText));
@@ -468,7 +469,7 @@
 
     const filtered = state.items.filter(function (item) {
       if (state.region !== 'all' && item.region !== state.region) return false;
-      if (state.type !== 'all' && item.typeKey !== state.type) return false;
+      if (state.type !== 'all' && item.typeKey !== state.type && !(item.jointCity && state.type === 'designated_city')) return false;
       if (tokens.length > 0) {
         const hay = item._haystack;
         if (!tokens.every(function (token) { return hay.includes(token); })) return false;
@@ -644,6 +645,7 @@
     const examBox = createEl('dl', 'kdb-card-exam-box');
     [
       ['対象年度', item.fiscalYear || '最新要項参照'],
+      ...(item.nextFirst ? [['次回1次', item.nextFirst]] : []),
       ['日程目安', item.examWindow || '確認中（要項参照）'],
       ['1次試験', summarizeFirstExam(details)],
       ['2次試験', summarizeSecondExam(details)]
@@ -689,6 +691,19 @@
     if (!el.cardsGrid) return;
     const results = filterAndSortItems();
     renderActiveChips();
+    renderCompareQuickPicks(results);
+    el.samplePresetBtns.forEach(function (button) {
+      button.hidden = !button.dataset.sampleIds.split(',').every(function (id) {
+        return results.some(function (item) { return item.id === id; });
+      });
+    });
+    const jump = document.getElementById('jumpResults');
+    if (jump) {
+      jump.textContent = results.length ? '検索結果' + results.length + '件へ ↓' : '該当なし';
+      jump.href = results.length ? '#cardsGrid' : '#emptyState';
+      if (results.length && results.length !== state.items.length) el.cardsGrid.setAttribute('aria-label', '検索結果' + results.length + '件');
+      else el.cardsGrid.setAttribute('aria-label', '検索結果の自治体一覧');
+    }
 
     if (el.matchedCount) el.matchedCount.textContent = String(results.length);
     el.cardsGrid.textContent = '';
@@ -701,7 +716,7 @@
 
       if (state.region !== 'all' && regionCount === 0) {
         el.emptyTitle.textContent = state.region + 'の自治体はまだ掲載されていません。';
-        el.emptyDesc.textContent = state.region + 'の自治体は、今後の拡大フェーズ（第2段階以降）で順次掲載予定です。現在は主要6都市先行版をご覧いただけます。';
+        el.emptyDesc.textContent = state.region + 'の自治体は、今後の拡大フェーズ（第2段階以降）で順次掲載予定です。「全国」で掲載済みの自治体をご覧ください。';
       } else if (state.flags.size > 0 && !state.includePending) {
         el.emptyTitle.textContent = '確認済みで条件を満たす自治体が見つかりませんでした。';
         el.emptyDesc.textContent = '一部の制度フラグは公式要項で未確認のため「要確認」としています。『「要確認」の自治体も候補に含める』をオンにするか、条件を緩めてお試しください。';
@@ -828,7 +843,7 @@
       ['対象年度・根拠要項', details.basisFiscalYear || item.fiscalYear || '-'],
       ['主な募集校種・教科', details.recruitmentCategories || '公式要項でご確認ください。'],
       ['出願方法', details.applicationMethod || '公式要項でご確認ください。'],
-      ['1次試験目安', item.examWindow || '確認中（要項参照）'],
+      ['試験日程', item.examWindow || '確認中（要項参照）'],
       ['最終発表目安', details.finalResultWindow || '公式要項でご確認ください。'],
       ['確認メモ', (item.verifiedByNote || '-') + '（最終確認日：' + (item.updatedAt || '-') + '）']
     ].forEach(function (pair) {
@@ -988,13 +1003,27 @@
 
     const selected = state.compareIds.map(findItemById).filter(Boolean);
     if (el.compareDialogSub) {
-      el.compareDialogSub.textContent = selected.length + '自治体を選択中：' + selected.map(function (i) { return i.name; }).join('・');
+      el.compareDialogSub.textContent = selected.length + '件を選択中：' + selected.map(function (i) { return i.name; }).join('・');
     }
 
     if (selected.length === 0) {
       el.compareTableWrap.append(createEl('p', 'kdb-modal-paragraph', '比較する自治体を選択してください。'));
       return;
     }
+
+    const dates = new Map();
+    selected.forEach(function (item) {
+      const day = (item.nextFirst || '').split('（')[0];
+      if (!day) return;
+      if (!dates.has(day)) dates.set(day, []);
+      dates.get(day).push(item.name);
+    });
+    dates.forEach(function (names, day) {
+      if (names.length > 1) {
+        el.compareTableWrap.append(createEl('p', 'kdb-date-alert',
+          '1次試験の予定日が重なります。' + day + '：' + names.join('・') + '。受験区分ごとの日程を公式要項で確認してください。'));
+      }
+    });
 
     const table = createEl('table', 'kdb-compare-table');
     const thead = document.createElement('thead');
@@ -1063,6 +1092,12 @@
         render: function (item) {
           const d = item.examDetails || {};
           return document.createTextNode(d.recruitmentCategories || '公式要項で確認');
+        }
+      },
+      {
+        label: '2027年実施・1次予定日',
+        render: function (item) {
+          return document.createTextNode(item.nextFirst || '要確認（公式発表を参照）');
         }
       },
       {
@@ -1136,7 +1171,7 @@
         label: '詳細・公式ページ',
         render: function (item) {
           const actions = createEl('div', 'kdb-cmp-actions');
-          const detailBtn = createEl('button', 'kdb-detail-btn kdb-detail-btn--sm', 'タイトル・詳細画面');
+          const detailBtn = createEl('button', 'kdb-detail-btn kdb-detail-btn--sm', '試験詳細を見る');
           detailBtn.type = 'button';
           detailBtn.addEventListener('click', function () {
             closeCompareDialog();
@@ -1377,9 +1412,9 @@
         });
 
         el.errorState.hidden = true;
+        if (new URLSearchParams(location.search).get('region') === 'kanto') state.region = '関東';
         renderSummary();
         renderRegionTabs();
-        renderCompareQuickPicks();
         renderResults();
         syncCompareUI();
         openDeepLinkIfPresent();
