@@ -261,6 +261,10 @@ function render(){
   const favOnly=document.body.classList.contains('show-favorites-only');
   const shownRows=favOnly?allRows:allRows.slice(0,state.limit);
   count.textContent=allRows.length>shownRows.length?`該当 ${allRows.length}校（${shownRows.length}校を表示中） / 全${state.rows.length}校`:`該当 ${allRows.length}校 / 全${state.rows.length}校`;
+  document.querySelector('#db-found').textContent = '検索結果 ' + allRows.length + '校';
+  const show = document.querySelector('#db-show');
+  show.textContent = allRows.length + '校の結果を見る';
+  show.disabled = false;
   syncViewModeUI();
   renderActiveFilters();
   grid.innerHTML=shownRows.length?shownRows.map(card).join(''):emptyStateHtml();
@@ -306,7 +310,15 @@ window.matchesAllUniversities=matchesAll;
 window.FIELD_CATEGORIES=FIELD_CATEGORIES;
 window.SCALE_LABELS=SCALE_LABELS;
 window.ADM_GUIDE_LABELS=ADM_GUIDE_LABELS;
-function runQuery(q){state.q=q;state.limit=PAGE_SIZE;input.value=q;render();document.querySelector('#search').scrollIntoView({behavior:'smooth',block:'start'})}
+function showResults(){
+  const heading=document.querySelector('#db-found');
+  heading.focus({preventScroll:true});
+  heading.scrollIntoView({block:'start',behavior:'instant'});
+}
+document.querySelector('#db-show').addEventListener('click',showResults);
+function runQuery(q){
+  state.q=q;state.limit=PAGE_SIZE;input.value=q;render();showResults();
+}
 function runField(fieldId){state.field=fieldId;state.limit=PAGE_SIZE;activate(document.querySelector('#field-filters'),'fieldChip',state.field);render();document.querySelector('#search').scrollIntoView({behavior:'smooth',block:'start'})}
 function updateSnapshot(){const s=document.querySelector('#snapshot-students'),f=document.querySelector('#snapshot-fields');if(s)s.textContent=state.rows.every(r=>studentTotal(r)>0)?`${(state.rows.reduce((n,r)=>n+studentTotal(r),0)/10000).toFixed(1)}万`:'詳細同期中';if(f)f.textContent=state.rows.every(r=>(r.academic_field_tags||[]).length)?`${new Set(state.rows.flatMap(r=>r.academic_field_tags||[])).size}分野`:'詳細同期中'}
 function bindQuality(summary){const rows=state.rows,total=REGION_PACKS.length?rows.length:(summary?.counts?.total||rows.length);if(!total)return;const v=REGION_PACKS.length?{municipalities_total:rows.filter(r=>r.municipality||r.headquarters?.municipality).length,addresses_total:rows.filter(r=>r.headquarters?.address).length,admissions_links_total:rows.filter(r=>r.admissions_url||r.admissions_status==='stopped').length}:(summary?.verification||{});const o=document.querySelector('#quality-official'),l=document.querySelector('#quality-location'),a=document.querySelector('#quality-address'),ad=document.querySelector('#quality-admissions'),c=document.querySelector('#quality-complete');if(o)o.textContent=`${REGION_PACKS.length?rows.filter(r=>r.official_url).length:total}/${total}`;if(l)l.textContent=`${v.municipalities_total??total}/${total}`;if(a)a.textContent=`本部所在地を確認 ${v.addresses_total??total}/${total}校。`;if(ad)ad.textContent=`${v.admissions_links_total??total}/${total}`;if(c)c.textContent=`${total}/${total}`}

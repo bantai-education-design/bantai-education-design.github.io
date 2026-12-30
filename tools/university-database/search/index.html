@@ -52,6 +52,8 @@
     gtag('config', 'G-KPGJ0R2KXR');
   </script>
   <script src="/assets/js/analytics-events.js" defer></script>
+<link rel="stylesheet" href="../assets/search-navigation.css?v=20261230">
+<script src="../assets/search-navigation.js?v=20261230" defer></script>
 </head>
 <body class="xsearch-page">
 <header class="site-header dbnav-host">
@@ -62,7 +64,7 @@
 <nav class="dbnav" aria-label="全国大学データベースのメニュー">
   <div class="dbnav-inner">
     <a class="dbnav-home" href="/">⌂ ホーム</a>
-    <a href="/tools/university-database/">大学DBトップ</a>
+    <a href="/tools/university-database/">大学DBトップ</a><a class="db-skip" href="#search">全国の大学を検索</a>
     <a href="/tools/university-database/search/" aria-current="page">全国横断検索</a>
     <a href="/tools/university-database/tokyo/">関東（272校）</a>
     <a href="/tools/university-database/north/">北海道・東北（92校）</a>
@@ -87,12 +89,13 @@
   <section class="xs-panel" id="search" aria-label="検索条件">
     <form class="xs-form" id="xs-form" role="search">
       <label class="xs-label" for="xs-q">キーワード</label>
-      <div class="xs-qrow">
-        <input id="xs-q" name="q" type="search" autocomplete="off" placeholder="例：看護、情報工学、教育学部、福岡、北海道大学" enterkeyhint="search">
+      <div class="xs-entry"><div class="xs-qrow">
+        <input id="xs-q" name="q" type="search" autocomplete="off" placeholder="例：看護、東京" enterkeyhint="search">
         <button type="button" class="xs-clear" id="xs-clear" aria-label="キーワードを消す">×</button>
-      </div>
+      </div><button type="submit" class="db-action" disabled>検索</button></div>
       <p class="xs-hint">スペースで区切ると、すべての言葉を含む大学にしぼれます。ひらがな・カタカナ・英語名でも探せます。</p>
 
+      <details id="xs-options" open><summary>地域・分野・設置区分で絞り込む</summary>
       <div class="xs-filter">
         <span class="xs-label" id="xs-region-label">地方</span>
         <div class="xs-chips" id="xs-region" role="group" aria-labelledby="xs-region-label"></div>
@@ -126,13 +129,15 @@
           </select>
         </div>
       </div>
-      <div class="xs-actions"><button type="button" class="xs-reset" id="xs-reset">条件をすべて解除</button></div>
+      </details>
+      <div class="xs-actions"><button type="submit" class="db-action" id="xs-show" disabled>結果を見る</button><button type="button" class="xs-reset" id="xs-reset">条件をすべて解除</button></div>
     </form>
   </section>
 
   <section class="xs-results" aria-labelledby="xs-count">
     <div class="xs-results-head">
-      <h2 id="xs-count" aria-live="polite">読み込んでいます…</h2>
+      <h2 id="xs-count" tabindex="-1" aria-live="polite">読み込んでいます…</h2>
+      <button type="button" class="db-return">条件を変更</button>
       <p class="xs-active" id="xs-active"></p>
     </div>
     <ol class="xs-list" id="xs-list" aria-busy="true"></ol>
@@ -151,7 +156,7 @@
     <span>全国横断検索 · 全国大学データベース</span>
   </div>
 </footer>
-<script src="search.js?v=20261219" defer></script>
+<script src="search.js?v=20261230" defer></script>
 <script src="/assets/js/external-links.js?v=20261130" defer></script>
 </body>
 </html>

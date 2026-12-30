@@ -132,6 +132,7 @@ function activeText() {
 function render() {
   const res = filtered();
   els.count.textContent = `${res.length}校が見つかりました（全${state.rows.length}校中）`;
+  $('#xs-show').textContent = res.length + '校の結果を見る';
   els.active.textContent = activeText();
   els.clear.hidden = !state.q;
   if (!res.length) {
@@ -176,6 +177,9 @@ function init(data) {
   fields.sort((a, b) => fieldCount(b) - fieldCount(a));
   els.field.innerHTML = '<option value="">すべて</option>' + fields.map(f => `<option value="${esc(f)}">${esc(f)}（${fieldCount(f)}校）</option>`).join('');
   if (state.field && !fields.includes(state.field)) state.field = '';
+  $('#xs-options').open = !matchMedia('(max-width:620px)').matches ||
+    Boolean(state.region || state.pref || state.field || state.type || state.sort !== 'north');
+  document.querySelectorAll('#xs-form button[type=submit]').forEach(b => { b.disabled = false; });
   els.q.value = state.q;
   els.field.value = state.field;
   els.sort.value = state.sort;
@@ -187,10 +191,19 @@ function init(data) {
 
 let timer = 0;
 els.q.addEventListener('input', () => {
+  state.q = els.q.value;
   clearTimeout(timer);
   timer = setTimeout(() => { state.q = els.q.value; state.limit = PAGE; render(); }, 120);
 });
-$('#xs-form').addEventListener('submit', e => { e.preventDefault(); state.q = els.q.value; state.limit = PAGE; render(); els.q.blur(); });
+$('#xs-form').addEventListener('submit', e => {
+  e.preventDefault();
+  clearTimeout(timer);
+  state.q = els.q.value;
+  state.limit = PAGE;
+  render();
+  els.count.focus({ preventScroll: true });
+  els.count.scrollIntoView({ block: 'start', behavior: 'instant' });
+});
 els.clear.addEventListener('click', () => { els.q.value = ''; state.q = ''; state.limit = PAGE; render(); els.q.focus(); });
 els.region.addEventListener('click', e => {
   const b = e.target.closest('.xs-chip'); if (!b) return;
@@ -211,6 +224,7 @@ els.reset.addEventListener('click', () => {
 });
 
 readUrl();
+els.q.value = state.q;
 fetch('universities.json')
   .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
   .then(init)
