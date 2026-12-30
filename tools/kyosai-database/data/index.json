@@ -1,9 +1,13 @@
 {
-  "version": "1.0.0",
-  "phase": "主要6都市先行版（MVP）",
+  "version": "1.1.0",
+  "phase": "主要6都市先行版（試験詳細・比較対応）",
   "title": "全国教員採用試験データベース（主要6都市先行版）",
   "updatedAt": "2026-12-30",
   "disclaimer": "最新かつ正確な情報は必ず各教育委員会の公式実施要項でご確認ください。",
+  "attribution": {
+    "silhouette": "都道府県シルエットは、国土交通省『国土数値情報（行政区域データ）』を加工して作成しています。",
+    "flower": "各都道府県の花イラストは、各自治体の公式シンボル情報をもとにBan.Taiが独自に制作した図案です。"
+  },
   "sourceMeta": {
     "driveFolder": "全国教員採用試験DB",
     "spreadsheetName": "全国教員採用試験DB_主要6都市管理表",
@@ -33,22 +37,80 @@
       "region": "北海道・東北",
       "type": "政令指定都市（北海道・札幌市共同）",
       "typeKey": "designated_city",
+      "prefectureCode": "01",
+      "prefectureName": "北海道",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/01-hokkaido.svg",
+      "flowerName": "ハマナス",
+      "flowerLabel": "道の花：ハマナス",
+      "flowerIconUrl": "./assets/flowers/01-hokkaido-hamanasu.svg",
+      "flowerOfficialUrl": "https://www.pref.hokkaido.lg.jp/ks/bns/symbol.html",
       "officialUrl": "https://www.city.sapporo.jp/kodomo-kyouiku/gakkoukyouiku/boshuu-saiyou/saiyoannai/kyoinsaiyokensa_r9/index.html",
-      "examWindow": "確認中（要項参照）",
+      "examWindow": "R9：1次 6月14日／2次 8月1・2日（最新年度は要項確認）",
       "fiscalYear": "令和9年度（2027年度）",
       "sourceStatus": "公式要項確認済み",
       "flags": {
-        "earlyExam": "要確認",
+        "earlyExam": true,
         "autumnExam": "要確認",
-        "exemption": "要確認",
+        "exemption": true,
         "adultTrack": "要確認",
         "onlineIct": "要確認"
       },
-      "specialTracks": "北海道・札幌市共同実施、障がい者特別選考あり",
-      "scheduleMemo": "第2次合格者数は北海道教育委員会HPで公表。",
+      "specialTracks": "北海道・札幌市共同実施、障がい者特別選考、大学3年次プレ選考あり。札幌市採用希望分の社会人区分・秋選考の有無は要確認。",
+      "scheduleMemo": "R9：WEBエントリー＋郵送受付4月6日〜4月30日、1次6月14日、2次8月1日・2日、最終発表9月25日。第2次合格者数は北海道教育委員会HPで公表。",
       "fieldNote": "共同実施の枠組みを踏まえ、道内・市内の異動や希望エリアを確認しておくと整理しやすい。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度北海道・札幌市公立学校教員採用候補者選考検査実施要領（札幌市採用希望）",
+        "examSummaryTags": [
+          "1次：マーク式筆記",
+          "2次：指導法記述",
+          "個別面接2回",
+          "共同実施"
+        ],
+        "recruitmentCategories": "小学校・幼稚園（通常・特別支援）、中学校・高等学校（通常・特別支援／10教科）、高等学校（道教委と共同登録）、養護教諭、栄養教諭、障がい者特別選考",
+        "applicationMethod": "WEBエントリー＋出願書類郵送の両方が必要（R9受付：4月6日〜4月30日）",
+        "finalResultWindow": "R9：9月25日",
+        "firstExam": {
+          "schedule": "R9：6月14日（日）",
+          "format": "筆記（マークシート式）",
+          "subjects": [
+            "教養検査（40点：一般教養［自然・社会・人文］＋教職教養［教育法規・原理・心理・道徳等］）",
+            "専門検査Ⅰ（100点：校種・教科別の専門知識・学習指導要領）",
+            "専門検査Ⅱ（100点：特別支援区分選択者・併願者必須）"
+          ],
+          "notes": "北海道・札幌市共同実施。大学3年次プレ選考は教養検査のみ受検。"
+        },
+        "secondExam": {
+          "schedule": "R9：8月1日（土）・2日（日）（要領予定7月31日〜8月2日のうち2日間）",
+          "focusLabel": "教科等指導法記述＋個別面接2回＋適性検査",
+          "subjects": [
+            "適性検査（質問紙法による性格検査）",
+            "教科等指導法検査（記述式：校種・教科別の指導法）",
+            "面接検査（個別面接Ⅰ・個別面接Ⅱの2回）",
+            "実技検査（対象教科のみ）"
+          ],
+          "practicalSubjects": "中高（通常）音楽［ピアノ演奏・歌唱］、中高（通常）英語［自由会話・英文読解質疑］",
+          "notes": "第2次合格者数は北海道教育委員会ホームページで公表。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年次プレ選考あり（合格者は翌年度の教養検査を免除）",
+          "現職教員・前年度成績優秀者・札幌市退職教員は第1次検査免除",
+          "臨時教員・プレ通過者等は教養検査免除、英語資格等による一部免除あり",
+          "英語資格・海外勤務や留学・青年海外協力隊・複数免許・特別支援併願（+5点）等の加点制度あり"
+        ],
+        "upcomingNotice": "",
+        "sources": [
+          {
+            "label": "令和9年度北海道・札幌市教員採用候補者選考検査実施要領（PDF）",
+            "url": "https://www.city.sapporo.jp/documents/213807/r9saiyokensajisshiyoryo.pdf"
+          },
+          {
+            "label": "札幌市教員採用検査公式案内",
+            "url": "https://www.city.sapporo.jp/kodomo-kyouiku/gakkoukyouiku/boshuu-saiyou/saiyoannai/kyoinsaiyokensa_r9/index.html"
+          }
+        ]
+      },
       "relatedTools": [],
-      "verifiedByNote": "2026-12-30確認",
+      "verifiedByNote": "2026-12-30 公式実施要領PDF確認",
       "updatedAt": "2026-12-30"
     },
     {
@@ -58,22 +120,79 @@
       "region": "北海道・東北",
       "type": "政令指定都市",
       "typeKey": "designated_city",
+      "prefectureCode": "04",
+      "prefectureName": "宮城県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/04-miyagi.svg",
+      "flowerName": "ミヤギノハギ",
+      "flowerLabel": "県の花：ミヤギノハギ",
+      "flowerIconUrl": "./assets/flowers/04-miyagi-miyaginohagi.svg",
+      "flowerOfficialUrl": "https://www.pref.miyagi.jp/site/profile/symbolj.html",
       "officialUrl": "https://www.city.sendai.jp/kyoshokuinninyo/kyousai_sendai.html",
-      "examWindow": "令和9年7月10日（筆記）・11日（実技）予定",
+      "examWindow": "R10予定：1次 7月10日（筆記）・11日（実技）（R9：2次 8〜9月）",
       "fiscalYear": "令和9年度・令和10年度予定",
       "sourceStatus": "公式要項確認済み",
       "flags": {
         "earlyExam": "要確認",
         "autumnExam": "要確認",
-        "exemption": "要確認",
-        "adultTrack": "要確認",
-        "onlineIct": "要確認"
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
       },
-      "specialTracks": "令和10年度（令和9年実施）第1次筆記は共同実施。東京会場の利用など受験しやすい工夫あり。",
-      "scheduleMemo": "令和9年7月10日（土・筆記）、11日（日・実技）予定。",
+      "specialTracks": "社会人特別選考（民間・官公庁1事業所3年以上）や東京会場での1次筆記受験可。令和10年度（令和9年実施）第1次筆記は共同実施予定。",
+      "scheduleMemo": "R9：1次7月11・12日、2次適性オンライン8月8〜13日、討議・面接8月29・30日（小）／9月5・6日（中高養栄）。R10予定：7月10日（土・筆記）、11日（日・実技）。",
       "fieldNote": "東京会場など遠方からの受験負担を減らす配慮があり、県外志望者にも検討しやすい。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度（令和8年実施）仙台市立学校教員採用選考実施要項・令和10年度予定",
+        "examSummaryTags": [
+          "1次：東京会場可",
+          "2次：オンライン適性",
+          "集団討議",
+          "個人面接2回"
+        ],
+        "recruitmentCategories": "小学校、中学校（社会・理科・技術）、中学校・高等学校（国語・数学・音楽・美術・保健体育・家庭・英語）、高等学校（地歴・公民・理科・工業・商業）、養護教諭、栄養教諭（A/B）、育休代替任期付教員併願可",
+        "applicationMethod": "インターネット申請（せんだいオンライン申請サービス、R9受付：4月16日〜5月18日）",
+        "finalResultWindow": "R9：10月上旬目安（公式要項参照）",
+        "firstExam": {
+          "schedule": "R9：7月11日（土・筆記）・12日（日・実技）※R10予定：7月10日・11日",
+          "format": "筆記試験2科目＋実技試験（対象教科のみ）／筆記は東京会場受験可",
+          "subjects": [
+            "筆記試験1（専門：100点［中高 音楽・美術・保健体育］または200点［その他］）",
+            "筆記試験2（教養：100点、教育法令・理論・知識・時事）",
+            "実技試験（対象教科のみ・仙台会場）"
+          ],
+          "notes": "宮城県とは別実施。1次筆記試験は仙台会場に加え東京会場でも受験可能。"
+        },
+        "secondExam": {
+          "schedule": "R9：オンライン適性検査 8月8〜13日／討議・面接 A日程8月29・30日（小）、B日程9月5・6日（中高養栄）",
+          "focusLabel": "オンライン適性検査＋集団討議＋個人面接2回",
+          "subjects": [
+            "適性検査（オンライン形式で実施）",
+            "集団討議",
+            "個人面接1・個人面接2（2回実施）"
+          ],
+          "practicalSubjects": "1次で実施：中高教諭（音楽・美術・保健体育・英語）のみ",
+          "notes": "2次選考に集団討議と個人面接2回を配置。適性検査はオンラインで期間内受検。"
+        },
+        "exemptionsAndBonus": [
+          "教育職現職者・任期付教員経験者・講師等経験者A（36月以上＋研修3回）・退職者・前年度2次ランク上位者等は1次免除",
+          "講師等経験者B（12月以上）・国際貢献活動等経験者・栄養教諭Aは教養試験免除",
+          "社会人特別選考あり（民間企業・官公庁等1事業所3年以上勤務経験者）",
+          "特別支援学校教諭免許（+20点）、英語資格（+20/+10点）、複数教科免許（+20点）の加点制度あり"
+        ],
+        "upcomingNotice": "令和10年度採用（令和9年実施）は7月10日（土・筆記）・11日（日・実技）予定、第1次筆記試験は共同実施予定。",
+        "sources": [
+          {
+            "label": "令和9年度仙台市立学校教員採用選考実施要項（PDF）",
+            "url": "https://www.city.sendai.jp/kyoshokuinninyo/documents/r9zisshiyoukou.pdf"
+          },
+          {
+            "label": "仙台市教員採用選考公式ページ",
+            "url": "https://www.city.sendai.jp/kyoshokuinninyo/kyousai_sendai.html"
+          }
+        ]
+      },
       "relatedTools": [],
-      "verifiedByNote": "2026-12-30確認",
+      "verifiedByNote": "2026-12-30 公式実施要項PDF確認",
       "updatedAt": "2026-12-30"
     },
     {
@@ -83,10 +202,17 @@
       "region": "関東",
       "type": "都道府県",
       "typeKey": "prefecture",
+      "prefectureCode": "13",
+      "prefectureName": "東京都",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/13-tokyo.svg",
+      "flowerName": "ソメイヨシノ",
+      "flowerLabel": "都の花：ソメイヨシノ",
+      "flowerIconUrl": "./assets/flowers/13-tokyo-someiyoshino.svg",
+      "flowerOfficialUrl": "https://www.metro.tokyo.lg.jp/tosei/tokyoto/profile/gaiyo/monsho",
       "officialUrl": "https://www.kyoinsaiyopr.metro.tokyo.lg.jp/",
-      "examWindow": "1次：7月上旬目安",
+      "examWindow": "R9：1次 7月5日／2次 8月15〜17日（面接）・8月23日（実技）",
       "fiscalYear": "令和9年度・2026-2027説明会",
-      "sourceStatus": "ポータル確認済み",
+      "sourceStatus": "公式要項確認済み",
       "flags": {
         "earlyExam": true,
         "autumnExam": "要確認",
@@ -94,9 +220,59 @@
         "adultTrack": true,
         "onlineIct": true
       },
-      "specialTracks": "幅広い特別選考や前倒し受験の仕組みあり。2026年11月〜2027年2月にオンライン説明会を開催。",
-      "scheduleMemo": "ポータルサイトにて随時公開。",
+      "specialTracks": "幅広い特別選考・特例①〜⑦や大学3年生前倒し受験の仕組みあり。2026年11月〜2027年2月にオンライン説明会を開催。",
+      "scheduleMemo": "R9：申込3月27日〜5月7日、1次7月5日、キャリア論文7月12日、2次面接8月15〜17日・実技8月23日、最終発表9月30日。",
       "fieldNote": "区分が多く併願計画を立てやすい。まずはオンライン説明会で最新方針を掴むのがおすすめ。",
+      "examDetails": {
+        "basisFiscalYear": "令和8年度東京都公立学校教員採用候補者選考（令和9年度採用）実施要綱",
+        "examSummaryTags": [
+          "1次：SPI3選択可",
+          "論文70分",
+          "大学3年前倒し",
+          "2次：個人面接"
+        ],
+        "recruitmentCategories": "小学校全科（英語コース含む）、中高共通、小中共通、小中高共通、中学校（技術）、高等学校（情報・商業・工業・農業・福祉・水産）、特別支援学校（小学部・中学部・高等部・自立活動）、養護教諭（採用見込計3,405名）",
+        "applicationMethod": "マイページ登録＋オンライン受験申込み（R9受付：3月27日〜5月7日）",
+        "finalResultWindow": "R9：9月30日",
+        "firstExam": {
+          "schedule": "R9：7月5日（日）（大学3年生前倒しも同日）／キャリア論文 7月12日（日）",
+          "format": "筆記試験3科目（対象区分により教職教養の代わりに適性検査SPI3選択可）",
+          "subjects": [
+            "教職教養（60分／対象区分で適性検査SPI3の選択可）",
+            "専門教養（60分）",
+            "論文（70分）",
+            "キャリア論文（90分・1,500字程度／キャリア採用選考のみ）"
+          ],
+          "notes": "大学3年生前倒し選考は3年次に教職教養・専門教養を受検し、翌年度4年次は論文と2次選考のみ受検。"
+        },
+        "secondExam": {
+          "schedule": "R9：個人面接 8月15〜17日の指定1日／実技試験 8月23日（日）",
+          "focusLabel": "個人面接＋対象教科・コース実技試験",
+          "subjects": [
+            "個人面接",
+            "実技試験（対象教科・コースのみ）"
+          ],
+          "practicalSubjects": "中高共通・小中共通・小中高共通・特別支援の音楽・美術・保健体育・英語、小学校全科英語コースのみ",
+          "notes": "2次は面接と対象教科実技に集約。オンライン説明会を年間複数回開催。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生前倒し選考を実施（翌年度の教職・専門教養を免除）",
+          "特例①〜⑦（正規教員経験者・都教員経験者・カムバック採用・臨時的任用教員12月以上・社会人経験者2年以上・スポーツ文化芸術等）",
+          "社会人特例⑥等では免許取得期間猶予制度を活用可能",
+          "大学推薦、東京教師養成塾生、国際貢献活動経験者、障害のある人を対象とした選考を実施"
+        ],
+        "upcomingNotice": "2026年11月〜2027年2月にオンライン説明会を開催。最新年度の要綱はポータルサイトで公表。",
+        "sources": [
+          {
+            "label": "令和8年度東京都公立学校教員採用候補者選考（9年度採用）実施要綱プレス発表",
+            "url": "https://www.kyoiku.metro.tokyo.lg.jp/information/press/2026/03/2026031901"
+          },
+          {
+            "label": "東京都公立学校教員採用ポータルサイト（選考情報）",
+            "url": "https://www.kyoinsaiyopr.metro.tokyo.lg.jp/recruit/information.html"
+          }
+        ]
+      },
       "relatedTools": [
         {
           "label": "担任の実務ハンドブック",
@@ -107,7 +283,7 @@
           "url": "/products/staff-paper/"
         }
       ],
-      "verifiedByNote": "2026-12-30確認",
+      "verifiedByNote": "2026-12-30 公式実施要綱・ポータル確認",
       "updatedAt": "2026-12-30"
     },
     {
@@ -117,22 +293,79 @@
       "region": "中部",
       "type": "政令指定都市",
       "typeKey": "designated_city",
+      "prefectureCode": "23",
+      "prefectureName": "愛知県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/23-aichi.svg",
+      "flowerName": "カキツバタ",
+      "flowerLabel": "県の花：カキツバタ",
+      "flowerIconUrl": "./assets/flowers/23-aichi-kakitsubata.svg",
+      "flowerOfficialUrl": "https://www.pref.aichi.jp/soshiki/koho/0000019120.html",
       "officialUrl": "https://www.city.nagoya.jp/shisei/saiyou/1004301/1004438/1034986.html",
-      "examWindow": "令和10年度採用（2027年実施）：6月12日（土）予定",
+      "examWindow": "R10予定：1次 6月12日（R8実施：1次 6月13日／2次 7月18・19日／秋選考 11月7日）",
       "fiscalYear": "令和8年12月公表／令和10年度予定",
-      "sourceStatus": "公式ページ確認済み",
+      "sourceStatus": "公式要項確認済み",
       "flags": {
-        "earlyExam": "要確認",
-        "autumnExam": "要確認",
-        "exemption": "要確認",
+        "earlyExam": true,
+        "autumnExam": true,
+        "exemption": true,
         "adultTrack": "要確認",
-        "onlineIct": "要確認"
+        "onlineIct": true
       },
-      "specialTracks": "過去問は市民情報センターで閲覧・交付。",
-      "scheduleMemo": "令和8年12月上旬に選考結果を通知・公表。令和10年度採用（2027年実施）の一次試験は2027年6月12日（土）予定（参考情報）。",
+      "specialTracks": "大学3年生等を対象とした選考試験、秋選考（特支・中技術・中英語・中美術）、特例A〜Gによる免除制度あり。過去問は市民情報センターで閲覧・交付。",
+      "scheduleMemo": "R8夏：1次6月13日、2次7月18・19日、最終8月下旬。R8秋選考：11月7日、最終12月上旬。R10採用予定：1次2027年6月12日（土）。",
       "fieldNote": "愛知県との区分・試験日程の違いを整理しておくと志望先を選びやすくなる。",
+      "examDetails": {
+        "basisFiscalYear": "令和8年度実施 名古屋市公立学校教員採用選考試験要項・秋選考発表・令和10年度予定",
+        "examSummaryTags": [
+          "1次：小論文＋マーク",
+          "秋選考あり",
+          "2次：模擬指導",
+          "大学3年対象"
+        ],
+        "recruitmentCategories": "高等学校、中学校、小学校、幼稚園、特別支援学校、養護教員、栄養教員（秋選考は特別支援学校、中学校［技術・英語・美術］で実施）",
+        "applicationMethod": "名古屋市電子申請サービス（Graffer）によるインターネット申込（R8受付：4月13日〜5月1日／郵送特例あり）",
+        "finalResultWindow": "R8夏：8月下旬／R8秋選考：12月上旬",
+        "firstExam": {
+          "schedule": "R8夏：6月13日（土）※R10採用予定：2027年6月12日（土）",
+          "format": "小論文（記述）＋総合教養・専門（マークシート）",
+          "subjects": [
+            "小論文（50分）",
+            "総合教養（40分・マークシート）",
+            "専門（60分・マークシート：小学校全科／各教科／幼稚園教育／特別支援教育／養護／栄養）"
+          ],
+          "notes": "愛知県とは別実施。過去問は市民情報センターで閲覧・交付。秋選考（R8：11月7日）は小論文＋口述（個人面接1・2）で実施。"
+        },
+        "secondExam": {
+          "schedule": "R8夏：7月18日（土）・19日（日）",
+          "focusLabel": "口述（個人面接1・2／個人面接2で模擬指導）＋実技",
+          "subjects": [
+            "口述：個人面接1",
+            "口述：個人面接2（模擬指導を実施）",
+            "実技試験（対象校種・教科のみ）"
+          ],
+          "practicalSubjects": "高校（保健体育・家庭・英語）、中学（音楽・美術・保健体育・技術・家庭・英語）、幼稚園実技（ピアノ・歌唱・表現）、養護に関する実技",
+          "notes": "個人面接2の模擬指導課題は受験票交付時に公式ウェブサイトで公開（秋選考含む）。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等を対象とした選考試験を実施（障害者特別選考含む）",
+          "秋選考を実施（R8：11月7日、特支・中技術・中英語・中美術／講師3年以上・他自治体本務2年以上・2次対象者等）",
+          "特例A〜G（英語資格・スポーツ芸術・専修免許、講師・他自治体本務教諭2年以上、大学院、介護・子育て退職、特別支援免許、大学推薦、前年度2次受験対象者で1次全部または一部免除・加点）",
+          "特別支援学校教諭免許所有者は特例Eで総合教養を免除"
+        ],
+        "upcomingNotice": "令和10年度採用（2027年実施）の第1次試験は2027年6月12日（土）予定（1次試験共同実施予定）。",
+        "sources": [
+          {
+            "label": "令和8年度実施名古屋市公立学校教員採用選考試験要項（PDF）",
+            "url": "https://www.city.nagoya.jp/houdou/_res/projects/project_houdou/_page_/003/004/343/r8sikennyoukou.pdf"
+          },
+          {
+            "label": "令和8年度実施名古屋市教員採用選考試験（秋選考）報道発表",
+            "url": "https://www.city.nagoya.jp/houdou/3003942/3003948/3005519.html"
+          }
+        ]
+      },
       "relatedTools": [],
-      "verifiedByNote": "2026-12-30確認",
+      "verifiedByNote": "2026-12-30 公式実施要項PDF・秋選考報道発表確認",
       "updatedAt": "2026-12-30"
     },
     {
@@ -142,22 +375,83 @@
       "region": "近畿",
       "type": "政令指定都市",
       "typeKey": "designated_city",
+      "prefectureCode": "27",
+      "prefectureName": "大阪府",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/27-osaka.svg",
+      "flowerName": "さくらそう・うめ",
+      "flowerLabel": "府の花：さくらそう・うめ",
+      "flowerIconUrl": "./assets/flowers/27-osaka-sakuraso.svg",
+      "flowerOfficialUrl": "https://www.pref.osaka.lg.jp/houbun/reiki/reiki_honbun/k201RG00000174.html",
       "officialUrl": "https://www.city.osaka.lg.jp/contents/wdu230/kyousai/index.html",
-      "examWindow": "確認中（要項参照）",
-      "fiscalYear": "随時更新（ポータル）",
-      "sourceStatus": "ポータル確認済み",
+      "examWindow": "R9：1次筆答 6月13日・面接 5〜7月／2次 8月中（R10は制度変更予定）",
+      "fiscalYear": "令和9年度／令和10年度制度変更公表",
+      "sourceStatus": "公式要項確認済み",
       "flags": {
-        "earlyExam": "要確認",
+        "earlyExam": true,
         "autumnExam": "要確認",
-        "exemption": "要確認",
-        "adultTrack": "要確認",
-        "onlineIct": "要確認"
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
       },
-      "specialTracks": "大阪市教員採用ポータルサイトにて受験案内・配点・評価の観点・筆答テスト問題と解答を公開。SNSでも発信。",
-      "scheduleMemo": "ポータルサイトにて随時公開。",
-      "fieldNote": "配点や評価の観点が公開されているため、模擬授業や面接の準備を具体的に進めやすい。",
+      "specialTracks": "配点・評価の観点・筆答テスト問題と解答を公式ポータルで公開。大学3年次前倒し、社会人経験者特例、スペシャリスト特別選考等を実施。R10からは第1次へ専門・実技を移し第2次は面接のみへ変更予定。",
+      "scheduleMemo": "R9：出願3月2日〜4月13日（電子申請のみ）、1次筆答6月13日・面接5月30日〜7月5日、2次8月中、最終9月25日。R10詳細受験案内は令和9年2月上旬頃公表予定。",
+      "fieldNote": "配点や評価の観点が公開されているため、場面指導や面接の準備を具体的に進めやすい。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度大阪市公立学校・幼稚園教員採用選考テスト受験案内＋令和10年度制度変更報道発表",
+        "examSummaryTags": [
+          "1次：思考力＋面接",
+          "2次：場面指導",
+          "電子申請のみ",
+          "R10制度変更あり"
+        ],
+        "recruitmentCategories": "幼稚園、幼稚園・小学校共通（計約20名）、小学校（約550名）、中学校（10教科・特別支援学級、約360名）、養護教諭（幼・小中）、栄養教諭（小中）",
+        "applicationMethod": "大阪市行政オンラインシステムによる電子申請のみ（R9受付：3月2日〜4月13日）",
+        "finalResultWindow": "R9：9月25日",
+        "firstExam": {
+          "schedule": "R9：筆答 6月13日（土）／面接 5月30・31日・6月6日（免除者）または7月4・5日（筆答通過者）",
+          "format": "筆答テスト（択一式90分・大問30問）＋個人面接（約10分）",
+          "subjects": [
+            "筆答テスト：思考力・判断力を測る問題（文章理解・判断推理・資料解釈・数的処理等・英文含む）＋教職関連問題（教職教養・教育法規・倫理・時事）［配点比2:1、90分］",
+            "個人面接（1人約10分／筆答基準点到達者が対象）",
+            "※社会人・講師特例は思考力・判断力のみ70分、スペシャリスト特別選考は論文90分"
+          ],
+          "notes": "令和10年度採用（令和9年度実施）からは1次に「一般教養・教職教養」「教科専門」「面接」「一部実技」を集約する制度変更が公表済み。"
+        },
+        "secondExam": {
+          "schedule": "R9：実技 8月2〜8日／筆答 8月8日（土）／面接 8月11・15・16・22日のいずれか1日",
+          "focusLabel": "専門筆答＋個人面接（場面指導あり）＋実技（R10は面接のみへ変更予定）",
+          "subjects": [
+            "筆答テスト（専門：幼・小は択一式、中・養護・栄養は択一式＋記述式）",
+            "個人面接（約15分／教諭経験者約20分／中特支約30分、全校種で場面指導を実施）",
+            "実技テスト（対象校種・教科のみ）"
+          ],
+          "practicalSubjects": "幼稚園・幼小（ピアノ弾き歌い）、中美術（描写・立体）、中英語（Oral Interview等）、中音楽（ピアノ弾き歌い・自由演奏）、中保体（体つくり運動・球技等）",
+          "notes": "配点・評価の観点・過去問と解答を公式ポータルで公開。令和10年度からは第2次選考を面接テストのみとする制度変更を公表済み。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年次前倒し特別選考あり（合格者は翌年度1次の筆答［教養］・面接免除）",
+          "教諭経験者・大阪市立現職講師・大学推薦・教職大学院推薦・大阪市教師養成講座修了者特例で免除あり（R10は元大阪市教諭カムバック特別選考を新設）",
+          "社会人経験者特例（正社員等2年以上）、スペシャリスト特別選考（博士・修士＋研究職3年以上、中数理技）あり",
+          "英語・特支・中数理保体音免許、ボランティア30回以上、日本語指導・中国語・ベトナム語等の加点制度あり（R10は中技術の情報資格加点新設）"
+        ],
+        "upcomingNotice": "2026年12月11日公表：令和10年度テストから第1次に専門筆答・実技を移し、第2次は面接テストのみへ変更、元大阪市教諭（カムバック）特別選考や中学校（特別支援学級）併願制度を新設予定（詳細は令和9年2月上旬公表予定の受験案内で確認）。",
+        "sources": [
+          {
+            "label": "令和9年度大阪市教員採用選考テスト概要・受験案内ページ",
+            "url": "https://www.city.osaka.lg.jp/kyoiku/page/0000669853.html"
+          },
+          {
+            "label": "令和9年度受験案内 p11-24（選考内容詳細 PDF）",
+            "url": "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000669/669853/jyukennannnai01-2.pdf"
+          },
+          {
+            "label": "令和10年度大阪市教員採用選考テスト制度変更報道発表（2026-12-11）",
+            "url": "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000692625.html"
+          }
+        ]
+      },
       "relatedTools": [],
-      "verifiedByNote": "2026-12-30確認",
+      "verifiedByNote": "2026-12-30 公式受験案内PDF・R10報道発表確認",
       "updatedAt": "2026-12-30"
     },
     {
@@ -167,22 +461,80 @@
       "region": "九州・沖縄",
       "type": "政令指定都市",
       "typeKey": "designated_city",
+      "prefectureCode": "40",
+      "prefectureName": "福岡県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/40-fukuoka.svg",
+      "flowerName": "うめ",
+      "flowerLabel": "県の花：うめ",
+      "flowerIconUrl": "./assets/flowers/40-fukuoka-ume.svg",
+      "flowerOfficialUrl": "https://www.pref.fukuoka.lg.jp/contents/sinbol.html",
       "officialUrl": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/kyoshokuin/ed/kyouinn01.html",
-      "examWindow": "確認中（要項参照）",
-      "fiscalYear": "随時更新（公式HP）",
-      "sourceStatus": "公式ページ確認済み",
+      "examWindow": "R9：1次 7月12日／2次 8月17〜25日（最新年度は要項確認）",
+      "fiscalYear": "令和9年度（2027年度）",
+      "sourceStatus": "公式要項確認済み",
       "flags": {
         "earlyExam": "要確認",
         "autumnExam": "要確認",
-        "exemption": "要確認",
-        "adultTrack": "要確認",
-        "onlineIct": "要確認"
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
       },
-      "specialTracks": "連携・協力協定締結大学の学生で教育実習を実施した者を対象とする特別選考などを実施。",
-      "scheduleMemo": "公式HPにて随時公開。",
+      "specialTracks": "社会人等特別選考（SPI3＋免許取得猶予制度）、連携・協力協定締結大学の学生で教育実習を実施した者を対象とする大学連携特別選考などを実施。",
+      "scheduleMemo": "R9：電子申請（郵送可）4月1日〜4月30日、1次7月12日（社会人SPI3は期間内選択）、2次8月17〜25日のうち1〜2日、最終10月上旬。",
       "fieldNote": "大学との連携枠など特色ある選考がある。福岡県・北九州市との日程比較もあわせて確認したい。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度福岡市立学校教員採用候補者選考試験（一般選考試験）実施要項",
+        "examSummaryTags": [
+          "社会人SPI3",
+          "2次：全区分模擬授業",
+          "指導案略案作成",
+          "大学連携枠"
+        ],
+        "recruitmentCategories": "小学校、中学校（10教科）、高等学校、特別支援学校（小学部・中学部）、養護教諭、栄養教諭（小・特支小学部、中・特支中学部の併願可）",
+        "applicationMethod": "原則、電子申請（郵送も可、R9受付：4月1日〜4月30日）",
+        "finalResultWindow": "R9：10月上旬",
+        "firstExam": {
+          "schedule": "R9：7月12日（日）※社会人等SPI3は受験票受領日〜7月12日の選択日",
+          "format": "一般選考：教養・専門（択一式）＋論文／社会人等：SPI3（テストセンターまたはオンライン）",
+          "subjects": [
+            "教養試験（教職教養＋一般教養・択一式）",
+            "専門試験（択一式）",
+            "論文試験（教育に関する問題）",
+            "※区分Ⅳ社会人等はSPI3（基礎能力検査＋事前性格検査）をテストセンターまたはオンライン会場で受検"
+          ],
+          "notes": "福岡県・北九州市とは別実施。併願計画の際は日程・区分の違いに注意。"
+        },
+        "secondExam": {
+          "schedule": "R9：8月17日（月）〜25日（火）のうち1〜2日",
+          "focusLabel": "模擬授業（指導案作成・実演・口頭試問）＋個人面接",
+          "subjects": [
+            "模擬授業（全区分：学習指導案略案作成・模擬授業・口頭試問）",
+            "個人面接（全区分）",
+            "実技試験（高等学校教諭のみ全教科で実施）"
+          ],
+          "practicalSubjects": "高等学校教諭のみ（全教科で実施）",
+          "notes": "2次で全採用区分に学習指導案（1単位時間略案）の作成を伴う模擬授業＋口頭試問があるのが特徴。"
+        },
+        "exemptionsAndBonus": [
+          "正規教員・講師等経験者（区分Ⅱ A〜H）で1次全部免除または一部免除あり",
+          "社会人等特別選考（区分Ⅳ：民間正社員・官公庁24月以上／青年海外協力隊等、免許未所有でも合格後取得猶予制度あり）",
+          "教職大学院修了者、スポーツ・芸術、障がい者、大学推薦のほか、協定大学での教育実習者対象「大学連携特別選考」を実施",
+          "英語資格CEFR B2相当以上（英語は専門免除＋加点、小学校等は1割程度加点）、複数免許、学生サポーター活動実績（10日以上）で加点あり"
+        ],
+        "upcomingNotice": "",
+        "sources": [
+          {
+            "label": "令和9年度福岡市立学校教員採用候補者選考試験実施要項（PDF）",
+            "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/kyoshokuin/ed/documents/01_R9_jisshiyoko_ippan.pdf"
+          },
+          {
+            "label": "福岡市教員採用試験公式案内",
+            "url": "https://www.city.fukuoka.lg.jp/kyoiku-iinkai/kyoshokuin/ed/kyouinn01.html"
+          }
+        ]
+      },
       "relatedTools": [],
-      "verifiedByNote": "2026-12-30確認",
+      "verifiedByNote": "2026-12-30 公式実施要項PDF確認",
       "updatedAt": "2026-12-30"
     }
   ]

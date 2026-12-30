@@ -11,6 +11,8 @@
     adultTrack: '社会人選考',
     onlineIct: 'オンライン・ICT'
   };
+  const SAMPLE_COMPARE_IDS = ['pref-13', 'city-27100', 'city-40130'];
+  const MAX_COMPARE_COUNT = 6;
 
   const state = {
     data: null,
@@ -23,7 +25,10 @@
     sort: 'code',
     flags: new Set(),
     includePending: false,
-    lastTrigger: null
+    compareIds: [],
+    currentDetailItem: null,
+    lastTrigger: null,
+    lastCompareTrigger: null
   };
 
   const el = {
@@ -41,6 +46,11 @@
     sortSelect: document.getElementById('sortSelect'),
     flagCheckboxes: Array.from(document.querySelectorAll('[data-flag-filter]')),
     includePendingFlags: document.getElementById('includePendingFlags'),
+    compareQuickPicks: document.getElementById('compareQuickPicks'),
+    openCompareTopBtn: document.getElementById('openCompareTopBtn'),
+    sampleCompareBtn: document.getElementById('sampleCompareBtn'),
+    clearCompareTopBtn: document.getElementById('clearCompareTopBtn'),
+    compareHelperText: document.getElementById('compareHelperText'),
     matchedCount: document.getElementById('matchedCount'),
     totalCount: document.getElementById('totalCount'),
     resetAllBtn: document.getElementById('resetAllBtn'),
@@ -51,14 +61,30 @@
     emptyTitle: document.getElementById('emptyTitle'),
     emptyDesc: document.getElementById('emptyDesc'),
     emptyResetBtn: document.getElementById('emptyResetBtn'),
+    compareTray: document.getElementById('compareTray'),
+    compareTrayCount: document.getElementById('compareTrayCount'),
+    compareTrayChips: document.getElementById('compareTrayChips'),
+    openCompareTrayBtn: document.getElementById('openCompareTrayBtn'),
+    clearCompareTrayBtn: document.getElementById('clearCompareTrayBtn'),
     dialog: document.getElementById('detailDialog'),
+    dialogSilhouette: document.getElementById('dialogSilhouette'),
+    dialogFlowerImg: document.getElementById('dialogFlowerImg'),
     dialogBadges: document.getElementById('dialogBadges'),
+    dialogPrefecture: document.getElementById('dialogPrefecture'),
     dialogTitle: document.getElementById('dialogTitle'),
     dialogKana: document.getElementById('dialogKana'),
+    dialogFlowerMeta: document.getElementById('dialogFlowerMeta'),
     dialogBody: document.getElementById('dialogBody'),
+    dialogCompareToggleBtn: document.getElementById('dialogCompareToggleBtn'),
     dialogOfficialLink: document.getElementById('dialogOfficialLink'),
     dialogCloseBtn: document.getElementById('dialogCloseBtn'),
-    dialogCloseFooterBtn: document.getElementById('dialogCloseFooterBtn')
+    dialogCloseFooterBtn: document.getElementById('dialogCloseFooterBtn'),
+    compareDialog: document.getElementById('compareDialog'),
+    compareDialogSub: document.getElementById('compareDialogSub'),
+    compareTableWrap: document.getElementById('compareTableWrap'),
+    compareCloseBtn: document.getElementById('compareCloseBtn'),
+    compareClearModalBtn: document.getElementById('compareClearModalBtn'),
+    compareCloseFooterBtn: document.getElementById('compareCloseFooterBtn')
   };
 
   function normalizeText(value) {
@@ -92,6 +118,15 @@
     return safeExternalUrl(trimmed);
   }
 
+  function safeAssetPath(raw) {
+    if (typeof raw !== 'string' || !raw.trim()) return null;
+    const trimmed = raw.trim();
+    if ((trimmed.startsWith('/assets/') || trimmed.startsWith('./assets/')) && trimmed.endsWith('.svg') && !trimmed.includes('..')) {
+      return trimmed;
+    }
+    return null;
+  }
+
   function createEl(tag, className, text) {
     const node = document.createElement(tag);
     if (className) node.className = className;
@@ -109,33 +144,10 @@
     return { modifier: 'kdb-flag--pending', itemClass: 'is-pending', icon: '?', short: '要確認', detail: '要確認（公式要項でご確認ください）' };
   }
 
-  function buildSearchHaystack(item) {
-    const parts = [
-      item.id,
-      item.name,
-      item.kana,
-      item.region,
-      item.type,
-      item.examWindow,
-      item.fiscalYear,
-      item.sourceStatus,
-      item.specialTracks,
-      item.scheduleMemo,
-      item.fieldNote
-    ];
-    FLAG_ORDER.forEach(function (key) {
-      if (item.flags && item.flags[key] === true) {
-        parts.push(state.flagLabels[key] || key);
-      }
-    });
-    return normalizeText(parts.join(' '));
-  }
-
   function createExternalAnchor(url, label, className) {
     const safeUrl = safeExternalUrl(url);
     if (!safeUrl) {
-      const span = createEl('span', className, '公式リンク準備中');
-      return span;
+      return createEl('span', className, '公式リンク準備中');
     }
     const a = createEl('a', className, label);
     a.href = safeUrl;
@@ -144,15 +156,110 @@
     return a;
   }
 
+  function createSilhouetteBadge(silhouetteUrl, sizeClass) {
+    const frame = createEl('span', 'kdb-silhouette-frame' + (sizeClass ? ' kdb-silhouette-frame--' + sizeClass : ''));
+    frame.setAttribute('aria-hidden', 'true');
+    const shape = createEl('span', 'kdb-pref-silhouette' + (sizeClass ? ' kdb-pref-silhouette--' + sizeClass : ''));
+    const safeUrl = safeAssetPath(silhouetteUrl);
+    if (safeUrl) {
+      shape.style.setProperty('--silhouette-url', 'url("' + safeUrl + '")');
+    }
+    frame.append(shape);
+    return frame;
+  }
+
+  function createFlowerBadge(item, sizePx, sizeClass) {
+    const frame = createEl('span', 'kdb-flower-frame' + (sizeClass ? ' kdb-flower-frame--' + sizeClass : ''));
+    const safeUrl = safeAssetPath(item.flowerIconUrl);
+    if (safeUrl) {
+      const img = document.createElement('img');
+      img.className = 'kdb-flower-img' + (sizeClass ? ' kdb-flower-img--' + sizeClass : '');
+      img.src = safeUrl;
+      img.alt = (item.prefectureName ? item.prefectureName + 'の花 ' : '') + (item.flowerName || '');
+      img.width = sizePx;
+      img.height = sizePx;
+      img.loading = sizeClass === 'xs' ? 'eager' : 'lazy';
+      frame.append(img);
+    }
+    return frame;
+  }
+
+  function createBulletList(items, className) {
+    const ul = createEl('ul', className || 'kdb-bullet-list');
+    if (Array.isArray(items)) {
+      items.forEach(function (text) {
+        if (!text) return;
+        ul.append(createEl('li', '', text));
+      });
+    }
+    return ul;
+  }
+
+  function findItemById(id) {
+    return state.items.find(function (item) { return item.id === id; }) || null;
+  }
+
+  function isCompared(id) {
+    return state.compareIds.indexOf(id) !== -1;
+  }
+
+  function buildSearchHaystack(item) {
+    const details = item.examDetails || {};
+    const first = details.firstExam || {};
+    const second = details.secondExam || {};
+    const parts = [
+      item.id,
+      item.name,
+      item.kana,
+      item.prefectureName,
+      item.flowerName,
+      item.flowerLabel,
+      item.region,
+      item.type,
+      item.examWindow,
+      item.fiscalYear,
+      item.sourceStatus,
+      item.specialTracks,
+      item.scheduleMemo,
+      item.fieldNote,
+      details.basisFiscalYear,
+      details.recruitmentCategories,
+      details.applicationMethod,
+      details.upcomingNotice,
+      first.schedule,
+      first.format,
+      first.notes,
+      second.schedule,
+      second.focusLabel,
+      second.practicalSubjects,
+      second.notes
+    ];
+    [details.examSummaryTags, first.subjects, second.subjects, details.exemptionsAndBonus].forEach(function (arr) {
+      if (Array.isArray(arr)) {
+        arr.forEach(function (entry) { parts.push(entry); });
+      }
+    });
+    FLAG_ORDER.forEach(function (key) {
+      if (item.flags && item.flags[key] === true) {
+        parts.push(state.flagLabels[key] || key);
+      }
+    });
+    return normalizeText(parts.join(' '));
+  }
+
   function renderSummary() {
     const items = state.items;
     const prefCount = items.filter(function (item) { return item.typeKey === 'prefecture'; }).length;
     const cityCount = items.filter(function (item) { return item.typeKey === 'designated_city'; }).length;
-    const confirmedItems = items.filter(function (item) {
-      return FLAG_ORDER.some(function (key) {
-        return item.flags && item.flags[key] === true;
+    let confirmedSlots = 0;
+    let pendingSlots = 0;
+    items.forEach(function (item) {
+      FLAG_ORDER.forEach(function (key) {
+        const val = item.flags ? item.flags[key] : '要確認';
+        if (val === true || val === false) confirmedSlots += 1;
+        else pendingSlots += 1;
       });
-    }).length;
+    });
     const updatedAt = (state.data && state.data.updatedAt) || '2026-12-30';
 
     if (el.heroPhase && state.data && state.data.phase) {
@@ -162,7 +269,7 @@
     if (el.footerUpdatedAt) el.footerUpdatedAt.textContent = updatedAt;
     if (el.kpiTotal) el.kpiTotal.textContent = items.length + '自治体';
     if (el.kpiTypes) el.kpiTypes.textContent = '都' + prefCount + ' ／ 政令市' + cityCount;
-    if (el.kpiConfirmed) el.kpiConfirmed.textContent = '確認済み' + confirmedItems + ' ／ 要確認中心' + (items.length - confirmedItems);
+    if (el.kpiConfirmed) el.kpiConfirmed.textContent = '確認済み' + confirmedSlots + '項目 ／ 要確認' + pendingSlots + '項目';
     if (el.kpiUpdatedAt) el.kpiUpdatedAt.textContent = updatedAt;
     if (el.totalCount) el.totalCount.textContent = String(items.length);
   }
@@ -189,9 +296,10 @@
       btn.setAttribute('aria-pressed', state.region === tab.key ? 'true' : 'false');
       if (tab.count === 0) btn.classList.add('is-empty');
 
-      const labelSpan = createEl('span', '', tab.label);
-      const countSpan = createEl('span', 'kdb-region-tab-count', String(tab.count));
-      btn.append(labelSpan, countSpan);
+      btn.append(
+        createEl('span', '', tab.label),
+        createEl('span', 'kdb-region-tab-count', String(tab.count))
+      );
 
       btn.addEventListener('click', function () {
         state.region = tab.key;
@@ -210,23 +318,159 @@
     });
   }
 
+  function renderCompareQuickPicks() {
+    if (!el.compareQuickPicks) return;
+    el.compareQuickPicks.textContent = '';
+
+    state.items.forEach(function (item) {
+      const btn = createEl('button', 'kdb-quick-pick');
+      btn.type = 'button';
+      btn.dataset.compareId = item.id;
+      const active = isCompared(item.id);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      if (active) btn.classList.add('is-selected');
+
+      const flowerUrl = safeAssetPath(item.flowerIconUrl);
+      if (flowerUrl) {
+        const icon = document.createElement('img');
+        icon.className = 'kdb-quick-pick-flower';
+        icon.src = flowerUrl;
+        icon.alt = '';
+        icon.width = 20;
+        icon.height = 20;
+        icon.setAttribute('aria-hidden', 'true');
+        btn.append(icon);
+      }
+
+      const labelText = item.prefectureName && item.prefectureName !== item.name
+        ? item.name + '（' + item.prefectureName + '）'
+        : item.name;
+      btn.append(createEl('span', '', labelText));
+
+      const mark = createEl('span', 'kdb-quick-pick-mark', active ? '✓' : '＋');
+      mark.setAttribute('aria-hidden', 'true');
+      btn.append(mark);
+
+      btn.addEventListener('click', function () {
+        toggleCompare(item.id);
+      });
+
+      el.compareQuickPicks.append(btn);
+    });
+  }
+
+  function toggleCompare(id) {
+    if (!findItemById(id)) return;
+    const idx = state.compareIds.indexOf(id);
+    if (idx !== -1) {
+      state.compareIds.splice(idx, 1);
+    } else if (state.compareIds.length < MAX_COMPARE_COUNT) {
+      state.compareIds.push(id);
+    }
+    syncCompareUI();
+  }
+
+  function clearCompare() {
+    state.compareIds = [];
+    syncCompareUI();
+    if (el.compareDialog && el.compareDialog.open) {
+      closeCompareDialog();
+    }
+  }
+
+  function syncCompareUI() {
+    const count = state.compareIds.length;
+    const canCompare = count >= 2;
+
+    if (el.compareQuickPicks) {
+      Array.from(el.compareQuickPicks.querySelectorAll('.kdb-quick-pick')).forEach(function (btn) {
+        const active = isCompared(btn.dataset.compareId);
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        btn.classList.toggle('is-selected', active);
+        const mark = btn.querySelector('.kdb-quick-pick-mark');
+        if (mark) mark.textContent = active ? '✓' : '＋';
+      });
+    }
+
+    Array.from(document.querySelectorAll('.kdb-card[data-item-id]')).forEach(function (card) {
+      const active = isCompared(card.dataset.itemId);
+      card.classList.toggle('is-compared', active);
+      const btn = card.querySelector('.kdb-compare-btn');
+      if (btn) {
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        btn.textContent = active ? '✓ 比較中' : '＋ 比較';
+      }
+    });
+
+    if (el.openCompareTopBtn) {
+      el.openCompareTopBtn.disabled = !canCompare;
+      el.openCompareTopBtn.textContent = '比較表を開く（' + count + '件）';
+    }
+    if (el.clearCompareTopBtn) {
+      el.clearCompareTopBtn.hidden = count === 0;
+    }
+    if (el.compareHelperText) {
+      if (count === 0) {
+        el.compareHelperText.textContent = 'あと2自治体選ぶと横並び比較できます';
+      } else if (count === 1) {
+        el.compareHelperText.textContent = 'あと1自治体選ぶと比較表を開けます';
+      } else {
+        el.compareHelperText.textContent = count + '自治体を横並びで比較できます（最大6自治体）';
+      }
+    }
+
+    if (el.dialogCompareToggleBtn && state.currentDetailItem) {
+      const detailActive = isCompared(state.currentDetailItem.id);
+      el.dialogCompareToggleBtn.setAttribute('aria-pressed', detailActive ? 'true' : 'false');
+      el.dialogCompareToggleBtn.classList.toggle('is-selected', detailActive);
+      el.dialogCompareToggleBtn.textContent = detailActive ? '✓ 比較中（外す）' : '＋ 比較に追加';
+    }
+
+    if (el.compareTray) {
+      el.compareTray.hidden = count === 0;
+      document.body.classList.toggle('has-kdb-compare-tray', count > 0);
+    }
+    if (el.compareTrayCount) el.compareTrayCount.textContent = String(count);
+    if (el.openCompareTrayBtn) {
+      el.openCompareTrayBtn.disabled = !canCompare;
+      el.openCompareTrayBtn.textContent = canCompare ? '比較表を開く（' + count + '件）' : 'あと1件で比較可';
+    }
+    if (el.compareTrayChips) {
+      el.compareTrayChips.textContent = '';
+      state.compareIds.forEach(function (id) {
+        const item = findItemById(id);
+        if (!item) return;
+        const chip = createEl('button', 'kdb-tray-chip');
+        chip.type = 'button';
+        chip.setAttribute('aria-label', item.name + 'を比較から外す');
+        chip.append(createEl('span', '', item.name), createEl('span', 'kdb-tray-chip-x', '×'));
+        chip.addEventListener('click', function () {
+          toggleCompare(item.id);
+        });
+        el.compareTrayChips.append(chip);
+      });
+    }
+
+    if (el.compareDialog && el.compareDialog.open) {
+      if (count === 0) {
+        closeCompareDialog();
+      } else {
+        renderCompareTable();
+      }
+    }
+  }
+
   function filterAndSortItems() {
     const tokens = normalizeText(state.query.trim())
       .split(/\s+/)
       .filter(Boolean);
 
     const filtered = state.items.filter(function (item) {
-      if (state.region !== 'all' && item.region !== state.region) {
-        return false;
-      }
-      if (state.type !== 'all' && item.typeKey !== state.type) {
-        return false;
-      }
+      if (state.region !== 'all' && item.region !== state.region) return false;
+      if (state.type !== 'all' && item.typeKey !== state.type) return false;
       if (tokens.length > 0) {
         const hay = item._haystack;
-        if (!tokens.every(function (token) { return hay.includes(token); })) {
-          return false;
-        }
+        if (!tokens.every(function (token) { return hay.includes(token); })) return false;
       }
       for (const flagKey of state.flags) {
         const val = item.flags ? item.flags[flagKey] : '要確認';
@@ -323,9 +567,60 @@
     });
   }
 
+  function summarizeFirstExam(details) {
+    const first = (details && details.firstExam) || {};
+    if (first.format) return first.format;
+    if (Array.isArray(first.subjects) && first.subjects.length > 0) return first.subjects[0];
+    return '公式要項で確認';
+  }
+
+  function summarizeSecondExam(details) {
+    const second = (details && details.secondExam) || {};
+    if (second.focusLabel) return second.focusLabel;
+    if (Array.isArray(second.subjects) && second.subjects.length > 0) return second.subjects[0];
+    return '公式要項で確認';
+  }
+
   function buildCard(item) {
     // assets/site.js のカード全体クリック対象にならないよう div.kdb-card を使用
-    const card = createEl('div', 'kdb-card' + (item.typeKey === 'prefecture' ? ' kdb-card--prefecture' : ''));
+    const active = isCompared(item.id);
+    const cardClass = 'kdb-card'
+      + (item.typeKey === 'prefecture' ? ' kdb-card--prefecture' : '')
+      + (active ? ' is-compared' : '');
+    const card = createEl('div', cardClass);
+    card.dataset.itemId = item.id;
+
+    // 都道府県タイトルバナー（シルエット＋花＋自治体名＋比較トグル）
+    const titlebar = createEl('div', 'kdb-card-titlebar');
+    const emblems = createEl('div', 'kdb-card-emblems');
+    emblems.append(
+      createSilhouetteBadge(item.silhouetteUrl, 'sm'),
+      createFlowerBadge(item, 40, 'sm')
+    );
+
+    const headingBlock = createEl('div', 'kdb-card-heading-block');
+    const prefLine = createEl('div', 'kdb-card-pref-line');
+    prefLine.append(createEl('span', 'kdb-card-pref-name', item.prefectureName || item.region));
+    if (item.flowerLabel) {
+      prefLine.append(createEl('span', 'kdb-card-flower-caption', item.flowerLabel));
+    }
+
+    const headRow = createEl('div', 'kdb-card-head');
+    headRow.append(
+      createEl('h3', 'kdb-card-title', item.name),
+      createEl('span', 'kdb-card-kana', item.kana)
+    );
+    headingBlock.append(prefLine, headRow);
+
+    const compareBtn = createEl('button', 'kdb-compare-btn', active ? '✓ 比較中' : '＋ 比較');
+    compareBtn.type = 'button';
+    compareBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    compareBtn.setAttribute('aria-label', item.name + 'を比較対象に切り替える');
+    compareBtn.addEventListener('click', function () {
+      toggleCompare(item.id);
+    });
+
+    titlebar.append(emblems, headingBlock, compareBtn);
 
     const meta = createEl('div', 'kdb-card-meta');
     meta.append(
@@ -334,20 +629,27 @@
       createEl('span', 'kdb-pill-status', item.sourceStatus || '確認中')
     );
 
-    const head = createEl('div', 'kdb-card-head');
-    head.append(
-      createEl('h3', 'kdb-card-title', item.name),
-      createEl('span', 'kdb-card-kana', item.kana)
-    );
+    const details = item.examDetails || {};
+    const summaryTags = Array.isArray(details.examSummaryTags) ? details.examSummaryTags : [];
+    if (summaryTags.length > 0) {
+      const tagsWrap = createEl('div', 'kdb-card-tags');
+      summaryTags.forEach(function (tag) {
+        tagsWrap.append(createEl('span', 'kdb-exam-tag', tag));
+      });
+      meta.append(tagsWrap);
+    }
 
-    const dl = createEl('dl', 'kdb-card-info');
+    // 1次・2次試験の概要ボックス
+    const examBox = createEl('dl', 'kdb-card-exam-box');
     [
       ['対象年度', item.fiscalYear || '最新要項参照'],
-      ['1次試験目安', item.examWindow || '確認中（要項参照）']
+      ['日程目安', item.examWindow || '確認中（要項参照）'],
+      ['1次試験', summarizeFirstExam(details)],
+      ['2次試験', summarizeSecondExam(details)]
     ].forEach(function (pair) {
       const row = createEl('div', 'kdb-card-info-row');
       row.append(createEl('dt', '', pair[0]), createEl('dd', '', pair[1]));
-      dl.append(row);
+      examBox.append(row);
     });
 
     const flagsWrap = createEl('div', 'kdb-card-flags');
@@ -367,7 +669,7 @@
     foot.append(createEl('span', 'kdb-card-updated', '最終確認日：' + (item.updatedAt || '-')));
 
     const actions = createEl('div', 'kdb-card-actions');
-    const detailBtn = createEl('button', 'kdb-detail-btn', '詳細を見る');
+    const detailBtn = createEl('button', 'kdb-detail-btn', '試験詳細を見る');
     detailBtn.type = 'button';
     detailBtn.addEventListener('click', function () {
       openDetailDialog(item, detailBtn);
@@ -378,7 +680,7 @@
     actions.append(detailBtn, officialLink);
     foot.append(actions);
 
-    card.append(meta, head, dl, flagsWrap, note, foot);
+    card.append(titlebar, meta, examBox, flagsWrap, note, foot);
     return card;
   }
 
@@ -401,7 +703,7 @@
         el.emptyDesc.textContent = state.region + 'の自治体は、今後の拡大フェーズ（第2段階以降）で順次掲載予定です。現在は主要6都市先行版をご覧いただけます。';
       } else if (state.flags.size > 0 && !state.includePending) {
         el.emptyTitle.textContent = '確認済みで条件を満たす自治体が見つかりませんでした。';
-        el.emptyDesc.textContent = '主要6都市先行版では多くの制度フラグが「要確認」となっています。『「要確認」の自治体も候補に含める』をオンにするか、条件を緩めてお試しください。';
+        el.emptyDesc.textContent = '一部の制度フラグは公式要項で未確認のため「要確認」としています。『「要確認」の自治体も候補に含める』をオンにするか、条件を緩めてお試しください。';
       } else {
         el.emptyTitle.textContent = '条件に合う自治体が見つかりませんでした。';
         el.emptyDesc.textContent = 'キーワードや絞り込み条件を変更して再度お試しください。';
@@ -415,9 +717,65 @@
     });
   }
 
+  function buildStageCard(stageTitle, badgeText, scheduleText, formatLabel, formatText, subjects, practicalText, notesText, stageModifier) {
+    const card = createEl('div', 'kdb-exam-stage-card' + (stageModifier ? ' ' + stageModifier : ''));
+    const head = createEl('div', 'kdb-exam-stage-head');
+    head.append(createEl('h4', 'kdb-exam-stage-title', stageTitle));
+    if (badgeText) head.append(createEl('span', 'kdb-exam-stage-badge', badgeText));
+    card.append(head);
+
+    const dl = createEl('dl', 'kdb-stage-dl');
+    if (scheduleText) {
+      const row = createEl('div', 'kdb-stage-dl-row');
+      row.append(createEl('dt', '', '実施日程'), createEl('dd', '', scheduleText));
+      dl.append(row);
+    }
+    if (formatText) {
+      const row = createEl('div', 'kdb-stage-dl-row');
+      row.append(createEl('dt', '', formatLabel), createEl('dd', '', formatText));
+      dl.append(row);
+    }
+    if (practicalText) {
+      const row = createEl('div', 'kdb-stage-dl-row');
+      row.append(createEl('dt', '', '実技対象教科'), createEl('dd', '', practicalText));
+      dl.append(row);
+    }
+    card.append(dl);
+
+    if (Array.isArray(subjects) && subjects.length > 0) {
+      card.append(createEl('p', 'kdb-stage-subtitle', '主な試験科目・内容'));
+      card.append(createBulletList(subjects, 'kdb-bullet-list'));
+    }
+    if (notesText) {
+      card.append(createEl('p', 'kdb-stage-note', notesText));
+    }
+    return card;
+  }
+
   function openDetailDialog(item, triggerEl) {
-    if (!el.dialog) return;
+    if (!el.dialog || !item) return;
+    state.currentDetailItem = item;
     state.lastTrigger = triggerEl || document.activeElement;
+
+    // タイトル画面：都道府県シルエット＋県の花＋基本ラベル
+    if (el.dialogSilhouette) {
+      const silUrl = safeAssetPath(item.silhouetteUrl);
+      if (silUrl) {
+        el.dialogSilhouette.style.setProperty('--silhouette-url', 'url("' + silUrl + '")');
+      } else {
+        el.dialogSilhouette.style.removeProperty('--silhouette-url');
+      }
+    }
+    if (el.dialogFlowerImg) {
+      const flowerUrl = safeAssetPath(item.flowerIconUrl);
+      if (flowerUrl) {
+        el.dialogFlowerImg.src = flowerUrl;
+        el.dialogFlowerImg.alt = (item.prefectureName ? item.prefectureName + 'の花 ' : '') + (item.flowerName || '');
+        el.dialogFlowerImg.hidden = false;
+      } else {
+        el.dialogFlowerImg.hidden = true;
+      }
+    }
 
     el.dialogBadges.textContent = '';
     el.dialogBadges.append(
@@ -426,20 +784,52 @@
       createEl('span', 'kdb-pill-status', item.sourceStatus || '確認中')
     );
 
+    if (el.dialogPrefecture) {
+      el.dialogPrefecture.textContent = (item.prefectureName || '') + (item.prefectureCode ? '（都道府県コード ' + item.prefectureCode + '）' : '');
+    }
     el.dialogTitle.textContent = item.name;
     el.dialogKana.textContent = item.kana + '（自治体ID：' + item.id + '）';
-    el.dialogBody.textContent = '';
 
-    // 基本情報
+    if (el.dialogFlowerMeta) {
+      el.dialogFlowerMeta.textContent = '';
+      if (item.flowerLabel) {
+        el.dialogFlowerMeta.append(createEl('span', 'kdb-dialog-flower-label', item.flowerLabel));
+      }
+      const symUrl = safeExternalUrl(item.flowerOfficialUrl);
+      if (symUrl) {
+        const a = createEl('a', 'kdb-dialog-flower-link', '公式シンボル案内 ↗');
+        a.href = symUrl;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        el.dialogFlowerMeta.append(a);
+      }
+    }
+
+    el.dialogBody.textContent = '';
+    const details = item.examDetails || {};
+    const first = details.firstExam || {};
+    const second = details.secondExam || {};
+
+    if (details.upcomingNotice) {
+      const notice = createEl('div', 'kdb-upcoming-callout');
+      notice.append(
+        createEl('strong', '', '次年度以降の公表済み予定・制度変更'),
+        createEl('p', '', details.upcomingNotice)
+      );
+      el.dialogBody.append(notice);
+    }
+
+    // 1. 受験の基本情報
     const basicSec = createEl('section', 'kdb-modal-section');
-    basicSec.append(createEl('h3', '', '基本情報・確認状況'));
+    basicSec.append(createEl('h3', '', '受験の基本情報・出願方法'));
     const dl = createEl('dl', 'kdb-modal-dl');
     [
-      ['対象年度', item.fiscalYear || '-'],
+      ['対象年度・根拠要項', details.basisFiscalYear || item.fiscalYear || '-'],
+      ['主な募集校種・教科', details.recruitmentCategories || '公式要項でご確認ください。'],
+      ['出願方法', details.applicationMethod || '公式要項でご確認ください。'],
       ['1次試験目安', item.examWindow || '確認中（要項参照）'],
-      ['確認ステータス', item.sourceStatus || '-'],
-      ['確認メモ', item.verifiedByNote || '-'],
-      ['最終確認日', item.updatedAt || '-']
+      ['最終発表目安', details.finalResultWindow || '公式要項でご確認ください。'],
+      ['確認メモ', (item.verifiedByNote || '-') + '（最終確認日：' + (item.updatedAt || '-') + '）']
     ].forEach(function (pair) {
       const row = createEl('div', 'kdb-modal-dl-row');
       row.append(createEl('dt', '', pair[0]), createEl('dd', '', pair[1]));
@@ -448,7 +838,49 @@
     basicSec.append(dl);
     el.dialogBody.append(basicSec);
 
-    // 制度フラグ
+    // 2. 第1次試験・第2次試験の詳細
+    const examSec = createEl('section', 'kdb-modal-section');
+    examSec.append(createEl('h3', '', '試験科目・第1次試験・第2次試験の内容'));
+    const stageGrid = createEl('div', 'kdb-exam-stage-grid');
+    stageGrid.append(
+      buildStageCard(
+        '第1次試験',
+        first.format ? '筆記等' : '',
+        first.schedule,
+        '試験形式',
+        first.format,
+        first.subjects,
+        '',
+        first.notes,
+        'kdb-exam-stage-card--first'
+      ),
+      buildStageCard(
+        '第2次試験',
+        second.focusLabel || '',
+        second.schedule,
+        '特徴・形式',
+        second.focusLabel,
+        second.subjects,
+        second.practicalSubjects,
+        second.notes,
+        'kdb-exam-stage-card--second'
+      )
+    );
+    examSec.append(stageGrid);
+    el.dialogBody.append(examSec);
+
+    // 3. 主な特別選考・免除・加点
+    const exSec = createEl('section', 'kdb-modal-section');
+    exSec.append(createEl('h3', '', '主な特別選考・免除・加点制度'));
+    if (Array.isArray(details.exemptionsAndBonus) && details.exemptionsAndBonus.length > 0) {
+      exSec.append(createBulletList(details.exemptionsAndBonus, 'kdb-bullet-list'));
+    }
+    if (item.specialTracks) {
+      exSec.append(createEl('p', 'kdb-modal-subnote', item.specialTracks));
+    }
+    el.dialogBody.append(exSec);
+
+    // 4. 制度フラグ
     const flagSec = createEl('section', 'kdb-modal-section');
     flagSec.append(createEl('h3', '', '制度フラグ（確認済み／要確認の区別表示）'));
     const flagGrid = createEl('div', 'kdb-modal-flag-list');
@@ -465,23 +897,7 @@
     flagSec.append(flagGrid);
     el.dialogBody.append(flagSec);
 
-    // 特別選考・特徴
-    const trackSec = createEl('section', 'kdb-modal-section');
-    trackSec.append(
-      createEl('h3', '', '特別選考・試験の特徴'),
-      createEl('p', 'kdb-modal-paragraph', item.specialTracks || '公式要項でご確認ください。')
-    );
-    el.dialogBody.append(trackSec);
-
-    // 日程・公表情報メモ
-    const schedSec = createEl('section', 'kdb-modal-section');
-    schedSec.append(
-      createEl('h3', '', '日程・公表情報メモ'),
-      createEl('p', 'kdb-modal-paragraph', item.scheduleMemo || '最新情報は公式ページでご確認ください。')
-    );
-    el.dialogBody.append(schedSec);
-
-    // 現場目線コメント
+    // 5. 現場目線コメント
     const fieldSec = createEl('section', 'kdb-modal-section');
     fieldSec.append(
       createEl('h3', '', '現場目線コメント'),
@@ -489,7 +905,29 @@
     );
     el.dialogBody.append(fieldSec);
 
-    // 関連ツール・書籍
+    // 6. 公式実施要項・出典リンク
+    if (Array.isArray(details.sources) && details.sources.length > 0) {
+      const srcSec = createEl('section', 'kdb-modal-section');
+      srcSec.append(createEl('h3', '', '公式実施要項・出典リンク'));
+      const srcList = createEl('ul', 'kdb-source-list');
+      details.sources.forEach(function (src) {
+        const href = safeExternalUrl(src.url);
+        if (!href) return;
+        const li = createEl('li', '');
+        const a = createEl('a', 'kdb-source-link', (src.label || href) + ' ↗');
+        a.href = href;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        li.append(a);
+        srcList.append(li);
+      });
+      if (srcList.children.length > 0) {
+        srcSec.append(srcList);
+        el.dialogBody.append(srcSec);
+      }
+    }
+
+    // 7. 関連ツール・書籍
     if (Array.isArray(item.relatedTools) && item.relatedTools.length > 0) {
       const toolSec = createEl('section', 'kdb-modal-section');
       toolSec.append(createEl('h3', '', '関連する書籍・ツール'));
@@ -522,8 +960,10 @@
       el.dialogOfficialLink.hidden = true;
     }
 
+    syncCompareUI();
+
     if (typeof el.dialog.showModal === 'function') {
-      el.dialog.showModal();
+      if (!el.dialog.open) el.dialog.showModal();
     } else {
       el.dialog.setAttribute('open', '');
     }
@@ -532,11 +972,220 @@
   function closeDetailDialog() {
     if (!el.dialog) return;
     if (typeof el.dialog.close === 'function') {
-      el.dialog.close();
+      if (el.dialog.open) el.dialog.close();
     } else {
       el.dialog.removeAttribute('open');
       if (state.lastTrigger && typeof state.lastTrigger.focus === 'function') {
         state.lastTrigger.focus();
+      }
+    }
+  }
+
+  function renderCompareTable() {
+    if (!el.compareTableWrap) return;
+    el.compareTableWrap.textContent = '';
+
+    const selected = state.compareIds.map(findItemById).filter(Boolean);
+    if (el.compareDialogSub) {
+      el.compareDialogSub.textContent = selected.length + '自治体を選択中：' + selected.map(function (i) { return i.name; }).join('・');
+    }
+
+    if (selected.length === 0) {
+      el.compareTableWrap.append(createEl('p', 'kdb-modal-paragraph', '比較する自治体を選択してください。'));
+      return;
+    }
+
+    const table = createEl('table', 'kdb-compare-table');
+    const thead = document.createElement('thead');
+    const headRow = document.createElement('tr');
+
+    const corner = createEl('th', 'kdb-compare-corner', '比較項目');
+    corner.scope = 'col';
+    headRow.append(corner);
+
+    selected.forEach(function (item) {
+      const th = createEl('th', 'kdb-compare-col-head');
+      th.scope = 'col';
+
+      const headInner = createEl('div', 'kdb-compare-col-inner');
+      const emblems = createEl('div', 'kdb-compare-emblems');
+      emblems.append(
+        createSilhouetteBadge(item.silhouetteUrl, 'xs'),
+        createFlowerBadge(item, 32, 'xs')
+      );
+
+      const copy = createEl('div', 'kdb-compare-col-copy');
+      copy.append(
+        createEl('span', 'kdb-compare-col-pref', item.prefectureName || item.region),
+        createEl('strong', 'kdb-compare-col-name', item.name),
+        createEl('span', 'kdb-compare-col-flower', item.flowerLabel || '')
+      );
+
+      const removeBtn = createEl('button', 'kdb-compare-remove', '外す ×');
+      removeBtn.type = 'button';
+      removeBtn.setAttribute('aria-label', item.name + 'を比較表から外す');
+      removeBtn.addEventListener('click', function () {
+        toggleCompare(item.id);
+      });
+
+      headInner.append(emblems, copy, removeBtn);
+      th.append(headInner);
+      headRow.append(th);
+    });
+    thead.append(headRow);
+    table.append(thead);
+
+    const tbody = document.createElement('tbody');
+    const rows = [
+      {
+        label: '区分・地域',
+        render: function (item) {
+          return document.createTextNode(item.type + '（' + item.region + '）');
+        }
+      },
+      {
+        label: '根拠要項・対象年度',
+        render: function (item) {
+          const d = item.examDetails || {};
+          return document.createTextNode(d.basisFiscalYear || item.fiscalYear || '-');
+        }
+      },
+      {
+        label: '出願方法',
+        render: function (item) {
+          const d = item.examDetails || {};
+          return document.createTextNode(d.applicationMethod || '公式要項で確認');
+        }
+      },
+      {
+        label: '主な募集校種・教科',
+        render: function (item) {
+          const d = item.examDetails || {};
+          return document.createTextNode(d.recruitmentCategories || '公式要項で確認');
+        }
+      },
+      {
+        label: '第1次試験（日程・形式）',
+        render: function (item) {
+          const f = (item.examDetails && item.examDetails.firstExam) || {};
+          const box = createEl('div', 'kdb-cmp-stack');
+          if (f.schedule) box.append(createEl('strong', 'kdb-cmp-date', f.schedule));
+          if (f.format) box.append(createEl('span', '', f.format));
+          return box;
+        }
+      },
+      {
+        label: '第1次試験の科目',
+        render: function (item) {
+          const f = (item.examDetails && item.examDetails.firstExam) || {};
+          return createBulletList(f.subjects || ['公式要項で確認'], 'kdb-cmp-list');
+        }
+      },
+      {
+        label: '第2次試験（日程・特徴）',
+        render: function (item) {
+          const s = (item.examDetails && item.examDetails.secondExam) || {};
+          const box = createEl('div', 'kdb-cmp-stack');
+          if (s.schedule) box.append(createEl('strong', 'kdb-cmp-date', s.schedule));
+          if (s.focusLabel) box.append(createEl('span', '', s.focusLabel));
+          return box;
+        }
+      },
+      {
+        label: '第2次試験の内容',
+        render: function (item) {
+          const s = (item.examDetails && item.examDetails.secondExam) || {};
+          return createBulletList(s.subjects || ['公式要項で確認'], 'kdb-cmp-list');
+        }
+      },
+      {
+        label: '実技試験の対象教科',
+        render: function (item) {
+          const s = (item.examDetails && item.examDetails.secondExam) || {};
+          return document.createTextNode(s.practicalSubjects || '公式要項で確認');
+        }
+      },
+      {
+        label: '特別選考・免除・加点',
+        render: function (item) {
+          const d = item.examDetails || {};
+          return createBulletList(d.exemptionsAndBonus || [item.specialTracks || '公式要項で確認'], 'kdb-cmp-list');
+        }
+      },
+      {
+        label: '制度フラグ（5項目）',
+        render: function (item) {
+          const wrap = createEl('div', 'kdb-cmp-flags');
+          FLAG_ORDER.forEach(function (key) {
+            const info = flagMeta(item.flags ? item.flags[key] : '要確認');
+            const pill = createEl('span', 'kdb-flag ' + info.modifier);
+            pill.append(document.createTextNode(info.icon + ' ' + (state.flagLabels[key] || key) + '：' + info.short));
+            wrap.append(pill);
+          });
+          return wrap;
+        }
+      },
+      {
+        label: '現場目線コメント',
+        render: function (item) {
+          return document.createTextNode(item.fieldNote || '-');
+        }
+      },
+      {
+        label: '詳細・公式ページ',
+        render: function (item) {
+          const actions = createEl('div', 'kdb-cmp-actions');
+          const detailBtn = createEl('button', 'kdb-detail-btn kdb-detail-btn--sm', 'タイトル・詳細画面');
+          detailBtn.type = 'button';
+          detailBtn.addEventListener('click', function () {
+            closeCompareDialog();
+            openDetailDialog(item, detailBtn);
+          });
+          const official = createExternalAnchor(item.officialUrl, '公式ページ ↗', 'kdb-official-btn kdb-official-btn--sm');
+          actions.append(detailBtn, official);
+          return actions;
+        }
+      }
+    ];
+
+    rows.forEach(function (rowDef) {
+      const tr = document.createElement('tr');
+      const th = createEl('th', 'kdb-compare-row-head', rowDef.label);
+      th.scope = 'row';
+      tr.append(th);
+
+      selected.forEach(function (item) {
+        const td = createEl('td', 'kdb-compare-cell');
+        td.append(rowDef.render(item));
+        tr.append(td);
+      });
+      tbody.append(tr);
+    });
+
+    table.append(tbody);
+    el.compareTableWrap.append(table);
+  }
+
+  function openCompareDialog(triggerEl) {
+    if (!el.compareDialog || state.compareIds.length < 2) return;
+    state.lastCompareTrigger = triggerEl || document.activeElement;
+    renderCompareTable();
+
+    if (typeof el.compareDialog.showModal === 'function') {
+      if (!el.compareDialog.open) el.compareDialog.showModal();
+    } else {
+      el.compareDialog.setAttribute('open', '');
+    }
+  }
+
+  function closeCompareDialog() {
+    if (!el.compareDialog) return;
+    if (typeof el.compareDialog.close === 'function') {
+      if (el.compareDialog.open) el.compareDialog.close();
+    } else {
+      el.compareDialog.removeAttribute('open');
+      if (state.lastCompareTrigger && typeof state.lastCompareTrigger.focus === 'function') {
+        state.lastCompareTrigger.focus();
       }
     }
   }
@@ -605,13 +1254,39 @@
     if (el.resetAllBtn) el.resetAllBtn.addEventListener('click', resetAllFilters);
     if (el.emptyResetBtn) el.emptyResetBtn.addEventListener('click', resetAllFilters);
 
+    if (el.openCompareTopBtn) {
+      el.openCompareTopBtn.addEventListener('click', function () {
+        openCompareDialog(el.openCompareTopBtn);
+      });
+    }
+    if (el.openCompareTrayBtn) {
+      el.openCompareTrayBtn.addEventListener('click', function () {
+        openCompareDialog(el.openCompareTrayBtn);
+      });
+    }
+    if (el.sampleCompareBtn) {
+      el.sampleCompareBtn.addEventListener('click', function () {
+        state.compareIds = SAMPLE_COMPARE_IDS.filter(function (id) { return Boolean(findItemById(id)); });
+        syncCompareUI();
+        openCompareDialog(el.sampleCompareBtn);
+      });
+    }
+    if (el.clearCompareTopBtn) el.clearCompareTopBtn.addEventListener('click', clearCompare);
+    if (el.clearCompareTrayBtn) el.clearCompareTrayBtn.addEventListener('click', clearCompare);
+    if (el.compareClearModalBtn) el.compareClearModalBtn.addEventListener('click', clearCompare);
+
+    if (el.dialogCompareToggleBtn) {
+      el.dialogCompareToggleBtn.addEventListener('click', function () {
+        if (state.currentDetailItem) {
+          toggleCompare(state.currentDetailItem.id);
+        }
+      });
+    }
     if (el.dialogCloseBtn) el.dialogCloseBtn.addEventListener('click', closeDetailDialog);
     if (el.dialogCloseFooterBtn) el.dialogCloseFooterBtn.addEventListener('click', closeDetailDialog);
     if (el.dialog) {
       el.dialog.addEventListener('click', function (event) {
-        if (event.target === el.dialog) {
-          closeDetailDialog();
-        }
+        if (event.target === el.dialog) closeDetailDialog();
       });
       el.dialog.addEventListener('close', function () {
         if (state.lastTrigger && typeof state.lastTrigger.focus === 'function') {
@@ -619,13 +1294,43 @@
         }
       });
     }
+
+    if (el.compareCloseBtn) el.compareCloseBtn.addEventListener('click', closeCompareDialog);
+    if (el.compareCloseFooterBtn) el.compareCloseFooterBtn.addEventListener('click', closeCompareDialog);
+    if (el.compareDialog) {
+      el.compareDialog.addEventListener('click', function (event) {
+        if (event.target === el.compareDialog) closeCompareDialog();
+      });
+      el.compareDialog.addEventListener('close', function () {
+        if (state.lastCompareTrigger && typeof state.lastCompareTrigger.focus === 'function') {
+          state.lastCompareTrigger.focus();
+        }
+      });
+    }
   }
 
   function openDeepLinkIfPresent() {
     try {
-      const id = new URLSearchParams(window.location.search).get('id');
+      const params = new URLSearchParams(window.location.search);
+      const compareParam = params.get('compare');
+      if (compareParam) {
+        const requested = compareParam
+          .split(',')
+          .map(function (s) { return s.trim(); })
+          .filter(function (id, index, arr) {
+            return Boolean(findItemById(id)) && arr.indexOf(id) === index;
+          })
+          .slice(0, MAX_COMPARE_COUNT);
+        if (requested.length >= 2) {
+          state.compareIds = requested;
+          syncCompareUI();
+          openCompareDialog(null);
+          return;
+        }
+      }
+      const id = params.get('id');
       if (!id) return;
-      const target = state.items.find(function (item) { return item.id === id; });
+      const target = findItemById(id);
       if (target) openDetailDialog(target, null);
     } catch (e) {
       // クエリ解釈エラーは無視する
@@ -635,9 +1340,7 @@
   function loadData() {
     fetch('./data/index.json', { cache: 'no-cache' })
       .then(function (response) {
-        if (!response.ok) {
-          throw new Error('HTTP ' + response.status);
-        }
+        if (!response.ok) throw new Error('HTTP ' + response.status);
         return response.json();
       })
       .then(function (json) {
@@ -657,7 +1360,9 @@
         el.errorState.hidden = true;
         renderSummary();
         renderRegionTabs();
+        renderCompareQuickPicks();
         renderResults();
+        syncCompareUI();
         openDeepLinkIfPresent();
       })
       .catch(function () {

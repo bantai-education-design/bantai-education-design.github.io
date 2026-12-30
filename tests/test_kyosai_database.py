@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Integrity, safety, and navigation tests for the 6-city Kyosai Database MVP."""
+"""Integrity, safety, asset, comparison, and navigation tests for the 6-city Kyosai Database."""
 
 from __future__ import annotations
 
 import json
 import re
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -17,6 +18,8 @@ CSS_PATH = KDB_DIR / "styles.css"
 JS_PATH = KDB_DIR / "app.js"
 
 DISCLAIMER = "最新かつ正確な情報は必ず各教育委員会の公式実施要項でご確認ください。"
+MLIT_ATTRIBUTION = "都道府県シルエットは、国土交通省『国土数値情報（行政区域データ）』を加工して作成しています。"
+
 REQUIRED_ITEM_KEYS = {
     "id",
     "name",
@@ -24,6 +27,13 @@ REQUIRED_ITEM_KEYS = {
     "region",
     "type",
     "typeKey",
+    "prefectureCode",
+    "prefectureName",
+    "silhouetteUrl",
+    "flowerName",
+    "flowerLabel",
+    "flowerIconUrl",
+    "flowerOfficialUrl",
     "officialUrl",
     "examWindow",
     "fiscalYear",
@@ -32,9 +42,22 @@ REQUIRED_ITEM_KEYS = {
     "specialTracks",
     "scheduleMemo",
     "fieldNote",
+    "examDetails",
     "relatedTools",
     "verifiedByNote",
     "updatedAt",
+}
+REQUIRED_EXAM_KEYS = {
+    "basisFiscalYear",
+    "examSummaryTags",
+    "recruitmentCategories",
+    "applicationMethod",
+    "finalResultWindow",
+    "firstExam",
+    "secondExam",
+    "exemptionsAndBonus",
+    "upcomingNotice",
+    "sources",
 }
 REQUIRED_FLAG_KEYS = {"earlyExam", "autumnExam", "exemption", "adultTrack", "onlineIct"}
 EXPECTED_IDS = [
@@ -45,13 +68,6 @@ EXPECTED_IDS = [
     "city-27100",
     "city-40130",
 ]
-PENDING_ONLY_IDS = {
-    "city-01100",
-    "city-04100",
-    "city-23100",
-    "city-27100",
-    "city-40130",
-}
 
 
 class KyosaiDatabaseDataTest(unittest.TestCase):
@@ -60,6 +76,7 @@ class KyosaiDatabaseDataTest(unittest.TestCase):
 
     def test_top_level_metadata(self) -> None:
         self.assertEqual(self.data["disclaimer"], DISCLAIMER)
+        self.assertEqual(self.data["attribution"]["silhouette"], MLIT_ATTRIBUTION)
         self.assertEqual(self.data["sourceMeta"]["spreadsheetId"], "1IJWqMCXImJ4W85T45jjGP_HYGkSI_OD3ZGW8rO6v8xo")
         self.assertEqual(set(self.data["flagLabels"].keys()), REQUIRED_FLAG_KEYS)
         self.assertEqual(
@@ -67,18 +84,57 @@ class KyosaiDatabaseDataTest(unittest.TestCase):
             ["北海道・東北", "関東", "中部", "近畿", "中国・四国", "九州・沖縄"],
         )
 
-    def test_six_municipalities_and_required_fields(self) -> None:
+    def test_six_municipalities_exam_details_and_assets(self) -> None:
         items = self.data["items"]
         self.assertEqual([item["id"] for item in items], EXPECTED_IDS)
         for item in items:
             missing = REQUIRED_ITEM_KEYS - set(item.keys())
             self.assertFalse(missing, f"{item['id']} missing keys: {missing}")
             self.assertEqual(set(item["flags"].keys()), REQUIRED_FLAG_KEYS)
-            parsed = urlparse(item["officialUrl"])
-            self.assertEqual(parsed.scheme, "https", f"{item['id']} URL must use https")
-            self.assertTrue(parsed.netloc, f"{item['id']} URL must have host")
+
+            for flag_key, val in item["flags"].items():
+                self.assertIn(val, {True, False, "要確認"}, f"{item['id']}.{flag_key} invalid value: {val}")
+
+            for url_key in ("officialUrl", "flowerOfficialUrl"):
+                parsed = urlparse(item[url_key])
+                self.assertEqual(parsed.scheme, "https", f"{item['id']} {url_key} must use https")
+                self.assertTrue(parsed.netloc, f"{item['id']} {url_key} must have host")
+
             self.assertIn(item["region"], self.data["regions"])
             self.assertIn(item["typeKey"], {"prefecture", "designated_city"})
+
+            # Silhouette SVG exists under assets/images/prefecture-silhouettes/
+            sil_url = item["silhouetteUrl"]
+            self.assertTrue(sil_url.startswith("/assets/images/prefecture-silhouettes/"))
+            sil_path = ROOT / sil_url.lstrip("/")
+            self.assertTrue(sil_path.is_file(), f"Missing silhouette SVG: {sil_path}")
+
+            # Flower SVG exists, is lightweight (<= 6000B), valid XML, textless
+            flower_url = item["flowerIconUrl"]
+            self.assertTrue(flower_url.startswith("./assets/flowers/"))
+            flower_path = KDB_DIR / flower_url.lstrip("./")
+            self.assertTrue(flower_path.is_file(), f"Missing flower SVG: {flower_path}")
+            self.assertLessEqual(flower_path.stat().st_size, 6000, f"Flower SVG too large: {flower_path}")
+            raw_svg = flower_path.read_text(encoding="utf-8")
+            self.assertNotIn("<text", raw_svg.lower(), f"Flower SVG must not contain text: {flower_path}")
+            self.assertNotIn("<tspan", raw_svg.lower(), f"Flower SVG must not contain tspan: {flower_path}")
+            root_el = ET.fromstring(raw_svg)
+            self.assertTrue(root_el.tag.endswith("svg"), f"Invalid SVG root element: {flower_path}")
+
+            # Exam details structure & primary sources
+            details = item["examDetails"]
+            missing_exam = REQUIRED_EXAM_KEYS - set(details.keys())
+            self.assertFalse(missing_exam, f"{item['id']} examDetails missing keys: {missing_exam}")
+            self.assertGreaterEqual(len(details["firstExam"]["subjects"]), 2)
+            self.assertGreaterEqual(len(details["secondExam"]["subjects"]), 2)
+            self.assertTrue(details["secondExam"]["practicalSubjects"])
+            self.assertGreaterEqual(len(details["exemptionsAndBonus"]), 2)
+            self.assertGreaterEqual(len(details["sources"]), 1)
+            for src in details["sources"]:
+                parsed_src = urlparse(src["url"])
+                self.assertEqual(parsed_src.scheme, "https", f"{item['id']} source URL must use https")
+                self.assertTrue(parsed_src.netloc)
+
             for tool in item["relatedTools"]:
                 url = tool["url"]
                 if url.startswith("/"):
@@ -88,18 +144,33 @@ class KyosaiDatabaseDataTest(unittest.TestCase):
                         f"Missing related tool target: {url}",
                     )
 
-    def test_pending_flags_preserved_verbatim(self) -> None:
+    def test_verified_and_unconfirmed_flags(self) -> None:
         by_id = {item["id"]: item for item in self.data["items"]}
-        for city_id in PENDING_ONLY_IDS:
-            for flag_key, val in by_id[city_id]["flags"].items():
-                self.assertEqual(val, "要確認", f"{city_id}.{flag_key} must remain 要確認")
+        # Unconfirmed items remain explicitly 要確認
+        self.assertEqual(by_id["city-01100"]["flags"]["autumnExam"], "要確認")
+        self.assertEqual(by_id["city-01100"]["flags"]["adultTrack"], "要確認")
+        self.assertEqual(by_id["city-01100"]["flags"]["onlineIct"], "要確認")
+        self.assertEqual(by_id["city-04100"]["flags"]["earlyExam"], "要確認")
+        self.assertEqual(by_id["city-04100"]["flags"]["autumnExam"], "要確認")
+        self.assertEqual(by_id["pref-13"]["flags"]["autumnExam"], "要確認")
+        self.assertEqual(by_id["city-23100"]["flags"]["adultTrack"], "要確認")
+        self.assertEqual(by_id["city-27100"]["flags"]["autumnExam"], "要確認")
+        self.assertEqual(by_id["city-40130"]["flags"]["earlyExam"], "要確認")
+        self.assertEqual(by_id["city-40130"]["flags"]["autumnExam"], "要確認")
 
-        tokyo_flags = by_id["pref-13"]["flags"]
-        self.assertIs(tokyo_flags["earlyExam"], True)
-        self.assertEqual(tokyo_flags["autumnExam"], "要確認")
-        self.assertIs(tokyo_flags["exemption"], True)
-        self.assertIs(tokyo_flags["adultTrack"], True)
-        self.assertIs(tokyo_flags["onlineIct"], True)
+        # Verified primary-source flags
+        self.assertIs(by_id["city-01100"]["flags"]["earlyExam"], True)
+        self.assertIs(by_id["city-01100"]["flags"]["exemption"], True)
+        self.assertIs(by_id["city-04100"]["flags"]["adultTrack"], True)
+        self.assertIs(by_id["city-04100"]["flags"]["onlineIct"], True)
+        self.assertIs(by_id["pref-13"]["flags"]["earlyExam"], True)
+        self.assertIs(by_id["pref-13"]["flags"]["adultTrack"], True)
+        self.assertIs(by_id["city-23100"]["flags"]["autumnExam"], True)
+        self.assertIs(by_id["city-23100"]["flags"]["earlyExam"], True)
+        self.assertIs(by_id["city-27100"]["flags"]["earlyExam"], True)
+        self.assertIs(by_id["city-27100"]["flags"]["onlineIct"], True)
+        self.assertIs(by_id["city-40130"]["flags"]["adultTrack"], True)
+        self.assertIs(by_id["city-40130"]["flags"]["onlineIct"], True)
 
     def test_no_markdown_bold_markers_in_data(self) -> None:
         self.assertNotIn("**", DATA_PATH.read_text(encoding="utf-8"))
@@ -109,8 +180,16 @@ class KyosaiDatabaseUiAndSecurityTest(unittest.TestCase):
     def test_html_requirements_and_ga4_exclusion(self) -> None:
         html = HTML_PATH.read_text(encoding="utf-8")
         self.assertIn(DISCLAIMER, html)
-        self.assertIn("<dialog", html)
+        self.assertIn(MLIT_ATTRIBUTION, html)
+        self.assertIn('<dialog id="detailDialog"', html)
+        self.assertIn('<dialog id="compareDialog"', html)
+        self.assertIn('id="compareTray"', html)
+        self.assertIn('id="compareQuickPicks"', html)
+        self.assertIn('id="dialogSilhouette"', html)
+        self.assertIn('id="dialogFlowerImg"', html)
+        self.assertIn('/assets/site.js?v=20261230-dbnav2', html)
         self.assertIn('data-menu-only', html)
+        self.assertNotIn("<article", html)
         self.assertNotIn("**", html)
         self.assertIn('target="_blank"', html)
         self.assertIn('rel="noopener noreferrer"', html)
@@ -132,14 +211,19 @@ class KyosaiDatabaseUiAndSecurityTest(unittest.TestCase):
         self.assertIn("target = '_blank'", js)
         self.assertIn("rel = 'noopener noreferrer'", js)
         self.assertIn("textContent", js)
+        self.assertIn("openCompareDialog", js)
+        self.assertIn("safeAssetPath", js)
         self.assertNotIn("**", js)
 
-    def test_css_has_distinct_flag_states_and_dialog(self) -> None:
+    def test_css_has_distinct_flag_states_emblems_and_dialog(self) -> None:
         css = CSS_PATH.read_text(encoding="utf-8")
         self.assertIn(".kdb-flag--yes", css)
         self.assertIn(".kdb-flag--pending", css)
         self.assertIn("dashed", css)
         self.assertIn(".kdb-dialog::backdrop", css)
+        self.assertIn(".kdb-pref-silhouette", css)
+        self.assertIn(".kdb-flower-frame", css)
+        self.assertIn(".kdb-compare-table", css)
 
 
 class KyosaiDatabaseNavigationTest(unittest.TestCase):

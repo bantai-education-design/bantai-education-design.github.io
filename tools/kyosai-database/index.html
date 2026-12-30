@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>全国教員採用試験データベース（主要6都市先行版） | Ban.Tai Education Design</title>
-  <meta name="description" content="札幌市・仙台市・東京都・名古屋市・大阪市・福岡市の教員採用試験情報を、公式ページ直リンク・制度特徴・現場目線コメントで整理した検索データベース（主要6都市先行版）。">
+  <meta name="description" content="札幌市・仙台市・東京都・名古屋市・大阪市・福岡市の教員採用試験の試験科目、第1次・第2次試験の内容、特別選考・免除・加点、公式実施要項リンクを横並びで比較できるデータベース（都道府県シルエット・各県の花イラスト付き）。">
   <meta property="og:title" content="全国教員採用試験データベース（主要6都市先行版） | Ban.Tai Education Design">
-  <meta property="og:description" content="主要6都市（札幌市・仙台市・東京都・名古屋市・大阪市・福岡市）の教員採用試験を、地域タブ・キーワード・制度フラグで比較し、各教育委員会の公式ページへ直接アクセスできます。">
+  <meta property="og:description" content="主要6都市の教員採用試験を、1次・2次試験の科目や内容、特別選考・免除・加点まで詳しく掲載。複数自治体を選んで横並びで比較できます。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bantai-education-design.github.io/tools/kyosai-database/">
   <link rel="canonical" href="https://bantai-education-design.github.io/tools/kyosai-database/">
@@ -15,13 +15,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/style.css?v=product-image-links-20260722-1">
-  <link rel="stylesheet" href="./styles.css?v=20261230">
+  <link rel="stylesheet" href="./styles.css?v=20261230-detail2">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Dataset",
     "name": "全国教員採用試験データベース（主要6都市先行版）",
-    "description": "札幌市・仙台市・東京都・名古屋市・大阪市・福岡市の教員採用試験に関する公式案内ページ、制度特徴、確認状況、現場目線コメントを整理した先行版データベース。",
+    "description": "札幌市・仙台市・東京都・名古屋市・大阪市・福岡市の教員採用試験における第1次・第2次試験の科目・内容、出願方法、特別選考・免除・加点、公式実施要項リンクを整理し、横並び比較できる先行版データベース。",
     "url": "https://bantai-education-design.github.io/tools/kyosai-database/",
     "inLanguage": "ja",
     "creator": {
@@ -108,24 +108,24 @@
       <section class="kdb-hero" aria-labelledby="kdb-title">
         <div class="kdb-hero-badges">
           <span class="kdb-badge-gold">Ban.Tai 教育情報データベース</span>
-          <span class="kdb-badge-phase" id="heroPhase">主要6都市先行版（MVP）</span>
+          <span class="kdb-badge-phase" id="heroPhase">主要6都市先行版（試験詳細・比較対応）</span>
           <span class="kdb-badge-status">最終確認日：<span id="heroUpdatedAt">2026-12-30</span></span>
         </div>
         <h1 id="kdb-title" class="kdb-hero-title">全国教員採用試験データベース<span class="kdb-hero-sub">（主要6都市先行版）</span></h1>
         <p class="kdb-hero-lead">
-          札幌市・仙台市・東京都・名古屋市・大阪市・福岡市の6自治体を対象に、公式ページへの直リンク、試験制度の大きな特徴、現場目線のコメントを整理した先行版データベースです。今後、政令指定都市・47都道府県へ段階的に拡大する予定です。
+          札幌市・仙台市・東京都・名古屋市・大阪市・福岡市の6自治体を対象に、第1次試験・第2次試験の科目と内容、出願方法、特別選考・免除・加点、公式実施要項リンクを整理したデータベースです。各都道府県のシルエットと花イラストを添えたカードや詳細画面の確認、複数自治体の横並び比較ができます。
         </p>
       </section>
 
       <aside class="kdb-disclaimer" role="note" aria-label="重要なお知らせ">
         <p class="kdb-disclaimer-title">最新かつ正確な情報は必ず各教育委員会の公式実施要項でご確認ください。</p>
-        <p class="kdb-disclaimer-text">出願期間・募集人数・試験日程・免除要件は毎年度変更されます。本データベースは制度の特徴と公式ページへの案内を目的としており、確認前の項目は「要確認」と表示しています。</p>
+        <p class="kdb-disclaimer-text">試験科目・配点・日程・出願期間・免除要件は年度ごとに見直されます。本ページの試験詳細は令和9年度採用（名古屋市は令和8年度実施・秋選考）等の公式要項をもとに作成し、未確認の制度フラグは「要確認」と明記しています。</p>
       </aside>
 
       <section class="kdb-intro-note" aria-labelledby="kdb-intro-heading">
         <h2 id="kdb-intro-heading" class="kdb-intro-title">元教務主任・副校長補佐の視点から</h2>
         <p class="kdb-intro-text">
-          教員採用試験は、自治体ごとに共同実施の有無、試験時期、評価の観点や配点の公開状況、大学との連携枠などが大きく異なります。条件の違いを早めに整理しておくと、併願計画や模擬授業・面接の準備を無理なく進められます。気になる自治体は詳細を開き、あわせて各教育委員会の最新要項をご確認ください。
+          教員採用試験は自治体ごとに、筆記形式（マーク式・思考力問題・SPI3選択可）、2次試験の軸（模擬授業・指導法記述・場面指導・集団討議）、実技の実施タイミングまで大きく異なります。志望候補を2自治体以上選んで比較表で並べてみると、併願計画と試験対策の優先順位がぐっと見えやすくなります。
         </p>
       </section>
 
@@ -156,14 +156,14 @@
 
         <div class="kdb-search-row">
           <div class="kdb-search-field">
-            <label for="searchInput" class="kdb-block-label">キーワード検索（スペース区切りでAND検索・ひらがな／カタカナ対応）</label>
+            <label for="searchInput" class="kdb-block-label">キーワード検索（スペース区切りでAND検索・試験内容／花名対応）</label>
             <div class="kdb-search-input-wrap">
               <span class="kdb-search-icon" aria-hidden="true">🔍</span>
               <input
                 type="search"
                 id="searchInput"
                 class="kdb-search-input"
-                placeholder="例：さっぽろ ／ 東京 オンライン ／ 共同実施"
+                placeholder="例：模擬授業 ／ SPI3 ／ 北海道 ／ カキツバタ"
                 autocomplete="off"
               >
               <button type="button" id="clearSearchBtn" class="kdb-clear-btn" aria-label="キーワードを消去" hidden>×</button>
@@ -213,12 +213,28 @@
         </div>
       </section>
 
+      <section class="kdb-compare-launcher" aria-labelledby="kdb-compare-heading">
+        <div class="kdb-compare-launcher-head">
+          <div>
+            <h2 id="kdb-compare-heading" class="kdb-compare-heading">都道府県・自治体を選んで見比べる</h2>
+            <p class="kdb-compare-hint">2自治体以上選ぶと、第1次試験・第2次試験・試験科目・免除や加点・制度フラグを一覧表で横並び比較できます。</p>
+          </div>
+          <button type="button" id="sampleCompareBtn" class="kdb-sample-btn">例：東京・大阪・福岡を比較</button>
+        </div>
+        <div id="compareQuickPicks" class="kdb-quick-picks" role="group" aria-label="比較する自治体の選択"></div>
+        <div class="kdb-compare-launcher-actions">
+          <button type="button" id="openCompareTopBtn" class="kdb-primary-btn kdb-compare-open-btn" disabled>比較表を開く（0件）</button>
+          <span id="compareHelperText" class="kdb-compare-helper">あと2自治体選ぶと横並び比較できます</span>
+          <button type="button" id="clearCompareTopBtn" class="kdb-reset-btn" hidden>選択をクリア</button>
+        </div>
+      </section>
+
       <section class="kdb-results-bar" aria-live="polite">
         <div class="kdb-results-count-wrap">
           <span class="kdb-results-count">該当：<strong id="matchedCount">0</strong>件</span>
           <span class="kdb-results-total">／ 全<span id="totalCount">6</span>自治体</span>
         </div>
-        <button type="button" id="resetAllBtn" class="kdb-reset-btn">条件をすべてクリア</button>
+        <button type="button" id="resetAllBtn" class="kdb-reset-btn">検索条件をクリア</button>
       </section>
 
       <div id="activeChips" class="kdb-active-chips" aria-label="選択中の条件" hidden></div>
@@ -239,7 +255,7 @@
       <section class="kdb-next-steps" aria-labelledby="kdb-related-title">
         <h2 id="kdb-related-title" class="kdb-section-title">段階的公開予定と関連リソース</h2>
         <p class="kdb-roadmap-text">
-          第1段階では主要6都市圏（札幌市・仙台市・東京都・名古屋市・大阪市・福岡市）を先行公開しています。第2段階以降、残りの政令指定都市・主要都道府県および併願比較機能を追加していく予定です。
+          第1段階では主要6都市圏（札幌市・仙台市・東京都・名古屋市・大阪市・福岡市）を先行公開しています。第2段階以降、道・府・県本体および残りの政令指定都市へ順次拡大する予定です。
         </p>
         <div class="kdb-related-links">
           <a href="/books/tannin-handbook/">『担任の実務ハンドブック〔改訂版〕』</a>
@@ -250,18 +266,43 @@
       </section>
 
       <p class="kdb-footer-note">
-        最新かつ正確な情報は必ず各教育委員会の公式実施要項でご確認ください。掲載内容は各教育委員会の公式発表ページをもとに随時見直します。データ更新日：<span id="footerUpdatedAt">2026-12-30</span>
+        最新かつ正確な情報は必ず各教育委員会の公式実施要項でご確認ください。都道府県シルエットは、国土交通省『国土数値情報（行政区域データ）』を加工して作成しています。各都道府県の花イラストはBan.Taiオリジナルの図案です。データ更新日：<span id="footerUpdatedAt">2026-12-30</span>
       </p>
     </div>
+
+    <aside id="compareTray" class="kdb-compare-tray" aria-label="比較中の自治体" hidden>
+      <div class="kdb-compare-tray-inner">
+        <div class="kdb-compare-tray-left">
+          <span class="kdb-compare-tray-label">比較中：<strong id="compareTrayCount">0</strong>件</span>
+          <div id="compareTrayChips" class="kdb-compare-tray-chips"></div>
+        </div>
+        <div class="kdb-compare-tray-actions">
+          <button type="button" id="openCompareTrayBtn" class="kdb-tray-open-btn" disabled>比較表を開く</button>
+          <button type="button" id="clearCompareTrayBtn" class="kdb-tray-clear-btn">クリア</button>
+        </div>
+      </div>
+    </aside>
   </main>
 
   <dialog id="detailDialog" class="kdb-dialog" aria-labelledby="dialogTitle">
     <div class="kdb-dialog-inner">
       <div class="kdb-dialog-header">
-        <div class="kdb-dialog-head-copy">
-          <div id="dialogBadges" class="kdb-dialog-badges"></div>
-          <h2 id="dialogTitle" class="kdb-dialog-title">自治体名</h2>
-          <p id="dialogKana" class="kdb-dialog-kana"></p>
+        <div class="kdb-dialog-title-wrap">
+          <div class="kdb-dialog-emblems">
+            <span class="kdb-silhouette-frame kdb-silhouette-frame--lg" aria-hidden="true">
+              <span id="dialogSilhouette" class="kdb-pref-silhouette kdb-pref-silhouette--lg"></span>
+            </span>
+            <span class="kdb-flower-frame kdb-flower-frame--lg">
+              <img id="dialogFlowerImg" class="kdb-flower-img kdb-flower-img--lg" src="./assets/flowers/13-tokyo-someiyoshino.svg" alt="" width="52" height="52">
+            </span>
+          </div>
+          <div class="kdb-dialog-head-copy">
+            <div id="dialogBadges" class="kdb-dialog-badges"></div>
+            <p id="dialogPrefecture" class="kdb-dialog-pref"></p>
+            <h2 id="dialogTitle" class="kdb-dialog-title">自治体名</h2>
+            <p id="dialogKana" class="kdb-dialog-kana"></p>
+            <div id="dialogFlowerMeta" class="kdb-dialog-flower-meta"></div>
+          </div>
         </div>
         <button type="button" id="dialogCloseBtn" class="kdb-dialog-close" aria-label="詳細を閉じる">×</button>
       </div>
@@ -272,8 +313,32 @@
         <div id="dialogBody"></div>
       </div>
       <div class="kdb-dialog-footer">
+        <button type="button" id="dialogCompareToggleBtn" class="kdb-compare-modal-btn">＋ 比較に追加</button>
         <a id="dialogOfficialLink" class="kdb-official-btn" href="#" target="_blank" rel="noopener noreferrer">公式ページを開く ↗</a>
         <button type="button" id="dialogCloseFooterBtn" class="kdb-secondary-btn">一覧へ戻る</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="compareDialog" class="kdb-dialog kdb-dialog--compare" aria-labelledby="compareDialogTitle">
+    <div class="kdb-dialog-inner">
+      <div class="kdb-dialog-header kdb-dialog-header--compact">
+        <div class="kdb-dialog-head-copy">
+          <p class="kdb-dialog-pref">横並び比較ビュー</p>
+          <h2 id="compareDialogTitle" class="kdb-dialog-title">都道府県・自治体 試験内容の見比べ</h2>
+          <p id="compareDialogSub" class="kdb-dialog-kana"></p>
+        </div>
+        <button type="button" id="compareCloseBtn" class="kdb-dialog-close" aria-label="比較表を閉じる">×</button>
+      </div>
+      <div class="kdb-dialog-body">
+        <p class="kdb-dialog-disclaimer">
+          最新かつ正確な情報は必ず各教育委員会の公式実施要項でご確認ください。画面幅が狭い場合は表を左右にスクロールできます。
+        </p>
+        <div id="compareTableWrap" class="kdb-compare-table-wrap"></div>
+      </div>
+      <div class="kdb-dialog-footer">
+        <button type="button" id="compareClearModalBtn" class="kdb-secondary-btn">選択をすべてクリア</button>
+        <button type="button" id="compareCloseFooterBtn" class="kdb-primary-btn">一覧へ戻る</button>
       </div>
     </div>
   </dialog>
@@ -297,8 +362,8 @@
     </div>
   </footer>
 
-  <script src="/assets/site.js?v=20261230-kyosai" data-menu-only></script>
+  <script src="/assets/site.js?v=20261230-dbnav2" data-menu-only></script>
   <script src="/assets/js/external-links.js?v=20261130" defer></script>
-  <script src="./app.js?v=20261230" defer></script>
+  <script src="./app.js?v=20261230-detail1" defer></script>
 </body>
 </html>
