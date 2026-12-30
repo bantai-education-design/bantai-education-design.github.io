@@ -621,7 +621,28 @@ footer { border-top: 1px solid var(--line); padding: 2rem 0; color: var(--muted)
   }
 }
 
+/* Sports Top: defer layout/paint of off-screen sections (top page only; subpages have no .sports-stage-hero) */
+.sports-stage-hero ~ :is(#features, #sports, #quiz, #calendar, #records, #books) {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto var(--cv-h, 1200px);
+}
+.sports-stage-hero ~ #features { --cv-h: 760px; }
+.sports-stage-hero ~ #sports { --cv-h: 2310px; }
+.sports-stage-hero ~ #quiz { --cv-h: 620px; }
+.sports-stage-hero ~ #calendar { --cv-h: 2230px; }
+.sports-stage-hero ~ #records { --cv-h: 640px; }
+.sports-stage-hero ~ #books { --cv-h: 6110px; }
+@media (min-width: 861px) {
+  .sports-stage-hero ~ #features { --cv-h: 640px; }
+  .sports-stage-hero ~ #sports { --cv-h: 1340px; }
+  .sports-stage-hero ~ #quiz { --cv-h: 770px; }
+  .sports-stage-hero ~ #calendar { --cv-h: 1150px; }
+  .sports-stage-hero ~ #records { --cv-h: 380px; }
+  .sports-stage-hero ~ #books { --cv-h: 3380px; }
+}
+
 @media print {
+  .sports-stage-hero ~ section { content-visibility: visible; }
   .sports-stage-canvas,
   .sports-motion-toggle { display: none !important; }
 }
