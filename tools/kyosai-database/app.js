@@ -1,4 +1,4 @@
-/* 全国教員採用試験データベース（北海道・東北・関東・中部・近畿＋主要都市版）UIロジック */
+/* 全国教員採用試験データベース（北海道〜中国・四国＋福岡市版）UIロジック */
 /* XSS対策として、JSONやURL由来の値はすべて textContent で描画する */
 (function () {
   'use strict';
@@ -61,6 +61,16 @@
     "pref-29": [["pref-29", "奈良県", "ナラノヤエザクラ"]],
     "pref-30": [["pref-30", "和歌山県", "ウメ"]],
     "city-27100": [["city-27100", "大阪市", "サクラ"]],
+    "pref-31": [["pref-31", "鳥取県", "二十世紀梨の花"]],
+    "pref-32": [["pref-32", "島根県", "ボタン"]],
+    "pref-33": [["pref-33", "岡山県", "モモの花"]],
+    "city-33100": [["city-33100", "岡山市", "サザンカ"]],
+    "pref-34": [["pref-34", "広島県", "モミジ"], ["city-34100", "広島市", "キョウチクトウ"]],
+    "pref-35": [["pref-35", "山口県", "ナツミカンの花"]],
+    "pref-36": [["pref-36", "徳島県", "スダチの花"]],
+    "pref-37": [["pref-37", "香川県", "オリーブ"]],
+    "pref-38": [["pref-38", "愛媛県", "ミカンの花"]],
+    "pref-39": [["pref-39", "高知県", "ヤッコソウ"]],
     "city-40130": [["city-40130", "福岡市", "コスモス"]]
   });
 
@@ -1495,6 +1505,7 @@
         if (requestedRegion === 'kanto') state.region = '関東';
         if (requestedRegion === 'chubu') state.region = '中部';
         if (requestedRegion === 'kinki') state.region = '近畿';
+        if (requestedRegion === 'chugoku-shikoku') state.region = '中国・四国';
         renderSummary();
         renderRegionTabs();
         renderResults();
