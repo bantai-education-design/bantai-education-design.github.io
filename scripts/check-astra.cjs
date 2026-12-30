@@ -388,6 +388,7 @@ fs.mkdirSync(dir,{recursive:true});
     await page.locator('#clearCompareTopBtn').click();
     await page.locator('[data-region="近畿"]').click();
     assert.equal(await cards.count(),10);
+    assert.equal(await cards.locator('.kdb-pill-type').filter({hasText:'北海道'}).count(),0);
     await cards.first().evaluate(el=>window.scrollBy({top:el.getBoundingClientRect().top-100,behavior:'instant'}));
     await screen('kyosai-kinki-'+width);
     await page.locator('#compareQuickPicks button').filter({hasText:'大阪府'}).first().click();
