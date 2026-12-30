@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
-  "phase": "北海道・東北・関東＋主要都市（24自治体・23件）",
-  "title": "全国教員採用試験データベース（北海道・東北・関東＋主要都市版）",
+  "version": "1.4.0",
+  "phase": "北海道・東北・関東・中部＋主要都市（37自治体・36件）",
+  "title": "全国教員採用試験データベース（北海道・東北・関東・中部＋主要都市版）",
   "updatedAt": "2026-12-30",
   "disclaimer": "最新かつ正確な情報は必ず各教育委員会の公式実施要項でご確認ください。",
   "attribution": {
@@ -1714,6 +1714,986 @@
       "updatedAt": "2026-12-30"
     },
     {
+      "id": "pref-15",
+      "name": "新潟県",
+      "kana": "にいがたけん",
+      "region": "中部",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "15",
+      "prefectureName": "新潟県",
+      "silhouetteUrl": "",
+      "flowerName": "チューリップ",
+      "flowerLabel": "花のモチーフ：チューリップ",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.pref.niigata.lg.jp/site/kyoiku/1356908141206",
+      "examWindow": "2027年予定：5月8日／2026年：春5月10日・夏7月5日",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "2027年5月8日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": true,
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生対象／社会人特別選考／通級指導経験等の特例",
+      "scheduleMemo": "2027年：春選考5月8日、夏選考7月10日。春は対象区分限定。筆記問題は共同実施の問題を使用。 2026年：春5月10日・夏7月5日／8月20〜23日",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程公表",
+          "大学3年生対象",
+          "社会人特別選考"
+        ],
+        "recruitmentCategories": "要確認",
+        "applicationMethod": "原則電子申請（一部書類郵送）",
+        "finalResultWindow": "要確認",
+        "firstExam": {
+          "schedule": "2026年：春5月10日・夏7月5日",
+          "format": "要確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "notes": "2027年の出題・日程は次年度の公式要項を確認。"
+        },
+        "secondExam": {
+          "schedule": "2026年：8月20〜23日",
+          "focusLabel": "面接・実技等は公式要項を確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "practicalSubjects": "要確認",
+          "notes": "年度・校種・選考区分で異なる。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生対象",
+          "社会人特別選考",
+          "通級指導経験等の特例"
+        ],
+        "upcomingNotice": "春選考5月8日、夏選考7月10日。春は対象区分限定。筆記問題は共同実施の問題を使用。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.pref.niigata.lg.jp/site/kyoiku/1356908141206"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.niigata.lg.jp/sec/gimukyoiku/gimukyouinnsaiyou.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.niigata.lg.jp/sec/gimukyoiku/2026kyouinnsaiyou-release.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "city-15100",
+      "name": "新潟市",
+      "kana": "にいがたし",
+      "region": "中部",
+      "type": "政令指定都市",
+      "typeKey": "designated_city",
+      "prefectureCode": "15",
+      "prefectureName": "新潟県",
+      "silhouetteUrl": "",
+      "flowerName": "チューリップ",
+      "flowerLabel": "花のモチーフ：チューリップ",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.city.niigata.lg.jp/kosodate/gakko/sensei/kyouin_saiyo/r10kyoudoujissi.html",
+      "examWindow": "2027年予定：6月12日／2026年：小学校5月10日・通常7月5日",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "2027年6月12日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": false,
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生1次合格者の特別選考／2026年は社会人特別選考・栄養教諭募集なし",
+      "scheduleMemo": "2027年：2027年は6月12日。小学校教諭5月検査は実施しない。共同実施の筆記問題を使用。 2026年：小学校5月10日・通常7月5日／8月22・23日",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程公表",
+          "大学3年生1次合格者の特別選考",
+          "2026年は社会人特別選考・栄養教諭募集なし"
+        ],
+        "recruitmentCategories": "小・中・高等学校等（栄養教諭は2026年募集なし）",
+        "applicationMethod": "要確認",
+        "finalResultWindow": "要確認",
+        "firstExam": {
+          "schedule": "2026年：小学校5月10日・通常7月5日",
+          "format": "要確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "notes": "2027年の出題・日程は次年度の公式要項を確認。"
+        },
+        "secondExam": {
+          "schedule": "2026年：8月22・23日",
+          "focusLabel": "面接・実技等は公式要項を確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "practicalSubjects": "要確認",
+          "notes": "年度・校種・選考区分で異なる。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生1次合格者の特別選考",
+          "2026年は社会人特別選考・栄養教諭募集なし"
+        ],
+        "upcomingNotice": "2027年は6月12日。小学校教諭5月検査は実施しない。共同実施の筆記問題を使用。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.city.niigata.lg.jp/kosodate/gakko/sensei/kyouin_saiyo/r10kyoudoujissi.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.city.niigata.lg.jp/kosodate/gakko/sensei/kyouin_saiyo/r9saiyou.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.city.niigata.lg.jp/kosodate/gakko/sensei/kyouin_saiyo/r9saiyou.files/r9_qanda.pdf"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-16",
+      "name": "富山県",
+      "kana": "とやまけん",
+      "region": "中部",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "16",
+      "prefectureName": "富山県",
+      "silhouetteUrl": "",
+      "flowerName": "チューリップ",
+      "flowerLabel": "花のモチーフ：チューリップ",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.pref.toyama.jp/kyouinsaiyou/senkoukensa/r10/index.html",
+      "examWindow": "2027年予定：7月10日／2026年：7月11・12日",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "2027年7月10日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": true,
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
+      },
+      "specialTracks": "大学3年生等の前倒し選考／社会人対象選考／ICT資格の加点／UIJターン選考",
+      "scheduleMemo": "2027年：7月10・11日。筆記は共同実施の問題を使用。前年対象の合格者には免除制度。 2026年：7月11・12日／8月22・23日",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程公表",
+          "大学3年生等の前倒し選考",
+          "社会人対象選考"
+        ],
+        "recruitmentCategories": "要確認",
+        "applicationMethod": "電子申請：2026年5月1日〜6月1日",
+        "finalResultWindow": "2026年9月18日",
+        "firstExam": {
+          "schedule": "2026年：7月11・12日",
+          "format": "要確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "notes": "2027年の出題・日程は次年度の公式要項を確認。"
+        },
+        "secondExam": {
+          "schedule": "2026年：8月22・23日",
+          "focusLabel": "面接・実技等は公式要項を確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "practicalSubjects": "要確認",
+          "notes": "年度・校種・選考区分で異なる。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等の前倒し選考",
+          "社会人対象選考",
+          "ICT資格の加点",
+          "UIJターン選考"
+        ],
+        "upcomingNotice": "7月10・11日。筆記は共同実施の問題を使用。前年対象の合格者には免除制度。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.pref.toyama.jp/kyouinsaiyou/senkoukensa/r10/index.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.toyama.jp/3001/kurashi/kyouiku/gakkou/kyouin/saiyou/senkoukensa/20260417kouhou.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.toyama.jp/kyouinsaiyou/senkoukensa/r9/20260928uij_youkou.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-17",
+      "name": "石川県",
+      "kana": "いしかわけん",
+      "region": "中部",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "17",
+      "prefectureName": "石川県",
+      "silhouetteUrl": "",
+      "flowerName": "クロユリ",
+      "flowerLabel": "花のモチーフ：クロユリ",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.pref.ishikawa.jp/kyoiku/kyousyoku/",
+      "examWindow": "2027年日程：要確認／2026年：7月18・19日（筆記・実技）",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": "要確認",
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生対象選考の基準到達者向け区分",
+      "scheduleMemo": "2027年：2027年実施の日程は公式発表を確認。石川県は2026年実施で1次・2次の段階を設けない一括選考。 2026年：7月18・19日（筆記・実技）／8月1日または2日（面接）",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程要確認",
+          "大学3年生対象選考の基準到達者向け区分"
+        ],
+        "recruitmentCategories": "要確認",
+        "applicationMethod": "要確認",
+        "finalResultWindow": "要確認",
+        "firstExam": {
+          "schedule": "2026年：7月18・19日（筆記・実技）",
+          "format": "筆記・実技",
+          "subjects": [
+            "筆記",
+            "対象区分の実技"
+          ],
+          "notes": "一括選考の筆記・実技日程（第1次ではない）"
+        },
+        "secondExam": {
+          "schedule": "2026年：8月1日または2日（面接）",
+          "focusLabel": "面接（一括選考）",
+          "subjects": [
+            "面接"
+          ],
+          "practicalSubjects": "対象区分による",
+          "notes": "一括選考の面接日程（第2次ではない）"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生対象選考の基準到達者向け区分"
+        ],
+        "upcomingNotice": "2027年実施の日程は公式発表を確認。石川県は2026年実施で1次・2次の段階を設けない一括選考。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.pref.ishikawa.jp/kyoiku/kyousyoku/"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.ishikawa.jp/kyoiku/kyousyoku/exam/index.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.ishikawa.jp/kyoiku/kyousyoku/seminar/index.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-18",
+      "name": "福井県",
+      "kana": "ふくいけん",
+      "region": "中部",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "18",
+      "prefectureName": "福井県",
+      "silhouetteUrl": "",
+      "flowerName": "スイセン",
+      "flowerLabel": "花のモチーフ：スイセン",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.pref.fukui.lg.jp/doc/gakushin/kyoudouzissi.html",
+      "examWindow": "2027年予定：7月10日／2026年：6月27・28日",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "2027年7月10日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": "要確認",
+        "onlineIct": true
+      },
+      "specialTracks": "大学3年生等のチャレンジ選考／前年選考の合格者等の免除／MOS資格等の加点",
+      "scheduleMemo": "2027年：7月10・11日（筆記は10日）。一般・教職教養及び専門の共同問題を使用予定。 2026年：6月27・28日／7月31日・8月3〜7日",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程公表",
+          "大学3年生等のチャレンジ選考",
+          "前年選考の合格者等の免除"
+        ],
+        "recruitmentCategories": "要確認",
+        "applicationMethod": "電子申請：2026年5月1〜20日",
+        "finalResultWindow": "2026年9月30日",
+        "firstExam": {
+          "schedule": "2026年：6月27・28日",
+          "format": "要確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "notes": "2027年の出題・日程は次年度の公式要項を確認。"
+        },
+        "secondExam": {
+          "schedule": "2026年：7月31日・8月3〜7日",
+          "focusLabel": "小論文／面接",
+          "subjects": [
+            "小論文",
+            "面接"
+          ],
+          "practicalSubjects": "要確認",
+          "notes": "年度・校種・選考区分で異なる。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等のチャレンジ選考",
+          "前年選考の合格者等の免除",
+          "MOS資格等の加点"
+        ],
+        "upcomingNotice": "7月10・11日（筆記は10日）。一般・教職教養及び専門の共同問題を使用予定。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.pref.fukui.lg.jp/doc/gakushin/kyoudouzissi.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.fukui.lg.jp/doc/gakushin/kyoudouzissi_d/fil/R10_kyousainittei.pdf"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.fukui.lg.jp/doc/gakushin/jouhou_d/fil/R9_setumeikaisiryou.pdf"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-19",
+      "name": "山梨県",
+      "kana": "やまなしけん",
+      "region": "中部",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "19",
+      "prefectureName": "山梨県",
+      "silhouetteUrl": "",
+      "flowerName": "フジザクラ",
+      "flowerLabel": "花のモチーフ：フジザクラ",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.pref.yamanashi.jp/gimukyo/181_004.html",
+      "examWindow": "2027年予定：7月10日／2026年：7月5日",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "2027年7月10日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": true,
+        "exemption": "要確認",
+        "adultTrack": true,
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生等対象選考／秋選考（募集区分限定）／社会人・産業人材等の特別選考",
+      "scheduleMemo": "2027年：7月10日筆記。実技及び第2次の日程・詳細は今後の発表を確認。 2026年：7月5日／要確認",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程公表",
+          "大学3年生等対象選考",
+          "秋選考（募集区分限定）"
+        ],
+        "recruitmentCategories": "要確認",
+        "applicationMethod": "要確認",
+        "finalResultWindow": "要確認",
+        "firstExam": {
+          "schedule": "2026年：7月5日",
+          "format": "要確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "notes": "2027年の出題・日程は次年度の公式要項を確認。"
+        },
+        "secondExam": {
+          "schedule": "要確認",
+          "focusLabel": "面接・実技等は公式要項を確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "practicalSubjects": "要確認",
+          "notes": "年度・校種・選考区分で異なる。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等対象選考",
+          "秋選考（募集区分限定）",
+          "社会人・産業人材等の特別選考"
+        ],
+        "upcomingNotice": "7月10日筆記。実技及び第2次の日程・詳細は今後の発表を確認。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.pref.yamanashi.jp/gimukyo/181_004.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.yamanashi.jp/gimukyo/jinji/r10saiyou/r10saiyou_gaiyou.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.yamanashi.jp/gimukyo/jinji/r9saiyou/r9saiyou_aki.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-20",
+      "name": "長野県",
+      "kana": "ながのけん",
+      "region": "中部",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "20",
+      "prefectureName": "長野県",
+      "silhouetteUrl": "",
+      "flowerName": "リンドウ",
+      "flowerLabel": "花のモチーフ：リンドウ",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.pref.nagano.lg.jp/kyoiku/gimukyo/jukense/r10saiyoujouhou.html",
+      "examWindow": "2027年日程：要確認／2026年：6月27・28日（小・中・特支等）",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "",
+      "flags": {
+        "earlyExam": "要確認",
+        "autumnExam": true,
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
+      },
+      "specialTracks": "2027年から社会人経験5年以上の新たな選考／教職経験・ICT資格等による免除（2027年予告）／UIJ秋選考",
+      "scheduleMemo": "2027年：共同実施の出題方針、社会人・教職経験・ICT関連の選考変更を公表。高校等は別の公式要項を確認。 2026年：6月27・28日（小・中・特支等）／8月3〜7日（小・中・特支等）",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程要確認",
+          "2027年から社会人経験5年以上の新たな選考",
+          "教職経験・ICT資格等による免除（2027年予告）"
+        ],
+        "recruitmentCategories": "要確認",
+        "applicationMethod": "電子申請：2026年4月13日〜5月7日",
+        "finalResultWindow": "2026年8月末（小・中等）",
+        "firstExam": {
+          "schedule": "2026年：6月27・28日（小・中・特支等）",
+          "format": "要確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "notes": "2027年の出題・日程は次年度の公式要項を確認。"
+        },
+        "secondExam": {
+          "schedule": "2026年：8月3〜7日（小・中・特支等）",
+          "focusLabel": "面接・実技等は公式要項を確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "practicalSubjects": "要確認",
+          "notes": "年度・校種・選考区分で異なる。"
+        },
+        "exemptionsAndBonus": [
+          "2027年から社会人経験5年以上の新たな選考",
+          "教職経験・ICT資格等による免除（2027年予告）",
+          "UIJ秋選考"
+        ],
+        "upcomingNotice": "共同実施の出題方針、社会人・教職経験・ICT関連の選考変更を公表。高校等は別の公式要項を確認。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.pref.nagano.lg.jp/kyoiku/gimukyo/jukense/r10saiyoujouhou.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.nagano.lg.jp/kyoiku/gimukyo/jukense/r8senkou2.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.nagano.lg.jp/kyoiku/kyoiku/goannai/shiryo/r8teireikai-shiryo/documents/1148_g2.pdf"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-21",
+      "name": "岐阜県",
+      "kana": "ぎふけん",
+      "region": "中部",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "21",
+      "prefectureName": "岐阜県",
+      "silhouetteUrl": "",
+      "flowerName": "レンゲソウ",
+      "flowerLabel": "花のモチーフ：レンゲソウ",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.pref.gifu.lg.jp/site/edu/1608.html",
+      "examWindow": "2027年予定：6月12日／2026年：6月13日",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "2027年6月12日（予定）",
+      "flags": {
+        "earlyExam": "要確認",
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "社会人・講師経験等の特別選考／英語資格の加点（2027年予告）",
+      "scheduleMemo": "2027年：6月12日、2次7月中〜下旬、最終8月下旬。共同問題は教職教養・専門。免除条件変更の予告あり。 2026年：6月13日／7月18・19日",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程公表",
+          "社会人・講師経験等の特別選考",
+          "英語資格の加点（2027年予告）"
+        ],
+        "recruitmentCategories": "要確認",
+        "applicationMethod": "2026年4月1〜30日",
+        "finalResultWindow": "要確認",
+        "firstExam": {
+          "schedule": "2026年：6月13日",
+          "format": "要確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "notes": "2027年の出題・日程は次年度の公式要項を確認。"
+        },
+        "secondExam": {
+          "schedule": "2026年：7月18・19日",
+          "focusLabel": "面接・実技等は公式要項を確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "practicalSubjects": "要確認",
+          "notes": "年度・校種・選考区分で異なる。"
+        },
+        "exemptionsAndBonus": [
+          "社会人・講師経験等の特別選考",
+          "英語資格の加点（2027年予告）"
+        ],
+        "upcomingNotice": "6月12日、2次7月中〜下旬、最終8月下旬。共同問題は教職教養・専門。免除条件変更の予告あり。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.pref.gifu.lg.jp/site/edu/1608.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/512043.pdf"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491132.pdf"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-22",
+      "name": "静岡県",
+      "kana": "しずおかけん",
+      "region": "中部",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "22",
+      "prefectureName": "静岡県",
+      "silhouetteUrl": "",
+      "flowerName": "ツツジ",
+      "flowerLabel": "花のモチーフ：ツツジ",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.pref.shizuoka.jp/kodomokyoiku/school/kyoiku/1003764/1003767/1003793/1003888/1068159.html",
+      "examWindow": "2027年予定：5月8日／2026年：5月9日（小学校等）",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "2027年5月8日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
+      },
+      "specialTracks": "大学3年生等の前倒し選考／教職経験者の区分見直し（2027年予告）",
+      "scheduleMemo": "2027年：1次5月8日（高校は8・9日）、2次6月26・27日（高校・特支は26日）。2027年1月14日に詳細要項予定。 2026年：5月9日（小学校等）／6月27・28日（小学校等）",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程公表",
+          "大学3年生等の前倒し選考",
+          "教職経験者の区分見直し（2027年予告）"
+        ],
+        "recruitmentCategories": "要確認",
+        "applicationMethod": "要確認",
+        "finalResultWindow": "要確認",
+        "firstExam": {
+          "schedule": "2026年：5月9日（小学校等）",
+          "format": "筆記",
+          "subjects": [
+            "教職・一般教養（60分）",
+            "教科等専門（80分）",
+            "特別選考では課題作文の場合あり"
+          ],
+          "notes": "2027年の出題・日程は次年度の公式要項を確認。"
+        },
+        "secondExam": {
+          "schedule": "2026年：6月27・28日（小学校等）",
+          "focusLabel": "Web適性検査／その他は校種別要項参照",
+          "subjects": [
+            "Web適性検査",
+            "その他は校種別要項参照"
+          ],
+          "practicalSubjects": "要確認",
+          "notes": "年度・校種・選考区分で異なる。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等の前倒し選考",
+          "教職経験者の区分見直し（2027年予告）"
+        ],
+        "upcomingNotice": "1次5月8日（高校は8・9日）、2次6月26・27日（高校・特支は26日）。2027年1月14日に詳細要項予定。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.pref.shizuoka.jp/kodomokyoiku/school/kyoiku/1003764/1003767/1003793/1003888/1068159.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/068/159/r10_hpkeiseaiyou.pdf"
+          },
+          {
+            "label": "2026年実施公式要項・日程",
+            "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/068/834/r9_1_youkou.pdf"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "city-22100",
+      "name": "静岡市",
+      "kana": "しずおかし",
+      "region": "中部",
+      "type": "政令指定都市",
+      "typeKey": "designated_city",
+      "prefectureCode": "22",
+      "prefectureName": "静岡県",
+      "silhouetteUrl": "",
+      "flowerName": "タチバナ",
+      "flowerLabel": "花のモチーフ：タチバナ",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.city.shizuoka.lg.jp/s8653/s013053.html",
+      "examWindow": "2027年予定：5月8日／2026年：5月9・10日",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "2027年5月8日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
+      },
+      "specialTracks": "大学3年生チャレンジ受験の免除制度（2027年予告）",
+      "scheduleMemo": "2027年：1次5月8・9日、2次7月24日。一般・教職教養と専門の共同問題を使用予定。対象は小・中・養護・栄養。詳細は1月29日予定。 2026年：5月9・10日／6月27日",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程公表",
+          "大学3年生チャレンジ受験の免除制度（2027年予告）"
+        ],
+        "recruitmentCategories": "小学校・中学校・養護・栄養（2027年予告）",
+        "applicationMethod": "要確認",
+        "finalResultWindow": "要確認",
+        "firstExam": {
+          "schedule": "2026年：5月9・10日",
+          "format": "筆記・面接",
+          "subjects": [
+            "教職・一般教養（60分）",
+            "教科専門（80分）",
+            "個人面接"
+          ],
+          "notes": "2027年の出題・日程は次年度の公式要項を確認。"
+        },
+        "secondExam": {
+          "schedule": "2026年：6月27日",
+          "focusLabel": "個人面接／集団討議／対象者の実技／Web適性検査",
+          "subjects": [
+            "個人面接",
+            "集団討議",
+            "対象者の実技",
+            "Web適性検査"
+          ],
+          "practicalSubjects": "要確認",
+          "notes": "年度・校種・選考区分で異なる。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生チャレンジ受験の免除制度（2027年予告）"
+        ],
+        "upcomingNotice": "1次5月8・9日、2次7月24日。一般・教職教養と専門の共同問題を使用予定。対象は小・中・養護・栄養。詳細は1月29日予定。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.city.shizuoka.lg.jp/s8653/s013053.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.city.shizuoka.lg.jp/documents/57492/nitteihenko.pdf"
+          },
+          {
+            "label": "2026年実施公式要項・日程",
+            "url": "https://www.city.shizuoka.lg.jp/documents/57492/youkou.pdf"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "city-22130",
+      "name": "浜松市",
+      "kana": "はままつし",
+      "region": "中部",
+      "type": "政令指定都市",
+      "typeKey": "designated_city",
+      "prefectureCode": "22",
+      "prefectureName": "静岡県",
+      "silhouetteUrl": "",
+      "flowerName": "ミカンの花",
+      "flowerLabel": "花のモチーフ：ミカンの花",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.city.hamamatsu.shizuoka.jp/kyoshoku/saiyou/r9jissi_kyoudoujissi.html",
+      "examWindow": "2027年予定：5月8日／2026年：5月9・10日",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "2027年5月8日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生等対象の推薦枠拡大（2027年予告）／前年選考の合格状況に応じた免除",
+      "scheduleMemo": "2027年：1次筆記5月8日・面接5月9日予定。一般・教職教養・専門の共同問題を使用。詳細は公式案内を確認。 2026年：5月9・10日／詳細は1次結果通知時に案内",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程公表",
+          "大学3年生等対象の推薦枠拡大（2027年予告）",
+          "前年選考の合格状況に応じた免除"
+        ],
+        "recruitmentCategories": "要確認",
+        "applicationMethod": "要確認",
+        "finalResultWindow": "要確認",
+        "firstExam": {
+          "schedule": "2026年：5月9・10日",
+          "format": "筆記・面接",
+          "subjects": [
+            "教職・一般教養または課題作文（60分）",
+            "教科等専門（80分）",
+            "個人面接"
+          ],
+          "notes": "2027年の出題・日程は次年度の公式要項を確認。"
+        },
+        "secondExam": {
+          "schedule": "2026年：詳細は1次結果通知時に案内",
+          "focusLabel": "学校教育に関するレポート／授業または保健に関する面接",
+          "subjects": [
+            "学校教育に関するレポート",
+            "授業または保健に関する面接"
+          ],
+          "practicalSubjects": "要確認",
+          "notes": "年度・校種・選考区分で異なる。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等対象の推薦枠拡大（2027年予告）",
+          "前年選考の合格状況に応じた免除"
+        ],
+        "upcomingNotice": "1次筆記5月8日・面接5月9日予定。一般・教職教養・専門の共同問題を使用。詳細は公式案内を確認。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.city.hamamatsu.shizuoka.jp/kyoshoku/saiyou/r9jissi_kyoudoujissi.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.city.hamamatsu.shizuoka.jp/kyoshoku/saiyou/r9jissi_henkou.html"
+          },
+          {
+            "label": "2026年実施公式要項・日程",
+            "url": "https://www.city.hamamatsu.shizuoka.jp/documents/171291/r8jissi_yoko.pdf"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-23",
+      "name": "愛知県",
+      "kana": "あいちけん",
+      "region": "中部",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "23",
+      "prefectureName": "愛知県",
+      "silhouetteUrl": "",
+      "flowerName": "カキツバタ",
+      "flowerLabel": "花のモチーフ：カキツバタ",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.pref.aichi.jp/site/kyoinsaiyou/2028nittei.html",
+      "examWindow": "2027年予定：6月12日／2026年：6月13日",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "2027年6月12日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": "要確認",
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生等対象選考／教職経験・推薦等の特別選考／前年合格者の免除",
+      "scheduleMemo": "2027年：1次6月12日、2次7月下旬の2日間、申込4月下旬〜5月上旬予定。共同実施の筆記問題を使用。 2026年：6月13日／7月18・19日",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程公表",
+          "大学3年生等対象選考",
+          "教職経験・推薦等の特別選考"
+        ],
+        "recruitmentCategories": "要確認",
+        "applicationMethod": "2026年4月24日〜5月8日",
+        "finalResultWindow": "要確認",
+        "firstExam": {
+          "schedule": "2026年：6月13日",
+          "format": "要確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "notes": "2027年の出題・日程は次年度の公式要項を確認。"
+        },
+        "secondExam": {
+          "schedule": "2026年：7月18・19日",
+          "focusLabel": "面接・実技等は公式要項を確認",
+          "subjects": [
+            "公式実施要項を確認"
+          ],
+          "practicalSubjects": "要確認",
+          "notes": "2026年から中学校音楽・美術・保健体育の実技廃止（英語は継続）。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等対象選考",
+          "教職経験・推薦等の特別選考",
+          "前年合格者の免除"
+        ],
+        "upcomingNotice": "1次6月12日、2次7月下旬の2日間、申込4月下旬〜5月上旬予定。共同実施の筆記問題を使用。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.pref.aichi.jp/site/kyoinsaiyou/2028nittei.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.aichi.jp/site/kyoinsaiyou/zyukenannai.html"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.aichi.jp/uploaded/attachment/615359.pdf"
+          },
+          {
+            "label": "2026年実施の日程・変更点",
+            "url": "https://www.pref.aichi.jp/soshiki/kyosyokuin/2026nittei.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
+      "updatedAt": "2026-12-30"
+    },
+    {
       "id": "city-23100",
       "name": "名古屋市",
       "kana": "なごやし",
@@ -1779,7 +2759,7 @@
           "特例A〜G（英語資格・スポーツ芸術・専修免許、講師・他自治体本務教諭2年以上、大学院、介護・子育て退職、特別支援免許、大学推薦、前年度2次受験対象者で1次全部または一部免除・加点）",
           "特別支援学校教諭免許所有者は特例Eで総合教養を免除"
         ],
-        "upcomingNotice": "令和10年度採用（2027年実施）の第1次試験は2027年6月12日（土）予定（1次試験共同実施予定）。",
+        "upcomingNotice": "2027年6月12日（1次共同実施）、2次7月下旬、最終8月下旬予定。詳細は公式要項。",
         "sources": [
           {
             "label": "令和8年度実施名古屋市公立学校教員採用選考試験要項（PDF）",
@@ -1788,11 +2768,105 @@
           {
             "label": "令和8年度実施名古屋市教員採用選考試験（秋選考）報道発表",
             "url": "https://www.city.nagoya.jp/houdou/3003942/3003948/3005519.html"
+          },
+          {
+            "label": "令和10年度採用の試験日程予告",
+            "url": "https://www.city.nagoya.jp/shisei/saiyou/1004301/1004438/1034986.html"
           }
         ]
       },
       "relatedTools": [],
       "verifiedByNote": "2026-12-30 公式実施要項PDF・秋選考報道発表確認",
+      "updatedAt": "2026-12-30",
+      "nextFirst": "2027年6月12日（予定）"
+    },
+    {
+      "id": "pref-24",
+      "name": "三重県",
+      "kana": "みえけん",
+      "region": "中部",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "24",
+      "prefectureName": "三重県",
+      "silhouetteUrl": "",
+      "flowerName": "ハナショウブ",
+      "flowerLabel": "花のモチーフ：ハナショウブ",
+      "flowerIconUrl": "",
+      "flowerOfficialUrl": "",
+      "officialUrl": "https://www.pref.mie.lg.jp/KYOSYOK/HP/index.htm",
+      "examWindow": "2027年予定：6月12日／2026年：6月13日",
+      "fiscalYear": "令和9年度採用（2026年実施）・令和10年度採用（2027年予定）",
+      "sourceStatus": "公式資料確認済み",
+      "nextFirst": "2027年6月12日（予定）",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": "要確認"
+      },
+      "specialTracks": "大学3年生等対象（全校種・教科）／社会人特別選考／教職経験者の筆答・実技等免除／工業の免許不要特別選考",
+      "scheduleMemo": "2027年：1次6月12日、2次7月中旬以降、合格発表8月予定。筆答は共同実施の問題を使用。 2026年：6月13日／7月11日〜8月1日",
+      "fieldNote": "次年度の試験詳細・募集区分・免除の適用条件は公式実施要項を確認してください。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（2026年実施）の確認済み項目／令和10年度採用（2027年実施）の公式予告",
+        "examSummaryTags": [
+          "2027年日程公表",
+          "大学3年生等対象（全校種・教科）",
+          "社会人特別選考"
+        ],
+        "recruitmentCategories": "小・中・高・特支・養護・栄養",
+        "applicationMethod": "原則電子申請：2026年4月3〜24日",
+        "finalResultWindow": "2026年8月下旬",
+        "firstExam": {
+          "schedule": "2026年：6月13日",
+          "format": "筆答試験",
+          "subjects": [
+            "筆答試験（教養）",
+            "筆答試験（専門）"
+          ],
+          "notes": "2027年の出題・日程は次年度の公式要項を確認。"
+        },
+        "secondExam": {
+          "schedule": "2026年：7月11日〜8月1日",
+          "focusLabel": "技能・実技（対象のみ）／論述／面接（模擬授業課題あり）",
+          "subjects": [
+            "技能・実技（対象のみ）",
+            "論述",
+            "面接（模擬授業課題あり）"
+          ],
+          "practicalSubjects": "対象校種・教科のみ",
+          "notes": "年度・校種・選考区分で異なる。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等対象（全校種・教科）",
+          "社会人特別選考",
+          "教職経験者の筆答・実技等免除",
+          "工業の免許不要特別選考"
+        ],
+        "upcomingNotice": "1次6月12日、2次7月中旬以降、合格発表8月予定。筆答は共同実施の問題を使用。",
+        "sources": [
+          {
+            "label": "公式採用情報・次年度予告",
+            "url": "https://www.pref.mie.lg.jp/KYOSYOK/HP/index.htm"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.mie.lg.jp/common/content/001276198.pdf#page=15"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.mie.lg.jp/TOPICS/m0043900206.htm"
+          },
+          {
+            "label": "公式資料（試験内容・選考日程・制度）",
+            "url": "https://www.pref.mie.lg.jp/KYOSYOK/HP/pa000066609.htm"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 自治体公式資料を照合。未確認項目は要確認。制度フラグは確認年度の実施・予告を示し次年度継続を保証しない。",
       "updatedAt": "2026-12-30"
     },
     {
