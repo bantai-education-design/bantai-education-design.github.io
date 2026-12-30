@@ -306,6 +306,31 @@ fs.mkdirSync(dir,{recursive:true});
       }catch(e){errors.push([id,width,e.message.slice(0,320)]);await screen(id+'-issue-'+width)}
     }
   }
+  for(const width of [360,1280]){
+    await page.setViewportSize({width,height:800});
+    for(const slug of ["national-assessment-cbt-2027","teacher-salary-shortage-20261018","game-life-beyond-screen-20261204","national-assessment-2026-evidence-writing-20261220","teacher-ratio-team-school-20261219","schoolyard-outdoor-play-20261229"]){
+      const path='/columns/'+slug+'/';
+      await page.goto(origin+path,{waitUntil:'domcontentloaded'});
+      await useJapaneseFont();
+      const links=page.locator('main a[data-reading-position]');
+      const urls=await links.evaluateAll(nodes=>nodes.map(el=>el.getAttribute('href')));
+      assert(urls.length>=2 && new Set(urls).size===urls.length && !urls.includes(path),slug);
+      for(const url of urls){
+        assert(/^\/columns\/[a-z0-9-]+\/$/.test(url) && fs.existsSync('.'+url+'index.html'),url);
+      }
+      const first=links.first();
+      await first.evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
+      await first.click({trial:true});
+      assert(await links.evaluateAll(nodes=>nodes.every(el=>{
+        const r=el.getBoundingClientRect();
+        return r.width>0 && r.left>=-1 && r.right<=innerWidth+1;
+      })),slug);
+      await screen('next-'+slug+'-'+width);
+      await first.click();
+      await page.waitForURL(origin+urls[0]);
+      await page.locator('h1').first().waitFor();
+    }
+  }
   const seasonScript=fs.readFileSync('assets/js/season-2027.js','utf8');
   for(const [date,before,after] of [['2026-12-31T14:59:59Z',true,false],['2026-12-31T15:00:00Z',false,false],['2027-01-03T15:00:00Z',false,true]]){
     const label={textContent:'Kindle版'},race={textContent:''},recap={hidden:true};

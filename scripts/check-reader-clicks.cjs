@@ -7,6 +7,7 @@ module.exports = async browser => {
   const origin = 'https://reader.test';
   const tracker = '/assets/js/analytics-events.js';
   const cases = [
+    ...["national-assessment-cbt-2027","teacher-salary-shortage-20261018","game-life-beyond-screen-20261204","national-assessment-2026-evidence-writing-20261220","teacher-ratio-team-school-20261219","schoolyard-outdoor-play-20261229"].map(slug=>['/columns/'+slug+'/','main a[data-reading-position]','column_next_action']),
     ['/', 'a[href^="/books/"]', 'home_book_click'],
     ['/', 'a[href^="/products/"]', 'home_product_click'],
     ['/', 'a.buy[href*="amazon.co.jp"]', 'amazon_click'],
@@ -35,6 +36,9 @@ module.exports = async browser => {
           link.href += (link.hash ? '' : '?test=private#fragment');
           link.click();
         }
+        if(name==='column_next_action' && links.some((link,i)=>
+          events[i]?.reading_position!==link.dataset.readingPosition || events[i]?.action_type!=='related_column'
+        )) throw new Error('Incorrect recommendation attribution');
         const count = events.length;
         localStorage.setItem('bantai_admin','true');
         for (const link of links) link.click();
