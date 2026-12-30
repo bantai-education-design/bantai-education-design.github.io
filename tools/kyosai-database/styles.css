@@ -2095,3 +2095,7 @@ body.kdb-page:has(dialog.kdb-dialog[open]) > nav.bt-reading-nav {
     transition: none;
   }
 }
+
+.kdb-sample-btn[hidden] { display:none; }
+#jumpResults { display:inline-block; margin-left:.75em; color:#075887; text-decoration:underline; text-underline-offset:3px; }
+#emptyState { scroll-margin-top:100px; }
