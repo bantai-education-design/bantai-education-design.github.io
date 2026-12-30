@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>データベース・情報検索 | Ban.Tai Education Design</title>
-<meta name="description" content="全国学校DB、全国大学DB、全国教員採用試験DB、博物館・美術館DB、教科書・年間指導計画、教育・地域統計。6つの主要データベースを軽量・シンプルにまとめた入口ページです。">
-<meta property="og:title" content="教育情報データベース | Ban.Tai Education Design">
-<meta property="og:description" content="学校・大学・教員採用試験・博物館・教科書・統計の6つの主要データベースへすぐアクセスできる無料の教育情報入口。">
+<title>全国・地域データベース（博物館・学校・大学・教員採用） | Ban.Tai Education Design</title>
+<meta name="description" content="博物館・美術館のおでかけ探しから、全国の学校DB、全国大学DB、全国教員採用試験DB、教科書・年間指導計画、教育・地域統計まで。一般の方も保護者・学生・教職員の方も無料で探せる6つの主要データベース入口です。">
+<meta property="og:title" content="全国・地域データベース | Ban.Tai Education Design">
+<meta property="og:description" content="博物館・美術館、学校、大学、教員採用試験、教科書、公式統計の6つのデータベースを、一般向けと教育専門の2つのカテゴリーに分けて探せます。">
 <link rel="canonical" href="https://bantai-education-design.github.io/databases/">
 <meta property="og:url" content="https://bantai-education-design.github.io/databases/">
 <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 <link rel="stylesheet" href="/assets/style.css?v=product-image-links-20260722-1">
-<link rel="stylesheet" href="/assets/css/db-choice.css?v=20261230-6grid">
+<link rel="stylesheet" href="/assets/css/db-choice.css?v=20261230-cat2">
 <style>
 .db-main{background:#f7f6f2;color:#142840;min-height:70vh}
 .db-shell{max-width:1160px;margin:auto;padding:20px 20px 48px;box-sizing:border-box}
-.db-intro{background:linear-gradient(120deg,#10263d 0%,#1c4057 100%);color:#fff;border-top:3px solid #c9a66a;border-radius:16px;padding:24px 28px;margin-bottom:20px;box-shadow:0 8px 24px rgba(20,40,64,.12)}
-.db-intro .db-eyebrow{font-size:.7rem;letter-spacing:.12em;font-weight:800;color:#e8c987;margin:0 0 8px}
-.db-intro h1{font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(1.65rem,3.4vw,2.35rem);font-weight:700;line-height:1.25;letter-spacing:.03em;margin:0 0 8px;color:#fff}
-.db-intro-sub{margin:0;font-size:.94rem;line-height:1.7;color:#e4ecf4}
+.db-intro{background:linear-gradient(125deg,#123047 0%,#1f5062 55%,#2b6257 100%);color:#fff;border-top:4px solid #d4b06a;border-radius:18px;padding:26px 28px;margin-bottom:22px;box-shadow:0 10px 28px rgba(18,48,71,.14)}
+.db-intro .db-eyebrow{display:inline-block;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(232,201,135,.55);font-size:.76rem;letter-spacing:.06em;font-weight:800;color:#f5dea8;margin:0 0 10px}
+.db-intro h1{font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(1.7rem,3.5vw,2.45rem);font-weight:700;line-height:1.25;letter-spacing:.03em;margin:0 0 8px;color:#fff}
+.db-intro-sub{margin:0;font-size:.95rem;line-height:1.72;color:#ebf4f6;max-width:780px}
 .db-group{margin:28px 0}
-.db-group h2{display:flex;align-items:center;gap:10px;font-family:"Noto Serif JP","Yu Mincho",serif;font-size:clamp(1.15rem,2.1vw,1.42rem);line-height:1.45;margin:0 0 14px;color:#142840}
-.db-group h2::before{content:"";width:4px;height:1.15em;background:#b48e49;border-radius:2px;flex:none}
+.db-group h2{display:flex;align-items:center;gap:10px;font-family:"Noto Serif JP","Yu Mincho",serif;font-size:clamp(1.18rem,2.1vw,1.46rem);line-height:1.4;margin:0 0 14px;color:#142840}
+.db-group h2::before{content:"";width:5px;height:1.15em;background:#b48e49;border-radius:3px;flex:none}
 .db-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
 .db-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .db-panel{min-width:0;background:#fff;border:1px solid #e0e1dc;border-radius:12px;padding:20px;box-shadow:0 3px 14px rgba(20,40,64,.05);box-sizing:border-box}
@@ -35,13 +35,13 @@
 .db-stat-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;margin:13px 0;font-size:.9rem}
 .db-stat-row strong{font-variant-numeric:tabular-nums;color:#142840}
 .db-stat-track{grid-column:1/-1;height:12px;background:#e9edf0;border-radius:2px;overflow:hidden}
-.db-stat-track i{display:block;height:100%;background:#315c77}
-.db-stat-projection i{background:#94703d}
+.db-stat-track i{display:block;height:100%;background:#2b6c88}
+.db-stat-projection i{background:#b48036}
 .db-stat-source{font-size:.76rem!important;margin-top:16px!important}
 @media(max-width:959px){.db-grid--3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){
   .db-shell{padding:14px 12px 34px}
-  .db-intro{padding:18px 16px}
+  .db-intro{padding:20px 16px}
   .db-group{margin:22px 0}
   .db-grid,.db-grid--3{grid-template-columns:1fr;gap:12px}
   .db-panel{padding:16px}
@@ -97,7 +97,7 @@
       <a href="/">ホーム</a>
       <a href="/products/">製品・教材</a>
       <a href="/books/">📖 書籍</a>
-      <a class="active" aria-current="page" href="/databases/">教育情報DB</a>
+      <a class="active" aria-current="page" href="/databases/">全国データベース</a>
       <a href="/resources/textbook-plans/">📚 教科書会社DB</a>
       <a href="/tools/university-database/">🎓 全国大学DB</a>
       <a href="/tools/school-database/">🏫 全国学校DB</a>
@@ -113,81 +113,134 @@
 <main class="db-main">
   <div class="db-shell">
     <section class="db-intro" aria-labelledby="db-title">
-      <p class="db-eyebrow">BAN.TAI EDUCATION DESIGN / DATABASE</p>
-      <h1 id="db-title">教育情報データベース</h1>
-      <p class="db-intro-sub">学校・大学・教員採用試験・博物館・教科書・統計。知りたい情報からすぐ開けます。</p>
+      <p class="db-eyebrow">だれでも無料で使える検索案内</p>
+      <h1 id="db-title">全国・地域データベース</h1>
+      <p class="db-intro-sub">博物館・美術館のおでかけ探しから、全国の学校・大学・教員採用試験・公式統計まで。一般の方も保護者・学生・教職員の方も、目的のカテゴリーからすぐ探せます。</p>
       <nav class="db-jump-links" aria-label="ページ内の案内">
-        <a href="#db-find">主要6データベース</a>
+        <a class="db-jump--public" href="#db-cat-public">おでかけ・学校探し</a>
+        <a class="db-jump--edu" href="#db-cat-edu">先生・教採・統計</a>
         <a href="#db-activities">部活動・大会</a>
         <a href="#db-tradition">伝統文化</a>
-        <a href="#db-stat-title">教育統計の要点</a>
+        <a href="#db-stat-title">日本の教育データ</a>
       </nav>
     </section>
 
-    <section class="db-group db-choice" aria-labelledby="db-find">
-      <h2 id="db-find" class="db-choice-title">主要6データベースから選ぶ</h2>
+    <section id="db-cat-public" class="db-group db-choice db-cat-band db-cat-band--public" aria-labelledby="db-cat-public-title">
+      <div class="db-cat-head">
+        <div class="db-cat-head-top">
+          <span class="db-cat-badge db-cat-badge--public">一般・ご家庭・学生向け</span>
+          <span class="db-cat-count">3データベース</span>
+        </div>
+        <h2 id="db-cat-public-title" class="db-cat-title">おでかけ・文化・学校探し</h2>
+        <p class="db-cat-lead">週末のおでかけ・見学先探しから、学校・大学選びまで、どなたでも気軽に検索できます。</p>
+      </div>
       <div class="db-choice-grid">
-        <a class="db-panel db-primary db-choice-card db-choice--school" href="/tools/school-database/">
-          <div class="db-choice-head">
-            <div class="db-choice-head-left"><span class="db-choice-name">全国学校DB</span></div>
-            <span class="db-choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-4 7 4v12M9 21v-5h6v5M9 12h.01M15 12h.01"/></svg></span>
+        <a class="db-choice-card db-choice--museum" href="/tools/museum-database/">
+          <div class="db-choice-visual">
+            <img src="/assets/images/databases/illustrations/museum.svg" alt="" width="320" height="130" loading="lazy" decoding="async">
           </div>
-          <span class="db-choice-num"><b>41,886</b><small>件</small></span>
-          <span class="db-choice-text">全国47都道府県の小・中・高校など（幼稚園を含む）を探す</span>
-          <strong class="db-choice-go">学校を探す →</strong>
+          <div class="db-choice-body">
+            <div class="db-choice-head">
+              <div class="db-choice-head-left">
+                <span class="db-choice-name">博物館・美術館DB</span>
+                <span class="db-choice-tag db-choice-tag--public">おでかけ・見学</span>
+              </div>
+              <span class="db-choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5H3z"/><path d="M5 9v9M9 9v9M15 9v9M19 9v9M3 20h18"/></svg></span>
+            </div>
+            <span class="db-choice-num"><b>284</b><small>施設</small><span class="db-choice-sub">関東1都6県</span></span>
+            <span class="db-choice-text">博物館・美術館・動物園・庭園・工場見学を条件から検索。休日のおでかけや校外学習に</span>
+            <strong class="db-choice-go">施設を探す →</strong>
+          </div>
+        </a>
+
+        <a class="db-panel db-primary db-choice-card db-choice--school" href="/tools/school-database/">
+          <div class="db-choice-visual">
+            <img src="/assets/images/databases/illustrations/school.svg" alt="" width="320" height="130" loading="lazy" decoding="async">
+          </div>
+          <div class="db-choice-body">
+            <div class="db-choice-head">
+              <div class="db-choice-head-left"><span class="db-choice-name">全国学校DB</span></div>
+              <span class="db-choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-4 7 4v12M9 21v-5h6v5M9 12h.01M15 12h.01"/></svg></span>
+            </div>
+            <span class="db-choice-num"><b>41,886</b><small>件</small><span class="db-choice-sub">全国47都道府県</span></span>
+            <span class="db-choice-text">全国の小・中・高校など（幼稚園を含む）を地域や学校名から素早く検索</span>
+            <strong class="db-choice-go">学校を探す →</strong>
+          </div>
         </a>
 
         <a class="db-panel db-primary db-choice-card db-choice--univ" href="/tools/university-database/">
-          <div class="db-choice-head">
-            <div class="db-choice-head-left"><span class="db-choice-name">全国大学DB</span></div>
-            <span class="db-choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 9v6"/></svg></span>
+          <div class="db-choice-visual">
+            <img src="/assets/images/databases/illustrations/university.svg" alt="" width="320" height="130" loading="lazy" decoding="async">
           </div>
-          <span class="db-choice-num"><b>781</b><small>大学</small></span>
-          <span class="db-choice-text">北海道から沖縄まで、全国の大学を検索・比較</span>
-          <strong class="db-choice-go">大学を探す →</strong>
-        </a>
-
-        <a class="db-choice-card db-choice--kyosai" href="/tools/kyosai-database/">
-          <div class="db-choice-head">
-            <div class="db-choice-head-left">
-              <span class="db-choice-name">全国教員採用試験DB</span>
-              <span class="db-choice-tag">先行公開</span>
+          <div class="db-choice-body">
+            <div class="db-choice-head">
+              <div class="db-choice-head-left"><span class="db-choice-name">全国大学DB</span></div>
+              <span class="db-choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 9v6"/></svg></span>
             </div>
-            <span class="db-choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></span>
+            <span class="db-choice-num"><b>781</b><small>大学</small><span class="db-choice-sub">北海道〜沖縄</span></span>
+            <span class="db-choice-text">北海道から沖縄まで、全国の大学をエリア横断で検索・比較</span>
+            <strong class="db-choice-go">大学を探す →</strong>
           </div>
-          <span class="db-choice-num"><b>6</b><small>都市</small><span class="db-choice-sub">主要6都市先行版</span></span>
-          <span class="db-choice-text">札幌・仙台・東京・名古屋・大阪・福岡の公式要項・制度特徴・現場メモを検索</span>
-          <strong class="db-choice-go">教員採用試験を探す →</strong>
         </a>
+      </div>
+    </section>
 
-        <a class="db-choice-card db-choice--museum" href="/tools/museum-database/">
-          <div class="db-choice-head">
-            <div class="db-choice-head-left"><span class="db-choice-name">博物館・美術館DB</span></div>
-            <span class="db-choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5H3z"/><path d="M5 9v9M9 9v9M15 9v9M19 9v9M3 20h18"/></svg></span>
+    <section id="db-cat-edu" class="db-group db-choice db-cat-band db-cat-band--edu" aria-labelledby="db-cat-edu-title">
+      <div class="db-cat-head">
+        <div class="db-cat-head-top">
+          <span class="db-cat-badge db-cat-badge--edu">先生・教員志望・研究向け</span>
+          <span class="db-cat-count">3データベース</span>
+        </div>
+        <h2 id="db-cat-edu-title" class="db-cat-title">先生・教員採用・データ分析</h2>
+        <p class="db-cat-lead">教員採用試験の比較、年間指導計画づくり、都道府県の公式統計分析に役立つ専門データベースです。</p>
+      </div>
+      <div class="db-choice-grid">
+        <a class="db-choice-card db-choice--kyosai" href="/tools/kyosai-database/">
+          <div class="db-choice-visual">
+            <img src="/assets/images/databases/illustrations/kyosai.svg" alt="" width="320" height="130" loading="lazy" decoding="async">
           </div>
-          <span class="db-choice-num"><b>284</b><small>施設</small></span>
-          <span class="db-choice-text">関東1都6県の博物館・美術館・動物園・庭園・工場見学を条件検索</span>
-          <strong class="db-choice-go">施設を探す →</strong>
+          <div class="db-choice-body">
+            <div class="db-choice-head">
+              <div class="db-choice-head-left">
+                <span class="db-choice-name">全国教員採用試験DB</span>
+                <span class="db-choice-tag">北海道・東北拡充</span>
+              </div>
+              <span class="db-choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></span>
+            </div>
+            <span class="db-choice-num"><b>13</b><small>自治体</small><span class="db-choice-sub">北海道・東北＋主要都市</span></span>
+            <span class="db-choice-text">北海道・東北全道県・政令市＋主要都市の試験科目・1次/2次内容・県の花・横並び比較</span>
+            <strong class="db-choice-go">教員採用試験を探す →</strong>
+          </div>
         </a>
 
         <a class="db-panel db-primary db-choice-card db-choice--text" href="/resources/textbook-plans/">
-          <div class="db-choice-head">
-            <div class="db-choice-head-left"><span class="db-choice-name">教科書・年間指導計画</span></div>
-            <span class="db-choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13M8 7h7"/></svg></span>
+          <div class="db-choice-visual">
+            <img src="/assets/images/databases/illustrations/textbook.svg" alt="" width="320" height="130" loading="lazy" decoding="async">
           </div>
-          <span class="db-choice-num"><b>16</b><small>社</small></span>
-          <span class="db-choice-text">全国の教科書会社ごとの年間指導計画・学年別ガイドを確認</span>
-          <strong class="db-choice-go">指導計画を探す →</strong>
+          <div class="db-choice-body">
+            <div class="db-choice-head">
+              <div class="db-choice-head-left"><span class="db-choice-name">教科書・年間指導計画</span></div>
+              <span class="db-choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13M8 7h7"/></svg></span>
+            </div>
+            <span class="db-choice-num"><b>16</b><small>社</small><span class="db-choice-sub">学年・教科別</span></span>
+            <span class="db-choice-text">全国の教科書会社ごとの年間指導計画・学年別ガイドを確認</span>
+            <strong class="db-choice-go">指導計画を探す →</strong>
+          </div>
         </a>
 
         <a class="db-panel db-primary db-choice-card db-choice--stat" href="/tools/school-database/analytics/">
-          <div class="db-choice-head">
-            <div class="db-choice-head-left"><span class="db-choice-name">教育・地域統計</span></div>
-            <span class="db-choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4M4 20h16"/><path d="M8 16v-5M12 16V8M16 16v-8"/></svg></span>
+          <div class="db-choice-visual">
+            <img src="/assets/images/databases/illustrations/analytics.svg" alt="" width="320" height="130" loading="lazy" decoding="async">
           </div>
-          <span class="db-choice-num"><b>47</b><small>都道府県</small></span>
-          <span class="db-choice-text">学校数・人口・学齢人口などの公式統計を都道府県別に比較</span>
-          <strong class="db-choice-go">統計を比較する →</strong>
+          <div class="db-choice-body">
+            <div class="db-choice-head">
+              <div class="db-choice-head-left"><span class="db-choice-name">教育・地域統計</span></div>
+              <span class="db-choice-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4M4 20h16"/><path d="M8 16v-5M12 16V8M16 16v-8"/></svg></span>
+            </div>
+            <span class="db-choice-num"><b>47</b><small>都道府県</small><span class="db-choice-sub">公式統計比較</span></span>
+            <span class="db-choice-text">学校数・人口・学齢人口などの公式統計を都道府県別に比較</span>
+            <strong class="db-choice-go">統計を比較する →</strong>
+          </div>
         </a>
       </div>
     </section>
@@ -195,13 +248,13 @@
     <section class="db-group" aria-labelledby="db-activities">
       <h2 id="db-activities">部活動・大会・演奏活動を調べる</h2>
       <div class="db-grid">
-        <article class="db-panel"><h3>学校の活動</h3><p>全国大会実績と参加方法を調べる。</p><ul class="db-links">
+        <article class="db-panel db-act-panel db-act-school"><h3>学校の活動</h3><p>全国大会実績と参加方法を調べる。</p><ul class="db-links">
           <li><a href="/tools/school-database/awards/"><span class="db-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8M9 17h6"/></svg></span>全国大会実績校を検索 →</a></li>
           <li><a href="/tools/school-database/sports-guide/"><span class="db-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="5"/><path d="M9 3l3 6 3-6M7 3h4M13 3h4"/><path d="M12 13v4"/></svg></span>運動・武道の大会ガイド →</a></li>
           <li><a href="/tools/school-database/culture-guide/"><span class="db-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></span>文化部・音楽の大会ガイド →</a></li>
           <li><a href="/sports/"><span class="db-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="9" ry="5"/><ellipse cx="12" cy="12" rx="4.5" ry="2"/><path d="M3 12v3c0 2.8 4 5 9 5s9-2.2 9-5v-3"/></svg></span>Ban.Tai SPORTS 観戦ガイド（8競技） →</a></li>
         </ul></article>
-        <article class="db-panel"><h3>大学の活動</h3><p>全国の大学の競技・文化・音楽活動を調べる。</p><ul class="db-links">
+        <article class="db-panel db-act-panel db-act-univ"><h3>大学の活動</h3><p>全国の大学の競技・文化・音楽活動を調べる。</p><ul class="db-links">
           <li><a href="/tools/university-database/awards/"><span class="db-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8M9 17h6"/></svg></span>全国大会実績を検索 →</a></li>
           <li><a href="/tools/university-database/guide/"><span class="db-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg></span>大会出場ガイド →</a></li>
           <li><a href="/tools/university-database/ekiden/"><span class="db-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></svg></span>大学駅伝DB →</a></li>
@@ -213,9 +266,9 @@
     <section class="db-group" aria-labelledby="db-tradition">
       <h2 id="db-tradition">日本の伝統文化・国際交流</h2>
       <div class="db-grid db-grid--3">
-        <a class="db-panel db-primary db-has-ico" href="/tools/school-database/culture-guide/#wadaiko"><span class="db-ico db-ico--card" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="8" rx="8" ry="3"/><path d="M4 8v8c0 1.7 3.6 3 8 3s8-1.3 8-3V8"/><path d="M15 2l-3 6M9 2l3 6"/></svg></span><h3>和太鼓</h3><p>学校の全国大会・海外公演を調べる。</p><strong>和太鼓を見る →</strong></a>
-        <a class="db-panel db-primary db-has-ico" href="/tools/school-database/culture-guide/#traditional-koto"><span class="db-ico db-ico--card" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 21 7"/><path d="M4 19 22 9"/><path d="M7 15.5v3M11 13.3v3M15 11v3M19 8.8v3"/></svg></span><h3>箏曲・邦楽</h3><p>学校の日本音楽・伝統文化活動を知る。</p><strong>箏曲・邦楽を見る →</strong></a>
-        <a class="db-panel db-primary db-has-ico" href="/tools/university-database/music/#traditional-music"><span class="db-ico db-ico--card" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></span><h3>大学の伝統文化・国際交流</h3><p>和太鼓・箏曲の活動団体や海外公演の紹介。</p><strong>大学の活動を見る →</strong></a>
+        <a class="db-panel db-primary db-has-ico db-trad-card db-trad--wadaiko" href="/tools/school-database/culture-guide/#wadaiko"><span class="db-ico db-ico--card" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="8" rx="8" ry="3"/><path d="M4 8v8c0 1.7 3.6 3 8 3s8-1.3 8-3V8"/><path d="M15 2l-3 6M9 2l3 6"/></svg></span><h3>和太鼓</h3><p>学校の全国大会・海外公演を調べる。</p><strong>和太鼓を見る →</strong></a>
+        <a class="db-panel db-primary db-has-ico db-trad-card db-trad--koto" href="/tools/school-database/culture-guide/#traditional-koto"><span class="db-ico db-ico--card" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 21 7"/><path d="M4 19 22 9"/><path d="M7 15.5v3M11 13.3v3M15 11v3M19 8.8v3"/></svg></span><h3>箏曲・邦楽</h3><p>学校の日本音楽・伝統文化活動を知る。</p><strong>箏曲・邦楽を見る →</strong></a>
+        <a class="db-panel db-primary db-has-ico db-trad-card db-trad--univ" href="/tools/university-database/music/#traditional-music"><span class="db-ico db-ico--card" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></span><h3>大学の伝統文化・国際交流</h3><p>和太鼓・箏曲の活動団体や海外公演の紹介。</p><strong>大学の活動を見る →</strong></a>
       </div>
     </section>
 
@@ -252,7 +305,7 @@
     <div><p><a href="/products/categories/">商品カテゴリー</a><br><a href="/products/">全商品</a><br><a href="/site-map/">サイトマップ（全ページ一覧）</a></p></div>
   </div>
 </footer>
-<script src="/assets/site.js?v=20261230-dbnav2"></script>
+<script src="/assets/site.js?v=20261230-dbhub3"></script>
 <script src="/assets/js/external-links.js?v=20261130" defer></script>
 </body>
 </html>

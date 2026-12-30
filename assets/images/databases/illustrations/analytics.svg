@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 130" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d7eff2"/>
+      <stop offset="65%" stop-color="#e5f6f7"/>
+      <stop offset="100%" stop-color="#c3e6ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="130" fill="url(#aBg)"/>
+  <!-- Chart panel -->
+  <rect x="26" y="18" width="184" height="94" rx="10" fill="#ffffff" stroke="#7fb3bc" stroke-width="1.2"/>
+  <g stroke="#e2eef0" stroke-width="1">
+    <line x1="42" y1="36" x2="194" y2="36"/>
+    <line x1="42" y1="56" x2="194" y2="56"/>
+    <line x1="42" y1="76" x2="194" y2="76"/>
+    <line x1="42" y1="96" x2="194" y2="96"/>
+  </g>
+  <!-- Ascending bars -->
+  <g rx="3">
+    <rect x="48" y="72" width="18" height="24" rx="3" fill="#67b8c4"/>
+    <rect x="76" y="60" width="18" height="36" rx="3" fill="#2d7a89"/>
+    <rect x="104" y="48" width="18" height="48" rx="3" fill="#1d5f96"/>
+    <rect x="132" y="38" width="18" height="58" rx="3" fill="#2d6a4f"/>
+    <rect x="160" y="30" width="18" height="66" rx="3" fill="#d99a2b"/>
+  </g>
+  <!-- Golden trend curve -->
+  <polyline points="57,66 85,54 113,44 141,34 169,26" fill="none" stroke="#b45309" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#fef3c7" stroke="#b45309" stroke-width="1.8">
+    <circle cx="57" cy="66" r="3.5"/>
+    <circle cx="85" cy="54" r="3.5"/>
+    <circle cx="113" cy="44" r="3.5"/>
+    <circle cx="141" cy="34" r="3.5"/>
+    <circle cx="169" cy="26" r="3.5"/>
+  </g>
+  <!-- Donut chart card (right) -->
+  <rect x="224" y="24" width="72" height="82" rx="10" fill="#ffffff" stroke="#7fb3bc" stroke-width="1.2"/>
+  <g transform="translate(260 58)">
+    <circle r="22" fill="none" stroke="#e2eef0" stroke-width="10"/>
+    <circle r="22" fill="none" stroke="#2d5a68" stroke-width="10" stroke-dasharray="62 140" transform="rotate(-90)"/>
+    <circle r="22" fill="none" stroke="#d99a2b" stroke-width="10" stroke-dasharray="40 140" stroke-dashoffset="-62" transform="rotate(-90)"/>
+    <circle r="22" fill="none" stroke="#3aa078" stroke-width="10" stroke-dasharray="36 140" stroke-dashoffset="-102" transform="rotate(-90)"/>
+    <circle r="12" fill="#ffffff"/>
+  </g>
+  <!-- Color legend bars (no text) -->
+  <rect x="237" y="90" width="12" height="5" rx="2" fill="#2d5a68"/>
+  <rect x="254" y="90" width="12" height="5" rx="2" fill="#d99a2b"/>
+  <rect x="271" y="90" width="12" height="5" rx="2" fill="#3aa078"/>
+</svg>

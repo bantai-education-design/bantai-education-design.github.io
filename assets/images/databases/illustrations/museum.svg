@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 130" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="mSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6e7f2"/>
+      <stop offset="65%" stop-color="#e8d0e5"/>
+      <stop offset="100%" stop-color="#d5b3cf"/>
+    </linearGradient>
+    <linearGradient id="mDome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8c4e7e"/>
+      <stop offset="100%" stop-color="#623158"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="130" fill="url(#mSky)"/>
+  <circle cx="256" cy="30" r="18" fill="#fef3c7" opacity="0.88"/>
+  <path d="M0 98 Q80 86 160 95 T320 90 L320 130 L0 130 Z" fill="#9fb8a0"/>
+  <path d="M0 108 Q90 101 180 107 T320 103 L320 130 L0 130 Z" fill="#7c9c7d"/>
+  <!-- Left garden trees -->
+  <circle cx="38" cy="82" r="18" fill="#5e8c67"/>
+  <circle cx="24" cy="90" r="13" fill="#4f7c58"/>
+  <circle cx="52" cy="91" r="12" fill="#73a47d"/>
+  <rect x="36" y="96" width="4" height="14" fill="#6b4e3d"/>
+  <!-- Classical museum dome and colonnade -->
+  <path d="M122 50 C122 25 198 25 198 50 Z" fill="url(#mDome)"/>
+  <rect x="158" y="18" width="4" height="12" rx="2" fill="#c9a252"/>
+  <circle cx="160" cy="17" r="3" fill="#e8c877"/>
+  <rect x="92" y="54" width="136" height="52" rx="2" fill="#faf4f8" stroke="#9e7496" stroke-width="1.2"/>
+  <polygon points="84,54 160,34 236,54" fill="#7a3f6f"/>
+  <polygon points="94,52 160,38 226,52" fill="#985d8c"/>
+  <rect x="86" y="102" width="148" height="8" rx="1.5" fill="#7a3f6f"/>
+  <rect x="94" y="110" width="132" height="5" fill="#cbb3c7"/>
+  <!-- Pillars -->
+  <g fill="#ebddea" stroke="#b68fb0" stroke-width="0.9">
+    <rect x="103" y="58" width="9" height="44"/>
+    <rect x="123" y="58" width="9" height="44"/>
+    <rect x="143" y="58" width="9" height="44"/>
+    <rect x="168" y="58" width="9" height="44"/>
+    <rect x="188" y="58" width="9" height="44"/>
+    <rect x="208" y="58" width="9" height="44"/>
+  </g>
+  <rect x="152" y="75" width="16" height="27" rx="8" fill="#5e2f56"/>
+  <!-- Framed artwork accent (left foreground) -->
+  <g transform="translate(52 60) rotate(-6)">
+    <rect width="34" height="28" rx="3" fill="#ffffff" stroke="#b08141" stroke-width="2.2"/>
+    <rect x="4" y="4" width="26" height="20" fill="#dbeafe"/>
+    <circle cx="23" cy="10" r="3" fill="#fbbf24"/>
+    <polygon points="4,24 13,13 21,21 25,16 30,24" fill="#6366f1" opacity="0.82"/>
+  </g>
+  <!-- Sculpture / gallery accent (right foreground) -->
+  <rect x="242" y="88" width="26" height="22" rx="2" fill="#f3ebf1" stroke="#b68fb0" stroke-width="1"/>
+  <path d="M249 88 C248 76 253 68 259 68 C264 68 265 75 262 81 C260 85 262 88 262 88 Z" fill="#c9a252"/>
+  <circle cx="258" cy="64" r="5" fill="#d9b86c"/>
+  <!-- Right trees -->
+  <circle cx="288" cy="79" r="19" fill="#66916e"/>
+  <circle cx="304" cy="88" r="14" fill="#4f7c58"/>
+  <rect x="286" y="95" width="4" height="15" fill="#6b4e3d"/>
+  <!-- Soft stone path -->
+  <polygon points="145,115 175,115 196,130 124,130" fill="#e9dfea"/>
+</svg>

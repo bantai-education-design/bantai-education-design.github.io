@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "phase": "主要6都市先行版（試験詳細・比較対応）",
-  "title": "全国教員採用試験データベース（主要6都市先行版）",
+  "version": "1.2.0",
+  "phase": "北海道・東北＋主要都市版（13自治体）",
+  "title": "全国教員採用試験データベース（北海道・東北＋主要都市版）",
   "updatedAt": "2026-12-30",
   "disclaimer": "最新かつ正確な情報は必ず各教育委員会の公式実施要項でご確認ください。",
   "attribution": {
@@ -30,6 +30,94 @@
     "九州・沖縄"
   ],
   "items": [
+    {
+      "id": "pref-01",
+      "name": "北海道",
+      "kana": "ほっかいどう",
+      "region": "北海道・東北",
+      "type": "都道府県（北海道・札幌市共同）",
+      "typeKey": "prefecture",
+      "prefectureCode": "01",
+      "prefectureName": "北海道",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/01-hokkaido.svg",
+      "flowerName": "ハマナス",
+      "flowerLabel": "道の花：ハマナス",
+      "flowerIconUrl": "./assets/flowers/01-hokkaido-hamanasu.svg",
+      "flowerOfficialUrl": "https://www.pref.hokkaido.lg.jp/ks/bns/symbol.html",
+      "officialUrl": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/ksi/239811.html",
+      "examWindow": "R9夏：1次 6月14日／2次 8月1・2日、秋選考 11月15日（R10 1次予定：6月12日）",
+      "fiscalYear": "令和9年度・令和10年度予定",
+      "sourceStatus": "公式要領確認済み",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": true,
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
+      },
+      "specialTracks": "夏選考は札幌市と共同実施、秋選考は北海道独自に実施（論文を廃止しSPI3検査を導入）。大学3年生等教養検査、社会人・セカンドキャリア・ALT・小学校特別選考、地域枠あり。",
+      "scheduleMemo": "R9夏：1次6月14日（大阪会場設定あり）、2次8月1・2日、登録発表9月25日。R9秋選考：出願10月7〜30日、検査11月15日、結果12月23日。R10予定：夏1次2027年6月12日（土）。",
+      "fieldNote": "夏・秋の複数回機会と地域枠（5管内）があり、希望エリアや社会人経験の有無に応じた出願戦略を組みやすい。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度北海道公立学校教員採用候補者選考検査（夏・秋選考）及び令和10年度日程概要",
+        "examSummaryTags": [
+          "夏：札幌市と共同",
+          "秋選考：SPI3導入",
+          "大阪会場あり",
+          "地域枠・社会人枠"
+        ],
+        "recruitmentCategories": "小学校、中学校、高等学校（普通・専門教科）、特別支援学校（小・中・高・自立活動）、養護教諭、栄養教諭、一般選考（地域枠：日高・留萌・宗谷・オホーツク・根室）",
+        "applicationMethod": "WEBエントリー＋出願書類郵送（夏：4月受付、秋：10月7〜30日 ※夏受検番号保有者は一部郵送省略可）",
+        "finalResultWindow": "R9夏：9月25日／R9秋選考：12月23日",
+        "firstExam": {
+          "schedule": "R9夏：6月14日（日）※R10予定：2027年6月12日（土）／R9秋選考：11月15日（日）",
+          "format": "夏：マークシート式筆記（共同実施）／秋選考：SPI3検査＋適性検査・面接等",
+          "subjects": [
+            "教養検査（夏：札幌市と共同実施のマークシート式）",
+            "専門検査Ⅰ（夏：校種・教科別の専門知識）",
+            "専門検査Ⅱ（夏：特別支援区分選択者・併願者）",
+            "SPI3検査（秋選考：従来の論文検査を廃止し新規導入）"
+          ],
+          "notes": "夏選考は大阪会場も設定。大学3年生等を対象とした教養検査前倒し受検を実施。"
+        },
+        "secondExam": {
+          "schedule": "R9夏：8月1日（土）・2日（日）",
+          "focusLabel": "適性検査＋教科等指導法記述＋個別面接＋対象教科実技",
+          "subjects": [
+            "適性検査",
+            "教科等指導法検査（記述式）",
+            "個別面接",
+            "実技検査（対象教科のみ）"
+          ],
+          "practicalSubjects": "音楽（中・特支中高：ピアノ演奏［伴奏付け・移調］・歌唱）、英語（中・高・特支中高：自由会話・英問英答・英語による場面指導など ※ALT特別選考以外）",
+          "notes": "秋選考の特別選考では適性検査・面接等を中心に実施（英語資格保有者等の実技免除あり）。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等を対象とした教養検査あり（翌年度の負担を軽減）",
+          "秋選考を実施（論文廃止・SPI3導入により多様な層が挑戦可能）",
+          "社会人特別選考（博士号＋実務3年、英語資格、建築士・技術士・海技士・看護師等、特別免許状対応）・セカンドキャリア特別選考あり",
+          "一般選考（地域枠）はレポート提出により教養検査免除、現職・期限付・キャリアリターン・教職大学院・登録辞退者特別選考等を実施"
+        ],
+        "upcomingNotice": "令和10年度採用（令和9年実施）の夏第1次検査は令和9年6月12日（土）予定と公表されています。",
+        "sources": [
+          {
+            "label": "北海道教育委員会：令和9年度教員採用候補者選考検査（北海道採用希望者向け）",
+            "url": "https://www.dokyoi.pref.hokkaido.lg.jp/hk/ksi/239811.html"
+          },
+          {
+            "label": "令和9年度北海道公立学校教員採用候補者選考検査 秋選考の実施（PDF）",
+            "url": "https://www.dokyoi.pref.hokkaido.lg.jp/fs/1/3/2/3/8/4/9/8/_/%E4%BB%A4%E5%92%8C9%E5%B9%B4%E5%BA%A6%E5%8C%97%E6%B5%B7%E9%81%93%E5%85%AC%E7%AB%8B%E5%AD%A6%E6%A0%A1%E6%95%99%E5%93%A1%E6%8E%A1%E7%94%A8%E5%80%99%E8%A3%9C%E8%80%85%E9%81%B8%E8%80%83%E6%A4%9C%E6%9F%BB%E7%A7%8B%E9%81%B8%E8%80%83%E3%81%AE%E5%AE%9F%E6%96%BD(26.10.2%2010%E6%99%82%E7%99%BA%E8%A1%A8)_%E6%95%99%E8%81%B7%E5%93%A1%E8%AA%B2.pdf"
+          },
+          {
+            "label": "令和10年度（令和9年度実施）選考検査日程概要（PDF）",
+            "url": "https://www.dokyoi.pref.hokkaido.lg.jp/fs/1/3/2/5/2/0/4/6/_/%E4%BB%A4%E5%92%8C9%E5%B9%B4%E5%BA%A6%E9%81%B8%E8%80%83%E6%A4%9C%E6%9F%BB%E6%97%A5%E7%A8%8B(%E6%A6%82%E8%A6%81)(HP%E6%8E%B2%E8%BC%89).pdf"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 北海道教育委員会公式ページ・PDF確認",
+      "updatedAt": "2026-12-30"
+    },
     {
       "id": "city-01100",
       "name": "札幌市",
@@ -97,7 +185,7 @@
           "臨時教員・プレ通過者等は教養検査免除、英語資格等による一部免除あり",
           "英語資格・海外勤務や留学・青年海外協力隊・複数免許・特別支援併願（+5点）等の加点制度あり"
         ],
-        "upcomingNotice": "",
+        "upcomingNotice": "令和10年度採用（令和9年実施）の北海道・札幌市共同第1次検査は令和9年6月12日（土）予定と公表されています。",
         "sources": [
           {
             "label": "令和9年度北海道・札幌市教員採用候補者選考検査実施要領（PDF）",
@@ -111,6 +199,258 @@
       },
       "relatedTools": [],
       "verifiedByNote": "2026-12-30 公式実施要領PDF確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-02",
+      "name": "青森県",
+      "kana": "あおもりけん",
+      "region": "北海道・東北",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "02",
+      "prefectureName": "青森県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/02-aomori.svg",
+      "flowerName": "りんごの花",
+      "flowerLabel": "県の花：りんごの花",
+      "flowerIconUrl": "./assets/flowers/02-aomori-ringo.svg",
+      "flowerOfficialUrl": "https://www.pref.aomori.lg.jp/k-kensei/symbol.html",
+      "officialUrl": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-kyoin/kyousai.html",
+      "examWindow": "R9：1次 7月11日／2次 8月29・30日（R10 1次予定：7月10日）",
+      "fiscalYear": "令和9年度・令和10年度予定",
+      "sourceStatus": "公式要項確認済み",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
+      },
+      "specialTracks": "R9新設の大学3年生特別選考を実施。東京会場あり。R9から小学校・特支小学部の音楽・体育実技を廃止。社会人（高英語・水産）・幼稚園教諭・スポーツ特別選考あり。",
+      "scheduleMemo": "R9：電子申請4月3日〜5月11日（免除等の添付書類郵送5月18日）、1次7月11日（青森3会場＋東京会場）、2次8月29・30日、最終通知9月30日。R10予定：1次2027年7月10日（土）。",
+      "fieldNote": "小学校受験者の実技負担が減り、東京会場でも1次を受けられるため首都圏の学生やUIJターン希望者も挑戦しやすい。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度青森県公立学校教員採用候補者選考試験実施要項・令和10年度案内",
+        "examSummaryTags": [
+          "1次：東京会場あり",
+          "小・特支小実技廃止",
+          "集団討論＋個人面接",
+          "大学3年特選新設"
+        ],
+        "recruitmentCategories": "小学校（約140名）、中学校10教科（約105名）、高等学校普通・専門（約50名）、特別支援学校小・中・高（約35名）、養護教諭（約5名）、栄養教諭（若干名）。小・中・高と特別支援学校の併願可。",
+        "applicationMethod": "青森県電子申請・届出システムによる電子申請（R9受付：4月3日〜5月11日、免除・加点・特選添付書類は5月18日まで郵送）",
+        "finalResultWindow": "R9：9月30日",
+        "firstExam": {
+          "schedule": "R9：7月11日（土）※R10予定：2027年7月10日（土・共同実施協議会の共通問題活用）",
+          "format": "マークシート式教養＋記述式専門（青森3会場＋東京会場［都道府県会館］）",
+          "subjects": [
+            "一般・教職教養（60分・マークシート式）",
+            "専門教科（記述式：小学校110分、その他の校種・教科90分）",
+            "特別支援教育に関する事項（30分・記述式／特別支援学校志願・併願者のみ）"
+          ],
+          "notes": "東京会場は都道府県会館で実施。令和10年度は共同実施協議会の共通問題を活用予定。"
+        },
+        "secondExam": {
+          "schedule": "R9：8月29日（土）・30日（日）",
+          "focusLabel": "集団討論（個人意見発表含む）＋個人面接＋対象教科実技",
+          "subjects": [
+            "集団討論（個人の意見発表＋集団討論）",
+            "個人面接",
+            "実技試験（対象教科のみ）"
+          ],
+          "practicalSubjects": "中学校・高等学校・特別支援学校（中高）の音楽・美術・書道・保健体育・家庭・英語のみ（R9から小学校・特支小学部の音楽・体育実技は廃止）",
+          "notes": "オンライン説明会や内定者オンライン相談会も実施。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生特別選考をR9新設（通過者は翌年度の1次試験を免除）",
+          "他県現職3年・元教員3年・前年度1次通過の現職講師は第1次試験を全免除",
+          "県内講師24月以上・教職大学院修了（見込）は一般・教職教養を免除、英語資格保有者は専門を免除",
+          "社会人特別選考（高校英語・水産、特別免許状対応）・幼稚園教諭特別選考・スポーツ・障がい者特別選考あり",
+          "複数免許（最大+15点）・特別支援学校免許（+15/+5点）・司書教諭（+10/+3点）等の加点あり"
+        ],
+        "upcomingNotice": "令和10年度採用（令和9年実施）第1次試験は令和9年7月10日（土）予定（共同実施協議会の共通問題を活用）。",
+        "sources": [
+          {
+            "label": "令和9年度青森県公立学校教員採用候補者選考試験実施要項（PDF）",
+            "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-kyoin/files/r9jissiyoukou.pdf"
+          },
+          {
+            "label": "青森県教育委員会 教員採用試験公式ページ",
+            "url": "https://www.pref.aomori.lg.jp/soshiki/kyoiku/e-kyoin/kyousai.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 青森県公式実施要項PDF・採用ページ確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-03",
+      "name": "岩手県",
+      "kana": "いわてけん",
+      "region": "北海道・東北",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "03",
+      "prefectureName": "岩手県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/03-iwate.svg",
+      "flowerName": "キリ",
+      "flowerLabel": "県の花：キリ",
+      "flowerIconUrl": "./assets/flowers/03-iwate-kiri.svg",
+      "flowerOfficialUrl": "https://www.pref.iwate.jp/kensei/profile/1000650.html",
+      "officialUrl": "https://www.pref.iwate.jp/kyouikubunka/kyouiku/kyoushokuin/saiyou/index.html",
+      "examWindow": "R9：1次 7月11日／2次 8月中旬〜9月中旬（R10 1次予定：7月10日）",
+      "fiscalYear": "令和9年度・令和10年度予定",
+      "sourceStatus": "公式要項確認済み",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
+      },
+      "specialTracks": "大学3年生選考とR9新設「大学3年生通過者選考（1次全免除）」を実施。一般選考A〜Eの経験者免除、社会人・英語有資格者・幼稚園教諭経験者特別選考あり。R10も独自問題を維持。",
+      "scheduleMemo": "R9：電子申請4月10〜24日＋簡易書留郵送4月27日消印。特別選考は6月上旬〜中旬に2次・6月29日通知。一般・大学3年は1次7月11日、2次面接・模擬授業8月中旬〜9月中旬、実技8月29日、結果9月28日。",
+      "fieldNote": "一般教養がなく専門重視（200点）の配点。R9から小・中の教科等専門が70分に短縮され、模擬授業を軸に実践力が問われる。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用（令和8年度実施）岩手県公立学校教員採用候補者選考実施要項",
+        "examSummaryTags": [
+          "1次：専門重視200点",
+          "2次：全員模擬授業",
+          "大学3年通過者枠",
+          "R10独自問題維持"
+        ],
+        "recruitmentCategories": "小学校・中学校（計230名程度）、高等学校・特別支援学校（計110名程度）、養護教諭（20名程度 ※一括採用）。高校書道・特支高工業をR9募集追加。",
+        "applicationMethod": "岩手県電子申請・届出サービス＋書類簡易書留郵送の両方が必要（R9受付：電子4月10〜24日、郵送4月27日消印）",
+        "finalResultWindow": "R9：一般9月28日（特別選考は6月29日）",
+        "firstExam": {
+          "schedule": "R9：7月11日（土）※R10予定：2027年7月10日（土・独自問題維持）",
+          "format": "筆答試験2科目（計250点：教科等専門200点＋教職専門50点）",
+          "subjects": [
+            "教科等専門（200点：小・中はR9から70分へ短縮、高・特支・養護は90分）",
+            "教職専門（50点・50分：教育学・教育課程・教育法規等の基礎知識）",
+            "特別支援学校専門科目（100点＋学部相当教科100点＝計200点）"
+          ],
+          "notes": "一般教養は実施せず教科等専門と教職専門のみ。特別選考（社会人・大学推薦・英語有資格者等）は書類選考で6月に2次を実施。"
+        },
+        "secondExam": {
+          "schedule": "R9：個人面接・模擬授業 8月中旬〜9月中旬／実技試験 8月29日（土）",
+          "focusLabel": "個人面接＋模擬授業＋対象教科実技",
+          "subjects": [
+            "個人面接（全校種・全区分）",
+            "模擬授業（全校種：特支小学部は「各教科等を合わせた指導」、養護は実技要素含む模擬保健指導、高校理科は観察・実験基本操作／英語は英会話含む）",
+            "実技試験（対象教科のみ・8月29日実施）"
+          ],
+          "practicalSubjects": "中学校［理科・音楽・美術・保健体育・技術・家庭・英語］、高等学校［音楽・美術・書道・保健体育・家庭］、特支中高［音楽・美術・保健体育・家庭］",
+          "notes": "一般選考A・C・Eの教職専門免除者は1次教科等専門を250点換算。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生選考とR9新設「大学3年生通過者選考（前年度通過者は1次全免除）」を実施",
+          "一般選考A（県内現職1年）・C（臨時12月）・E（県中講師3年での小受験：小免許不要・採用後3年以内取得）は教職専門免除、B（他県現職3年）・D（元岩手教員3年）は1次全免除",
+          "社会人特別選考（博士号または同一企業等3年勤務）、R9新設の英語有資格者特別選考、幼稚園教諭経験者特別選考、大学推薦特別選考（一般との併願可）",
+          "英語資格（中英語+30点、高英語+20点、小・特支英語+10点）、複数免許・特支免許・司書教諭・調理師/栄養士（高家庭）各+10点加点"
+        ],
+        "upcomingNotice": "令和10年度採用（令和9年実施）第1次選考は令和9年7月10日（土）予定（共同実施方式は利用せず独自問題で実施予定）。",
+        "sources": [
+          {
+            "label": "令和9年度採用（令和8年度実施）岩手県公立学校教員採用候補者選考実施要項（PDF）",
+            "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/096/635/r9kyousaiyoukou.pdf"
+          },
+          {
+            "label": "岩手県教育委員会 教員採用選考公式ページ",
+            "url": "https://www.pref.iwate.jp/kyouikubunka/kyouiku/kyoushokuin/saiyou/index.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 岩手県公式実施要項PDF確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-04",
+      "name": "宮城県",
+      "kana": "みやぎけん",
+      "region": "北海道・東北",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "04",
+      "prefectureName": "宮城県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/04-miyagi.svg",
+      "flowerName": "ミヤギノハギ",
+      "flowerLabel": "県の花：ミヤギノハギ",
+      "flowerIconUrl": "./assets/flowers/04-miyagi-miyaginohagi.svg",
+      "flowerOfficialUrl": "https://www.pref.miyagi.jp/site/profile/symbolj.html",
+      "officialUrl": "https://www.pref.miyagi.jp/soshiki/ky-teacher/r09kyosai.html",
+      "examWindow": "R9：1次 7月11日／2次 8月26日〜9月3日（R10 1次予定：7月10日）",
+      "fiscalYear": "令和9年度・令和10年度予定",
+      "sourceStatus": "公式要項確認済み",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
+      },
+      "specialTracks": "完全電子申請（LoGoフォーム、証明書等もPDF提出）。大学推薦による大学3年生特別選考、地域枠（気仙沼・東部・北部）、特別支援学校枠、第2・第3希望制度あり。仙台市立とは別実施。",
+      "scheduleMemo": "R9：電子出願4月20日〜5月15日（加点・免除申請は6月29日まで）、1次7月11日、2次8月26〜28日・9月1・2日の指定1日＋実技9月3日、結果9月30日。R10予定：1次2027年7月10日（土）。",
+      "fieldNote": "出願書類から加点申請まで電子申請で完結し、第3希望まで登録できる。仙台市（政令市）と試験制度を比較しておくと選びやすい。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度宮城県公立学校教員採用候補者選考要項・令和10年度案内",
+        "examSummaryTags": [
+          "完全電子出願",
+          "大学3年特選あり",
+          "第3希望まで可",
+          "集団討議＋実技免除"
+        ],
+        "recruitmentCategories": "小学校（約140名：気仙沼・東部・北部地域枠、特支枠含む）、中学校（約90名）、中高一括（保体・音・美・家）、高等学校（約100名）、養護教諭（約5名）、栄養教諭A（若干名）",
+        "applicationMethod": "完全電子申請（LoGoフォーム：履歴書・証明書・加点申請もすべて電子データ提出、R9受付：4月20日〜5月15日）",
+        "finalResultWindow": "R9：9月30日",
+        "firstExam": {
+          "schedule": "R9：7月11日（土）※R10予定：2027年7月10日（土・共同実施協議会参画）",
+          "format": "筆記試験2科目（専門・教養）",
+          "subjects": [
+            "筆記試験（専門：出願校種・教科に関する内容）",
+            "筆記試験（教養：教員として必要な教養）"
+          ],
+          "notes": "仙台市立とは別実施。障害者特別選考以外は県外会場等の設定も要項確認。大学推薦による大学3年生特別選考（筆記・面接2回・集団討議）を別途実施。"
+        },
+        "secondExam": {
+          "schedule": "R9：8月26〜28日・9月1・2日のうち指定1日／実技試験 9月3日（木）",
+          "focusLabel": "適性検査＋個人面接＋集団討議＋対象教科実技",
+          "subjects": [
+            "適性検査",
+            "個人面接（評価観点を資質能力指標と明確化）",
+            "集団討議",
+            "実技試験（対象教科のみ・9月3日実施）"
+          ],
+          "practicalSubjects": "中高音楽（授業想定の弾き歌い等）、中高保健体育（口頭試問を含む場面指導／水泳・武道含む）、中高英語（英文朗読・面接等 ※外部英語スコア要件を満たすと実技免除・評定A扱い）",
+          "notes": "小学校は出願時にクロールまたは平泳ぎ25m以上の自己申告要件あり。"
+        },
+        "exemptionsAndBonus": [
+          "大学推薦による大学3年生特別選考を実施（県内大学推薦）",
+          "D他県現職（継続24月）・E宮城県元職（36月・退職10年以内）・F前年度2次総合成績ランクBは1次筆記（専門・教養）を全免除",
+          "C教職経験者（県内講師12月以上・全国24月以上）・栄養教諭Aは筆記（教養）を免除",
+          "高等学校「情報」は免許未所有の社会人（情報処理技術者試験合格＋実務3年以上）が特別免許状取得前提で出願可能",
+          "加点グループⅠ〜Ⅹ（特支免許・中技術・高情報・公認心理師/臨床心理士・司書教諭・英語スコア・複数免許等）および大学院名簿登載猶予制度あり"
+        ],
+        "upcomingNotice": "令和10年度採用（令和9年実施）第1次選考は令和9年7月10日（土）予定（共同実施協議会に参画）。",
+        "sources": [
+          {
+            "label": "令和9年度宮城県公立学校教員採用候補者選考要項（PDF）",
+            "url": "https://www.pref.miyagi.jp/documents/61641/r09youkou.pdf"
+          },
+          {
+            "label": "宮城県公立学校教員採用候補者選考（R9公式）",
+            "url": "https://www.pref.miyagi.jp/soshiki/ky-teacher/r09kyosai.html"
+          },
+          {
+            "label": "宮城県公立学校教員採用候補者選考（R10案内）",
+            "url": "https://www.pref.miyagi.jp/soshiki/ky-teacher/r10kyosai.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 宮城県公式選考要項PDF・R9/R10ページ確認",
       "updatedAt": "2026-12-30"
     },
     {
@@ -193,6 +533,265 @@
       },
       "relatedTools": [],
       "verifiedByNote": "2026-12-30 公式実施要項PDF確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-05",
+      "name": "秋田県",
+      "kana": "あきたけん",
+      "region": "北海道・東北",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "05",
+      "prefectureName": "秋田県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/05-akita.svg",
+      "flowerName": "フキノトウ",
+      "flowerLabel": "県の花：フキノトウ",
+      "flowerIconUrl": "./assets/flowers/05-akita-fukinotou.svg",
+      "flowerOfficialUrl": "https://www.pref.akita.lg.jp/pages/genre/kids-about",
+      "officialUrl": "https://www.pref.akita.lg.jp/pages/genre/33277",
+      "examWindow": "R9夏：1次 7月11日／2次 8月29〜31日、Aターン秋選考あり（R10 1次予定：7月10日）",
+      "fiscalYear": "令和9年度・令和10年度予定",
+      "sourceStatus": "公式要項確認済み",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": true,
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
+      },
+      "specialTracks": "R9より「あきたAターン秋選考」を新規実施。大学3年生チャレンジ選考（翌年1次全免除）、東京会場あり（先着130名程度）。免許不問の社会人等特別選考あり。",
+      "scheduleMemo": "R9夏：電子申請4月10日〜5月8日、1次7月11日（結果8月5日）、2次8月29〜31日。あきたAターン秋選考：受付10月1〜23日。R10予定：1次2027年7月10日（土）。",
+      "fieldNote": "一般教養はなく教職教養と専門のみ。模擬授業は学習指導案の提出不要で、現場の実践的な授業構成力が評価される。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度秋田県公立学校教諭等採用候補者選考試験実施要項・あきたAターン秋選考・R10案内",
+        "examSummaryTags": [
+          "一般教養なし",
+          "Aターン秋選考",
+          "1次：東京会場可",
+          "大学3年チャレンジ"
+        ],
+        "recruitmentCategories": "小学校等（90名程度）、中学校等10教科（80名程度）、高等学校等（30名程度）、特別支援学校等（25名程度）、養護教諭（7名程度）、実習助手・理療科（若干名）",
+        "applicationMethod": "Graffer電子申請（顔写真データ添付、R9夏受付：4月10日〜5月8日）＋優遇・特選関係書類を特定記録郵便で郵送",
+        "finalResultWindow": "公式要項・結果通知参照（1次発表はR9：8月5日）",
+        "firstExam": {
+          "schedule": "R9：7月11日（土）※R10予定：2027年7月10日（土・共同実施協議会参画）",
+          "format": "マークシート式（教職教養）＋記述式（教科・専門）／東京会場選択可（先着130名程度）",
+          "subjects": [
+            "教職教養（100点・マークシート式：教育原理・心理・法規・秋田県施策 ※一般教養なし）",
+            "教科（科目）・専門試験（200点・記述式 ※実習助手は100点）"
+          ],
+          "notes": "東京会場（TKP神田ビジネスセンター）は先着130名程度。令和10年度も教養試験に一般教養を含まない。"
+        },
+        "secondExam": {
+          "schedule": "R9：8月29日（土）〜8月31日（月）",
+          "focusLabel": "論文＋専門面接＋模擬授業（指導案不要）＋対象教科実技",
+          "subjects": [
+            "論文（全志願種・1日目実施）",
+            "専門面接",
+            "模擬授業（学習指導案の提出不要／養護教諭は専門的知識・対応力を評価）",
+            "実技試験（対象教科のみ）"
+          ],
+          "practicalSubjects": "中・高・特支中高の保健体育・音楽・美術・英語（社会人等特別選考の英語は英会話実技を実施）",
+          "notes": "小学校・特別支援学校小学部は論文・専門面接・模擬授業のみ。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生チャレンジ選考を実施（通過者は翌年度の1次試験を全免除）",
+          "あきたAターン秋選考をR9新規実施（受付10月1〜23日）",
+          "大学推薦特別選考（小・養護）・言語聴覚士有資格者・他県現職3年・元公立教員3年・前年度1次免除認定者は1次全免除",
+          "教職大学院特別選考（修了・見込）・県内講師36月以上は教職教養を免除",
+          "社会人等特別選考（免許所有を前提としない特別免許状枠：英語、高保体、高工業、高地歴［日本史・埋蔵文化財］、1次書類審査）、加点上限20点"
+        ],
+        "upcomingNotice": "令和10年度採用（令和9年実施）第1次試験は令和9年7月10日（土）予定（共同実施協議会参画・一般教養なし）。",
+        "sources": [
+          {
+            "label": "令和9年度秋田県公立学校教諭等採用候補者選考試験実施要項（PDF）",
+            "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000095435_00/R9_%E7%A7%8B%E7%94%B0%E7%9C%8C%E6%95%99%E5%93%A1%E6%8E%A1%E7%94%A8%E8%A9%A6%E9%A8%93_%E5%AE%9F%E6%96%BD%E8%A6%81%E9%A0%85.pdf"
+          },
+          {
+            "label": "令和9年度あきたAターン秋選考実施要項案内",
+            "url": "https://www.pref.akita.lg.jp/pages/archive/98357"
+          },
+          {
+            "label": "令和10年度秋田県教員採用選考試験について",
+            "url": "https://www.pref.akita.lg.jp/pages/archive/98761"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 秋田県公式実施要項PDF・Aターン・R10ページ確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-06",
+      "name": "山形県",
+      "kana": "やまがたけん",
+      "region": "北海道・東北",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "06",
+      "prefectureName": "山形県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/06-yamagata.svg",
+      "flowerName": "紅花（べにばな）",
+      "flowerLabel": "県の花：紅花（べにばな）",
+      "flowerIconUrl": "./assets/flowers/06-yamagata-benibana.svg",
+      "flowerOfficialUrl": "https://www.pref.yamagata.jp/020026/kensei/shoukai/yamagataken/symbol.html",
+      "officialUrl": "https://www.pref.yamagata.jp/700026/bunkyo/kyoiku/kyoin/r9saiyo.html",
+      "examWindow": "R9夏：1次 7月11日／2次 9月1〜3日、秋選考あり（現職・元職対象）",
+      "fiscalYear": "令和9年度（2027年度）",
+      "sourceStatus": "公式要項確認済み",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": true,
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
+      },
+      "specialTracks": "秋選考を本格実施（現職Ⅲ・元職Ⅲ対象）。大学3年次特別選考（教養のみ受検）、オンライン適性検査、東京会場（一部区分）あり。",
+      "scheduleMemo": "R9夏：やまがたe申請4月20日〜5月12日、1次7月11日、オンライン適性検査8月中旬、2次9月1〜3日、最終発表9月29日。秋選考：要項公表10月29日、合格発表12月23日。",
+      "fieldNote": "2次の個人面接2回（計350点）の比重が高く、場面指導を含む。高校情報免許の加点（+30点）など専門性重視の制度も特徴。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度採用山形県公立学校教員選考試験（夏・秋選考）実施要項",
+        "examSummaryTags": [
+          "2次：面接2回計350点",
+          "オンライン適性検査",
+          "秋選考本格実施",
+          "1次：東京会場あり"
+        ],
+        "recruitmentCategories": "小学校［小学校英語含む］（約135名）、中学校10教科（約90名）、特別支援学校小・中（約30名）、高等学校教諭・助教諭（約30名）、養護教諭（約15名）。併願制度あり。",
+        "applicationMethod": "やまがたe申請（エントリーシートも電子提出、R9夏受付：4月20日〜5月12日）＋特別選考・加点書類は郵送",
+        "finalResultWindow": "R9夏：9月29日／R9秋選考：12月23日",
+        "firstExam": {
+          "schedule": "R9夏：7月11日（土）",
+          "format": "マークシート式（教養）＋記述式（専門）＋1次実技（対象教科）／一部区分は東京会場選択可",
+          "subjects": [
+            "教職教養・一般教養（70分・マークシート式・100点 ※講特・社特は小論文70分1,000字以内へ代替）",
+            "教科・科目（記述式：実技あり教科70分／実技なし90分）",
+            "1次実技試験（対象教科のみ）"
+          ],
+          "notes": "一部区分は東京会場（明治学院大学白金キャンパス）を選択可能。"
+        },
+        "secondExam": {
+          "schedule": "R9：事前オンライン適性検査 8月中旬／2次試験 9月1日〜3日",
+          "focusLabel": "オンライン適性検査＋個人面接2回（場面指導含む）＋作文＋2次実技",
+          "subjects": [
+            "適性検査（オンライン実施・8月中旬）",
+            "個人面接1（210点）",
+            "個人面接2（140点・場面指導等を含む）",
+            "作文（50分・800字以内・50点）",
+            "2次実技試験（小学校・特支小・技術のみ）"
+          ],
+          "practicalSubjects": "1次：中特支音楽、中高特支保体・美術・英語・家庭、養護。2次：小・特支小（音楽または英語から選択［小英語は英語必須］）、中・特支中技術（木製品＋電気回路製作）",
+          "notes": "小学校・特別支援学校小学部は2日間、その他は1日間で実施。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年次特別選考を実施（教養のみ受検し、翌年度の「3特A合格者特別選考」で教養免除）",
+          "秋選考を本格実施（小・中・特支の現職教員特別選考Ⅲ・元職教員特別選考Ⅲ）",
+          "講師等（13月以上）・元職Ⅰ/Ⅱ・現職Ⅰ/Ⅱ・前年度2次Bランク・大学推薦により1次全部または教養免除",
+          "社会人特別選考（関連実務5年以上、高校情報は特別免許状対応）、障がい者・スポーツ特別選考あり",
+          "複数免許・高校情報免許（+30点）・特別支援免許・英語資格・司書教諭・大学推薦等による加点（上限：高校40点・他30点）"
+        ],
+        "upcomingNotice": "令和9年度秋選考の合格者は令和8年12月23日に発表済み。令和10年度日程等は公式ページをご確認ください。",
+        "sources": [
+          {
+            "label": "令和9年度採用山形県公立学校教員選考試験実施要項（PDF）",
+            "url": "https://www.pref.yamagata.jp/documents/49829/r9youkou.pdf"
+          },
+          {
+            "label": "山形県教育委員会：令和9年度採用教員選考試験（夏・秋）",
+            "url": "https://www.pref.yamagata.jp/700026/bunkyo/kyoiku/kyoin/r9saiyo.html"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 山形県公式実施要項PDF・R9夏/秋ページ確認",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "pref-07",
+      "name": "福島県",
+      "kana": "ふくしまけん",
+      "region": "北海道・東北",
+      "type": "都道府県",
+      "typeKey": "prefecture",
+      "prefectureCode": "07",
+      "prefectureName": "福島県",
+      "silhouetteUrl": "/assets/images/prefecture-silhouettes/07-fukushima.svg",
+      "flowerName": "ネモトシャクナゲ",
+      "flowerLabel": "県の花：ネモトシャクナゲ",
+      "flowerIconUrl": "./assets/flowers/07-fukushima-nemotoshakunage.svg",
+      "flowerOfficialUrl": "https://www.pref.fukushima.lg.jp/site/ken-no-sugata/hana-tori-ki.html",
+      "officialUrl": "https://www.pref.fukushima.lg.jp/site/edu/r10saiyo.html",
+      "examWindow": "R9：1次 7月11・12日／2次 9月5・6日（R10 1次予定：7月10日）",
+      "fiscalYear": "令和9年度・令和10年度予定",
+      "sourceStatus": "公式要項確認済み",
+      "flags": {
+        "earlyExam": true,
+        "autumnExam": "要確認",
+        "exemption": true,
+        "adultTrack": true,
+        "onlineIct": true
+      },
+      "specialTracks": "一般教養なし（教職教養＋教科試験）。奥会津・相双の地域採用枠、小学校特別支援学級枠、併願制度あり。大学3年生等特別選考・社会人経験等特別選考（情報・食品科学）を実施。",
+      "scheduleMemo": "R9：電子申請4月22日〜5月18日（必要書類郵送5月29日）、1次7月11日（筆答）・12日（実技）、2次9月5・6日。R10予定：1次2027年7月10日（土）。",
+      "fieldNote": "第2次試験は模擬授業と個人面接に集約されており、授業実践力と地域に寄り添う指導観が問われる。",
+      "examDetails": {
+        "basisFiscalYear": "令和9年度福島県公立学校教員採用候補者選考試験実施要項・令和10年度案内",
+        "examSummaryTags": [
+          "一般教養なし",
+          "1次：実技実施",
+          "奥会津・相双枠",
+          "2次：模擬授業＋面接"
+        ],
+        "recruitmentCategories": "小学校（約300名）、中学校10教科（約230名）、高等学校（約70名）、特別支援学校小・中・高・理療（約40名）、養護教諭（約20名）。奥会津・相双地域採用枠、小特支学級枠あり。",
+        "applicationMethod": "電子申請（R9受付：4月22日〜5月18日17時）＋必要書類郵送（5月29日まで）",
+        "finalResultWindow": "公式ページ・結果通知参照",
+        "firstExam": {
+          "schedule": "R9：7月11日（土・筆答）・12日（日・実技）※R10予定：2027年7月10日（土）",
+          "format": "筆答試験（教職教養・教科試験）＋対象教科実技（特別選考Ⅲ・Ⅳは1次面接）",
+          "subjects": [
+            "教職教養（R10も一般教養は出題せず教職教養のみ）",
+            "教科試験（志願校種・教科 ※高校音楽・美術等は60分）",
+            "実技試験（対象教科のみ・翌日7月12日実施）"
+          ],
+          "notes": "令和10年度は「教員採用選考に係る第一次選考の共同実施に関する自治体協議会」の共通問題を活用予定。中高相互（国数英）・中から小・高から情報への併願可。"
+        },
+        "secondExam": {
+          "schedule": "R9：9月5日（土）・6日（日）",
+          "focusLabel": "模擬授業（養護は場面指導）＋個人面接＋身体検査",
+          "subjects": [
+            "模擬授業（養護教諭は場面指導）",
+            "個人面接",
+            "身体検査"
+          ],
+          "practicalSubjects": "1次（7月12日）で実施：中学校・特支中学部の音楽・美術・技術、高等学校・特支高等部の音楽・美術のみ",
+          "notes": "2次試験は模擬授業と個人面接に重点化。"
+        },
+        "exemptionsAndBonus": [
+          "大学3年生等特別選考を実施（1次通過者は翌年度の1次試験を全免除）",
+          "特別選考Ⅰ（正規教職2年以上）・幼稚園等教諭経験者特別選考（3年以上）・前年度2次受験者等は1次全免除",
+          "特別選考Ⅱ（臨時的任用15月以上）・大学推薦特別選考（推薦人数制限なし）は教職教養を免除",
+          "特別選考Ⅳ（社会人：高/特支高「情報」実務2年＋IPA試験、高「農業［食品科学］」実務3年＋食品衛生管理者、特別免許状対応）・特別選考Ⅲ（自転車・演劇）あり",
+          "英語資格（+6/+12点）、高校「情報」・複数免許・特別支援免許・幼稚園免許・司書教諭（各+6点）の加点制度あり"
+        ],
+        "upcomingNotice": "令和10年度採用（令和9年実施）第1次選考は令和9年7月10日（土）予定（共同実施協議会の共通問題を活用・一般教養なし）。",
+        "sources": [
+          {
+            "label": "令和9年度福島県公立学校教員採用候補者選考試験実施要項（PDF）",
+            "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/741003.pdf"
+          },
+          {
+            "label": "令和10年度福島県公立学校教員採用候補者選考試験について",
+            "url": "https://www.pref.fukushima.lg.jp/site/edu/r10saiyo.html"
+          },
+          {
+            "label": "令和9年度福島県 大学推薦特別選考実施要項（PDF）",
+            "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/741004.pdf"
+          }
+        ]
+      },
+      "relatedTools": [],
+      "verifiedByNote": "2026-12-30 福島県公式実施要項PDF・R10ページ確認",
       "updatedAt": "2026-12-30"
     },
     {

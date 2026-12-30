@@ -61,12 +61,27 @@ REQUIRED_EXAM_KEYS = {
 }
 REQUIRED_FLAG_KEYS = {"earlyExam", "autumnExam", "exemption", "adultTrack", "onlineIct"}
 EXPECTED_IDS = [
+    "pref-01",
     "city-01100",
+    "pref-02",
+    "pref-03",
+    "pref-04",
     "city-04100",
+    "pref-05",
+    "pref-06",
+    "pref-07",
     "pref-13",
     "city-23100",
     "city-27100",
     "city-40130",
+]
+EXPECTED_DB_ILLUSTRATIONS = [
+    "museum.svg",
+    "school.svg",
+    "university.svg",
+    "kyosai.svg",
+    "textbook.svg",
+    "analytics.svg",
 ]
 
 
@@ -84,7 +99,7 @@ class KyosaiDatabaseDataTest(unittest.TestCase):
             ["北海道・東北", "関東", "中部", "近畿", "中国・四国", "九州・沖縄"],
         )
 
-    def test_six_municipalities_exam_details_and_assets(self) -> None:
+    def test_thirteen_municipalities_exam_details_and_assets(self) -> None:
         items = self.data["items"]
         self.assertEqual([item["id"] for item in items], EXPECTED_IDS)
         for item in items:
@@ -152,13 +167,17 @@ class KyosaiDatabaseDataTest(unittest.TestCase):
         self.assertEqual(by_id["city-01100"]["flags"]["onlineIct"], "要確認")
         self.assertEqual(by_id["city-04100"]["flags"]["earlyExam"], "要確認")
         self.assertEqual(by_id["city-04100"]["flags"]["autumnExam"], "要確認")
+        self.assertEqual(by_id["pref-02"]["flags"]["autumnExam"], "要確認")
+        self.assertEqual(by_id["pref-03"]["flags"]["autumnExam"], "要確認")
+        self.assertEqual(by_id["pref-04"]["flags"]["autumnExam"], "要確認")
+        self.assertEqual(by_id["pref-07"]["flags"]["autumnExam"], "要確認")
         self.assertEqual(by_id["pref-13"]["flags"]["autumnExam"], "要確認")
         self.assertEqual(by_id["city-23100"]["flags"]["adultTrack"], "要確認")
         self.assertEqual(by_id["city-27100"]["flags"]["autumnExam"], "要確認")
         self.assertEqual(by_id["city-40130"]["flags"]["earlyExam"], "要確認")
         self.assertEqual(by_id["city-40130"]["flags"]["autumnExam"], "要確認")
 
-        # Verified primary-source flags
+        # Verified primary-source flags (existing 6 cities)
         self.assertIs(by_id["city-01100"]["flags"]["earlyExam"], True)
         self.assertIs(by_id["city-01100"]["flags"]["exemption"], True)
         self.assertIs(by_id["city-04100"]["flags"]["adultTrack"], True)
@@ -171,6 +190,15 @@ class KyosaiDatabaseDataTest(unittest.TestCase):
         self.assertIs(by_id["city-27100"]["flags"]["onlineIct"], True)
         self.assertIs(by_id["city-40130"]["flags"]["adultTrack"], True)
         self.assertIs(by_id["city-40130"]["flags"]["onlineIct"], True)
+
+        # Verified primary-source flags (7 Hokkaido/Tohoku prefectures)
+        for pid in ("pref-01", "pref-02", "pref-03", "pref-04", "pref-05", "pref-06", "pref-07"):
+            self.assertIs(by_id[pid]["flags"]["earlyExam"], True, pid)
+            self.assertIs(by_id[pid]["flags"]["exemption"], True, pid)
+            self.assertIs(by_id[pid]["flags"]["adultTrack"], True, pid)
+            self.assertIs(by_id[pid]["flags"]["onlineIct"], True, pid)
+        for pid in ("pref-01", "pref-05", "pref-06"):
+            self.assertIs(by_id[pid]["flags"]["autumnExam"], True, pid)
 
     def test_no_markdown_bold_markers_in_data(self) -> None:
         self.assertNotIn("**", DATA_PATH.read_text(encoding="utf-8"))
@@ -187,7 +215,9 @@ class KyosaiDatabaseUiAndSecurityTest(unittest.TestCase):
         self.assertIn('id="compareQuickPicks"', html)
         self.assertIn('id="dialogSilhouette"', html)
         self.assertIn('id="dialogFlowerImg"', html)
-        self.assertIn('/assets/site.js?v=20261230-dbnav2', html)
+        self.assertIn('/assets/site.js?v=20261230-dbhub3', html)
+        self.assertIn('data-sample-ids="pref-01,city-01100"', html)
+        self.assertIn('data-sample-ids="pref-02,pref-03,pref-04,pref-05,pref-06,pref-07"', html)
         self.assertIn('data-menu-only', html)
         self.assertNotIn("<article", html)
         self.assertNotIn("**", html)
@@ -224,21 +254,42 @@ class KyosaiDatabaseUiAndSecurityTest(unittest.TestCase):
         self.assertIn(".kdb-pref-silhouette", css)
         self.assertIn(".kdb-flower-frame", css)
         self.assertIn(".kdb-compare-table", css)
+        self.assertIn(".kdb-sample-presets", css)
 
 
 class KyosaiDatabaseNavigationTest(unittest.TestCase):
+    def test_databases_hub_illustrations_are_lightweight_and_textless(self) -> None:
+        ill_dir = ROOT / "assets" / "images" / "databases" / "illustrations"
+        for filename in EXPECTED_DB_ILLUSTRATIONS:
+            svg_path = ill_dir / filename
+            self.assertTrue(svg_path.is_file(), f"Missing DB illustration SVG: {svg_path}")
+            self.assertLessEqual(svg_path.stat().st_size, 6000, f"Illustration SVG too large: {svg_path}")
+            raw_svg = svg_path.read_text(encoding="utf-8")
+            self.assertNotIn("<text", raw_svg.lower(), f"Illustration SVG must not contain text: {svg_path}")
+            self.assertNotIn("<tspan", raw_svg.lower(), f"Illustration SVG must not contain tspan: {svg_path}")
+            root_el = ET.fromstring(raw_svg)
+            self.assertTrue(root_el.tag.endswith("svg"), f"Invalid SVG root element: {svg_path}")
+
     def test_site_navigation_links_and_ci_guard_preservation(self) -> None:
         home = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="/tools/kyosai-database/"', home)
+        self.assertIn("全国データベース", home)
+        self.assertIn("13自治体", home)
 
         db_hub = (ROOT / "databases" / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="/tools/kyosai-database/"', db_hub)
+        self.assertIn('<h1 id="db-title">全国・地域データベース</h1>', db_hub)
+        self.assertIn('id="db-cat-public"', db_hub)
+        self.assertIn('id="db-cat-edu"', db_hub)
+        self.assertNotIn("**", db_hub)
+        self.assertNotIn("東京144大学", db_hub)
         # Preserve .github/workflows/database-entry-visual-guard.yml exact count
         primary_links = re.findall(r'<a\b[^>]*class="[^"]*\bdb-primary\b[^"]*"', db_hub)
         self.assertEqual(len(primary_links), 7, f"Expected 7 a.db-primary links, found {len(primary_links)}")
 
         site_js = (ROOT / "assets" / "site.js").read_text(encoding="utf-8")
         self.assertIn('"/tools/kyosai-database/"', site_js)
+        self.assertIn("全国データベース", site_js)
         self.assertIn("6つの主要データベース", site_js)
         self.assertIn("is-hover", site_js)
         self.assertIn("hoverCloseTimer", site_js)

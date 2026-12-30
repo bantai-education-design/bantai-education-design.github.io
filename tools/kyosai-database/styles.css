@@ -556,14 +556,21 @@ body.kdb-page:has(dialog.kdb-dialog[open]) > nav.bt-reading-nav {
   line-height: 1.55;
 }
 
+.kdb-sample-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
 .kdb-sample-btn {
   min-height: 40px;
-  padding: 7px 14px;
+  padding: 7px 13px;
   border: 1.5px solid #966b04;
   border-radius: 999px;
   background: #fffdf5;
   color: #6b4c14;
-  font-size: 0.83rem;
+  font-size: 0.81rem;
   font-weight: 700;
   cursor: pointer;
   white-space: nowrap;
@@ -1969,6 +1976,10 @@ body.kdb-page:has(dialog.kdb-dialog[open]) > nav.bt-reading-nav {
   .kdb-compare-cell {
     min-width: 196px;
     padding: 9px 10px;
+  }
+
+  .kdb-sample-presets {
+    justify-content: flex-start;
   }
 }
 

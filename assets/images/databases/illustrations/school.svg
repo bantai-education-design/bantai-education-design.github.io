@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 130" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="sSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfe6fb"/>
+      <stop offset="68%" stop-color="#eaf4fd"/>
+      <stop offset="100%" stop-color="#d7ecfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="130" fill="url(#sSky)"/>
+  <!-- Fluffy clouds -->
+  <g fill="#ffffff" opacity="0.88">
+    <ellipse cx="64" cy="28" rx="24" ry="9"/>
+    <circle cx="52" cy="24" r="10"/>
+    <circle cx="70" cy="22" r="12"/>
+    <ellipse cx="268" cy="26" rx="22" ry="8"/>
+    <circle cx="258" cy="22" r="9"/>
+    <circle cx="274" cy="20" r="10"/>
+  </g>
+  <!-- Distant hill & sports ground -->
+  <path d="M0 95 Q85 78 175 91 T320 84 L320 130 L0 130 Z" fill="#a8d1a0"/>
+  <path d="M0 106 Q160 96 320 108 L320 130 L0 130 Z" fill="#e8cfa6"/>
+  <ellipse cx="160" cy="126" rx="112" ry="18" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.8"/>
+  <!-- Main schoolhouse -->
+  <rect x="68" y="54" width="184" height="54" rx="2" fill="#fdfdf9" stroke="#8fb3d4" stroke-width="1.2"/>
+  <polygon points="62,54 160,40 258,54" fill="#2c6fa8"/>
+  <!-- Center clock tower -->
+  <rect x="139" y="28" width="42" height="80" fill="#f3f7fb" stroke="#8fb3d4" stroke-width="1.2"/>
+  <polygon points="134,29 160,12 186,29" fill="#1d5f96"/>
+  <circle cx="160" cy="43" r="10" fill="#ffffff" stroke="#1d5f96" stroke-width="1.8"/>
+  <path d="M160 43 L160 36.5 M160 43 L165 44.5" stroke="#1d5f96" stroke-width="1.7" stroke-linecap="round"/>
+  <!-- Windows -->
+  <g fill="#8ec5f0" stroke="#4d85b8" stroke-width="0.9">
+    <rect x="78" y="62" width="14" height="12" rx="1"/>
+    <rect x="98" y="62" width="14" height="12" rx="1"/>
+    <rect x="118" y="62" width="14" height="12" rx="1"/>
+    <rect x="78" y="80" width="14" height="12" rx="1"/>
+    <rect x="98" y="80" width="14" height="12" rx="1"/>
+    <rect x="118" y="80" width="14" height="12" rx="1"/>
+    <rect x="188" y="62" width="14" height="12" rx="1"/>
+    <rect x="208" y="62" width="14" height="12" rx="1"/>
+    <rect x="228" y="62" width="14" height="12" rx="1"/>
+    <rect x="188" y="80" width="14" height="12" rx="1"/>
+    <rect x="208" y="80" width="14" height="12" rx="1"/>
+    <rect x="228" y="80" width="14" height="12" rx="1"/>
+  </g>
+  <!-- Entrance -->
+  <rect x="148" y="82" width="24" height="26" rx="2" fill="#3a7ab2"/>
+  <rect x="145" y="79" width="30" height="5" rx="1" fill="#1d5f96"/>
+  <line x1="160" y1="84" x2="160" y2="108" stroke="#eaf4fd" stroke-width="1.4"/>
+  <!-- Cherry blossom trees left & right -->
+  <rect x="36" y="82" width="6" height="32" rx="2" fill="#7c5643"/>
+  <circle cx="38" cy="68" r="21" fill="#f9a8d4"/>
+  <circle cx="24" cy="76" r="14" fill="#fbcfe8"/>
+  <circle cx="52" cy="76" r="14" fill="#f472b6"/>
+  <circle cx="34" cy="62" r="9" fill="#fce7f3"/>
+  <rect x="278" y="84" width="6" height="30" rx="2" fill="#7c5643"/>
+  <circle cx="281" cy="70" r="20" fill="#f9a8d4"/>
+  <circle cx="268" cy="78" r="13" fill="#f472b6"/>
+  <circle cx="296" cy="78" r="13" fill="#fbcfe8"/>
+  <circle cx="285" cy="64" r="8" fill="#fce7f3"/>
+  <!-- Floating sakura petals -->
+  <g fill="#fbcfe8">
+    <ellipse cx="90" cy="40" rx="3" ry="1.8" transform="rotate(28 90 40)"/>
+    <ellipse cx="114" cy="30" rx="2.8" ry="1.6" transform="rotate(-18 114 30)"/>
+    <ellipse cx="222" cy="36" rx="3" ry="1.8" transform="rotate(35 222 36)"/>
+    <ellipse cx="244" cy="52" rx="2.5" ry="1.5" transform="rotate(-26 244 52)"/>
+  </g>
+</svg>
