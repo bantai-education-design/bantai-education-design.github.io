@@ -1,80 +1,139 @@
-/* /databases/ 軽量・視認性重視の6DBグリッド（画像ゼロ・純粋CSS＋インラインSVG） */
-.db-choice{margin:24px 0 38px}
-.db-choice-title{margin:0 0 16px;font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(1.22rem,2.2vw,1.5rem);font-weight:700;letter-spacing:.04em;color:#142840}
+/* /databases/ 軽量・2カテゴリー色分け＋テキストレスSVGイラスト版 */
+.db-choice{margin:24px 0 32px}
+.db-cat-band{
+  border-radius:18px;padding:22px 22px 24px;border:1px solid #d9dfe6;
+  box-shadow:0 6px 20px rgba(20,40,64,.06);box-sizing:border-box
+}
+.db-cat-band--public{
+  background:linear-gradient(180deg,#fdf4ec 0%,#ffffff 34%);
+  border-top:5px solid #c26a3a
+}
+.db-cat-band--edu{
+  background:linear-gradient(180deg,#edf3fa 0%,#ffffff 34%);
+  border-top:5px solid #1b4965
+}
+.db-cat-head{margin-bottom:16px}
+.db-cat-head-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.db-cat-badge{
+  display:inline-flex;align-items:center;padding:4px 12px;border-radius:999px;
+  font-size:.76rem;font-weight:800;letter-spacing:.03em;line-height:1.35
+}
+.db-cat-badge--public{background:#b45328;color:#fff}
+.db-cat-badge--edu{background:#153d5c;color:#f5dfa8}
+.db-cat-count{font-size:.78rem;font-weight:700;color:#475569}
+.db-group .db-cat-title{
+  display:flex;align-items:center;gap:10px;margin:0 0 6px;
+  font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;
+  font-size:clamp(1.24rem,2.2vw,1.52rem);font-weight:700;letter-spacing:.03em;color:#142840
+}
+.db-group .db-cat-title::before{width:5px;height:1.1em;border-radius:3px}
+.db-cat-band--public .db-cat-title::before{background:#c26a3a}
+.db-cat-band--edu .db-cat-title::before{background:#c9a66a}
+.db-cat-lead{margin:0;font-size:.9rem;line-height:1.62;color:#3d5266}
+
 .db-choice-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
 .db-choice-card,.db-shell a.db-choice-card{
-  display:flex;flex-direction:column;min-width:0;padding:20px 20px 18px;
-  border:1px solid #d9dfe6;border-top:5px solid var(--dbc,#142840);border-radius:14px;
-  background:linear-gradient(180deg,var(--dbc-soft,#f4f6f9) 0,#fff 38%);
-  color:#142840;text-decoration:none;box-shadow:0 3px 14px rgba(20,40,64,.06);
+  display:flex;flex-direction:column;min-width:0;padding:0;overflow:hidden;
+  border:1.5px solid #d5dde5;border-top:4px solid var(--dbc,#142840);border-radius:14px;
+  background:#fff;color:#142840;text-decoration:none;
+  box-shadow:0 4px 14px rgba(20,40,64,.07);
   transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;box-sizing:border-box
 }
 .db-choice-card:hover,.db-shell a.db-choice-card:hover{
-  transform:translateY(-2px);box-shadow:0 12px 24px rgba(20,40,64,.12);border-color:#b2c0cf;text-decoration:none
+  transform:translateY(-2px);box-shadow:0 12px 24px rgba(20,40,64,.14);border-color:var(--dbc,#142840);text-decoration:none
 }
 .db-choice-card:focus-visible{outline:3px solid #b48e49;outline-offset:3px}
-.db-choice--school{--dbc:#1d5f96;--dbc-soft:#eaf2f9}
-.db-choice--univ{--dbc:#2d6a4f;--dbc-soft:#e9f4ee}
-.db-choice--kyosai{--dbc:#1a4d6e;--dbc-soft:#e6f1f8}
-.db-choice--museum{--dbc:#7a3f6f;--dbc-soft:#f5ecf3}
-.db-choice--text{--dbc:#9a6516;--dbc-soft:#f9f0e1}
-.db-choice--stat{--dbc:#2d5a68;--dbc-soft:#e8f2f4}
-.db-choice-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.db-choice-visual{
+  position:relative;width:100%;aspect-ratio:320/130;overflow:hidden;
+  background:var(--dbc-soft,#f1f5f9);border-bottom:1px solid rgba(20,40,64,.08);flex:none
+}
+.db-choice-visual img{display:block;width:100%;height:100%;object-fit:cover}
+.db-choice-body{
+  display:flex;flex-direction:column;flex:1 1 auto;padding:16px 18px 18px;
+  background:linear-gradient(180deg,var(--dbc-soft,#f4f6f9) 0%,#fff 46%)
+}
+.db-choice--museum{--dbc:#7a3f6f;--dbc-soft:#f8eef6}
+.db-choice--school{--dbc:#1d5f96;--dbc-soft:#ebf3fa}
+.db-choice--univ{--dbc:#2d6a4f;--dbc-soft:#eaf5ef}
+.db-choice--kyosai{--dbc:#184768;--dbc-soft:#e8f1f8}
+.db-choice--text{--dbc:#9a6516;--dbc-soft:#fbf2e2}
+.db-choice--stat{--dbc:#216472;--dbc-soft:#e7f3f5}
+
+.db-choice-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
 .db-choice-head-left{display:flex;align-items:center;flex-wrap:wrap;gap:6px;min-width:0}
 .db-choice-name{display:inline-block;padding:4px 11px;border-radius:999px;background:var(--dbc,#142840);color:#fff;font-size:.82rem;font-weight:700;letter-spacing:.03em;line-height:1.35}
-.db-choice-tag{display:inline-block;padding:3px 9px;border-radius:999px;background:#fff3d1;border:1px solid #d9a73a;color:#664204;font-size:.72rem;font-weight:800;line-height:1.3;white-space:nowrap}
-.db-choice-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;width:40px;height:40px;border-radius:11px;background:#fff;border:1px solid rgba(20,40,64,.12);color:var(--dbc,#142840);box-shadow:0 2px 6px rgba(20,40,64,.06)}
-.db-choice-icon svg{width:22px;height:22px;display:block}
+.db-choice-tag{display:inline-block;padding:3px 9px;border-radius:999px;background:#fff3d1;border:1px solid #d9a73a;color:#664204;font-size:.71rem;font-weight:800;line-height:1.3;white-space:nowrap}
+.db-choice-tag--public{background:#fce7f3;border-color:#d880ab;color:#6f234b}
+.db-choice-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;width:36px;height:36px;border-radius:10px;background:#fff;border:1px solid rgba(20,40,64,.12);color:var(--dbc,#142840);box-shadow:0 2px 5px rgba(20,40,64,.06)}
+.db-choice-icon svg{width:20px;height:20px;display:block}
 .db-choice-num{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 6px;margin:2px 0 0;font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;color:var(--dbc,#10263d)}
-.db-choice-num b{font-size:clamp(2rem,3vw,2.65rem);font-weight:700;line-height:1.05;letter-spacing:.01em;font-variant-numeric:tabular-nums}
-.db-choice-num small{font-size:.94rem;font-weight:700;color:var(--dbc,#294d70)}
-.db-choice-sub{font-size:.78rem;font-weight:700;color:#475569;margin-left:2px}
-.db-choice-num::after{content:"";display:block;flex:0 0 100%;max-width:40px;height:2px;margin-top:10px;background:#b48e49}
-.db-choice-text{margin:10px 0 16px;font-size:.9rem;line-height:1.65;color:#33475c;overflow-wrap:anywhere}
+.db-choice-num b{font-size:clamp(1.85rem,2.7vw,2.4rem);font-weight:700;line-height:1.05;letter-spacing:.01em;font-variant-numeric:tabular-nums}
+.db-choice-num small{font-size:.9rem;font-weight:700;color:var(--dbc,#294d70)}
+.db-choice-sub{font-size:.76rem;font-weight:700;color:#475569;margin-left:2px}
+.db-choice-num::after{content:"";display:block;flex:0 0 100%;width:100%;max-width:none;height:2px;margin-top:8px;background:linear-gradient(90deg,#b48e49 0 36px,transparent 36px)}
+.db-choice-text{margin:9px 0 14px;font-size:.88rem;line-height:1.6;color:#33475c;overflow-wrap:anywhere}
 .db-choice-go,.db-shell a.db-choice-card .db-choice-go{
-  display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;margin-top:auto;
-  padding:9px 14px;border-radius:999px;background:var(--dbc,#145c89);color:#fff;
-  font-size:.94rem;font-weight:700;text-align:center;box-shadow:0 3px 10px rgba(20,40,64,.16);
+  display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;margin-top:auto;
+  padding:8px 14px;border-radius:999px;background:var(--dbc,#145c89);color:#fff;
+  font-size:.92rem;font-weight:700;text-align:center;box-shadow:0 3px 10px rgba(20,40,64,.16);
   transition:filter .18s ease,box-shadow .18s ease
 }
-.db-choice-card:hover .db-choice-go{text-decoration:none;filter:brightness(1.1);box-shadow:0 6px 14px rgba(20,40,64,.22)}
-/* 伝統文化カード（db-primary）の見た目調整 */
-.db-shell .db-primary{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
-.db-shell .db-primary:hover{text-decoration:none;transform:translateY(-2px)}
-.db-shell .db-primary h3{font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;color:#10263d}
-.db-shell a.db-primary:not(.db-choice-card) strong{
-  display:inline-flex;align-self:flex-start;align-items:center;min-height:44px;margin-top:auto;
-  padding:9px 18px;border-radius:999px;background:#142840;color:#fff;font-size:.92rem;
-  box-shadow:0 3px 10px rgba(20,40,64,.16)
-}
-.db-shell a.db-primary:not(.db-choice-card):hover strong{text-decoration:none;background:#1f4a73}
+.db-choice-card:hover .db-choice-go{text-decoration:none;filter:brightness(1.09);box-shadow:0 6px 14px rgba(20,40,64,.22)}
+
 /* セクションジャンプ・チップ */
 .db-jump-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .db-jump-links a{
   display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:999px;
-  border:1px solid rgba(242,220,143,.65);background:rgba(255,255,255,.1);color:#fff;
-  font-size:.86rem;font-weight:700;text-decoration:none
+  border:1px solid rgba(242,220,143,.65);background:rgba(255,255,255,.11);color:#fff;
+  font-size:.85rem;font-weight:700;text-decoration:none
 }
+.db-jump-links a.db-jump--public{background:#b45328;border-color:#f2c9a6}
+.db-jump-links a.db-jump--edu{background:#184768;border-color:#9cc3e4}
 .db-jump-links a:hover,.db-jump-links a:focus-visible{background:#efd39a;color:#10263d;border-color:#efd39a;text-decoration:none}
-/* 部活動・大会のリンク一覧 */
+
+/* 部活動・大会のパネル色分け */
+.db-act-panel{border-top:4px solid var(--act,#1d5f96);background:linear-gradient(180deg,var(--act-soft,#f3f7fb) 0%,#fff 28%)}
+.db-act-school{--act:#1d5f96;--act-soft:#edf4fb}
+.db-act-univ{--act:#2d6a4f;--act-soft:#ecf5f0}
 .db-shell .db-links{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:9px}
 .db-shell .db-links li{border:0;padding:0;margin:0}
 .db-shell .db-links a{
   display:flex;align-items:center;justify-content:flex-start;gap:10px;min-height:46px;
-  padding:9px 14px;border:1px solid #cfdae6;border-left:5px solid #1d5f96;border-radius:10px;
-  background:#f3f7fb;color:#142840;font-weight:700;text-decoration:none;
+  padding:9px 14px;border:1px solid #cfdae6;border-left:5px solid var(--act,#1d5f96);border-radius:10px;
+  background:#fff;color:#142840;font-weight:700;text-decoration:none;
   transition:background .16s ease,border-color .16s ease
 }
-.db-shell .db-links a:hover{background:#e3eef8;border-color:#9fbbd6;text-decoration:none}
+.db-shell .db-links a:hover{background:var(--act-soft,#e3eef8);border-color:var(--act,#9fbbd6);text-decoration:none}
 .db-shell .db-links a:focus-visible{outline:3px solid #b48e49;outline-offset:3px}
+
+/* 伝統文化カード（db-primary）の和色テーマ */
+.db-shell .db-primary{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.db-shell .db-primary:hover{text-decoration:none;transform:translateY(-2px)}
+.db-shell .db-primary h3{font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;color:#10263d}
+.db-trad-card{
+  border-top:5px solid var(--trad,#142840);
+  background:linear-gradient(180deg,var(--trad-soft,#f4f6f9) 0%,#fff 46%)
+}
+.db-trad--wadaiko{--trad:#9e2a2b;--trad-soft:#faeef0}
+.db-trad--koto{--trad:#513878;--trad-soft:#f3effa}
+.db-trad--univ{--trad:#1f5c4d;--trad-soft:#ecf6f3}
+.db-trad-card .db-ico--card{background:var(--trad,#142840);color:#fde8b8}
+.db-shell a.db-primary:not(.db-choice-card) strong{
+  display:inline-flex;align-self:flex-start;align-items:center;min-height:44px;margin-top:auto;
+  padding:9px 18px;border-radius:999px;background:var(--trad,#142840);color:#fff;font-size:.92rem;
+  box-shadow:0 3px 10px rgba(20,40,64,.16)
+}
+.db-shell a.db-primary:not(.db-choice-card):hover strong{text-decoration:none;filter:brightness(1.12)}
+
 /* 小さなアイコン */
 .db-ico{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
 .db-ico svg{display:block}
-.db-shell .db-links a .db-ico{width:32px;height:32px;border-radius:50%;background:#fff;color:#1d5f96;box-shadow:inset 0 0 0 1px #cfdae6}
+.db-shell .db-links a .db-ico{width:32px;height:32px;border-radius:50%;background:var(--act-soft,#f3f7fb);color:var(--act,#1d5f96);box-shadow:inset 0 0 0 1px #cfdae6}
 .db-ico--card{width:44px;height:44px;margin-bottom:10px;border-radius:12px;background:#142840;color:#e8c987}
 .db-ico--card svg{width:24px;height:24px}
 .db-ico--inline svg{width:18px;height:18px}
 .db-ico--inline{margin-right:6px}
+
 /* 統計ボタン */
 .db-shell a.db-stat-more{
   display:inline-flex;align-items:center;gap:4px;min-height:48px;margin-top:18px;
@@ -83,11 +142,16 @@
 }
 .db-shell a.db-stat-more:hover{background:#1f6396;transform:translateY(-2px);text-decoration:none}
 .db-shell a.db-stat-more:focus-visible{outline:3px solid #b48e49;outline-offset:3px}
-@media(max-width:959px){.db-choice-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+
+@media(max-width:959px){
+  .db-choice-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .db-cat-band{padding:18px 16px 20px}
+}
 @media(max-width:599px){
-  .db-choice{margin:18px 0 28px}
+  .db-choice{margin:16px 0 22px}
+  .db-cat-band{padding:16px 12px 18px;border-radius:14px}
   .db-choice-grid{grid-template-columns:1fr;gap:12px}
-  .db-choice-card,.db-shell a.db-choice-card{padding:18px 16px 16px}
+  .db-choice-body{padding:14px 14px 16px}
   .db-shell a.db-stat-more{display:flex;justify-content:center;width:100%;box-sizing:border-box;padding:11px 14px;font-size:.92rem;text-align:center}
   .db-jump-links a{font-size:.82rem;padding:6px 11px}
 }

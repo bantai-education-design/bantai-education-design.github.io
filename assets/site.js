@@ -224,21 +224,21 @@
   } else if (path.startsWith("/for-parents/")) {
     addCrumb("保護者・ご家庭", null);
   } else if (path === "/databases/" || path === "/databases") {
-    addCrumb("DB・情報検索", null);
+    addCrumb("全国・地域データベース", null);
   } else if (path.startsWith("/tools/school-database/")) {
-    addCrumb("DB・情報検索", "/databases/");
+    addCrumb("全国・地域DB", "/databases/");
     addCrumb(path === "/tools/school-database/" ? "全国学校DB" : pageTitle || "全国学校DB", null);
   } else if (path.startsWith("/tools/university-database/")) {
-    addCrumb("DB・情報検索", "/databases/");
+    addCrumb("全国・地域DB", "/databases/");
     addCrumb(path === "/tools/university-database/" ? "全国大学DB" : pageTitle || "全国大学DB", null);
   } else if (path.startsWith("/tools/museum-database/")) {
-    addCrumb("DB・情報検索", "/databases/");
+    addCrumb("全国・地域DB", "/databases/");
     addCrumb(path === "/tools/museum-database/" ? "博物館・美術館DB" : pageTitle || "博物館・美術館DB", null);
   } else if (path.startsWith("/tools/kyosai-database/")) {
-    addCrumb("DB・情報検索", "/databases/");
+    addCrumb("全国・地域DB", "/databases/");
     addCrumb(path === "/tools/kyosai-database/" ? "全国教員採用試験DB" : pageTitle || "全国教員採用試験DB", null);
   } else if (path.startsWith("/resources/textbook-plans/")) {
-    addCrumb("DB・情報検索", "/databases/");
+    addCrumb("全国・地域DB", "/databases/");
     addCrumb(pageTitle || "教科書会社DB", null);
   } else if (path === "/products/" || path === "/products") {
     addCrumb("全商品", null);
@@ -283,7 +283,7 @@
   ],
   [
     "/databases/",
-    "教育データベース",
+    "全国データベース",
     "M2 9 12 3l10 6H2ZM3 19h18M1 22h22",
     "M5 12v4m4.7-4v4m4.6-4v4m4.7-4v4"
   ],
@@ -307,10 +307,10 @@
   ]
 ];
   const dbItems = [
+    ["/tools/museum-database/", "🏛️ 博物館・美術館DB", "関東1都6県・284施設を条件検索"],
     ["/tools/school-database/", "🏫 全国学校DB", "全国47都道府県・41,886件"],
     ["/tools/university-database/", "🎓 全国大学DB", "全国781校・エリア横断検索"],
-    ["/tools/kyosai-database/", "📝 教員採用試験DB", "主要6都市先行版・公式要項と制度特徴を比較"],
-    ["/tools/museum-database/", "🏛️ 博物館・美術館DB", "関東1都6県・284施設を条件検索"],
+    ["/tools/kyosai-database/", "📝 教員採用試験DB", "北海道・東北＋主要都市13自治体・試験詳細と比較"],
     ["/resources/textbook-plans/", "📚 教科書・年間指導計画", "全国16社の年間指導計画"],
     ["/tools/school-database/analytics/", "📊 教育・地域統計DB", "47都道府県の公式統計比較"]
   ];

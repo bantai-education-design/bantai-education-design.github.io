@@ -1,4 +1,4 @@
-/* 全国教員採用試験データベース（主要6都市先行版）UIロジック */
+/* 全国教員採用試験データベース（北海道・東北＋主要都市版）UIロジック */
 /* XSS対策として、JSONやURL由来の値はすべて textContent で描画する */
 (function () {
   'use strict';
@@ -11,7 +11,7 @@
     adultTrack: '社会人選考',
     onlineIct: 'オンライン・ICT'
   };
-  const SAMPLE_COMPARE_IDS = ['pref-13', 'city-27100', 'city-40130'];
+  const SAMPLE_COMPARE_IDS = ['pref-01', 'city-01100'];
   const MAX_COMPARE_COUNT = 6;
 
   const state = {
@@ -49,6 +49,7 @@
     compareQuickPicks: document.getElementById('compareQuickPicks'),
     openCompareTopBtn: document.getElementById('openCompareTopBtn'),
     sampleCompareBtn: document.getElementById('sampleCompareBtn'),
+    samplePresetBtns: Array.from(document.querySelectorAll('[data-sample-ids]')),
     clearCompareTopBtn: document.getElementById('clearCompareTopBtn'),
     compareHelperText: document.getElementById('compareHelperText'),
     matchedCount: document.getElementById('matchedCount'),
@@ -268,7 +269,7 @@
     if (el.heroUpdatedAt) el.heroUpdatedAt.textContent = updatedAt;
     if (el.footerUpdatedAt) el.footerUpdatedAt.textContent = updatedAt;
     if (el.kpiTotal) el.kpiTotal.textContent = items.length + '自治体';
-    if (el.kpiTypes) el.kpiTypes.textContent = '都' + prefCount + ' ／ 政令市' + cityCount;
+    if (el.kpiTypes) el.kpiTypes.textContent = '都道府県' + prefCount + ' ／ 政令市' + cityCount;
     if (el.kpiConfirmed) el.kpiConfirmed.textContent = '確認済み' + confirmedSlots + '項目 ／ 要確認' + pendingSlots + '項目';
     if (el.kpiUpdatedAt) el.kpiUpdatedAt.textContent = updatedAt;
     if (el.totalCount) el.totalCount.textContent = String(items.length);
@@ -1264,7 +1265,25 @@
         openCompareDialog(el.openCompareTrayBtn);
       });
     }
-    if (el.sampleCompareBtn) {
+    if (el.samplePresetBtns.length > 0) {
+      el.samplePresetBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const raw = btn.dataset.sampleIds || '';
+          const parsed = raw
+            .split(',')
+            .map(function (s) { return s.trim(); })
+            .filter(function (id, index, arr) {
+              return Boolean(findItemById(id)) && arr.indexOf(id) === index;
+            })
+            .slice(0, MAX_COMPARE_COUNT);
+          state.compareIds = parsed.length >= 2
+            ? parsed
+            : SAMPLE_COMPARE_IDS.filter(function (id) { return Boolean(findItemById(id)); });
+          syncCompareUI();
+          openCompareDialog(btn);
+        });
+      });
+    } else if (el.sampleCompareBtn) {
       el.sampleCompareBtn.addEventListener('click', function () {
         state.compareIds = SAMPLE_COMPARE_IDS.filter(function (id) { return Boolean(findItemById(id)); });
         syncCompareUI();
