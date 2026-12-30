@@ -132,7 +132,12 @@
         else if (path.startsWith('/sports/')) action_type = 'sports';
         else if (path.startsWith('/tools/') || path.startsWith('/databases/')) action_type = 'database';
         else return;
-        sendGA4Event('column_next_action', { column_id, action_type, link_url: sanitizeUrl(link.href) });
+        const params = { column_id, action_type, link_url: sanitizeUrl(link.href) };
+        if (action_type === 'related_column') {
+          const position = link.dataset.readingPosition;
+          params.reading_position = ['body', 'end'].includes(position) ? position : 'other';
+        }
+        sendGA4Event('column_next_action', params);
       });
     });
   }

@@ -17,3 +17,15 @@
 .column-followup nav { display: block; position: static; background: transparent; }
 .column-followup p + nav { margin-top: 1rem; padding-top: .9rem; border-top: 1px solid #bdcfcc; }
 .column-followup a + a { border-top: 1px solid #d3e2df; }
+
+.column-bridge { margin: 1.4rem 0; text-align: left; text-indent: 0; }
+.column-bridge a {
+  display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .2rem .75rem;
+  padding: .8rem 1rem; background: #f1f7f6; border-left: 4px solid #267266;
+  border-radius: 0 8px 8px 0; color: #153952; line-height: 1.65;
+  text-decoration: none; overflow-wrap: anywhere;
+}
+.column-bridge small { color: #236558; font-size: .86rem; font-weight: 700; }
+.column-bridge strong { grid-column: 1; font-size: 1rem; color: inherit; }
+.column-bridge a::after { content: "→"; grid-area: 1 / 2 / 3 / 3; align-self: center; font-size: 1.25rem; }
+.column-bridge a:hover strong, .column-bridge a:focus-visible strong { text-decoration: underline; }
