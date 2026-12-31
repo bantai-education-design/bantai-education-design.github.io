@@ -352,7 +352,14 @@ fs.mkdirSync(dir,{recursive:true});
     }
     await page.locator('.db-choice--kyosai').click();
     const cards=page.locator('#cardsGrid .kdb-card');
-    await cards.first().waitFor();
+    const groups=page.locator('#cardsGrid details.kdb-pick-region');
+    await groups.first().locator('summary').waitFor();
+    assert.equal(await groups.count(),6);
+    assert.equal(await page.locator('#cardsGrid .kdb-card:visible').count(),0);
+    for(const group of await groups.all()){
+      await group.locator('summary').click();
+      await group.locator('.kdb-card').first().waitFor();
+    }
     const examItems=JSON.parse(fs.readFileSync('tools/kyosai-database/data/index.json','utf8')).items;
     assert.equal(await cards.count(),examItems.length);
     let logoCount=0;
@@ -369,7 +376,7 @@ fs.mkdirSync(dir,{recursive:true});
       }
       assert.equal(await card.locator('.kdb-official-btn').getAttribute('href'),item.officialUrl);
     }
-    assert.equal(logoCount,57);
+    assert.equal(logoCount,67); // 47 prefectures and 20 designated cities
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
     await cards.first().evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));
     await screen('kyosai-logos-'+width);
