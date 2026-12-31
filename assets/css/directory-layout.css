@@ -1,0 +1,77 @@
+/* Screen layout for the selected directory and information pages. */
+@media screen {
+  main {
+    --section-space: clamp(26px, 3vw, 42px);
+    --panel-space: clamp(15px, 2vw, 24px);
+  }
+  main > :is(.section, .section-narrow, .catalog-hero, .catalog-products-section,
+    .about-hero, .about-story, .stats-section, .cta-section, .product-cards-section,
+    .flow-section, .warning-section, .monitor-hero,
+    .book-spotlight, .vsb, .coming-soon),
+  .textbook-resources-page main > .textbook-resource-hero {
+    padding-block: var(--section-space);
+  }
+  main:not(.books-catalog) > .page-hero {
+    min-height: 0;
+    padding-block: var(--section-space);
+  }
+  main .section-title, main .stats-header { margin-bottom: 22px; }
+  main .column-grid { gap: 16px; }
+  main .category-filter-tabs { margin-bottom: 22px; }
+  main .catalog-groups { gap: 30px; }
+  main :is(.catalog-group, .product-category-grid, .catalog-grid, .stats-grid,
+    .product-grid, .flow-grid, .bs-grid, .coming-grid) { gap: 16px; }
+  main .flow-grid { row-gap: 28px; }
+  main .catalog-card-body { padding: 16px; }
+  main .monitor-hero { min-height: 0; }
+  main .hero-summary { margin: 18px auto 0; padding: var(--panel-space); }
+  main :is(.prod-card, .flow-card, .story-card, .stat-card, .vsb-box,
+    .sitemap-block), #booth-guide .card { padding: var(--panel-space); }
+  main .story-card-list { gap: 20px; }
+  main .sitemap-block { margin-bottom: 22px; }
+  main .sitemap-cols { columns: 3 310px; column-gap: 26px; }
+  #booth-guide .card > :first-child { margin-top: 0; }
+  #booth-guide .card > :last-child { margin-bottom: 0; }
+
+  .books-catalog .coming-card {
+    grid-template-columns: minmax(100px, 25%) minmax(0, 1fr);
+    gap: 15px;
+    padding: 16px;
+  }
+  .books-catalog #sumo-guide .sumo-top { padding: var(--panel-space); gap: 20px; }
+  .books-catalog #sumo-guide h3 { font-size: clamp(1.65rem, 3vw, 2.35rem); }
+
+  .textbook-resources-page main .textbook-resource-grid { gap: 16px; }
+  .textbook-resources-page main .textbook-publisher-card { padding: var(--panel-space); }
+  .textbook-resources-page main .textbook-publisher-head h3 { margin: 0; }
+  .textbook-resources-page main .textbook-publisher-meta { gap: 8px; margin-bottom: 14px; }
+  .textbook-resources-page main .textbook-publisher-meta div { padding: 5px 0 5px 10px; }
+}
+@media screen and (min-width: 720px) and (max-width: 980px) {
+  main .catalog-grid, main .product-category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media screen and (min-width: 620px) {
+  main .flow-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media screen and (min-width: 1040px) {
+  main .flow-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .textbook-resources-page .textbook-resource-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .textbook-resources-page .textbook-publisher-meta div { grid-template-columns: 7.5em minmax(0, 1fr); }
+}
+@media screen and (max-width: 620px) {
+  main .catalog-hero { padding-block: 18px; }
+  main .sitemap-cols { columns: 1; }
+}
+@media screen and (max-width: 560px) {
+  .books-catalog .coming-card { grid-template-columns: 1fr; gap: 10px; }
+  .books-catalog :is(.coming-card, .bs-card) { justify-items: stretch; }
+  .books-catalog :is(.coming-card, .bs-card) img { display: block; max-width: 116px; margin-inline: auto; }
+  .books-catalog .bs-card { gap: 12px; padding: 24px 16px 16px; }
+}
+@media screen and (min-width: 370px) and (max-width: 600px) {
+  main .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  main .stat-card { padding: 16px 9px; }
+  main .stat-num { font-size: 1.75rem; }
+}
