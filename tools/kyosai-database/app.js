@@ -427,29 +427,27 @@
     });
   }
 
-  function renderCompareQuickPicks(results) {
-    if (!el.compareQuickPicks) return;
-    el.compareQuickPicks.textContent = '';
-
+  function renderRegionGroups(container, results, buildItem, listClass) {
     const groups = new Map();
     results.forEach(function (item) {
       if (!groups.has(item.region)) groups.set(item.region, []);
       groups.get(item.region).push(item);
     });
+    const filtered = state.region !== 'all' || state.query.trim() !== '' ||
+      state.type !== 'all' || state.flags.size > 0;
     state.regions.forEach(function (region) {
       const items = groups.get(region);
       if (!items) return;
-      const section = createEl('div', 'kdb-pick-region');
-      section.setAttribute('role', 'group');
-      section.setAttribute('aria-label', region);
-      const heading = createEl('h3', 'kdb-pick-heading', region);
-      heading.append(createEl('span', '', items.length + '件'));
-      const list = createEl('div', 'kdb-pick-list');
+      const section = createEl('details', 'kdb-pick-region');
+      section.open = filtered;
+      const heading = createEl('summary', 'kdb-pick-heading', region);
+      heading.append(createEl('span', 'kdb-region-count', items.length + '件'));
+      const list = createEl('div', listClass);
       items.forEach(function (item) {
-        list.append(buildQuickPick(item));
+        list.append(buildItem(item));
       });
       section.append(heading, list);
-      el.compareQuickPicks.append(section);
+      container.append(section);
     });
   }
 
@@ -827,7 +825,10 @@
     if (!el.cardsGrid) return;
     const results = filterAndSortItems();
     renderActiveChips();
-    renderCompareQuickPicks(results);
+    if (el.compareQuickPicks) {
+      el.compareQuickPicks.replaceChildren();
+      renderRegionGroups(el.compareQuickPicks, results, buildQuickPick, 'kdb-pick-list');
+    }
     el.samplePresetBtns.forEach(function (button) {
       button.hidden = !button.dataset.sampleIds.split(',').every(function (id) {
         return results.some(function (item) { return item.id === id; });
@@ -864,9 +865,14 @@
     }
 
     el.emptyState.hidden = true;
-    results.forEach(function (item) {
-      el.cardsGrid.append(buildCard(item));
-    });
+    // Preserve global ordering when the reader chooses kana or update date.
+    if (state.sort === 'code') {
+      renderRegionGroups(el.cardsGrid, results, buildCard, 'kdb-cards-grid');
+    } else {
+      results.forEach(function (item) {
+        el.cardsGrid.append(buildCard(item));
+      });
+    }
   }
 
   function buildStageCard(stageTitle, badgeText, scheduleText, formatLabel, formatText, subjects, practicalText, notesText, stageModifier) {
