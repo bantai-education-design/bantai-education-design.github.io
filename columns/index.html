@@ -64,6 +64,7 @@
     @media(max-width:560px){.columns-archive-list li{flex-direction:column;gap:0}}
   </style>
   <link rel="stylesheet" href="/assets/css/directory-layout.css">
+<link rel="stylesheet" href="/assets/css/list-search.css">
 </head>
 <body>
   <header class="site-header">
@@ -125,6 +126,12 @@
     <section class="section" style="background:#fbfaf7;">
       <div class="container">
         <!-- Category Filter Tabs -->
+        <div class="list-search" role="search" hidden>
+          <label for="column-query">コラムを検索（タイトル・本文・タグ）</label>
+          <div><input type="search" id="column-query" placeholder="例　駅伝　箱根" enterkeyhint="search">
+            <button type="button" id="column-clear">クリア</button></div>
+          <output id="column-count" aria-live="polite"></output>
+        </div>
         <div id="category-filter-tabs" class="category-filter-tabs">
           <button class="filter-tab active" data-category="all">すべて</button>
           <button class="filter-tab" data-category="history">歴史・PCと想い</button>
@@ -166,8 +173,8 @@
     <div class="container copyright">© Ban.Tai Education Design. All Rights Reserved.</div>
   </footer>
 
-  <script src="/assets/site.js?v=20261221-reading-nav"></script>
-  <script src="/assets/js/columns.js?v=20261230"></script>
+  <script src="/assets/site.js?v=20261231-national"></script>
+  <script src="/assets/js/columns.js?v=20261231-search"></script>
 <script src="/assets/js/external-links.js?v=20261130" defer></script>
 </body>
 </html>

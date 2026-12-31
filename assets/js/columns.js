@@ -322,10 +322,46 @@
   }
 
   // Render Column List Page
+  const normalizeQuery = value => value.normalize('NFKC').toLowerCase().replace(/\s+/g, '');
+  let bodyIndex;
+  let indexPending = false;
+  let searchWords = [];
+  function setupColumnSearch() {
+    const input = document.getElementById('column-query');
+    if (!input) return;
+    input.closest('.list-search').hidden = false;
+    function search() {
+      searchWords = input.value.trim().split(/\s+/).filter(Boolean).map(normalizeQuery);
+      currentPage = 1;
+      if (searchWords.length && !bodyIndex && !indexPending) {
+        indexPending = true;
+        fetch('/data/column-text.json')
+          .then(response => {
+            if (!response.ok) throw new Error('本文検索用データを取得できません');
+            return response.json();
+          })
+          .then(data => { bodyIndex = data; })
+          .catch(err => console.warn(err))
+          .finally(() => {
+            indexPending = false;
+            if (searchWords.length) renderFilteredColumns();
+          });
+      }
+      renderFilteredColumns();
+    }
+    input.addEventListener('input', search);
+    document.getElementById('column-clear').addEventListener('click', () => {
+      input.value = '';
+      search();
+      input.focus();
+    });
+  }
+
   function initColumnsPage() {
     const container = document.getElementById('columns-grid');
     if (!container) return;
 
+    setupColumnSearch();
     renderFilteredColumns();
     setupCategoryTabs();
     renderColumnsArchive();
@@ -348,12 +384,22 @@
     const container = document.getElementById('columns-grid');
     if (!container) return;
 
-    const filtered = currentCategory === 'all'
-      ? allColumns
-      : allColumns.filter(c => c.categorySlug === currentCategory);
+    const filtered = allColumns.filter(item => {
+      if (currentCategory !== 'all' && item.categorySlug !== currentCategory) return false;
+      if (!searchWords.length) return true;
+      const text = normalizeQuery([item.title, item.excerpt, item.category, ...(item.tags || []),
+        bodyIndex?.[item.id] || item.content || ''].join(' '));
+      return searchWords.every(word => text.includes(word));
+    });
+    const status = document.getElementById('column-count');
+    if (status) {
+      const incomplete = searchWords.length && allColumns.some(item => item.url && !bodyIndex?.[item.id]);
+      const note = !incomplete ? '' : indexPending ? '（本文を検索中）' : '（一部の本文を検索できませんでした）';
+      status.textContent = allColumns.length + '本中 ' + filtered.length + '本' + note;
+    }
 
     if (filtered.length === 0) {
-      container.innerHTML = '<div class="column-empty"><p>該当するコラムが見つかりませんでした。</p></div>';
+      container.innerHTML = indexPending && searchWords.length ? '' : '<div class="column-empty"><p>該当するコラムが見つかりませんでした。</p></div>';
       renderPagination(0, 0);
       return;
     }

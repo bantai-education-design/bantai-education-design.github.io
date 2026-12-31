@@ -1,0 +1,28 @@
+.list-search {
+  margin: 0 auto 18px;
+  max-width: 760px;
+  color: #122c45;
+}
+.list-search label { display: block; font-weight: 700; margin-bottom: 6px; }
+.list-search > div { display: flex; gap: 8px; }
+.list-search input, .list-search button {
+  border: 1px solid #8299a9;
+  border-radius: 8px;
+  background: white;
+  color: inherit;
+  min-height: 44px;
+  font: inherit;
+  font-size: 16px;
+  padding: 8px 12px;
+}
+.list-search input { flex: 1; min-width: 0; }
+.list-search button { cursor: pointer; font-weight: 700; background: #eef4f8; }
+.list-search output { display: block; min-height: 1.6em; margin-top: 5px; font-size: .9rem; }
+.sitemap-block { scroll-margin-top: 100px; }
+.sitemap-block summary { cursor: pointer; color: #173b54; padding: 10px 0; }
+.sitemap-block summary h2 { display: inline; font-size: 1.1rem; }
+.sitemap-block summary span { margin-inline-start: 10px; white-space: nowrap; }
+.sitemap-block[hidden], .sitemap-block [hidden], .sitemap-toc [hidden] { display: none; }
+main .sitemap-block:has(details:not([open])) { padding-block: 4px; margin-bottom: 10px; }
+.sitemap-block details[open] summary { margin-bottom: 12px; border-bottom: 1px solid #d8ccb2; }
+.sitemap-block li { overflow-wrap: anywhere; }
