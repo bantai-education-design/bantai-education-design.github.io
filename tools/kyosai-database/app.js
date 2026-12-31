@@ -1,4 +1,4 @@
-/* 全国教員採用試験データベース（北海道〜中国・四国＋福岡市版）UIロジック */
+/* 全国教員採用試験データベースUIロジック */
 /* XSS対策として、JSONやURL由来の値はすべて textContent で描画する */
 (function () {
   'use strict';
@@ -71,6 +71,16 @@
     "pref-37": [["pref-37", "香川県", "オリーブ"]],
     "pref-38": [["pref-38", "愛媛県", "ミカンの花"]],
     "pref-39": [["pref-39", "高知県", "ヤッコソウ"]],
+    "pref-40": [["pref-40", "福岡県", "ウメ"]],
+    "city-40100": [["city-40100", "北九州市", "ツツジ"]],
+    "pref-41": [["pref-41", "佐賀県", "サザンカ"]],
+    "pref-42": [["pref-42", "長崎県", "ウンゼンツツジ"]],
+    "pref-43": [["pref-43", "熊本県", "リンドウ"]],
+    "city-43100": [["city-43100", "熊本市", "ヒゴツバキ"]],
+    "pref-44": [["pref-44", "大分県", "ブンゴウメ"]],
+    "pref-45": [["pref-45", "宮崎県", "ハマユウ"]],
+    "pref-46": [["pref-46", "鹿児島県", "ミヤマキリシマ"]],
+    "pref-47": [["pref-47", "沖縄県", "デイゴ"]],
     "city-40130": [["city-40130", "福岡市", "コスモス"]]
   });
 
@@ -359,7 +369,7 @@
         else pendingSlots += 1;
       });
     });
-    const updatedAt = (state.data && state.data.updatedAt) || '2026-12-30';
+    const updatedAt = (state.data && state.data.updatedAt) || '2026-12-31';
 
     if (el.heroPhase && state.data && state.data.phase) {
       el.heroPhase.textContent = state.data.phase;
@@ -421,51 +431,72 @@
     if (!el.compareQuickPicks) return;
     el.compareQuickPicks.textContent = '';
 
+    const groups = new Map();
     results.forEach(function (item) {
-      const btn = createEl('button', 'kdb-quick-pick');
-      btn.type = 'button';
-      btn.dataset.compareId = item.id;
-      const active = isCompared(item.id);
-      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
-      if (active) btn.classList.add('is-selected');
-
-      const logos = municipalLogos(item);
-      if (logos.length) {
-        logos.forEach(function (logo) {
-          const icon = createLogoImage(logo, 24, 'quick');
-          icon.alt = '';
-          icon.setAttribute('aria-hidden', 'true');
-          btn.append(icon);
-        });
-      } else {
-        const flowerUrl = safeAssetPath(item.flowerIconUrl);
-        if (flowerUrl) {
-          const icon = document.createElement('img');
-          icon.className = 'kdb-quick-pick-flower';
-          icon.src = flowerUrl;
-          icon.alt = '';
-          icon.width = 20;
-          icon.height = 20;
-          icon.setAttribute('aria-hidden', 'true');
-          btn.append(icon);
-        }
-      }
-
-      const labelText = !item.jointCity && item.prefectureName && item.prefectureName !== item.name
-        ? item.name + '（' + item.prefectureName + '）'
-        : item.name;
-      btn.append(createEl('span', '', labelText));
-
-      const mark = createEl('span', 'kdb-quick-pick-mark', active ? '✓' : '＋');
-      mark.setAttribute('aria-hidden', 'true');
-      btn.append(mark);
-
-      btn.addEventListener('click', function () {
-        toggleCompare(item.id);
-      });
-
-      el.compareQuickPicks.append(btn);
+      if (!groups.has(item.region)) groups.set(item.region, []);
+      groups.get(item.region).push(item);
     });
+    state.regions.forEach(function (region) {
+      const items = groups.get(region);
+      if (!items) return;
+      const section = createEl('div', 'kdb-pick-region');
+      section.setAttribute('role', 'group');
+      section.setAttribute('aria-label', region);
+      const heading = createEl('h3', 'kdb-pick-heading', region);
+      heading.append(createEl('span', '', items.length + '件'));
+      const list = createEl('div', 'kdb-pick-list');
+      items.forEach(function (item) {
+        list.append(buildQuickPick(item));
+      });
+      section.append(heading, list);
+      el.compareQuickPicks.append(section);
+    });
+  }
+
+  function buildQuickPick(item) {
+    const btn = createEl('button', 'kdb-quick-pick');
+    btn.type = 'button';
+    btn.dataset.compareId = item.id;
+    const active = isCompared(item.id);
+    btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    if (active) btn.classList.add('is-selected');
+
+    const logos = municipalLogos(item);
+    if (logos.length) {
+      logos.forEach(function (logo) {
+        const icon = createLogoImage(logo, 24, 'quick');
+        icon.alt = '';
+        icon.setAttribute('aria-hidden', 'true');
+        btn.append(icon);
+      });
+    } else {
+      const flowerUrl = safeAssetPath(item.flowerIconUrl);
+      if (flowerUrl) {
+        const icon = document.createElement('img');
+        icon.className = 'kdb-quick-pick-flower';
+        icon.src = flowerUrl;
+        icon.alt = '';
+        icon.width = 20;
+        icon.height = 20;
+        icon.setAttribute('aria-hidden', 'true');
+        btn.append(icon);
+      }
+    }
+
+    const labelText = !item.jointCity && item.prefectureName && item.prefectureName !== item.name
+      ? item.name + '（' + item.prefectureName + '）'
+      : item.name;
+    btn.append(createEl('span', '', labelText));
+
+    const mark = createEl('span', 'kdb-quick-pick-mark', active ? '✓' : '＋');
+    mark.setAttribute('aria-hidden', 'true');
+    btn.append(mark);
+
+    btn.addEventListener('click', function () {
+      toggleCompare(item.id);
+    });
+
+    return btn;
   }
 
   function toggleCompare(id) {
@@ -1234,7 +1265,7 @@
         label: '特別選考・免除・加点',
         render: function (item) {
           const d = item.examDetails || {};
-          return createBulletList(d.exemptionsAndBonus || [item.specialTracks || '公式要項で確認'], 'kdb-cmp-list');
+          return createBulletList(d.exemptionsAndBonus?.length ? d.exemptionsAndBonus : [item.specialTracks || '公式要項で確認'], 'kdb-cmp-list');
         }
       },
       {
@@ -1506,6 +1537,8 @@
         if (requestedRegion === 'chubu') state.region = '中部';
         if (requestedRegion === 'kinki') state.region = '近畿';
         if (requestedRegion === 'chugoku-shikoku') state.region = '中国・四国';
+        if (requestedRegion === 'kyushu-okinawa') state.region = '九州・沖縄';
+        if (requestedRegion === 'hokkaido-tohoku') state.region = '北海道・東北';
         renderSummary();
         renderRegionTabs();
         renderResults();

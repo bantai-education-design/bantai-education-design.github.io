@@ -580,11 +580,14 @@ body.kdb-page:has(dialog.kdb-dialog[open]) > nav.bt-reading-nav {
   background: #f9eed4;
 }
 
-.kdb-quick-picks {
+.kdb-quick-picks { display: grid; gap: 16px; margin-bottom: 12px; }
+.kdb-pick-heading { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; font-size: 1rem; color: var(--kdb-navy-900); }
+.kdb-pick-heading span { font-size: .8rem; color: #475569; }
+.kdb-pick-heading::after { content: ""; flex: 1; border-top: 1px solid #cbd5e1; }
+.kdb-pick-list {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-bottom: 12px;
 }
 
 .kdb-quick-pick {
