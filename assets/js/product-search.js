@@ -60,7 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const matchesStatus = checkedStatuses.length === 0 || checkedStatuses.some(status => {
         if (status === '販売中') {
           // 「販売中」に「10日間無料体験」と書籍の「発売中」を含める
-          return cardStatus === '販売中' || cardStatus === '10日間無料体験' || cardStatus === '発売中';
+          return card.dataset.paidEdition === 'true' || cardStatus === '販売中' || cardStatus === '10日間無料体験' || cardStatus === '発売中';
         }
         if (status === '無料') {
           // 「無料」チェックは「無料ツール」の製品に合わせる（以前は一致する製品がなく0件になっていた）

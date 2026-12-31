@@ -310,7 +310,7 @@
     ["/tools/museum-database/", "🏛️ 博物館・美術館DB", "関東1都6県・284施設を条件検索"],
     ["/tools/school-database/", "🏫 全国学校DB", "全国47都道府県・41,886件"],
     ["/tools/university-database/", "🎓 全国大学DB", "全国781校・エリア横断検索"],
-    ["/tools/kyosai-database/", "📝 教員採用試験DB", "北海道・東北・関東＋主要都市24自治体を比較"],
+    ["/tools/kyosai-database/", "📝 教員採用試験DB", "全国47都道府県・20政令市の選考を比較"],
     ["/resources/textbook-plans/", "📚 教科書・年間指導計画", "全国16社の年間指導計画"],
     ["/tools/school-database/analytics/", "📊 教育・地域統計DB", "47都道府県の公式統計比較"]
   ];
@@ -552,4 +552,31 @@
     window.scrollTo({top:0, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
   });
   css.addEventListener('load', update, {once:true});
+})();
+
+// Open the email composer when arriving from the support page.
+if (location.hash === '#contact') {
+  const composer = document.querySelector('#contact .contact-details');
+  if (composer) composer.open = true;
+}
+
+// Only the two directories need the totals. Keep the static values when offline.
+(() => {
+  const totals = document.querySelectorAll('[data-exam-total]');
+  if (!totals.length) return;
+  fetch('/tools/kyosai-database/data/index.json')
+    .then(response => {
+      if (!response.ok) throw new Error('教採DBを取得できません');
+      return response.json();
+    })
+    .then(({items}) => {
+      if (!Array.isArray(items) || !items.length) return;
+      // 千葉県・千葉市と広島県・広島市は共同選考。選考件数と自治体数を分ける。
+      const names = new Set(items.flatMap(item => item.name.split('・')));
+      totals.forEach(el => { el.textContent = String(names.size); });
+      document.querySelectorAll('[data-exam-records]').forEach(el => {
+        el.textContent = String(items.length);
+      });
+    })
+    .catch(error => console.warn('教採DBの掲載件数は初期表示を使用します', error));
 })();
