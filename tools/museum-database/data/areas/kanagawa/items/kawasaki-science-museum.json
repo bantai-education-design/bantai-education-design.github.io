@@ -86,8 +86,44 @@
     },
     "gallery": []
   },
-  "diagrams": [],
-  "floor_guide": null,
+  "diagrams": [
+    {
+      "title": "館内構成概念図（自然展示・プラネタリウム・天体観測）",
+      "src": "assets/diagrams/kanagawa/kawasaki-science-museum/overview.svg",
+      "alt": "かわさき宙と緑の科学館の1階自然体験展示室・プラネタリウム・太陽系展示、2階天文展示と実験室、3階アストロテラスの構成を示した純日本語の概念図",
+      "caption": "かわさき宙と緑の科学館の公式施設案内をもとに各階の特徴を整理した概念図です。",
+      "kind": "overview",
+      "credit": "Ban.Tai Education Design 作成（公式案内をもとに構成した概念図）",
+      "official_map_url": "https://www.nature-kawasaki.jp/facilities.html"
+    }
+  ],
+  "floor_guide": {
+    "official_map_url": "https://www.nature-kawasaki.jp/facilities.html",
+    "zones": [
+      {
+        "label": "1階受付・自然展示",
+        "summary": "入館・展示室無料。8メートル地層タワーや川崎の自然・多摩川の生態を展示"
+      },
+      {
+        "label": "1階プラネタリウム",
+        "summary": "投影装置メガスターによる星空投影（一般400円・中学生以下無料）と太陽系展示"
+      },
+      {
+        "label": "2階天文・実験室",
+        "summary": "太陽系から銀河までの解説、触れる実物隕石、実験室・学習室・自然観察テラス"
+      },
+      {
+        "label": "3階アストロテラス",
+        "summary": "大型望遠鏡4台を備え、土曜夜の一般公開や日中の太陽観察会を実施"
+      }
+    ],
+    "note": "概念図です。投影スケジュール・休館日・アストロテラス開催条件は公式サイトをご確認ください。",
+    "verified_at": "2026-12-26",
+    "source_urls": [
+      "https://www.nature-kawasaki.jp/facilities.html",
+      "https://www.nature-kawasaki.jp/introduction.html"
+    ]
+  },
   "photo_rules": {
     "policy": "確認中",
     "memo": "館内の撮影可否・三脚利用等の規定は現地案内・公式サイトをご確認ください。"

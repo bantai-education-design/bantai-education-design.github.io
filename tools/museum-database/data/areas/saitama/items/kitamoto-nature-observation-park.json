@@ -84,8 +84,44 @@
     },
     "gallery": []
   },
-  "diagrams": [],
-  "floor_guide": null,
+  "diagrams": [
+    {
+      "title": "学習館・公園構成概念図（展示・観察ロビー・湿地園路）",
+      "src": "assets/diagrams/saitama/kitamoto-nature-observation-park/overview.svg",
+      "alt": "埼玉県自然学習センター・北本自然観察公園の1階受付と常設展示、2階観察ロビーと講義・実験室、ビオトープ見本園、荒川河川敷の公園の構成を示した純日本語の概念図",
+      "caption": "埼玉県自然学習センター公式館内案内をもとに館内外の自然観察動線を整理した概念図です。",
+      "kind": "overview",
+      "credit": "Ban.Tai Education Design 作成（公式案内をもとに構成した概念図）",
+      "official_map_url": "https://www.saitama-shizen.info/center/index.html"
+    }
+  ],
+  "floor_guide": {
+    "official_map_url": "https://www.saitama-shizen.info/center/index.html",
+    "zones": [
+      {
+        "label": "1階受付・展示",
+        "summary": "入館入園無料。毎日更新の生きものマップ、双眼鏡貸出、自然問答シアター・図書"
+      },
+      {
+        "label": "2階観察・学習室",
+        "summary": "望遠鏡と荒川ビオトープ遠隔モニターを備える観察ロビー、講義・工作・実験室"
+      },
+      {
+        "label": "ビオトープ見本園",
+        "summary": "野生生物のすみかづくりを学べる見本園（センター周辺で観察可能）"
+      },
+      {
+        "label": "自然観察公園",
+        "summary": "荒川河川敷の雑木林と湿地。園路外立入禁止・火気厳禁・ゴミ持ち帰り徹底"
+      }
+    ],
+    "note": "概念図です。工事による通行止めや季節の観察情報・特別開館日は公式サイトをご確認ください。",
+    "verified_at": "2026-12-26",
+    "source_urls": [
+      "https://www.saitama-shizen.info/center/index.html",
+      "https://www.saitama-shizen.info/koen/"
+    ]
+  },
   "photo_rules": {
     "policy": "確認中",
     "memo": "館内の撮影可否・三脚利用等の規定は現地案内・公式サイトをご確認ください。"
