@@ -477,6 +477,40 @@ fs.mkdirSync(dir,{recursive:true});
     await screen('kyosai-compare-'+width);
     await page.locator('#compareCloseBtn').click();
   }
+  // Verify the dated offer without depending on the runner's real date.
+  const offerScript=fs.readFileSync('assets/js/ekiden-offer.js','utf8');
+  for(const [date,active] of [['2026-12-31T14:59:59Z',false],['2026-12-31T15:00:00Z',true],['2027-01-03T14:59:59Z',true],['2027-01-03T15:00:00Z',false]]){
+    const label={textContent:'Kindle版｜価格はAmazonでご確認ください'},seasonal={hidden:true};
+    require('node:vm').runInNewContext(offerScript,{Date:{now:()=>Date.parse(date),parse:Date.parse},setTimeout:()=>{},document:{
+      querySelectorAll:q=>q==='[data-ekiden-price]'?[label]:[seasonal]}});
+    assert.equal(label.textContent.includes('99円'),active);
+    assert.equal(seasonal.hidden,!active);
+  }
+  const offerPage=await browser.newPage({locale:'ja-JP'});
+  await offerPage.route('**/*',r=>new URL(r.request().url()).origin===origin?r.continue():r.abort());
+  await offerPage.addInitScript(()=>{Date.now=()=>Date.parse('2027-01-01T12:00:00+09:00')});
+  for(const width of [360,1280]){
+    await offerPage.setViewportSize({width,height:850});
+    for(const [slug,path] of [['home','/'],['hakone','/sports/ekiden/hakone-2027/'],['columns','/columns/'],['db','/tools/university-database/ekiden/'],['ekiden','/sports/ekiden/'],['books','/books/']]){
+      await offerPage.goto(origin+path,{waitUntil:'domcontentloaded'});
+      const price=offerPage.locator('[data-ekiden-price]').first();
+      await price.waitFor();
+      assert.match(await price.innerText(),/99円/);
+      const card=offerPage.locator('.bt-ekiden-offer');
+      if(await card.count()){
+        await card.locator('img').evaluate(el=>el.decode());
+        const box=await card.boundingBox();
+        assert(box.x>=-1 && box.x+box.width<=width+1,slug+' offer overflow');
+        assert.equal(await card.locator('a[href="https://www.amazon.co.jp/dp/B0HVXLYC37"]').count(),1);
+        assert.equal(await card.locator('a[href="/sports/ekiden/#ekiden-sample"]').count(),1);
+        await card.screenshot({path:dir+'/ekiden-offer-'+slug+'-'+width+'.png'});
+      }else{
+        await price.scrollIntoViewIfNeeded();
+        await offerPage.screenshot({path:dir+'/ekiden-offer-'+slug+'-'+width+'.png'});
+      }
+    }
+  }
+  await offerPage.close();
   const seasonScript=fs.readFileSync('assets/js/season-2027.js','utf8');
   for(const [date,before,after] of [['2026-12-31T14:59:59Z',true,false],['2026-12-31T15:00:00Z',false,false],['2027-01-03T15:00:00Z',false,true]]){
     const label={textContent:'Kindle版'},race={textContent:''},recap={hidden:true};
