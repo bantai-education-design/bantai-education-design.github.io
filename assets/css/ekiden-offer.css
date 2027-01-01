@@ -1,0 +1,13 @@
+/* Focused, compact book offer. Scoped to the Ekiden card only. */
+.bt-ekiden-offer{box-sizing:border-box;display:grid;grid-template-columns:clamp(64px,12vw,94px) minmax(0,1fr);align-items:center;gap:clamp(12px,2vw,20px);max-width:1040px;margin:12px auto;padding:clamp(12px,2vw,20px);background:#f1f5f8;color:#173452;border:1px solid #ccdbe8;border-left:4px solid #bd3f20;border-radius:10px;text-align:left;line-height:1.55}
+.bt-ekiden-offer .bt-ekiden-cover{display:block;width:100%;height:auto;max-width:94px;margin:0;border-radius:3px;box-shadow:0 3px 9px #17345230}
+.bt-ekiden-offer .bt-ekiden-copy{min-width:0}
+.bt-ekiden-offer .bt-ekiden-title{display:block;font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.4;color:#173452}
+.bt-ekiden-offer p{margin:4px 0;font-size:.93rem;color:#173452;line-height:1.55}
+.bt-ekiden-offer .bt-ekiden-price{font-weight:700;color:#9e321c}
+.bt-ekiden-offer .bt-ekiden-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin-top:8px}
+.bt-ekiden-offer .bt-ekiden-actions a{display:inline-flex;align-items:center;min-height:40px;color:#075583;font-size:.9rem;font-weight:700;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.bt-ekiden-offer .bt-ekiden-actions .bt-ekiden-buy{padding:8px 12px;background:#173452;color:white;border-radius:6px;text-decoration:none;box-sizing:border-box}
+.bt-ekiden-offer .bt-ekiden-actions a:focus-visible{outline:3px solid #ba6718;outline-offset:3px}
+[data-ekiden-seasonal][hidden]{display:none!important}
+@media(max-width:480px){.bt-ekiden-offer{grid-template-columns:64px minmax(0,1fr);gap:10px;padding:12px}.bt-ekiden-offer .bt-ekiden-actions{gap:3px 8px}.bt-ekiden-offer .bt-ekiden-actions a{font-size:.87rem}}
