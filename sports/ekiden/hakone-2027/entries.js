@@ -23,6 +23,10 @@
     ["法政大学", [["加庭翔太", "3"], ["野田晶斗", "4"], ["岩上貴徳", "2"], ["古川一琉", "1"], ["福田大馳", "3"], ["湯田陽平兵", "4"], ["大枝颯太", "2"], ["深田健斗", "3"], ["梅本陸翔", "1"], ["青手木陽太", "3"], ["重山弘徳", "4"], ["田井中悠成", "4"], ["野﨑翔太郎", "4"], ["平井蒼大", "4"], ["星野泰地", "4"], ["平山櫂吏", "3"]]],
     ["関東学生連合", [["阿部宥人", "2"], ["佐野颯人", "4"], ["成沢翔英", "3"], ["小林晴琉", "2"], ["島居優成", "3"], ["尾島樹", "3"], ["小柴裕士郎", "3"], ["有川紘樹", "4"], ["山中寿世夢", "4"], ["大橋正昊", "4"], ["木村楓斗", "4"], ["髙橋歩夢", "4"], ["橋本将汰", "4"], ["木村創", "2"], ["西澤匡哉", "2"], ["細川士禾", "2"]]]
   ];
+  // [チーム, 当初の区間, 起用された補欠] はすべて0始まり。12月29日の名簿は保持。
+  // 2027年1月2日 7:25 日本時間  https://www.hakone-ekiden.jp/recordPdf/2026/%E5%BE%80%E8%B7%AF%E9%81%B8%E6%89%8B%E5%A4%89%E6%9B%B4%E4%B8%80%E8%A6%A7.PDF
+  const changes = [[0, 3, 10], [1, 1, 14], [1, 3, 12], [3, 2, 15], [4, 0, 12], [4, 1, 13], [5, 1, 10], [5, 3, 11], [6, 2, 11], [7, 1, 11], [7, 3, 14], [7, 4, 10], [8, 0, 11], [8, 2, 15], [9, 0, 14], [9, 3, 12], [10, 4, 14], [11, 3, 11], [12, 0, 13], [12, 3, 11], [13, 1, 14], [14, 4, 11], [16, 1, 11], [16, 3, 12], [17, 2, 11], [17, 3, 14], [18, 2, 14], [19, 0, 14], [19, 2, 12]];
+  const byTeam = new Map(teams.map(([name],t) => [name, changes.filter(([team]) => t === team)]));
   const view = document.getElementById('entryView');
   const leg = document.getElementById('entryLeg');
   const query = document.getElementById('entryName');
@@ -31,18 +35,30 @@
   const label = i => i < 10 ? (i+1)+'区' : '補欠'+(i-9);
   columns.slice(0,10).forEach(i => leg.add(new Option(label(i), String(i))));
   const clean = s => s.normalize('NFKC').replace(/[ ・　]/g,'').replaceAll('國','国').replaceAll('學','学').replaceAll('澤','沢');
+  const match = (team, list, i, q) => {
+    const change = byTeam.get(team).find(([,leg]) => leg === i);
+    return clean(list[i][0]).includes(q) || (change && clean(list[change[2]][0]).includes(q));
+  };
   function show() {
     const q = clean(query.value);
     const group = {all:columns,out:columns.slice(0,5),back:columns.slice(5,10),sub:columns.slice(10)};
     const selected = group[leg.value] || [Number(leg.value)];
-    const rows = teams.filter(([team,list]) => clean(team).includes(q) || selected.some(i => clean(list[i][0]).includes(q)));
+    const rows = teams.filter(([team,list]) => clean(team).includes(q) || selected.some(i => match(team,list,i,q)));
     const cols = q && rows.length && !rows.some(([team]) => clean(team).includes(q))
-      ? selected.filter(i => rows.some(([,list]) => clean(list[i][0]).includes(q))) : selected;
+      ? selected.filter(i => rows.some(([team,list]) => match(team,list,i,q))) : selected;
     // Only static roster values enter the markup.
     table.innerHTML = '<thead><tr><th scope="col">チーム</th>'+cols.map(i => '<th scope="col">'+label(i)+'</th>').join('')+'</tr></thead><tbody>'+
       rows.map(([team,list]) => '<tr><th scope="row">'+team+'</th>'+cols.map(i => {
         const [name,year] = list[i];
-        const hit = q && clean(name).includes(q);
+        const hit = q && match(team,list,i,q);
+        const update = byTeam.get(team).find(([,leg,sub]) => leg === i || sub === i);
+        if (update) {
+          const [,legIndex,subIndex] = update;
+          const [runner,grade] = list[subIndex];
+          const status = i === subIndex ? '変更・'+label(legIndex)+'へ' : '変更';
+          const prev = i === subIndex ? '' : '<span class="ek-before">変更前　'+name+' '+year+'年</span>';
+          return '<td class="'+(hit?'match':'')+'"><span class="ek-delta">'+status+'　'+runner+' '+grade+'年</span>'+prev+'</td>';
+        }
         return '<td class="'+(hit?'match':'')+'">'+name+' <small>'+year+'年</small></td>';
       }).join('')+'</tr>').join('')+'</tbody>';
     const box = table.parentElement;
@@ -59,3 +75,4 @@
   view.hidden = false;
   show();
 })();
+
