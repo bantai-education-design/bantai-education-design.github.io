@@ -125,6 +125,7 @@
 @media(max-width:680px){#bt-home .task-links{grid-template-columns:1fr}#bt-home .task-links a{padding:11px 12px}#bt-home .bt-home-db-all{margin-left:0}#bt-home .bt-home-db-main{font-size:.88rem}}
 </style>
 <link rel="stylesheet" href="/assets/css/astra-directory.css">
+<link rel="stylesheet" href="/assets/css/ekiden-offer.css"><script src="/assets/js/ekiden-offer.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -188,6 +189,26 @@
       <label for="bt-home-q">サイト内を検索</label>
       <div class="bt-home-search-row"><input id="bt-home-q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="書籍・コラム・製品・データベースをまとめて検索"><button type="submit">検索</button></div>
       </form>
+      <section class="astra-wrap focus-band" id="book-spotlight" data-review-on="2027-01-04" aria-labelledby="focus-heading">
+        <div class="astra-row"><h2 id="focus-heading">冬の観戦案内</h2><a href="/sports/">スポーツ一覧 →</a></div>
+        <div data-ekiden-seasonal hidden><aside class="bt-ekiden-offer" aria-label="駅伝完全ガイドのご案内">
+  <img class="bt-ekiden-cover" src="/assets/images/books/ekiden-202612/cover.webp" alt="『駅伝完全ガイド』の表紙" width="640" height="960" decoding="async">
+  <div class="bt-ekiden-copy">
+    <strong class="bt-ekiden-title">駅伝完全ガイド</strong>
+    <p>全10区間の作戦を図解で。観戦しながら読める一冊。</p>
+    <p class="bt-ekiden-price" data-ekiden-price>Kindle版｜価格はAmazonでご確認ください</p>
+    <div class="bt-ekiden-actions">
+      <a class="bt-ekiden-buy" href="https://www.amazon.co.jp/dp/B0HVXLYC37" target="_blank" rel="noopener noreferrer">AmazonでKindle版を見る ↗</a>
+      <a href="/sports/ekiden/#ekiden-sample" data-book-detail-link="ekiden-guide">本文図版を試し読み →</a><a href="/columns/hakone-2027-tsurumi-20261228/">駅伝コラムを読む →</a>
+    </div>
+  </div>
+</aside></div>
+        <div class="focus-links">
+          <a id="ekiden-guide" data-race-label href="/sports/ekiden/hakone-2027/"><small>箱根駅伝 2027</small><strong>全10区の見どころと登録選手</strong></a>
+          <a href="/tools/university-database/ekiden/"><small>大学駅伝データベース</small><strong>応援する大学の歴代成績を調べる</strong></a>
+          <a href="/books/#sumo-guide"><small>大相撲大全</small><strong>立ち合いと足元から取組を読む</strong></a>
+        </div>
+      </section>
       <div class="astra-wrap bt-home-db-bar" role="region" aria-label="新着データベースの案内">
         <span class="bt-home-db-badge">新着DB</span>
         <a class="bt-home-db-main" href="/tools/kyosai-database/">全国教員採用試験DB（<span data-exam-total>67</span>自治体）→</a>
@@ -199,14 +220,6 @@
         <a class="bt-home-db-main" href="/tools/kyosai-database/?region=kyushu-okinawa#choose">九州・沖縄の教員採用試験を比較 →</a>
         <a class="bt-home-db-all" href="/databases/">全国・地域データベース一覧 →</a>
       </div>
-      <section class="astra-wrap focus-band" id="book-spotlight" data-review-on="2027-01-04" aria-labelledby="focus-heading">
-        <div class="astra-row"><h2 id="focus-heading">冬の観戦案内</h2><a href="/sports/">スポーツ一覧 →</a></div>
-        <div class="focus-links">
-          <a id="ekiden-guide" data-race-label href="/sports/ekiden/hakone-2027/"><small>箱根駅伝 2027</small><strong>全10区の見どころと登録選手</strong></a>
-          <a href="/tools/university-database/ekiden/"><small>大学駅伝データベース</small><strong>応援する大学の歴代成績を調べる</strong></a>
-          <a href="/books/#sumo-guide"><small>大相撲大全</small><strong>立ち合いと足元から取組を読む</strong></a>
-        </div>
-      </section>
       <section class="astra-wrap front-news" id="columns" aria-labelledby="news-heading">
         <div class="astra-row"><h2 id="news-heading">最新コラム</h2><a href="/columns/">コラム一覧 →</a></div>
         <div id="home-columns-grid" class="front-stories"><a href="/columns/">コラムを読む →</a></div>
