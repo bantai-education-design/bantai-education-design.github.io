@@ -12,15 +12,15 @@ fs.mkdirSync(dir,{recursive:true});
   const page=await browser.newPage({locale:'ja-JP',reducedMotion:'no-preference'});
   page.setDefaultTimeout(5000);
   await page.route('**/*',route=>new URL(route.request().url()).origin===origin?route.continue():route.abort());
-  async function useJapaneseFont(){
+  async function useJapaneseFont(target=page){
      const fontDir=process.env.NODE_PATH?.split(':')[0];
      if(fontDir){
        const family='noto-sans-jp';
        const file=fontDir+'/@fontsource/'+family+'/files/'+family+'-japanese-400-normal.woff2';
        if(fs.existsSync(file)){
          const data=fs.readFileSync(file).toString('base64');
-         await page.addStyleTag({content:`@font-face{font-family:TestJP;src:url(data:font/woff2;base64,${data})}body,body *{font-family:TestJP,sans-serif!important}`});
-         await page.evaluate(()=>document.fonts.load('16px TestJP','日本語'));
+         await target.addStyleTag({content:`@font-face{font-family:TestJP;src:url(data:font/woff2;base64,${data})}body,body *{font-family:TestJP,sans-serif!important}`});
+         await target.evaluate(()=>document.fonts.load('16px TestJP','日本語'));
        }
      }
   }
@@ -493,6 +493,7 @@ fs.mkdirSync(dir,{recursive:true});
     await offerPage.setViewportSize({width,height:850});
     for(const [slug,path] of [['home','/'],['hakone','/sports/ekiden/hakone-2027/'],['columns','/columns/'],['db','/tools/university-database/ekiden/'],['ekiden','/sports/ekiden/'],['books','/books/']]){
       await offerPage.goto(origin+path,{waitUntil:'domcontentloaded'});
+      await useJapaneseFont(offerPage);
       const price=offerPage.locator('[data-ekiden-price]').first();
       await price.waitFor();
       assert.match(await price.innerText(),/99円/);
@@ -503,8 +504,15 @@ fs.mkdirSync(dir,{recursive:true});
         assert(box.x>=-1 && box.x+box.width<=width+1,slug+' offer overflow');
         assert.equal(await card.locator('a[href="https://www.amazon.co.jp/dp/B0HVXLYC37"]').count(),1);
         assert.equal(await card.locator('a[href="/sports/ekiden/#ekiden-sample"]').count(),1);
+        const buy=card.locator('.bt-ekiden-buy');
+        assert.equal(await buy.evaluate(el=>getComputedStyle(el).color),'rgb(255, 255, 255)');
+        assert((await buy.boundingBox()).height<=68,slug+' button too tall');
         await card.screenshot({path:dir+'/ekiden-offer-'+slug+'-'+width+'.png'});
       }else{
+        if(slug==='ekiden'){
+          const buy=offerPage.locator('.bt-ekiden-hero-copy .button');
+          assert((await buy.boundingBox()).width>=100 && (await buy.boundingBox()).height<=75,'hero purchase button too narrow or tall');
+        }
         await price.scrollIntoViewIfNeeded();
         await offerPage.screenshot({path:dir+'/ekiden-offer-'+slug+'-'+width+'.png'});
       }

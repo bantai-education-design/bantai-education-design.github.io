@@ -2,7 +2,7 @@
 (() => {
   const start = Date.parse('2027-01-01T00:00:00+09:00');
   const end = Date.parse('2027-01-04T00:00:00+09:00');
-  const label = '1月3日まで99円キャンペーン｜終了時刻・最新価格はAmazonでご確認ください';
+  const label = '1月3日まで99円キャンペーン｜価格・終了時刻はAmazonで確認';
   const prices = [...document.querySelectorAll('[data-ekiden-price]')].map(el => [el, el.textContent]);
   const seasonal = document.querySelectorAll('[data-ekiden-seasonal]');
   function refresh() {

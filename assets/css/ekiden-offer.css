@@ -11,3 +11,11 @@
 .bt-ekiden-offer .bt-ekiden-actions a:focus-visible{outline:3px solid #ba6718;outline-offset:3px}
 [data-ekiden-seasonal][hidden]{display:none!important}
 @media(max-width:480px){.bt-ekiden-offer{grid-template-columns:64px minmax(0,1fr);gap:10px;padding:12px}.bt-ekiden-offer .bt-ekiden-actions{gap:3px 8px}.bt-ekiden-offer .bt-ekiden-actions a{font-size:.87rem}}
+
+/* Home links use an ID-scoped base rule; explicitly preserve contrast. */
+#bt-home .bt-ekiden-offer .bt-ekiden-actions a{color:#075583;text-decoration:underline}
+#bt-home .bt-ekiden-offer .bt-ekiden-actions .bt-ekiden-buy{color:#fff;text-decoration:none}
+#bt-home .bt-ekiden-offer .bt-ekiden-actions .bt-ekiden-buy:hover{color:#fff;background:#285477}
+.bt-ekiden-hero-copy{min-width:0}
+.bt-ekiden-hero-copy .button{font-size:.9rem;padding:.65rem .75rem;min-height:40px;white-space:normal;overflow-wrap:normal;word-break:normal}
+.bt-ekiden-hero-copy p{margin:.5rem 0}
