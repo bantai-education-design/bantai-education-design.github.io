@@ -56,7 +56,6 @@
     leg.value = 'all';
     show();
   };
-  if (Date.now() < Date.parse('2027-01-04T00:00:00+09:00')) document.getElementById('entryOffer').hidden = false;
   view.hidden = false;
   show();
 })();
