@@ -17,6 +17,7 @@ def main() -> int:
     reg = json.loads((DATA_DIR / "registry.json").read_text(encoding="utf-8"))
     cal = json.loads((DATA_DIR / "calendar-2027.json").read_text(encoding="utf-8"))
     evs = json.loads((DATA_DIR / "events-2027.json").read_text(encoding="utf-8"))
+    jsdf = json.loads((DATA_DIR / "jsdf-bands.json").read_text(encoding="utf-8"))
 
     assert reg["schemaVersion"] == "1.0"
     assert len(reg["genres"]) >= 5
@@ -32,6 +33,20 @@ def main() -> int:
             assert DATE_RE.match(it["endDate"]), f"Invalid endDate in {it['id']}"
             assert it["endDate"] >= it["startDate"], f"endDate < startDate in {it['id']}"
             assert it["officialUrl"].startswith("https://"), f"Non-HTTPS officialUrl in {it['id']}"
+
+    assert len(jsdf["guideSections"]) >= 4, "jsdf-bands needs at least 4 guide sections"
+    assert len(jsdf["concerts"]) >= 12, "jsdf-bands needs at least 12 verified concerts"
+    seen_jsdf = set()
+    for c in jsdf["concerts"]:
+        assert c["id"] not in seen_jsdf, f"Duplicate jsdf concert id: {c['id']}"
+        seen_jsdf.add(c["id"])
+        assert c["branch"] in {"gsdf", "msdf", "asdf", "joint"}, f"Invalid branch in {c['id']}"
+        assert DATE_RE.match(c["startDate"]) and DATE_RE.match(c["endDate"])
+        assert c["endDate"] >= c["startDate"]
+        assert c["officialUrl"].startswith("https://"), f"Non-HTTPS officialUrl in {c['id']}"
+    for br in jsdf["directory"]:
+        for u in br["units"]:
+            assert u["url"].startswith("https://"), f"Non-HTTPS directory url in {u['name']}"
 
     published = 0
     total_entries = 0
@@ -80,6 +95,7 @@ def main() -> int:
         "music/general/index.html",
         "music/guide/index.html",
         "music/practice/index.html",
+        "music/jsdf/index.html",
         "music/calendar/index.html",
         "music/events/index.html",
     ]:
