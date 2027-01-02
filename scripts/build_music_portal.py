@@ -17,6 +17,7 @@ CALENDAR_PATH = DATA_DIR / "calendar-2027.json"
 EVENTS_PATH = DATA_DIR / "events-2027.json"
 PRESCHOOL_PATH = DATA_DIR / "preschool.json"
 GUIDE_PATH = DATA_DIR / "guide.json"
+PRACTICE_PATH = DATA_DIR / "practice.json"
 
 GA4_SNIPPET = """  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
@@ -64,10 +65,11 @@ def render_header(current: str) -> str:
     links = [
         ("/music/", "音楽HOME", "home"),
         ("/music/records/", "公式記録", "records"),
-        ("/music/preschool/", "幼児・リトミック", "preschool"),
+        ("/music/preschool/", "幼児", "preschool"),
         ("/music/elementary/", "小学生", "elementary"),
         ("/music/general/", "一般・大人", "general"),
         ("/music/guide/", "楽器図鑑・楽典", "guide"),
+        ("/music/practice/", "参加・練習", "practice"),
         ("/music/calendar/", "予定", "calendar"),
         ("/music/events/", "イベント", "events"),
     ]
@@ -102,6 +104,7 @@ def render_footer() -> str:
           <a href="/music/elementary/">小学生・親子向け</a>
           <a href="/music/general/">一般・社会人・シニア向け</a>
           <a href="/music/guide/">楽器図鑑＆やさしい楽典</a>
+          <a href="/music/practice/">参加方法・練習会場・練習法</a>
           <a href="/music/calendar/">コンクール予定</a>
           <a href="/music/events/">音楽イベント</a>
           <a href="/products/music-tools/">五線紙・音楽教材</a>
@@ -234,6 +237,7 @@ def render_portal_top(reg: dict, cal: dict, evs: dict, editions_map: dict) -> st
               <a class="m-btn m-btn-ghost" href="/music/elementary/">小学生・親子向け</a>
               <a class="m-btn m-btn-ghost" href="/music/general/">一般・大人・シニア</a>
               <a class="m-btn m-btn-ghost" href="/music/guide/">楽器図鑑・楽典</a>
+              <a class="m-btn m-btn-ghost" href="/music/practice/">参加方法・練習会場</a>
             </div>
           </div>
           <div class="m-kpi-grid" aria-label="収録状況">
@@ -299,6 +303,12 @@ def render_portal_top(reg: dict, cal: dict, evs: dict, editions_map: dict) -> st
             <div class="m-card-foot"><a class="m-btn" href="/music/general/">一般・大人・シニア向けページを見る →</a></div>
           </article>
         </div>
+        <article class="m-card m-card--accent" style="--card-accent:#10b981;margin-top:20px">
+          <span class="m-badge m-badge--live">実践ハウツー・現場の知恵</span>
+          <h3>音楽大会の参加方法・練習会場の工夫・分野別の実践練習ガイド</h3>
+          <p>個人コンクールや学校・市民楽団への参加手順、自宅の防音・制振、公民館・文化ホールピアノ開放・体育館マーチング・スタジオの賢い確保法、全分野に効く5ステップ練習法と本番前チェックリストを実践的にまとめました。</p>
+          <div class="m-card-foot"><a class="m-btn" href="/music/practice/">参加方法・練習会場・練習法ガイドを見る →</a></div>
+        </article>
       </div>
     </section>
 
@@ -1318,6 +1328,7 @@ def render_guide_page(gd: dict) -> str:
             <span>楽典の学習を実践につなげる：</span>
             <div style="display:flex;gap:8px;flex-wrap:wrap">
               <a class="m-link-pill" href="/products/music-tools/">楽譜・五線紙 作成メーカーを見る →</a>
+              <a class="m-link-pill" href="/music/practice/">大会の参加方法・練習会場・練習法ガイド →</a>
               <a class="m-link-pill" href="/columns/first-music-staff-method/">はじめての五線紙コラムを読む →</a>
               <a class="m-link-pill" href="/music/records/">全9ジャンルの公式記録へ →</a>
             </div>
@@ -1327,6 +1338,122 @@ def render_guide_page(gd: dict) -> str:
     </section>"""
 
     return wrap_page(gd["title"], gd["subtitle"], "/music/guide/", "guide", body, gd["accent"])
+
+
+def render_practice_page(pr: dict) -> str:
+    flow_cards = []
+    for sec in pr["participationFlows"]:
+        paras = "\n".join(f"            <p>{esc(p)}</p>" for p in sec["body"])
+        lis = "\n".join(
+            f"              <li><strong>{esc(pt['label'])}</strong>{esc(pt['detail'])}</li>"
+            for pt in sec["points"]
+        )
+        flow_cards.append(f"""          <article class="m-guide-card">
+            <p class="m-eyebrow" style="color:#4324c7;margin:0">{esc(sec['eyebrow'])}</p>
+            <h3>{esc(sec['title'])}</h3>
+{paras}
+            <ul class="m-guide-points">
+{lis}
+            </ul>
+          </article>""")
+
+    cat_pills = "".join(
+        f'<button type="button" class="m-pill{" is-active" if c["id"]=="all" else ""}" data-sfilter-type="genre" data-sfilter-value="{esc(c["id"])}" aria-pressed="{"true" if c["id"]=="all" else "false"}">{esc(c["label"])}</button>'
+        for c in pr["categories"]
+    )
+
+    practice_cards = []
+    for c in pr["cards"]:
+        tips_html = []
+        for t in c["tips"]:
+            if "：" in t:
+                head, tail = t.split("：", 1)
+                tips_html.append(f"              <li><strong>{esc(head)}</strong>{esc(tail)}</li>")
+            else:
+                tips_html.append(f"              <li>{esc(t)}</li>")
+        practice_cards.append(f"""          <article class="m-guide-card" data-schedule-item data-genre="{esc(c['cat'])}" data-targets="all" data-region="all" data-fee="all">
+            <span class="m-badge m-badge--gold" style="align-self:flex-start">{esc(c['catLabel'])}</span>
+            <h3>{esc(c['title'])}</h3>
+            <p>{esc(c['summary'])}</p>
+            <ul class="m-guide-points">
+{chr(10).join(tips_html)}
+            </ul>
+          </article>""")
+
+    venue_cnt = sum(1 for c in pr["cards"] if c["cat"] == "venue")
+    method_cnt = sum(1 for c in pr["cards"] if c["cat"] == "method")
+
+    body = f"""    <section class="m-hero">
+      <div class="wrap">
+        <nav class="m-crumb" aria-label="現在位置">
+          <a href="/">Ban.Tai 公式HP</a><span aria-hidden="true">›</span><a href="/music/">Ban.Tai MUSIC</a><span aria-hidden="true">›</span><span aria-current="page">参加方法・練習会場・練習法ガイド</span>
+        </nav>
+        <div class="m-hero-grid">
+          <div>
+            <p class="m-eyebrow">{esc(pr['eyebrow'])}</p>
+            <h1>{esc(pr['title'])}</h1>
+            <p class="m-lead">{esc(pr['subtitle'])}</p>
+            <p class="m-meta-note">最終更新日：{esc(pr['updatedAt'])} ／ 幼児・小学生・中高生・社会人・指導者の現場ですぐ活かせる実務ポイントをまとめています。</p>
+            <div class="m-hero-actions">
+              <a class="m-btn" href="#participation-flow">大会・団体への参加方法 →</a>
+              <a class="m-btn m-btn-ghost" href="#practice-database">練習会場の工夫＆実践練習法</a>
+              <a class="m-btn m-btn-ghost" href="/music/calendar/">2027年 コンクール予定</a>
+            </div>
+          </div>
+          <div class="m-kpi-grid">
+            <div class="m-kpi"><strong>{len(pr['participationFlows'])}</strong><span>対象別の参加ステップ</span></div>
+            <div class="m-kpi"><strong>{venue_cnt}</strong><span>練習会場・防音の工夫</span></div>
+            <div class="m-kpi"><strong>{method_cnt}</strong><span>分野別の実践練習法</span></div>
+            <div class="m-kpi"><strong>100%</strong><span>現場で使える実践知見</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section m-guide-section" id="participation-flow">
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">HOW TO PARTICIPATE</p>
+          <h2>大会・コンクール・市民楽団への参加方法とマナー</h2>
+          <p>個人エントリーから学校部活動、社会人の市民団体・公募公演、初めて鑑賞する際のポイントまでを整理しました。</p>
+        </div>
+        <div class="m-guide-grid">
+{chr(10).join(flow_cards)}
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section" id="practice-database" data-music-schedule>
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">VENUES, SOUNDPROOFING &amp; PRACTICE METHODS</p>
+          <h2>練習会場の工夫・分野別の実践練習法・本番準備（全{len(pr['cards'])}テーマ）</h2>
+          <p>自宅の防音・公共音楽室や体育館の確保法から、吹奏楽・合唱・マーチング・バトン・和太鼓・お囃子・箏曲・軽音楽の練習法まで検索・絞込みできます。</p>
+        </div>
+        <div class="m-toolbar">
+          <div class="m-filter-row">
+            <span class="m-filter-label">テーマ</span>
+            {cat_pills}
+          </div>
+          <div class="m-search-row">
+            <input class="m-search-input" type="search" data-schedule-search placeholder="キーワードで検索（例：防音、公民館、ピアノ開放、体育館、ノードロップ、口唱歌、録音、リード）" aria-label="練習会場・練習方法を検索">
+            <button type="button" class="m-action-btn" data-sreset>条件を戻す</button>
+          </div>
+          <div class="m-status-bar">
+            <span data-schedule-status role="status" aria-live="polite">表示中：{len(pr['cards'])}件（全{len(pr['cards'])}件）</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <a class="m-link-pill" href="/music/guide/">楽器図鑑＆やさしい楽典 →</a>
+              <a class="m-link-pill" href="/products/music-tools/">五線紙・音楽教材 →</a>
+            </div>
+          </div>
+        </div>
+        <div class="m-guide-grid">
+{chr(10).join(practice_cards)}
+        </div>
+      </div>
+    </section>"""
+
+    return wrap_page(pr["title"], pr["subtitle"], "/music/practice/", "practice", body, pr["accent"])
 
 
 def write_or_check(path: Path, content: str, check: bool) -> bool:
@@ -1355,6 +1482,7 @@ def main() -> int:
     evs = json.loads(EVENTS_PATH.read_text(encoding="utf-8"))
     pre = json.loads(PRESCHOOL_PATH.read_text(encoding="utf-8"))
     gd = json.loads(GUIDE_PATH.read_text(encoding="utf-8"))
+    pr = json.loads(PRACTICE_PATH.read_text(encoding="utf-8"))
 
     editions_map: dict[str, dict] = {}
     ok = True
@@ -1374,6 +1502,7 @@ def main() -> int:
     ok &= write_or_check(ROOT / "music" / "elementary" / "index.html", render_audience_page("elementary", reg, cal, evs), args.check)
     ok &= write_or_check(ROOT / "music" / "general" / "index.html", render_audience_page("general", reg, cal, evs), args.check)
     ok &= write_or_check(ROOT / "music" / "guide" / "index.html", render_guide_page(gd), args.check)
+    ok &= write_or_check(ROOT / "music" / "practice" / "index.html", render_practice_page(pr), args.check)
     ok &= write_or_check(ROOT / "music" / "calendar" / "index.html", render_calendar_page(cal), args.check)
     ok &= write_or_check(ROOT / "music" / "events" / "index.html", render_events_page(evs), args.check)
     return 0 if ok else 1
