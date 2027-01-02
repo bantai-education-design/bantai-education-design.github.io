@@ -4,11 +4,11 @@
 .bt-header .bt-bar .brand span{font:bold 28px/1 Georgia,serif;letter-spacing:0;white-space:nowrap;max-width:none;color:#102b43}
 .bt-bar .brand small{display:block;font:10px/1.65 Georgia,serif;letter-spacing:.165em;text-transform:uppercase}
 .bt-bar .brand img{width:46px;height:46px;border-radius:10px;padding:0}
-.bt-header .bt-bar #global-menu{position:static;display:flex;gap:clamp(5px,.55vw,10px);align-items:center;flex:0 1 auto;flex-wrap:nowrap;justify-content:flex-end;overflow:visible;width:auto;margin:0;padding:0;border:none;box-shadow:none;background:none;max-height:none}
+.bt-header .bt-bar #global-menu{position:static;display:flex;gap:clamp(4px,.42vw,8px);align-items:center;flex:0 1 auto;flex-wrap:nowrap;justify-content:flex-end;overflow:visible;width:auto;margin:0;padding:0;border:none;box-shadow:none;background:none;max-height:none}
 .bt-bar #global-menu .bt-link,.bt-bar .bt-more summary,.bt-header .bt-bar .menu-toggle{
-  display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid #e2d7c3;
+  display:flex;align-items:center;justify-content:center;gap:5px;border:1px solid #e2d7c3;
   background:linear-gradient(#fff,#fbf8f0);border-radius:13px;color:#15314a;
-  font:600 clamp(13px,1vw,15px)/1.4 "Yu Gothic",sans-serif;min-height:48px;padding:8px clamp(9px,.92vw,16px);
+  font:600 clamp(12.5px,.94vw,14px)/1.4 "Yu Gothic",sans-serif;min-height:48px;padding:8px clamp(7px,.72vw,12px);
   box-shadow:0 2px 4px #49341209;white-space:nowrap;text-decoration:none;cursor:pointer;letter-spacing:0;box-sizing:border-box
 }
 .bt-bar .bt-link svg{width:22px;height:22px;flex:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;fill:none}
@@ -94,12 +94,12 @@
  .bt-bar .bt-link:not(.bt-db-main):hover{transform:translateY(-2px)}
  .bt-bar .bt-link:hover svg{transform:scale(1.08)}
 }
-@media(max-width:1399px){
- .bt-header .bt-bar #global-menu{gap:4px}
- .bt-bar #global-menu .bt-link,.bt-bar .bt-more summary{font-size:12.5px;padding:7px 7px;gap:4px}
- .bt-bar #global-menu .bt-db-main{padding-right:5px}
- .bt-bar #global-menu .bt-sub-toggle{padding:0 7px}
- .bt-bar .bt-link svg{width:18px;height:18px}
+@media(max-width:1420px){
+ .bt-header .bt-bar #global-menu{gap:3px}
+ .bt-bar #global-menu .bt-link,.bt-bar .bt-more summary{font-size:12px;padding:7px 6px;gap:4px}
+ .bt-bar #global-menu .bt-db-main{padding-right:4px}
+ .bt-bar #global-menu .bt-sub-toggle{padding:0 6px}
+ .bt-bar .bt-link svg{width:17px;height:17px}
 }
 @media(max-width:1179px){
  .bt-header .nav.bt-bar{width:94%;min-height:70px;gap:8px}

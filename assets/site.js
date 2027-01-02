@@ -294,6 +294,12 @@
     "M12 7v4m-2-2h4"
   ],
   [
+    "/music/",
+    "音楽",
+    "M9 18V5l12-2v13M9 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0ZM21 16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z",
+    "M9 9l12-2"
+  ],
+  [
     "/columns/",
     "コラム",
     "M3 21Q8 14 14 9M6 17Q4 5 21 3L18 10l-5 2h4q-2 6-11 5Z",
@@ -514,7 +520,7 @@
     });
     matchMedia('(max-width: 1179px)').addEventListener('change', close);
   }
-  const url = '/assets/css/astra-nav.css?v=20261230-dbnav2';
+  const url = '/assets/css/astra-nav.css?v=20270102-musicnav';
   const css = document.querySelector('link[href="' + url + '"]');
   if (css && css.sheet) mount();
   else if (css) css.addEventListener('load', mount, {once:true});

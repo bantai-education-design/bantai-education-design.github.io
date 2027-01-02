@@ -68,8 +68,9 @@ def main() -> int:
             html_txt = html_path.read_text(encoding="utf-8")
             assert "**" not in html_txt, f"Markdown bold marker in {html_path}"
             assert "ga-disable-G-KPGJ0R2KXR" in html_txt, f"Missing GA4 self-exclusion in {html_path}"
+            assert "/tools/university-database/" not in html_txt, f"University DB link must stay separated from {html_path}"
 
-    assert published >= 5, "Expected all 5 published music record editions"
+    assert published >= 6, "Expected all 6 published music record editions"
 
     for rel in ["music/index.html", "music/records/index.html", "music/calendar/index.html", "music/events/index.html"]:
         p = ROOT / rel
@@ -77,6 +78,7 @@ def main() -> int:
         txt = p.read_text(encoding="utf-8")
         assert "**" not in txt, f"Markdown bold marker in {rel}"
         assert "ga-disable-G-KPGJ0R2KXR" in txt, f"Missing GA4 self-exclusion in {rel}"
+        assert "/tools/university-database/" not in txt, f"University DB link must stay separated from {rel}"
 
     res = subprocess.run(
         [sys.executable, str(ROOT / "scripts" / "build_music_portal.py"), "--check"],
