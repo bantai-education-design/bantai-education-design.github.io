@@ -1,0 +1,2098 @@
+{
+  "schemaVersion": "1.0",
+  "genre": {
+    "id": "chorus",
+    "name": "合唱",
+    "nameEn": "CHORUS",
+    "accent": "#b794f4"
+  },
+  "year": 2026,
+  "title": "合唱 2026年 全国大会公式記録",
+  "subtitle": "第79回全日本合唱コンクール全国大会（全9部門・全154団体）および第93回NHK全国学校音楽コンクール（Nコン2026）の公式審査結果を収録。",
+  "verifiedAt": "2027-01-02",
+  "sourceSummary": "一次出典：全日本合唱連盟（JCA）公式審査結果・NHK全国学校音楽コンクール公式発表",
+  "verificationLabel": "全2大会・12部門・166団体 出場団体数・特別賞照合誤差：0件",
+  "searchPlaceholder": "学校名・合唱団名・都道府県・特別賞で検索（例：会津、国府台、都留文科、文部科学大臣賞、平山小学校）",
+  "coverageNote": "第79回全日本合唱コンクール全国大会は全9部門・全出場154団体の金銀銅賞および文部科学大臣賞等の特別賞を完全収録しています。第93回NHK全国学校音楽コンクール全国コンクールは小学校・中学校・高等学校各部門の金賞・銀賞・銅賞受賞校を収録しています。",
+  "relatedLinks": [
+    {
+      "label": "大学音楽コンクール実績DB",
+      "url": "/tools/university-database/music/"
+    },
+    {
+      "label": "全国学校DB（全国大会実績校）",
+      "url": "/tools/school-database/awards/"
+    },
+    {
+      "label": "2027年 コンクール年間予定",
+      "url": "/music/calendar/"
+    }
+  ],
+  "stats": {
+    "events": 2,
+    "divisions": 12,
+    "entries": 166,
+    "arithmeticMismatches": 0
+  },
+  "groups": [
+    {
+      "id": "jca",
+      "label": "全日本合唱コンクール"
+    },
+    {
+      "id": "ncon",
+      "label": "NHK全国学校音楽コンクール"
+    }
+  ],
+  "divisions": [
+    {
+      "id": "elem",
+      "label": "小学生"
+    },
+    {
+      "id": "junior",
+      "label": "中学生"
+    },
+    {
+      "id": "high",
+      "label": "高等学校"
+    },
+    {
+      "id": "univ",
+      "label": "大学ユース"
+    },
+    {
+      "id": "general",
+      "label": "一般・室内・同声・混声"
+    }
+  ],
+  "events": [
+    {
+      "id": "jca-79-2026",
+      "group": "jca",
+      "groupLabel": "全日本合唱コンクール",
+      "name": "第79回 全日本合唱コンクール全国大会（2026年）",
+      "shortName": "第79回 全日本合唱コンクール",
+      "dates": "2026年10月24日・25日（中高・大阪）／11月8日（小学生・浜松）／11月28日・29日（大学職場一般・札幌）",
+      "location": "フェスティバルホール（大阪）／アクトシティ浜松／札幌コンサートホールKitara",
+      "organizer": "全日本合唱連盟・朝日新聞社",
+      "sourceLabel": "全日本合唱連盟 公式審査結果",
+      "sourceUrl": "https://jcanet.or.jp/event/concour/index.htm",
+      "note": "小学生・中学（混声/同声）・高校（A/B）・大学ユース・室内・同声・混声の全9部門・全出場154団体の公式審査結果および文部科学大臣賞等の特別賞を完全収録。",
+      "defaultOpen": true,
+      "divisions": [
+        {
+          "key": "jca-elem",
+          "label": "小学生部門（全40団体・金賞14）",
+          "division": "elem",
+          "sourceUrl": "https://jcanet.or.jp/event/concour/index_shougakkou.htm",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "branch",
+              "label": "支部",
+              "align": "center"
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "団体名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "特別賞（大臣賞・知事賞ほか）",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関東",
+              "pref": "千葉県",
+              "name": "習志野市立大久保東小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "2",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "関東",
+              "pref": "静岡県",
+              "name": "藤枝市立広幡小学校happyひろはた合唱団",
+              "note": "—"
+            },
+            {
+              "order": "3",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中国",
+              "pref": "山口県",
+              "name": "山口市立良城小学校合唱団",
+              "note": "—"
+            },
+            {
+              "order": "4",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "岩手県",
+              "name": "北上市立黒沢尻北小学校合唱部",
+              "note": "静岡県知事賞"
+            },
+            {
+              "order": "5",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "札幌市立月寒東・月寒・平岡中央小学校合唱団",
+              "note": "—"
+            },
+            {
+              "order": "6",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "中国",
+              "pref": "広島県",
+              "name": "広島市立牛田小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "7",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "関東",
+              "pref": "埼玉県",
+              "name": "さいたま市立日進北小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "8",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "四国",
+              "pref": "香川県",
+              "name": "観音寺市立柞田小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "9",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "関西",
+              "pref": "滋賀県",
+              "name": "長浜市立長浜小学校合唱団",
+              "note": "—"
+            },
+            {
+              "order": "10",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関東",
+              "pref": "群馬県",
+              "name": "藤岡市立小野小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "11",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東北",
+              "pref": "福島県",
+              "name": "郡山市立柴宮小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "12",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "三鷹中央学園三鷹市立第三小学校合唱団",
+              "note": "—"
+            },
+            {
+              "order": "13",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "関東",
+              "pref": "茨城県",
+              "name": "土浦市立土浦第二小学校合唱団",
+              "note": "—"
+            },
+            {
+              "order": "14",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "四国",
+              "pref": "愛媛県",
+              "name": "愛媛大学教育学部附属小学校コーラス部",
+              "note": "—"
+            },
+            {
+              "order": "15",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関東",
+              "pref": "神奈川県",
+              "name": "川崎市立坂戸小学校合唱団",
+              "note": "—"
+            },
+            {
+              "order": "16",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中国",
+              "pref": "岡山県",
+              "name": "朝日塾小学校合唱団",
+              "note": "—"
+            },
+            {
+              "order": "17",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "熊本県",
+              "name": "山鹿小学校合唱クラブ・めのだけ小学校合唱クラブ",
+              "note": "—"
+            },
+            {
+              "order": "18",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東北",
+              "pref": "秋田県",
+              "name": "秋田大学教育文化学部附属小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "19",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "宮城県",
+              "name": "聖ドミニコ学院小学校合唱団",
+              "note": "—"
+            },
+            {
+              "order": "20",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関西",
+              "pref": "和歌山県",
+              "name": "田辺市立会津小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "21",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "四国",
+              "pref": "高知県",
+              "name": "高知大学教育学部附属小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "22",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "中部",
+              "pref": "富山県",
+              "name": "砺波市立出町小学校合唱クラブ",
+              "note": "—"
+            },
+            {
+              "order": "23",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関西",
+              "pref": "兵庫県",
+              "name": "神戸市立御影北小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "24",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "青森県",
+              "name": "十和田市立南小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "25",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "宮崎県",
+              "name": "日南市立吾田小学校合唱部",
+              "note": "静岡県教育委員会教育長賞"
+            },
+            {
+              "order": "26",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "中部",
+              "pref": "長野県",
+              "name": "長野市立青木島小学校合唱団",
+              "note": "—"
+            },
+            {
+              "order": "27",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "札幌市立幌西小学校合唱団",
+              "note": "—"
+            },
+            {
+              "order": "28",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関西",
+              "pref": "大阪府",
+              "name": "大阪市立日吉小学校合唱団",
+              "note": "浜松市長賞"
+            },
+            {
+              "order": "29",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "宮崎県",
+              "name": "宮崎市立宮崎東小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "30",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "九州",
+              "pref": "宮崎県",
+              "name": "宮崎市立檍北小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "31",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "九州",
+              "pref": "沖縄県",
+              "name": "八重瀬町立東風平小学校音楽部",
+              "note": "—"
+            },
+            {
+              "order": "32",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "関西",
+              "pref": "京都府",
+              "name": "京都女子大学附属小学校コーラス部",
+              "note": "—"
+            },
+            {
+              "order": "33",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "中部",
+              "pref": "愛知県",
+              "name": "岡崎市立三島小学校合唱部",
+              "note": "浜松市教育委員会教育長賞"
+            },
+            {
+              "order": "34",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中国",
+              "pref": "島根県",
+              "name": "出雲市立北陽小学校音楽部",
+              "note": "—"
+            },
+            {
+              "order": "35",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "沖縄県",
+              "name": "那覇市立石嶺小学校合唱団",
+              "note": "文部科学大臣賞／カワイ出版賞"
+            },
+            {
+              "order": "36",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "四国",
+              "pref": "徳島県",
+              "name": "徳島市佐古小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "37",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "九州",
+              "pref": "熊本県",
+              "name": "熊本市立帯山西小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "38",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関東",
+              "pref": "静岡県",
+              "name": "浜松少年少女合唱団",
+              "note": "—"
+            },
+            {
+              "order": "39",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東北",
+              "pref": "山形県",
+              "name": "村山市立楯岡小学校・西郷小学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "40",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "沖縄県",
+              "name": "那覇市立さつき小学校合唱団",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jca-jr-mix",
+          "label": "中学生部門 混声合唱の部（全14団体・金賞5）",
+          "division": "junior",
+          "sourceUrl": "https://jcanet.or.jp/event/concour/index_chukou.htm",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "branch",
+              "label": "支部",
+              "align": "center"
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "団体名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "特別賞（大臣賞・知事賞ほか）",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "関西",
+              "pref": "大阪府",
+              "name": "堺市立浜寺南中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "2",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "四国",
+              "pref": "香川県",
+              "name": "綾川町立綾川中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "3",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "九州",
+              "pref": "宮崎県",
+              "name": "宮崎大学教育学部附属中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "4",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "中部",
+              "pref": "愛知県",
+              "name": "名古屋市立志賀中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "5",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "中部",
+              "pref": "愛知県",
+              "name": "名古屋市立滝ノ水中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "6",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "千葉県",
+              "name": "専修大学松戸中学校合唱部",
+              "note": "大阪市教育委員会教育長賞"
+            },
+            {
+              "order": "7",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "府中市立府中第四中学校合唱部",
+              "note": "文部科学大臣賞"
+            },
+            {
+              "order": "8",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "札幌市立発寒中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "9",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "札幌市立北野台中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "10",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "関西",
+              "pref": "大阪府",
+              "name": "堺市立大浜中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "11",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "四国",
+              "pref": "愛媛県",
+              "name": "愛媛大学教育学部附属中学校コーラス部",
+              "note": "—"
+            },
+            {
+              "order": "12",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "中国",
+              "pref": "島根県",
+              "name": "出雲市立斐川西中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "13",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東北",
+              "pref": "岩手県",
+              "name": "矢巾町立矢巾北中学校合唱部混声",
+              "note": "—"
+            },
+            {
+              "order": "14",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "福島県",
+              "name": "郡山市立郡山第一中学校合唱部",
+              "note": "大阪市長賞"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jca-jr-eq",
+          "label": "中学生部門 同声合唱の部（全17団体・金賞7）",
+          "division": "junior",
+          "sourceUrl": "https://jcanet.or.jp/event/concour/index_chukou.htm",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "branch",
+              "label": "支部",
+              "align": "center"
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "団体名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "特別賞（大臣賞・知事賞ほか）",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "関西",
+              "pref": "兵庫県",
+              "name": "神戸大学附属中等教育学校前期課程コーラス部",
+              "note": "—"
+            },
+            {
+              "order": "2",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "豊島岡女子学園中学校コーラス部",
+              "note": "—"
+            },
+            {
+              "order": "3",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "九州",
+              "pref": "宮崎県",
+              "name": "宮崎市立大淀中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "4",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "中標津町立計根別学園・広陵・中標津・ 別海町立上春別・上西春別中学校合同同声合唱団",
+              "note": "—"
+            },
+            {
+              "order": "5",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "神奈川県",
+              "name": "清泉女学院中学校音楽部",
+              "note": "大阪市長賞"
+            },
+            {
+              "order": "6",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "岩手県",
+              "name": "北上ミューズコーラス隊",
+              "note": "—"
+            },
+            {
+              "order": "7",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "神奈川県",
+              "name": "横浜市立大綱中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "8",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東北",
+              "pref": "岩手県",
+              "name": "矢巾町立矢巾北中学校合唱部女声",
+              "note": "—"
+            },
+            {
+              "order": "9",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "中部",
+              "pref": "三重県",
+              "name": "伊勢市立五十鈴中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "10",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "四国",
+              "pref": "高知県",
+              "name": "高知学芸中学校コーラス部",
+              "note": "—"
+            },
+            {
+              "order": "11",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "九州",
+              "pref": "熊本県",
+              "name": "熊本市立日吉中学校音楽部",
+              "note": "—"
+            },
+            {
+              "order": "12",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "熊本県",
+              "name": "熊本市立出水中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "13",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中国",
+              "pref": "広島県",
+              "name": "安田学園安田女子中学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "14",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "千葉県",
+              "name": "国府台女子学院中学部合唱部",
+              "note": "文部科学大臣賞 カワイ出版奨励賞"
+            },
+            {
+              "order": "15",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関東",
+              "pref": "埼玉県",
+              "name": "所沢市立向陽中学校コーラス部",
+              "note": "—"
+            },
+            {
+              "order": "16",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "中部",
+              "pref": "愛知県",
+              "name": "名古屋市立桜山中学校コーラス部",
+              "note": "大阪市教育委員会教育長賞"
+            },
+            {
+              "order": "17",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東北",
+              "pref": "福島県",
+              "name": "福島県会津若松市立第四中学校合唱部",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jca-high-a",
+          "label": "高等学校部門 Aグループ（全16団体・金賞5）",
+          "division": "high",
+          "sourceUrl": "https://jcanet.or.jp/event/concour/index_chukou.htm",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "branch",
+              "label": "支部",
+              "align": "center"
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "団体名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "特別賞（大臣賞・知事賞ほか）",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関東",
+              "pref": "栃木県",
+              "name": "栃木県立大田原女子高等学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "2",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "神奈川県",
+              "name": "清泉女学院高等学校音楽部",
+              "note": "大阪府知事賞"
+            },
+            {
+              "order": "3",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関西",
+              "pref": "大阪府",
+              "name": "四天王寺高等学校コーラス部",
+              "note": "—"
+            },
+            {
+              "order": "4",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関西",
+              "pref": "兵庫県",
+              "name": "武庫川女子大学附属高等学校コーラス部",
+              "note": "—"
+            },
+            {
+              "order": "5",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "九州",
+              "pref": "熊本県",
+              "name": "熊本県立熊本高等学校グリークラブ・女声コーラス部 熊本県立済々黌高等学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "6",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "九州",
+              "pref": "熊本県",
+              "name": "熊本市立必由館高等学校合唱団",
+              "note": "—"
+            },
+            {
+              "order": "7",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "北海道中標津高等学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "8",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中部",
+              "pref": "愛知県",
+              "name": "愛知教育大学附属高等学校音楽部",
+              "note": "—"
+            },
+            {
+              "order": "9",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "四国",
+              "pref": "香川県",
+              "name": "高松第一高等学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "10",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中国",
+              "pref": "島根県",
+              "name": "出雲北陵中学・高等学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "11",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "千葉県",
+              "name": "国府台女子学院合唱部",
+              "note": "文部科学大臣賞"
+            },
+            {
+              "order": "12",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "中部",
+              "pref": "愛知県",
+              "name": "桜花学園高等学校合唱団",
+              "note": "大阪府教育委員会賞"
+            },
+            {
+              "order": "13",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "早稲田大学高等学院グリークラブ",
+              "note": "—"
+            },
+            {
+              "order": "14",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中国",
+              "pref": "島根県",
+              "name": "島根県立大社・益田・松江東・松江南高等学校 合同合唱団",
+              "note": "—"
+            },
+            {
+              "order": "15",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "福島県",
+              "name": "福島県立郡山高等学校合唱団",
+              "note": "—"
+            },
+            {
+              "order": "16",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "熊本県",
+              "name": "熊本県立第一高等学校合唱団",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jca-high-b",
+          "label": "高等学校部門 Bグループ（全14団体・金賞6）",
+          "division": "high",
+          "sourceUrl": "https://jcanet.or.jp/event/concour/index_chukou.htm",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "branch",
+              "label": "支部",
+              "align": "center"
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "団体名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "特別賞（大臣賞・知事賞ほか）",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関西",
+              "pref": "大阪府",
+              "name": "清教学園高等学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "2",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中国",
+              "pref": "岡山県",
+              "name": "岡山県立岡山城東高等学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "3",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "北海道科学大学高等学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "4",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東北",
+              "pref": "岩手県",
+              "name": "岩手県立南昌みらい高等学校音楽部",
+              "note": "—"
+            },
+            {
+              "order": "5",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "福島県",
+              "name": "福島県立安積黎明高等学校合唱団女声",
+              "note": "—"
+            },
+            {
+              "order": "6",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "福島県",
+              "name": "福島県立会津高等学校合唱団",
+              "note": "文部科学大臣賞"
+            },
+            {
+              "order": "7",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "岩手県",
+              "name": "岩手県立盛岡第一高等学校音楽部",
+              "note": "—"
+            },
+            {
+              "order": "8",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "四国",
+              "pref": "香川県",
+              "name": "香川県立坂出高等学校合唱部",
+              "note": "—"
+            },
+            {
+              "order": "9",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "中部",
+              "pref": "愛知県",
+              "name": "愛知県立岡崎高等学校コーラス部",
+              "note": "—"
+            },
+            {
+              "order": "10",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "豊島岡女子学園高等学校コーラス部",
+              "note": "大阪府教育委員会賞"
+            },
+            {
+              "order": "11",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "埼玉県",
+              "name": "埼玉県立川越高等学校音楽部",
+              "note": "—"
+            },
+            {
+              "order": "12",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "埼玉県",
+              "name": "埼玉県立松山女子高等学校音楽部",
+              "note": "大阪府知事賞"
+            },
+            {
+              "order": "13",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "九州",
+              "pref": "鹿児島県",
+              "name": "鹿児島高等学校音楽部",
+              "note": "—"
+            },
+            {
+              "order": "14",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関東",
+              "pref": "埼玉県",
+              "name": "埼玉県立大宮高等学校音楽部",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jca-univ",
+          "label": "大学ユース合唱の部（全13団体・金賞4）",
+          "division": "univ",
+          "sourceUrl": "https://jcanet.or.jp/event/concour/index_daishoku.htm",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "branch",
+              "label": "支部",
+              "align": "center"
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "団体名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "特別賞（大臣賞・知事賞ほか）",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "東京科学大学混声合唱団コール・クライネス",
+              "note": "—"
+            },
+            {
+              "order": "2",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "北海道大学合唱団",
+              "note": "—"
+            },
+            {
+              "order": "3",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関東",
+              "pref": "埼玉県",
+              "name": "Ensemble SAKAE",
+              "note": "—"
+            },
+            {
+              "order": "4",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "九州",
+              "pref": "福岡県",
+              "name": "九大混声合唱団",
+              "note": "—"
+            },
+            {
+              "order": "5",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関東",
+              "pref": "新潟県",
+              "name": "新潟大学合唱団",
+              "note": "—"
+            },
+            {
+              "order": "6",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "早稲田大学コール・フリューゲル",
+              "note": "札幌市教育委員会教育長賞・シード"
+            },
+            {
+              "order": "7",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "中部",
+              "pref": "愛知県",
+              "name": "混声合唱団名古屋大学コール・グランツェ",
+              "note": "—"
+            },
+            {
+              "order": "8",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "四国",
+              "pref": "愛媛県",
+              "name": "愛媛大学合唱団",
+              "note": "—"
+            },
+            {
+              "order": "9",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関西",
+              "pref": "兵庫県",
+              "name": "関西学院グリークラブ",
+              "note": "—"
+            },
+            {
+              "order": "10",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "東北",
+              "pref": "福島県",
+              "name": "福島大学混声合唱団",
+              "note": "—"
+            },
+            {
+              "order": "11",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中国",
+              "pref": "鳥取県",
+              "name": "Chor Karmin",
+              "note": "—"
+            },
+            {
+              "order": "12",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関西",
+              "pref": "京都府",
+              "name": "同志社グリークラブ",
+              "note": "日本放送協会賞"
+            },
+            {
+              "order": "13",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "山梨県",
+              "name": "都留文科大学合唱団",
+              "note": "文部科学大臣賞・カワイ出版奨励賞・シード"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jca-cham",
+          "label": "室内合唱の部（全12団体・金賞5）",
+          "division": "general",
+          "sourceUrl": "https://jcanet.or.jp/event/concour/index_daishoku.htm",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "branch",
+              "label": "支部",
+              "align": "center"
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "団体名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "特別賞（大臣賞・知事賞ほか）",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "中国",
+              "pref": "岡山県",
+              "name": "倉敷少年少女合唱団",
+              "note": "—"
+            },
+            {
+              "order": "2",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "PRO MUSICA VIVA",
+              "note": "—"
+            },
+            {
+              "order": "3",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "佐賀県",
+              "name": "女声合唱団ソレイユ",
+              "note": "文部科学大臣賞・シード"
+            },
+            {
+              "order": "4",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中部",
+              "pref": "愛知県",
+              "name": "Ensemble Spicy",
+              "note": "—"
+            },
+            {
+              "order": "5",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "Chor Alyssum",
+              "note": "—"
+            },
+            {
+              "order": "6",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "福島県",
+              "name": "Farbkasten",
+              "note": "日本放送協会賞"
+            },
+            {
+              "order": "7",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "アルスハイデンス",
+              "note": "—"
+            },
+            {
+              "order": "8",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "千葉県",
+              "name": "AF合唱団",
+              "note": "札幌市長賞・シード"
+            },
+            {
+              "order": "9",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "群馬県",
+              "name": "うた日和",
+              "note": "—"
+            },
+            {
+              "order": "10",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "四国",
+              "pref": "愛媛県",
+              "name": "Female Ensemble Mandaelite",
+              "note": "—"
+            },
+            {
+              "order": "11",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "九州",
+              "pref": "鹿児島県",
+              "name": "aiwendil×Mithrandir",
+              "note": "—"
+            },
+            {
+              "order": "12",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関西",
+              "pref": "京都府",
+              "name": "アンサンブルVine",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jca-eq",
+          "label": "同声合唱の部（全13団体・金賞5）",
+          "division": "general",
+          "sourceUrl": "https://jcanet.or.jp/event/concour/index_daishoku.htm",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "branch",
+              "label": "支部",
+              "align": "center"
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "団体名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "特別賞（大臣賞・知事賞ほか）",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関東",
+              "pref": "茨城県",
+              "name": "NHK水戸児童合唱団",
+              "note": "—"
+            },
+            {
+              "order": "2",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中国",
+              "pref": "島根県",
+              "name": "女声合唱団フィオーリ",
+              "note": "—"
+            },
+            {
+              "order": "3",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "千葉県",
+              "name": "男声合唱団ノヴァーリス",
+              "note": "日本放送協会賞"
+            },
+            {
+              "order": "4",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "HBC少年少女合唱団シニアクラス",
+              "note": "—"
+            },
+            {
+              "order": "5",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "神奈川県",
+              "name": "La Pura Fuente",
+              "note": "文部科学大臣賞・10大会連続金賞・シード"
+            },
+            {
+              "order": "6",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関西",
+              "pref": "兵庫県",
+              "name": "Man de rart",
+              "note": "北海道教育委員会教育長賞・シード"
+            },
+            {
+              "order": "7",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "四国",
+              "pref": "香川県",
+              "name": "monosso",
+              "note": "—"
+            },
+            {
+              "order": "8",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "九州",
+              "pref": "熊本県",
+              "name": "Coro Collegamento",
+              "note": "—"
+            },
+            {
+              "order": "9",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "福岡県",
+              "name": "NHK福岡児童合唱団MIRAIシニア科",
+              "note": "—"
+            },
+            {
+              "order": "10",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "合唱団WAKAGE NO ITARI",
+              "note": "—"
+            },
+            {
+              "order": "11",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "創価学会しなの合唱団",
+              "note": "—"
+            },
+            {
+              "order": "12",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東北",
+              "pref": "福島県",
+              "name": "合唱団L'alba",
+              "note": "—"
+            },
+            {
+              "order": "13",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "中部",
+              "pref": "愛知県",
+              "name": "VOCI BRILLANTI",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jca-mix",
+          "label": "混声合唱の部（全15団体・金賞5）",
+          "division": "general",
+          "sourceUrl": "https://jcanet.or.jp/event/concour/index_daishoku.htm",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "branch",
+              "label": "支部",
+              "align": "center"
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "団体名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "特別賞（大臣賞・知事賞ほか）",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "Combinir di Corista",
+              "note": "—"
+            },
+            {
+              "order": "2",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関東",
+              "pref": "埼玉県",
+              "name": "Sopra il fiume",
+              "note": "—"
+            },
+            {
+              "order": "3",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "関東",
+              "pref": "千葉県",
+              "name": "松戸ユースクワイア",
+              "note": "—"
+            },
+            {
+              "order": "4",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "福島県",
+              "name": "合唱団「櫻」",
+              "note": "日本放送協会賞"
+            },
+            {
+              "order": "5",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "中部",
+              "pref": "愛知県",
+              "name": "岡崎混声合唱団",
+              "note": "—"
+            },
+            {
+              "order": "6",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東京",
+              "pref": "東京都",
+              "name": "CANTUS ANIMAE",
+              "note": "—"
+            },
+            {
+              "order": "7",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関東",
+              "pref": "埼玉県",
+              "name": "scatola di voce",
+              "note": "文部科学大臣賞・シード"
+            },
+            {
+              "order": "8",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "関東",
+              "pref": "千葉県",
+              "name": "VOCE ARMONICA",
+              "note": "—"
+            },
+            {
+              "order": "9",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関西",
+              "pref": "奈良県",
+              "name": "Ch&#339;ur Ch&ecirc;ne",
+              "note": "—"
+            },
+            {
+              "order": "10",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "関西",
+              "pref": "大阪府",
+              "name": "淀川混声合唱団",
+              "note": "—"
+            },
+            {
+              "order": "11",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中国",
+              "pref": "岡山県",
+              "name": "合唱団こぶ",
+              "note": "—"
+            },
+            {
+              "order": "12",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "リトルスピリッツ",
+              "note": "—"
+            },
+            {
+              "order": "13",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中部",
+              "pref": "岐阜県",
+              "name": "興文混声合唱団",
+              "note": "—"
+            },
+            {
+              "order": "14",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "四国",
+              "pref": "高知県",
+              "name": "混声合唱団Pange",
+              "note": "—"
+            },
+            {
+              "order": "15",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "佐賀県",
+              "name": "MODOKI",
+              "note": "北海道知事賞・シード"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ncon-93-2026",
+      "group": "ncon",
+      "groupLabel": "NHK全国学校音楽コンクール",
+      "name": "第93回 NHK全国学校音楽コンクール 全国コンクール（Nコン2026）",
+      "shortName": "第93回 NHK全国学校音楽コンクール",
+      "dates": "2026年10月10日（高校）・11日（小学校）・12日（中学校）",
+      "location": "東京都渋谷区（NHKホール）",
+      "organizer": "NHK・全日本音楽教育研究会",
+      "sourceLabel": "NHK全国学校音楽コンクール 公式",
+      "sourceUrl": "https://www.nhk.or.jp/ncon/",
+      "note": "2026年課題曲テーマ「どきん」。全国コンクール各部門の金賞・銀賞・銅賞受賞校を収録しています（福島県立会津高等学校はNコン金賞と全日本合唱コンクール高校B文部科学大臣賞の二冠を達成）。",
+      "defaultOpen": true,
+      "divisions": [
+        {
+          "key": "ncon-elem",
+          "label": "小学校の部（金・銀・銅賞）",
+          "division": "elem",
+          "sourceUrl": "https://www.nhk.or.jp/ncon/",
+          "columns": [
+            {
+              "key": "order",
+              "label": "賞区分",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "学校名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "金賞",
+              "awardTier": "gold",
+              "pref": "東京都",
+              "name": "日野市立平山小学校",
+              "note": "最優秀（金賞）"
+            },
+            {
+              "order": "2",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "pref": "東京都",
+              "name": "港区立白金小学校",
+              "note": "銀賞"
+            },
+            {
+              "order": "3",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "pref": "岩手県",
+              "name": "北上市立黒沢尻北小学校",
+              "note": "銅賞"
+            },
+            {
+              "order": "3",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "pref": "愛媛県",
+              "name": "新居浜市立角野小学校",
+              "note": "銅賞"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ncon-jr",
+          "label": "中学校の部（金・銀・銅賞）",
+          "division": "junior",
+          "sourceUrl": "https://www.nhk.or.jp/ncon/",
+          "columns": [
+            {
+              "key": "order",
+              "label": "賞区分",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "学校名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "金賞",
+              "awardTier": "gold",
+              "pref": "愛知県",
+              "name": "名古屋市立滝ノ水中学校",
+              "note": "最優秀（金賞）"
+            },
+            {
+              "order": "2",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "pref": "神奈川県",
+              "name": "清泉女学院中学校",
+              "note": "銀賞"
+            },
+            {
+              "order": "3",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "pref": "東京都",
+              "name": "豊島岡女子学園中学校",
+              "note": "銅賞"
+            },
+            {
+              "order": "3",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "pref": "大阪府",
+              "name": "大阪市立文の里中学校",
+              "note": "銅賞"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ncon-high",
+          "label": "高等学校の部（金・銀・銅賞）",
+          "division": "high",
+          "sourceUrl": "https://www.nhk.or.jp/ncon/",
+          "columns": [
+            {
+              "key": "order",
+              "label": "賞区分",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "学校名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "金賞",
+              "awardTier": "gold",
+              "pref": "福島県",
+              "name": "福島県立会津高等学校",
+              "note": "最優秀（金賞）"
+            },
+            {
+              "order": "2",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "pref": "千葉県",
+              "name": "専修大学松戸高等学校",
+              "note": "銀賞"
+            },
+            {
+              "order": "3",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "pref": "東京都",
+              "name": "大妻中野高等学校",
+              "note": "銅賞"
+            },
+            {
+              "order": "3",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "pref": "愛知県",
+              "name": "愛知県立岡崎高等学校",
+              "note": "銅賞"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    }
+  ]
+}

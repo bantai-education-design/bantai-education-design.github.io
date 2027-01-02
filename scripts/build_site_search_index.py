@@ -31,6 +31,7 @@ CATEGORIES = [
     ("columns/", "コラム"),
     ("products/", "製品・教材"),
     ("sports/", "スポーツ"),
+    ("music/", "音楽"),
     ("tools/university-database/", "全国大学DB"),
     ("tools/school-database/", "全国学校DB"),
     ("tools/", "データベース"),
