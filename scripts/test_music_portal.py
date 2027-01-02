@@ -72,7 +72,14 @@ def main() -> int:
 
     assert published >= 9, "Expected all 9 published music record editions"
 
-    for rel in ["music/index.html", "music/records/index.html", "music/calendar/index.html", "music/events/index.html"]:
+    for rel in [
+        "music/index.html",
+        "music/records/index.html",
+        "music/elementary/index.html",
+        "music/general/index.html",
+        "music/calendar/index.html",
+        "music/events/index.html",
+    ]:
         p = ROOT / rel
         assert p.is_file(), f"Missing generated page: {rel}"
         txt = p.read_text(encoding="utf-8")

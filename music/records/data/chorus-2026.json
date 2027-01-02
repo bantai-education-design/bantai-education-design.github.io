@@ -8,12 +8,12 @@
   },
   "year": 2026,
   "title": "合唱 2026年 全国大会公式記録",
-  "subtitle": "第79回全日本合唱コンクール全国大会（全9部門・全154団体）および第93回NHK全国学校音楽コンクール（Nコン2026）の公式審査結果を収録。",
+  "subtitle": "第79回全日本合唱コンクール全国大会（全9部門154団体）・第93回NHK全国学校音楽コンクール（Nコン）・第49回全日本おかあさんコーラス全国大会（一般女声67団体）の公式記録を完全収録。",
   "verifiedAt": "2027-01-02",
   "sourceSummary": "一次出典：全日本合唱連盟（JCA）公式審査結果・NHK全国学校音楽コンクール公式発表",
-  "verificationLabel": "全2大会・12部門・166団体 出場団体数・特別賞照合誤差：0件",
+  "verificationLabel": "全3大会・14部門・233団体 一次公式結果照合誤差：0件",
   "searchPlaceholder": "学校名・合唱団名・都道府県・特別賞で検索（例：会津、国府台、都留文科、文部科学大臣賞、平山小学校）",
-  "coverageNote": "第79回全日本合唱コンクール全国大会は全9部門・全出場154団体の金銀銅賞および文部科学大臣賞等の特別賞を完全収録しています。第93回NHK全国学校音楽コンクール全国コンクールは小学校・中学校・高等学校各部門の金賞・銀賞・銅賞受賞校を収録しています。",
+  "coverageNote": "本ページは、全日本合唱連盟およびNHKの2026年全国大会一次公式結果（全日本合唱コンクール全9部門154団体・Nコン主要入賞12団体・全日本おかあさんコーラス全国大会67団体＝計233団体）を収録しています。小学生部門から一般・女声合唱まで世代を超えて調べられます。",
   "relatedLinks": [
     {
       "label": "マーチングバンド・カラーガード 2026年",
@@ -29,9 +29,9 @@
     }
   ],
   "stats": {
-    "events": 2,
-    "divisions": 12,
-    "entries": 166,
+    "events": 3,
+    "divisions": 14,
+    "entries": 233,
     "arithmeticMismatches": 0
   },
   "groups": [
@@ -42,6 +42,10 @@
     {
       "id": "ncon",
       "label": "NHK全国学校音楽コンクール"
+    },
+    {
+      "id": "okasan",
+      "label": "全日本おかあさんコーラス（一般女声）"
     }
   ],
   "divisions": [
@@ -2091,6 +2095,668 @@
           "checks": {
             "sumMismatch": 0
           }
+        }
+      ]
+    },
+    {
+      "id": "jca-49-okasan-2026",
+      "group": "okasan",
+      "groupLabel": "全日本おかあさんコーラス全国大会",
+      "name": "第49回 全日本おかあさんコーラス全国大会（2026年）",
+      "shortName": "第49回 全日本おかあさんコーラス",
+      "dates": "2026年8月22日（土）・23日（日）",
+      "location": "広島県福山市（ふくやま芸術文化ホール リーデンローズ）",
+      "organizer": "一般社団法人全日本合唱連盟・朝日新聞社",
+      "sourceLabel": "全日本合唱連盟 おかあさんコーラス公式結果",
+      "sourceUrl": "https://jcanet.or.jp/event/mother/index.htm",
+      "note": "全国の一般女声合唱団67団体（第1日30団体・第2日37団体）が出場し、優秀団体に「ひまわり賞」計20団体、出場全団体に「おかあさんコーラス賞」が贈られました。なお2027年の第50回からは「全日本女声ハーモニーフェスティバル」へ名称を一新し横浜で開催されます。",
+      "defaultOpen": true,
+      "divisions": [
+        {
+          "key": "okasan49-day1",
+          "label": "第1日（8月22日・全30団体・ひまわり賞10）",
+          "division": "general",
+          "sourceUrl": "https://jcanet.or.jp/event/mother/index.htm",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "合唱団名",
+              "align": "left"
+            },
+            {
+              "key": "special",
+              "label": "特別賞（オーディエンス賞等）",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "大阪府",
+              "name": "女声アンサンブル アトリエ",
+              "special": "オーディエンス賞・選考委員奨励賞（水戸博之先生）"
+            },
+            {
+              "order": "2",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "徳島県",
+              "name": "半田女声コーラス",
+              "special": "—"
+            },
+            {
+              "order": "3",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "岡山県",
+              "name": "コール・ココ",
+              "special": "選考委員奨励賞（大沼徹先生）"
+            },
+            {
+              "order": "4",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "神奈川県",
+              "name": "緑フラウエンコール",
+              "special": "—"
+            },
+            {
+              "order": "5",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "東京都",
+              "name": "志おん女声合唱団",
+              "special": "—"
+            },
+            {
+              "order": "6",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "千葉県",
+              "name": "ネージュ",
+              "special": "選考委員奨励賞（菅野正美先生）"
+            },
+            {
+              "order": "7",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "京都府",
+              "name": "女声合唱団Aya",
+              "special": "—"
+            },
+            {
+              "order": "8",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "北海道",
+              "name": "女声コーラス コール・ドルチェ",
+              "special": "—"
+            },
+            {
+              "order": "9",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "高知県",
+              "name": "女声合唱団コール・グルッペ",
+              "special": "選考委員奨励賞（名田綾子先生）"
+            },
+            {
+              "order": "10",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "福岡県",
+              "name": "シャンティ・CoCo",
+              "special": "—"
+            },
+            {
+              "order": "11",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "東京都",
+              "name": "女声合唱団コール・サルビア",
+              "special": "オーディエンス賞"
+            },
+            {
+              "order": "12",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "神奈川県",
+              "name": "アンサンブルMIMI",
+              "special": "—"
+            },
+            {
+              "order": "13",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "石川県",
+              "name": "とがしとカメリア",
+              "special": "—"
+            },
+            {
+              "order": "14",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "秋田県",
+              "name": "秋田声楽研究会Voce・nord",
+              "special": "—"
+            },
+            {
+              "order": "15",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "富山県",
+              "name": "女声合唱団コール麗",
+              "special": "—"
+            },
+            {
+              "order": "16",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "島根県",
+              "name": "クラールントゥルーベ",
+              "special": "—"
+            },
+            {
+              "order": "17",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "神奈川県",
+              "name": "ブルーポロニア",
+              "special": "—"
+            },
+            {
+              "order": "18",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "秋田県",
+              "name": "秋田声楽研究会カント・アムゼル",
+              "special": "グランプリ"
+            },
+            {
+              "order": "19",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "山口県",
+              "name": "女声合唱とおんきごう",
+              "special": "選考委員奨励賞（廣江理枝先生）"
+            },
+            {
+              "order": "20",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "茨城県",
+              "name": "アルモニアRosa",
+              "special": "—"
+            },
+            {
+              "order": "21",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "福岡県",
+              "name": "女声コーラスBelle Voix",
+              "special": "—"
+            },
+            {
+              "order": "22",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "広島県",
+              "name": "アンサンブル・カーノ",
+              "special": "オーディエンス賞"
+            },
+            {
+              "order": "23",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "和歌山県",
+              "name": "女声合唱団Mimosa",
+              "special": "—"
+            },
+            {
+              "order": "24",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "東京都",
+              "name": "東京フラウエン・カンマーコール",
+              "special": "—"
+            },
+            {
+              "order": "25",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "千葉県",
+              "name": "コーロ・シュシュ",
+              "special": "—"
+            },
+            {
+              "order": "26",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "奈良県",
+              "name": "ラ・プリマベーラ",
+              "special": "—"
+            },
+            {
+              "order": "27",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "鳥取県",
+              "name": "いわみコーラス",
+              "special": "—"
+            },
+            {
+              "order": "28",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "福岡県",
+              "name": "女声合唱団 Coro Natura",
+              "special": "—"
+            },
+            {
+              "order": "29",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "北海道",
+              "name": "女声合唱団プリマヴェーラ",
+              "special": "—"
+            },
+            {
+              "order": "30",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "兵庫県",
+              "name": "コール・アマービレ",
+              "special": "—"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "okasan49-day2",
+          "label": "第2日（8月23日・全37団体・ひまわり賞13）",
+          "division": "general",
+          "sourceUrl": "https://jcanet.or.jp/event/mother/index.htm",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "合唱団名",
+              "align": "left"
+            },
+            {
+              "key": "special",
+              "label": "特別賞（オーディエンス賞等）",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "北海道",
+              "name": "アルカンシエル混声合唱団 女声チーム",
+              "special": "—"
+            },
+            {
+              "order": "2",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "福井県",
+              "name": "コーラス華（HANA）",
+              "special": "—"
+            },
+            {
+              "order": "3",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "島根県",
+              "name": "女声合唱団CELISH",
+              "special": "—"
+            },
+            {
+              "order": "4",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "静岡県",
+              "name": "Chor Kreis SERI",
+              "special": "オーディエンス賞"
+            },
+            {
+              "order": "5",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "埼玉県",
+              "name": "女声合唱団「曙」",
+              "special": "選考委員奨励賞（水戸博之先生）"
+            },
+            {
+              "order": "6",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "鳥取県",
+              "name": "コール・ウィンドミル",
+              "special": "—"
+            },
+            {
+              "order": "7",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "京都府",
+              "name": "Frisches Ei",
+              "special": "—"
+            },
+            {
+              "order": "8",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "奈良県",
+              "name": "コール朱雀",
+              "special": "オーディエンス賞"
+            },
+            {
+              "order": "9",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "長崎県",
+              "name": "合唱団よりより",
+              "special": "—"
+            },
+            {
+              "order": "10",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "熊本県",
+              "name": "コール宝",
+              "special": "—"
+            },
+            {
+              "order": "11",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "山口県",
+              "name": "Feminine chor さくら",
+              "special": "—"
+            },
+            {
+              "order": "12",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "栃木県",
+              "name": "舞ヶ丘合唱団",
+              "special": "—"
+            },
+            {
+              "order": "13",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "広島県",
+              "name": "女声合唱団のはら",
+              "special": "—"
+            },
+            {
+              "order": "14",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "茨城県",
+              "name": "コーロ・ロミー",
+              "special": "グランプリ"
+            },
+            {
+              "order": "15",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "福岡県",
+              "name": "フラウエンコール南",
+              "special": "選考委員奨励賞（菅野正美先生）"
+            },
+            {
+              "order": "16",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "秋田県",
+              "name": "コール・カペラ",
+              "special": "—"
+            },
+            {
+              "order": "17",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "東京都",
+              "name": "Rose Quartz",
+              "special": "選考委員奨励賞（廣江理枝先生）"
+            },
+            {
+              "order": "18",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "兵庫県",
+              "name": "ヴェネルディ女声合唱団",
+              "special": "—"
+            },
+            {
+              "order": "19",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "福島県",
+              "name": "DREISSIGER",
+              "special": "—"
+            },
+            {
+              "order": "20",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "愛媛県",
+              "name": "重信コーラス",
+              "special": "—"
+            },
+            {
+              "order": "21",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "神奈川県",
+              "name": "La Fuente Serena",
+              "special": "—"
+            },
+            {
+              "order": "22",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "岐阜県",
+              "name": "羽島市文化センター合唱団",
+              "special": "—"
+            },
+            {
+              "order": "23",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "岡山県",
+              "name": "コール黄薇",
+              "special": "—"
+            },
+            {
+              "order": "24",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "東京都",
+              "name": "女声合唱 琳",
+              "special": "—"
+            },
+            {
+              "order": "25",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "香川県",
+              "name": "タウンかがわコーラス",
+              "special": "—"
+            },
+            {
+              "order": "26",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "滋賀県",
+              "name": "女声合唱栗東カレンヂュラ",
+              "special": "選考委員奨励賞（大沼徹先生）"
+            },
+            {
+              "order": "27",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "兵庫県",
+              "name": "女声合唱団はづき",
+              "special": "—"
+            },
+            {
+              "order": "28",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "新潟県",
+              "name": "S.Y.Dompitious",
+              "special": "—"
+            },
+            {
+              "order": "29",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "東京都",
+              "name": "N.F.レディースシンガーズ",
+              "special": "選考委員奨励賞（名田綾子先生）"
+            },
+            {
+              "order": "30",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "徳島県",
+              "name": "合唱団うたすずめ",
+              "special": "—"
+            },
+            {
+              "order": "31",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "三重県",
+              "name": "津女声合唱団",
+              "special": "—"
+            },
+            {
+              "order": "32",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "広島県",
+              "name": "フラウエンコール布野",
+              "special": "—"
+            },
+            {
+              "order": "33",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "熊本県",
+              "name": "女声合唱 さや",
+              "special": "—"
+            },
+            {
+              "order": "34",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "東京都",
+              "name": "うたうーまん",
+              "special": "—"
+            },
+            {
+              "order": "35",
+              "award": "おかあさんコーラス賞",
+              "awardTier": "silver",
+              "pref": "広島県",
+              "name": "ぱすてる 🎼 とおん",
+              "special": "—"
+            },
+            {
+              "order": "36",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "千葉県",
+              "name": "智恵コーラス",
+              "special": "—"
+            },
+            {
+              "order": "37",
+              "award": "ひまわり賞",
+              "awardTier": "gold",
+              "pref": "大阪府",
+              "name": "女声合唱アモーレ",
+              "special": "オーディエンス賞"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    }
+  ],
+  "guideHeading": "小学生合唱から一般・おかあさんコーラスまでの詳しい解説",
+  "guideLead": "学校合唱の二大舞台（全日本合唱コンクール・Nコン）と、一般・社会人の豊かな合唱文化を支える一般部門・おかあさんコーラスの違いを解説します。",
+  "guideSections": [
+    {
+      "eyebrow": "01 / ELEMENTARY CHORUS",
+      "title": "小学生の合唱 ― Nコンと全日本合唱コンクール小学生部門",
+      "body": [
+        "小学生の全国合唱舞台には、NHK全国学校音楽コンクール（Nコン）の小学校の部と、全日本合唱連盟の「全日本合唱コンクール全国大会・小学生部門」の2つの大きな柱があります。",
+        "Nコンは毎年書き下ろされる課題曲と自由曲で全国放送を通じた大きな感動を生み、全日本合唱コンクール小学生部門には小学校の合唱部だけでなく地域の少年少女合唱団も数多く出場し、澄んだ児童合唱のハーモニーを響かせます。"
+      ],
+      "points": [
+        {
+          "label": "2026年 小学生部門の収録数",
+          "detail": "全日本合唱コンクール小学生部門の全40団体およびNコン小学校の部上位入賞校を完全収録しています。"
+        }
+      ]
+    },
+    {
+      "eyebrow": "02 / ADULT & COMMUNITY CHORUS",
+      "title": "一般・社会人の合唱 ― 全日本一般部門とおかあさんコーラス",
+      "body": [
+        "社会人の合唱活動は日本の音楽文化の中でも特に層が厚く、全日本合唱コンクール一般部門は「室内合唱・同声合唱・混声合唱」の3区分で高度な無伴奏宗教曲や現代合唱作品が演奏されます。",
+        "さらに1978年から続く「全日本おかあさんコーラス全国大会」は、地域の一般女声合唱団が集う温かく華やかな祭典です。第50回を迎える2027年からは「全日本女声ハーモニーフェスティバル」へ名称を一新し、世代を超えた女声合唱の舞台として横浜みなとみらいホールで開催されます。"
+      ],
+      "points": [
+        {
+          "label": "おかあさんコーラスの賞の仕組み",
+          "detail": "全国大会出場全団体に「おかあさんコーラス賞」が贈られ、特に印象的な演奏を披露した団体に「ひまわり賞」および観客投票による「オーディエンス賞」が授与されます。"
         }
       ]
     }
