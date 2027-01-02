@@ -70,7 +70,7 @@ def main() -> int:
             assert "ga-disable-G-KPGJ0R2KXR" in html_txt, f"Missing GA4 self-exclusion in {html_path}"
             assert "/tools/university-database/" not in html_txt, f"University DB link must stay separated from {html_path}"
 
-    assert published >= 6, "Expected all 6 published music record editions"
+    assert published >= 9, "Expected all 9 published music record editions"
 
     for rel in ["music/index.html", "music/records/index.html", "music/calendar/index.html", "music/events/index.html"]:
         p = ROOT / rel

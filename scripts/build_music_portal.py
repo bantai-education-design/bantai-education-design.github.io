@@ -138,7 +138,7 @@ def wrap_page(title: str, desc: str, url_path: str, current_nav: str, body_html:
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet"></noscript>
-  <link rel="stylesheet" href="/music/assets/music.css?v=20270102">
+  <link rel="stylesheet" href="/music/assets/music.css?v=20270102-v3">
 {GA4_SNIPPET}{ld_block}
 </head>
 <body style="--genre-accent:{esc(accent)}">
@@ -219,7 +219,7 @@ def render_portal_top(reg: dict, cal: dict, evs: dict, editions_map: dict) -> st
           <div>
             <p class="m-eyebrow">BAN.TAI MUSIC / ARCHIVE, CALENDAR &amp; EVENTS</p>
             <h1>音楽の公式記録を残し、<br>次の舞台と出会う。</h1>
-            <p class="m-lead">吹奏楽・合唱・マーチングバンド・カラーガード・管弦楽・クラシック・国際コンクールの一次公式記録アーカイブ、2027年のコンクール年間予定、全国の音楽祭・親子コンサート・講習会案内をひとつにまとめた独立型の音楽ポータルです。</p>
+            <p class="m-lead">吹奏楽・合唱・マーチングバンド・カラーガード・バトントワーリング・管弦楽・和太鼓とお囃子・箏曲・軽音楽・クラシック・国際コンクールの詳しい解説と一次公式記録、2027年コンクール日程・音楽イベント案内を収録した独立型の音楽ポータルです。</p>
             <p class="m-meta-note">最終照合日：{esc(reg['updatedAt'])} ／ すべての大会結果・日程は主催団体の一次公式発表に基づき整備しています。</p>
             <div class="m-hero-actions">
               <a class="m-btn" href="/music/records/">2026年 公式大会記録を見る →</a>
@@ -247,8 +247,8 @@ def render_portal_top(reg: dict, cal: dict, evs: dict, editions_map: dict) -> st
         <div class="m-grid-3">
           <article class="m-card m-card--accent" style="--card-accent:#e6c173">
             <span class="m-badge m-badge--gold">01 / OFFICIAL RECORDS</span>
-            <h3>音楽大会 公式記録アーカイブ</h3>
-            <p>全日本吹奏楽コンクール・全日本合唱コンクール・Nコン・マーチングバンド・カラーガード（カラーフラッグ等）全国大会の全出場団体・金銀銅賞・特別賞を高速検索できます。</p>
+            <h3>音楽大会 公式記録＆分野別ガイド</h3>
+            <p>吹奏楽・合唱・マーチング・カラーガード・バトントワーリング・和太鼓・お囃子・箏曲・軽音楽・クラシックまで、各分野の詳しい解説と見どころ、全国大会の一次公式記録を高速検索できます。</p>
             <div class="m-card-foot"><a class="m-link-pill" href="/music/records/">公式記録アーカイブへ →</a></div>
           </article>
           <article class="m-card m-card--accent" style="--card-accent:#6d4aff">
@@ -351,7 +351,7 @@ def render_portal_top(reg: dict, cal: dict, evs: dict, editions_map: dict) -> st
         "url": f"{SITE}/music/",
         "inLanguage": "ja",
     }, ensure_ascii=False, indent=2)
-    return wrap_page("音楽大会公式記録・コンクール予定・音楽イベント", "吹奏楽・合唱・マーチングバンド・カラーガード・管弦楽・クラシック・国際コンクールの一次公式記録アーカイブ、2027年コンクール日程、全国の音楽祭・演奏会・講習会をまとめた Ban.Tai MUSIC ポータル。", "/music/", "home", body, "#e6c173", ld)
+    return wrap_page("音楽大会公式記録・コンクール予定・音楽イベント", "吹奏楽・合唱・マーチング・カラーガード・バトントワーリング・和太鼓・お囃子・箏曲・軽音楽・クラシック・国際コンクールの詳しい解説と一次公式記録、2027年予定・イベントをまとめた Ban.Tai MUSIC ポータル。", "/music/", "home", body, "#e6c173", ld)
 
 
 def render_records_hub(reg: dict, editions_map: dict) -> str:
@@ -390,7 +390,7 @@ def render_records_hub(reg: dict, editions_map: dict) -> str:
           <div>
             <p class="m-eyebrow">OFFICIAL MUSIC RECORDS ARCHIVE</p>
             <h1>音楽大会 公式記録アーカイブ</h1>
-            <p class="m-lead">全日本吹奏楽連盟・全日本合唱連盟・日本マーチングバンド協会（JMBA）・NHK・毎日新聞社・各国際音楽コンクール主催団体の一次公式発表に基づき、大会結果・金銀銅賞・特別賞を年度別・ジャンル別に保存しています。</p>
+            <p class="m-lead">全日本吹奏楽連盟・全日本合唱連盟・日本マーチングバンド協会（JMBA）・日本バトン協会・日本太鼓財団・全国高文連・全国高等学校軽音楽連盟・毎日新聞社・各国際音楽コンクール主催団体の一次公式発表に基づき、各分野の詳しい解説と大会結果を保存しています。</p>
             <p class="m-meta-note">最終更新日：{esc(reg['updatedAt'])} ／ すべての収録記録について自動件数照合（誤差0件）を実施しています。</p>
           </div>
           <div class="m-kpi-grid">
@@ -494,6 +494,39 @@ def render_edition_page(data: dict, url_path: str) -> str:
         for rl in data.get("relatedLinks", [])
     )
 
+    guide_html = ""
+    if data.get("guideSections"):
+        gcards = []
+        for sec in data["guideSections"]:
+            paras = "\n".join(f"            <p>{esc(p)}</p>" for p in sec.get("body", []))
+            pts_html = ""
+            if sec.get("points"):
+                lis = "\n".join(
+                    f"              <li><strong>{esc(pt['label'])}</strong>{esc(pt['detail'])}</li>"
+                    for pt in sec["points"]
+                )
+                pts_html = f'\n            <ul class="m-guide-points">\n{lis}\n            </ul>'
+            eyebrow = f'<p class="m-eyebrow" style="color:#4324c7;margin:0">{esc(sec["eyebrow"])}</p>\n            ' if sec.get("eyebrow") else ""
+            gcards.append(f"""          <article class="m-guide-card">
+            {eyebrow}<h3>{esc(sec['title'])}</h3>
+{paras}{pts_html}
+          </article>""")
+        guide_title = data.get("guideHeading") or f"{g['name']}の詳しい解説と見どころ"
+        guide_lead = data.get("guideLead") or "競技・演奏の成り立ち、編成・楽器や手具の特徴、審査や鑑賞の着眼点をまとめています。"
+        guide_html = f"""
+    <section class="m-section m-guide-section" aria-label="分野の詳しい解説">
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">DETAILED GUIDE &amp; APPRECIATION</p>
+          <h2>{esc(guide_title)}</h2>
+          <p>{esc(guide_lead)}</p>
+        </div>
+        <div class="m-guide-grid">
+{chr(10).join(gcards)}
+        </div>
+      </div>
+    </section>"""
+
     body = f"""    <section class="m-hero">
       <div class="wrap">
         <nav class="m-crumb" aria-label="現在位置">
@@ -515,7 +548,7 @@ def render_edition_page(data: dict, url_path: str) -> str:
           </div>
         </div>
       </div>
-    </section>
+    </section>{guide_html}
 
     <section class="m-section" data-music-records>
       <div class="wrap">
@@ -570,7 +603,10 @@ def render_calendar_page(cal: dict) -> str:
         ("wind-band", "吹奏楽"),
         ("chorus", "合唱"),
         ("marching-colorguard", "マーチング・カラーガード"),
+        ("baton-twirling", "バトントワーリング"),
         ("orchestra", "管弦楽・合奏"),
+        ("japanese-traditional", "和太鼓・お囃子・箏曲"),
+        ("light-music", "軽音楽"),
         ("classical", "クラシック個人"),
         ("international", "国際コンクール"),
     ]
@@ -624,7 +660,7 @@ def render_calendar_page(cal: dict) -> str:
           </div>
           <div class="m-kpi-grid">
             <div class="m-kpi"><strong>{len(cal['items'])}</strong><span>2027年 主要コンクール</span></div>
-            <div class="m-kpi"><strong>6</strong><span>対応音楽ジャンル</span></div>
+            <div class="m-kpi"><strong>9</strong><span>対応音楽ジャンル</span></div>
             <div class="m-kpi"><strong>.ics</strong><span>カレンダー登録対応</span></div>
             <div class="m-kpi"><strong>100%</strong><span>公式一次発表リンク付き</span></div>
           </div>
@@ -644,7 +680,7 @@ def render_calendar_page(cal: dict) -> str:
             {"".join(f'<button type="button" class="m-pill{" is-active" if k=="all" else ""}" data-sfilter-type="target" data-sfilter-value="{k}" aria-pressed="{"true" if k=="all" else "false"}">{v}</button>' for k,v in target_pills)}
           </div>
           <div class="m-search-row">
-            <input class="m-search-input" type="search" data-schedule-search placeholder="大会名・会場・課題曲テーマで検索（例：カラーガード、マーチング、高崎、名古屋、浜松、Nコン）" aria-label="コンクール予定を検索">
+            <input class="m-search-input" type="search" data-schedule-search placeholder="大会名・会場・分野で検索（例：バトン、和太鼓、箏曲、軽音楽、カラーガード、幕張、浜松）" aria-label="コンクール予定を検索">
             <button type="button" class="m-action-btn" data-sreset>条件を戻す</button>
           </div>
           <div class="m-status-bar">
