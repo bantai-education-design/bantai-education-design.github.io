@@ -18,6 +18,7 @@ EVENTS_PATH = DATA_DIR / "events-2027.json"
 PRESCHOOL_PATH = DATA_DIR / "preschool.json"
 GUIDE_PATH = DATA_DIR / "guide.json"
 PRACTICE_PATH = DATA_DIR / "practice.json"
+JSDF_PATH = DATA_DIR / "jsdf-bands.json"
 
 GA4_SNIPPET = """  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
@@ -70,6 +71,7 @@ def render_header(current: str) -> str:
         ("/music/general/", "一般・大人", "general"),
         ("/music/guide/", "楽器図鑑・楽典", "guide"),
         ("/music/practice/", "参加・練習", "practice"),
+        ("/music/jsdf/", "自衛隊音楽隊", "jsdf"),
         ("/music/calendar/", "予定", "calendar"),
         ("/music/events/", "イベント", "events"),
     ]
@@ -105,6 +107,7 @@ def render_footer() -> str:
           <a href="/music/general/">一般・社会人・シニア向け</a>
           <a href="/music/guide/">楽器図鑑＆やさしい楽典</a>
           <a href="/music/practice/">参加方法・練習会場・練習法</a>
+          <a href="/music/jsdf/">自衛隊（陸・海・空）音楽隊</a>
           <a href="/music/calendar/">コンクール予定</a>
           <a href="/music/events/">音楽イベント</a>
           <a href="/products/music-tools/">五線紙・音楽教材</a>
@@ -238,6 +241,7 @@ def render_portal_top(reg: dict, cal: dict, evs: dict, editions_map: dict) -> st
               <a class="m-btn m-btn-ghost" href="/music/general/">一般・大人・シニア</a>
               <a class="m-btn m-btn-ghost" href="/music/guide/">楽器図鑑・楽典</a>
               <a class="m-btn m-btn-ghost" href="/music/practice/">参加方法・練習会場</a>
+              <a class="m-btn m-btn-ghost" href="/music/jsdf/">陸海空 自衛隊音楽隊</a>
             </div>
           </div>
           <div class="m-kpi-grid" aria-label="収録状況">
@@ -303,12 +307,20 @@ def render_portal_top(reg: dict, cal: dict, evs: dict, editions_map: dict) -> st
             <div class="m-card-foot"><a class="m-btn" href="/music/general/">一般・大人・シニア向けページを見る →</a></div>
           </article>
         </div>
-        <article class="m-card m-card--accent" style="--card-accent:#10b981;margin-top:20px">
-          <span class="m-badge m-badge--live">実践ハウツー・現場の知恵</span>
-          <h3>音楽大会の参加方法・練習会場の工夫・分野別の実践練習ガイド</h3>
-          <p>個人コンクールや学校・市民楽団への参加手順、自宅の防音・制振、公民館・文化ホールピアノ開放・体育館マーチング・スタジオの賢い確保法、全分野に効く5ステップ練習法と本番前チェックリストを実践的にまとめました。</p>
-          <div class="m-card-foot"><a class="m-btn" href="/music/practice/">参加方法・練習会場・練習法ガイドを見る →</a></div>
-        </article>
+        <div class="m-grid-2" style="margin-top:20px">
+          <article class="m-card m-card--accent" style="--card-accent:#10b981">
+            <span class="m-badge m-badge--live">実践ハウツー・現場の知恵</span>
+            <h3>音楽大会の参加方法・練習会場の工夫・分野別の実践練習ガイド</h3>
+            <p>個人コンクールや学校・市民楽団への参加手順、自宅の防音・制振、公民館・文化ホールピアノ開放・体育館マーチング・スタジオの賢い確保法、全分野に効く5ステップ練習法と本番前チェックリストを実践的にまとめました。</p>
+            <div class="m-card-foot"><a class="m-btn" href="/music/practice/">参加方法・練習会場・練習法ガイドを見る →</a></div>
+          </article>
+          <article class="m-card m-card--accent" style="--card-accent:#38bdf8">
+            <span class="m-badge m-badge--gold">陸・海・空 自衛隊音楽隊 特集</span>
+            <h3>自衛隊（陸・海・空）音楽隊の演奏会ガイド＆2027年公演一覧</h3>
+            <p>陸上自衛隊中央音楽隊・海上自衛隊東京音楽隊・航空自衛隊航空中央音楽隊および全国の方面・地方音楽隊の2027年定期演奏会や自衛隊音楽まつり（日本武道館）、入場無料・事前抽選応募のコツを詳しく解説しています。</p>
+            <div class="m-card-foot"><a class="m-btn" href="/music/jsdf/">自衛隊（陸・海・空）音楽隊ページを見る →</a></div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -748,6 +760,7 @@ def render_calendar_page(cal: dict) -> str:
 def render_events_page(evs: dict) -> str:
     cat_pills = [
         ("all", "全カテゴリ"),
+        ("jsdf", "自衛隊音楽隊（陸・海・空）"),
         ("festival", "音楽祭・フェスティバル"),
         ("family", "親子・子ども向け演奏会"),
         ("school", "学校・学生演奏会"),
@@ -810,7 +823,7 @@ def render_events_page(evs: dict) -> str:
           <div class="m-kpi-grid">
             <div class="m-kpi"><strong>{len(evs['items'])}</strong><span>2027年 注目音楽イベント</span></div>
             <div class="m-kpi"><strong>200th</strong><span>ベートーヴェン没後200年</span></div>
-            <div class="m-kpi"><strong>4</strong><span>イベントカテゴリ</span></div>
+            <div class="m-kpi"><strong>5</strong><span>イベントカテゴリ</span></div>
             <div class="m-kpi"><strong>100%</strong><span>公式一次発表確認済み</span></div>
           </div>
         </div>
@@ -833,12 +846,15 @@ def render_events_page(evs: dict) -> str:
             {"".join(f'<button type="button" class="m-pill{" is-active" if k=="all" else ""}" data-sfilter-type="fee" data-sfilter-value="{k}" aria-pressed="{"true" if k=="all" else "false"}">{v}</button>' for k,v in fee_pills)}
           </div>
           <div class="m-search-row">
-            <input class="m-search-input" type="search" data-schedule-search placeholder="音楽祭名・地域・キーワードで検索（例：ベートーヴェン、サントリーホール、札幌、松本、子ども、講習会）" aria-label="音楽イベントを検索">
+            <input class="m-search-input" type="search" data-schedule-search placeholder="音楽祭名・自衛隊音楽隊・地域・キーワードで検索（例：自衛隊、陸上、海上、航空、ベートーヴェン、サントリーホール、札幌、松本）" aria-label="音楽イベントを検索">
             <button type="button" class="m-action-btn" data-sreset>条件を戻す</button>
           </div>
           <div class="m-status-bar">
             <span data-schedule-status role="status" aria-live="polite">表示中：{len(evs['items'])}件</span>
-            <a class="m-link-pill" href="/contact/">掲載希望の演奏会・講習会のご相談 →</a>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <a class="m-link-pill" href="/music/jsdf/">自衛隊（陸・海・空）音楽隊 特設ガイドへ →</a>
+              <a class="m-link-pill" href="/contact/">掲載希望の演奏会・講習会のご相談 →</a>
+            </div>
           </div>
         </div>
 
@@ -1456,6 +1472,189 @@ def render_practice_page(pr: dict) -> str:
     return wrap_page(pr["title"], pr["subtitle"], "/music/practice/", "practice", body, pr["accent"])
 
 
+def render_jsdf_page(jsdf: dict) -> str:
+    guide_cards = []
+    for sec in jsdf["guideSections"]:
+        paras = "\n".join(f"            <p>{esc(p)}</p>" for p in sec["body"])
+        lis = "\n".join(
+            f"              <li><strong>{esc(pt['label'])}</strong>{esc(pt['detail'])}</li>"
+            for pt in sec["points"]
+        )
+        guide_cards.append(f"""          <article class="m-guide-card">
+            <p class="m-eyebrow" style="color:#4324c7;margin:0">{esc(sec['eyebrow'])}</p>
+            <h3>{esc(sec['title'])}</h3>
+{paras}
+            <ul class="m-guide-points">
+{lis}
+            </ul>
+          </article>""")
+
+    branch_pills = [
+        ("all", "すべて（陸・海・空）"),
+        ("gsdf", "陸上自衛隊"),
+        ("msdf", "海上自衛隊"),
+        ("asdf", "航空自衛隊"),
+        ("joint", "陸・海・空 合同"),
+    ]
+    region_pills = [
+        ("all", "全国"),
+        ("hokkaido", "北海道・東北"),
+        ("kanto", "関東"),
+        ("chubu", "中部・北陸"),
+        ("kansai", "関西"),
+        ("kyushu", "中国・四国・九州・沖縄"),
+    ]
+    fee_pills = [
+        ("all", "すべて"),
+        ("free", "入場無料（事前申込・抽選等）"),
+        ("mixed", "有料・詳細は主催案内"),
+    ]
+
+    concert_cards = []
+    for it in jsdf["concerts"]:
+        gcal = gcal_url(it["name"], it["startDate"], it["endDate"], it["location"], it["officialUrl"])
+        concert_cards.append(f"""        <article class="m-schedule-card" style="--card-accent:{esc(it['accent'])}" data-schedule-item data-genre="{esc(it['branch'])}" data-targets="all" data-region="{esc(it['region'])}" data-fee="{esc(it['fee'])}" data-start="{esc(it['startDate'])}" data-end="{esc(it['endDate'])}">
+          <div class="m-date-box">
+            <span class="m-month">{esc(it['monthLabel'])}</span>
+            <span class="m-days">{esc(it['dateDisplay'])}</span>
+          </div>
+          <div class="m-sched-body">
+            <div class="m-sched-tags">
+              <span class="m-badge" data-live-status>開催予定</span>
+              <span class="m-badge m-badge--gold">{esc(it['branchLabel'])}</span>
+              <span class="m-badge m-badge--silver">{esc(it['targetLabel'])}</span>
+              <span class="m-badge m-badge--live">{esc(it['feeLabel'])}</span>
+            </div>
+            <h3>{esc(it['name'])}</h3>
+            <p class="m-sched-meta">会場：{esc(it['location'])} ／ 主催：{esc(it['organizer'])}</p>
+            <p class="m-sched-desc">{esc(it['summary'])}</p>
+            <p class="m-sched-meta" style="margin-top:6px;color:#334155">主な演目・出演：{esc(it['program'])}</p>
+          </div>
+          <div class="m-sched-actions">
+            <a class="m-cal-btn" href="{esc(it['officialUrl'])}" target="_blank" rel="noopener noreferrer">{esc(it['officialLabel'])} ↗</a>
+            <a class="m-cal-btn" href="{esc(gcal)}" target="_blank" rel="noopener noreferrer">Googleカレンダーに追加 ↗</a>
+            <button type="button" class="m-cal-btn" data-ics-download data-id="{esc(it['id'])}" data-title="{esc(it['name'])}" data-start="{esc(it['startDate'])}" data-end="{esc(it['endDate'])}" data-location="{esc(it['location'])}" data-url="{esc(it['officialUrl'])}">予定ファイル(.ics)保存</button>
+          </div>
+        </article>""")
+
+    dir_blocks = []
+    for br in jsdf["directory"]:
+        unit_cards = []
+        for u in br["units"]:
+            unit_cards.append(f"""          <article class="m-card m-card--accent" style="--card-accent:{esc(br['accent'])}">
+            <span class="m-badge m-badge--silver">{esc(u['base'])}</span>
+            <h3>{esc(u['name'])}</h3>
+            <p style="font-size:.82rem;color:#4324c7;font-weight:700;margin:0 0 6px">主な活動範囲：{esc(u['coverage'])}</p>
+            <p>{esc(u['detail'])}</p>
+            <div class="m-card-foot">
+              <a class="m-link-pill" href="{esc(u['url'])}" target="_blank" rel="noopener noreferrer">{esc(u['urlLabel'])} ↗</a>
+            </div>
+          </article>""")
+        dir_blocks.append(f"""        <div style="margin-bottom:28px">
+          <h3 style="margin:0 0 6px;font-size:1.15rem;color:#0b1024;border-left:4px solid {esc(br['accent'])};padding-left:10px">{esc(br['branchName'])}</h3>
+          <p style="margin:0 0 14px;color:#525c7a;font-size:.92rem">{esc(br['summary'])}</p>
+          <div class="m-grid-3">
+{chr(10).join(unit_cards)}
+          </div>
+        </div>""")
+
+    gsdf_cnt = sum(1 for c in jsdf["concerts"] if c["branch"] == "gsdf")
+    msdf_cnt = sum(1 for c in jsdf["concerts"] if c["branch"] == "msdf")
+    asdf_cnt = sum(1 for c in jsdf["concerts"] if c["branch"] == "asdf")
+
+    body = f"""    <section class="m-hero">
+      <div class="wrap">
+        <nav class="m-crumb" aria-label="現在位置">
+          <a href="/">Ban.Tai 公式HP</a><span aria-hidden="true">›</span><a href="/music/">Ban.Tai MUSIC</a><span aria-hidden="true">›</span><span aria-current="page">自衛隊（陸・海・空）音楽隊の演奏会</span>
+        </nav>
+        <div class="m-hero-grid">
+          <div>
+            <p class="m-eyebrow">{esc(jsdf['eyebrow'])}</p>
+            <h1>{esc(jsdf['title'])}</h1>
+            <p class="m-lead">{esc(jsdf['subtitle'])}</p>
+            <p class="m-meta-note">最終確認日：{esc(jsdf['updatedAt'])} ／ 陸・海・空 自衛隊および防衛省の公式情報に基づき整備しています。</p>
+            <div class="m-hero-actions">
+              <a class="m-btn" href="#jsdf-concerts-2027">2027年 公演スケジュールを見る（{len(jsdf['concerts'])}公演） →</a>
+              <a class="m-btn m-btn-ghost" href="#jsdf-overview">陸・海・空の特徴と応募のコツ</a>
+              <a class="m-btn m-btn-ghost" href="#jsdf-directory">全国音楽隊ディレクトリ</a>
+            </div>
+          </div>
+          <div class="m-kpi-grid">
+            <div class="m-kpi"><strong>陸・海・空</strong><span>3自衛隊すべての音楽隊を網羅</span></div>
+            <div class="m-kpi"><strong>{len(jsdf['concerts'])}</strong><span>2027年 主要公演（陸{gsdf_cnt}・海{msdf_cnt}・空{asdf_cnt}＋合同）</span></div>
+            <div class="m-kpi"><strong>無料中心</strong><span>事前応募・抽選制の公演多数</span></div>
+            <div class="m-kpi"><strong>.ics</strong><span>カレンダー登録＆公式リンク</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section m-guide-section" id="jsdf-overview">
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">GUIDE TO JSDF BANDS</p>
+          <h2>陸上・海上・航空 自衛隊音楽隊の特徴と演奏会応募ガイド</h2>
+          <p>3自衛隊それぞれの編成・音色の魅力から、日本武道館「自衛隊音楽まつり」や無料抽選公演の応募のコツまで詳しく解説します。</p>
+        </div>
+        <div class="m-guide-grid">
+{chr(10).join(guide_cards)}
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section" id="jsdf-concerts-2027" data-music-schedule>
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">2027 CONCERT SCHEDULE</p>
+          <h2>2027年 陸・海・空 自衛隊音楽隊 演奏会一覧（全{len(jsdf['concerts'])}公演）</h2>
+          <p>所属（陸上・海上・航空・合同）、地域、キーワードで絞り込み、そのままGoogleカレンダーや .ics へ予定を保存できます。</p>
+        </div>
+        <div class="m-toolbar">
+          <div class="m-filter-row">
+            <span class="m-filter-label">所属</span>
+            {"".join(f'<button type="button" class="m-pill{" is-active" if k=="all" else ""}" data-sfilter-type="genre" data-sfilter-value="{k}" aria-pressed="{"true" if k=="all" else "false"}">{v}</button>' for k,v in branch_pills)}
+          </div>
+          <div class="m-filter-row">
+            <span class="m-filter-label">地域</span>
+            {"".join(f'<button type="button" class="m-pill{" is-active" if k=="all" else ""}" data-sfilter-type="region" data-sfilter-value="{k}" aria-pressed="{"true" if k=="all" else "false"}">{v}</button>' for k,v in region_pills)}
+          </div>
+          <div class="m-filter-row">
+            <span class="m-filter-label">料金</span>
+            {"".join(f'<button type="button" class="m-pill{" is-active" if k=="all" else ""}" data-sfilter-type="fee" data-sfilter-value="{k}" aria-pressed="{"true" if k=="all" else "false"}">{v}</button>' for k,v in fee_pills)}
+          </div>
+          <div class="m-search-row">
+            <input class="m-search-input" type="search" data-schedule-search placeholder="音楽隊名・会場・曲名・地域で検索（例：中央音楽隊、東京音楽隊、航空中央、武道館、舞鶴、札幌、八戸、那覇）" aria-label="自衛隊音楽隊の演奏会を検索">
+            <button type="button" class="m-action-btn" data-sreset>条件を戻す</button>
+          </div>
+          <div class="m-status-bar">
+            <span data-schedule-status role="status" aria-live="polite">表示中：{len(jsdf['concerts'])}件（全{len(jsdf['concerts'])}件）</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <a class="m-link-pill" href="/music/events/">2027年 音楽イベント一覧へ →</a>
+              <a class="m-link-pill" href="/music/records/wind-band/2026/">吹奏楽 公式記録 2026 →</a>
+            </div>
+          </div>
+        </div>
+        <div class="m-schedule-list">
+{chr(10).join(concert_cards)}
+        </div>
+        <div class="m-notice" style="margin-top:24px">{esc(jsdf['note'])}</div>
+      </div>
+    </section>
+
+    <section class="m-section m-section-white" id="jsdf-directory">
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">NATIONWIDE BAND DIRECTORY</p>
+          <h2>全国の陸・海・空 自衛隊音楽隊 拠点と公式案内</h2>
+          <p>お住まいの地域を担当する音楽隊の公式サイトから、最新の定期演奏会・ふれあいコンサート募集案内を確認できます。</p>
+        </div>
+{chr(10).join(dir_blocks)}
+      </div>
+    </section>"""
+
+    return wrap_page(jsdf["title"], jsdf["subtitle"], "/music/jsdf/", "jsdf", body, jsdf["accent"])
+
+
 def write_or_check(path: Path, content: str, check: bool) -> bool:
     if check:
         if not path.is_file():
@@ -1483,6 +1682,7 @@ def main() -> int:
     pre = json.loads(PRESCHOOL_PATH.read_text(encoding="utf-8"))
     gd = json.loads(GUIDE_PATH.read_text(encoding="utf-8"))
     pr = json.loads(PRACTICE_PATH.read_text(encoding="utf-8"))
+    jsdf = json.loads(JSDF_PATH.read_text(encoding="utf-8"))
 
     editions_map: dict[str, dict] = {}
     ok = True
@@ -1503,6 +1703,7 @@ def main() -> int:
     ok &= write_or_check(ROOT / "music" / "general" / "index.html", render_audience_page("general", reg, cal, evs), args.check)
     ok &= write_or_check(ROOT / "music" / "guide" / "index.html", render_guide_page(gd), args.check)
     ok &= write_or_check(ROOT / "music" / "practice" / "index.html", render_practice_page(pr), args.check)
+    ok &= write_or_check(ROOT / "music" / "jsdf" / "index.html", render_jsdf_page(jsdf), args.check)
     ok &= write_or_check(ROOT / "music" / "calendar" / "index.html", render_calendar_page(cal), args.check)
     ok &= write_or_check(ROOT / "music" / "events" / "index.html", render_events_page(evs), args.check)
     return 0 if ok else 1
