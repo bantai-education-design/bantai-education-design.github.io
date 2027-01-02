@@ -1,0 +1,3515 @@
+{
+  "schemaVersion": "1.0",
+  "sport": {
+    "id": "sumo",
+    "name": "大相撲",
+    "nameEn": "GRAND SUMO",
+    "accent": "#ff927a",
+    "guideUrl": "/sports/sumo/",
+    "book": {
+      "title": "大相撲大全",
+      "series": "Ban.Tai SPORTS SERIES 02",
+      "detailUrl": "/books/#sumo-sample",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HX1QZFCH",
+      "bonusUrl": "/sports/reader-resources/#sumo",
+      "cover": "/assets/images/books/sports-preview/vol-02.webp",
+      "description": "押し出しと突き出しの見分け方、決まり手82手と非技5種類、番付の読み方から歴代横綱の名勝負までを解説。本場所の公式記録と合わせて読むと、番付推移や三賞争いの見どころが深まります。"
+    }
+  },
+  "year": 2026,
+  "title": "大相撲 2026年（令和8年）本場所公式記録（全6場所）",
+  "subtitle": "2026年（令和8年）の一月・三月・五月・七月・九月・十一月の全6場所について、幕内全力士の番付・勝敗・幕内最高優勝・三賞・十両優勝を収録。",
+  "verifiedAt": "2027-01-02",
+  "sourceSummary": "公益財団法人日本相撲協会 公式星取・番付記録（Sumo Reference 照合済み）",
+  "verificationLabel": "全6場所 幕内15日間（勝＋敗＋休＝15）検算誤差：0件",
+  "searchPlaceholder": "四股名（漢字・よみ）・部屋・出身・番付・賞で検索（例：大の里、安青錦、霧島、若隆景、二所ノ関、殊勲賞）",
+  "enableJpnFilter": false,
+  "entriesKpiLabel": "幕内力士・優勝・三賞の記録",
+  "disciplineFilterLabel": "場所",
+  "guideHint": "各場所の幕内優勝・上位成績は常時表示し、幕内全力士の番付・勝敗・三賞・十両優勝を下の表で閲覧できます。",
+  "detailNote": "幕内全力士について「勝＋敗＋休＝15日間」の自動検算を行い、誤差0件を確認しています。各場所の優勝・三賞・十両優勝は専用区分からも一覧できます。",
+  "defaultOpenEventIds": [
+    "sumo-2026-11",
+    "sumo-2026-01"
+  ],
+  "featuredLinks": [
+    {
+      "badge": "令和8年 幕内最高優勝一覧",
+      "title": "2026年 全6場所の幕内最高優勝力士",
+      "description": "一月場所：安青錦（12勝3敗） ／ 三月場所：霧島（12勝3敗） ／ 五月場所：若隆景（12勝3敗） ／ 七月場所：安青錦（12勝3敗） ／ 九月場所：大の里（12勝3敗） ／ 十一月場所：大の里（13勝2敗）",
+      "url": "#sumo-2026-01",
+      "cta": "初場所から順に見る ↓"
+    },
+    {
+      "badge": "観戦ガイド・決まり手辞典",
+      "title": "大相撲 観戦ガイド（決まり手ラボ・番付の見方・観戦ログ）",
+      "description": "押し相撲と四つ相撲の違いや観戦メモの記録ツールを用意しています。公式記録と合わせてご活用ください。",
+      "url": "/sports/sumo/",
+      "cta": "大相撲観戦ガイドへ →"
+    }
+  ],
+  "coverageNote": "2026年（令和8年）に開催された大相撲本場所全6場所（一月・三月・五月・七月・九月・十一月）の幕内全力士成績、幕内最高優勝、三賞（殊勲賞・敢闘賞・技能賞）、十両優勝を収録しています。幕内全力士について「勝＋敗＋休＝15日間」を自動検算しています（途中引退・番付外等は注記）。幕下以下の全番付・取組詳細は日本相撲協会公式サイトをご参照ください。",
+  "stats": {
+    "events": 6,
+    "divisions": 12,
+    "entries": 283,
+    "arithmeticMismatches": 0
+  },
+  "groups": [
+    {
+      "id": "tokyo",
+      "label": "東京場所（両国国技館・3場所）"
+    },
+    {
+      "id": "local",
+      "label": "地方場所（大阪・名古屋・福岡・3場所）"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "all",
+      "label": "全6場所"
+    },
+    {
+      "id": "b-202601",
+      "label": "一月場所"
+    },
+    {
+      "id": "b-202603",
+      "label": "三月場所"
+    },
+    {
+      "id": "b-202605",
+      "label": "五月場所"
+    },
+    {
+      "id": "b-202607",
+      "label": "七月場所"
+    },
+    {
+      "id": "b-202609",
+      "label": "九月場所"
+    },
+    {
+      "id": "b-202611",
+      "label": "十一月場所"
+    }
+  ],
+  "events": [
+    {
+      "id": "sumo-2026-01",
+      "group": "tokyo",
+      "groupLabel": "東京場所（両国国技館）",
+      "name": "大相撲 令和8年一月場所（初場所）",
+      "shortName": "一月場所（初場所）",
+      "officialName": "令和8年一月場所（初場所）",
+      "startDate": "2026-01-11",
+      "endDate": "2026-01-25",
+      "dateDisplay": "2026年1月11日〜25日",
+      "location": "東京都墨田区",
+      "venue": "両国国技館",
+      "organizer": "公益財団法人日本相撲協会",
+      "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+      "sourceLabel": "日本相撲協会 公式星取表",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "makuuchi",
+          "label": "幕内 全力士成績（全42名）",
+          "discipline": "b-202601",
+          "showInPodium": true,
+          "officialTitle": "令和8年一月場所（初場所） 幕内星取・番付",
+          "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "banzuke",
+              "label": "番付",
+              "align": "left"
+            },
+            {
+              "key": "name",
+              "label": "四股名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "部屋",
+              "align": "left"
+            },
+            {
+              "key": "origin",
+              "label": "出身",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "成績",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "優勝・三賞・金星",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "banzuke": "西大関",
+              "name": "安青錦",
+              "nameOriginal": "あおにしき",
+              "affiliation": "安治川",
+              "origin": "ウクライナ",
+              "total": "12勝3敗",
+              "note": "幕内最高優勝"
+            },
+            {
+              "rank": "2",
+              "banzuke": "西前頭4",
+              "name": "熱海富士",
+              "nameOriginal": "あたみふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "静岡県",
+              "total": "12勝3敗",
+              "note": "優勝同点（決定戦進出）・敢闘賞"
+            },
+            {
+              "rank": "3",
+              "banzuke": "東関脇",
+              "name": "霧島",
+              "nameOriginal": "きりしま",
+              "affiliation": "音羽山",
+              "origin": "モンゴル",
+              "total": "11勝4敗",
+              "note": "敢闘賞"
+            },
+            {
+              "rank": "4",
+              "banzuke": "東横綱",
+              "name": "豊昇龍",
+              "nameOriginal": "ほうしょうりゅう",
+              "affiliation": "立浪",
+              "origin": "モンゴル",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "banzuke": "西横綱",
+              "name": "大の里",
+              "nameOriginal": "おおのさと",
+              "affiliation": "二所ノ関",
+              "origin": "石川県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "banzuke": "西前頭7",
+              "name": "藤ノ川",
+              "nameOriginal": "ふじのかわ",
+              "affiliation": "伊勢ノ海",
+              "origin": "京都府",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "banzuke": "西前頭12",
+              "name": "阿炎",
+              "nameOriginal": "あび",
+              "affiliation": "錣山",
+              "origin": "埼玉県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "banzuke": "西前頭16",
+              "name": "欧勝海",
+              "nameOriginal": "おうしょううみ",
+              "affiliation": "鳴戸",
+              "origin": "石川県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "9",
+              "banzuke": "西前頭2",
+              "name": "若隆景",
+              "nameOriginal": "わかたかかげ",
+              "affiliation": "荒汐",
+              "origin": "福島県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "banzuke": "西前頭5",
+              "name": "美ノ海",
+              "nameOriginal": "ちゅらのうみ",
+              "affiliation": "木瀬",
+              "origin": "沖縄県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "banzuke": "東前頭6",
+              "name": "平戸海",
+              "nameOriginal": "ひらどうみ",
+              "affiliation": "境川",
+              "origin": "長崎県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "banzuke": "西前頭10",
+              "name": "琴勝峰",
+              "nameOriginal": "ことしょうほう",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "banzuke": "東前頭14",
+              "name": "獅司",
+              "nameOriginal": "しし",
+              "affiliation": "雷",
+              "origin": "ウクライナ",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "banzuke": "西前頭15",
+              "name": "朝紅龍",
+              "nameOriginal": "あさこうりゅう",
+              "affiliation": "高砂",
+              "origin": "大阪府",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "15",
+              "banzuke": "東前頭16",
+              "name": "朝乃山",
+              "nameOriginal": "あさのやま",
+              "affiliation": "高砂",
+              "origin": "富山県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "16",
+              "banzuke": "東大関",
+              "name": "琴櫻",
+              "nameOriginal": "ことざくら",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "17",
+              "banzuke": "西関脇",
+              "name": "高安",
+              "nameOriginal": "たかやす",
+              "affiliation": "田子ノ浦",
+              "origin": "茨城県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "18",
+              "banzuke": "西小結",
+              "name": "若元春",
+              "nameOriginal": "わかもとはる",
+              "affiliation": "荒汐",
+              "origin": "福島県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "19",
+              "banzuke": "西前頭1",
+              "name": "義ノ富士",
+              "nameOriginal": "よしのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "熊本県",
+              "total": "8勝7敗",
+              "note": "殊勲賞"
+            },
+            {
+              "rank": "20",
+              "banzuke": "東前頭10",
+              "name": "時疾風",
+              "nameOriginal": "ときはやて",
+              "affiliation": "時津風",
+              "origin": "宮城県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "21",
+              "banzuke": "東前頭17",
+              "name": "朝白龍",
+              "nameOriginal": "あさはくりゅう",
+              "affiliation": "高砂",
+              "origin": "モンゴル",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "22",
+              "banzuke": "東前頭4",
+              "name": "大栄翔",
+              "nameOriginal": "だいえいしょう",
+              "affiliation": "追手風",
+              "origin": "埼玉県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "23",
+              "banzuke": "西前頭6",
+              "name": "阿武剋",
+              "nameOriginal": "おうのかつ",
+              "affiliation": "阿武松",
+              "origin": "モンゴル",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "24",
+              "banzuke": "東前頭7",
+              "name": "欧勝馬",
+              "nameOriginal": "おうしょうま",
+              "affiliation": "鳴戸",
+              "origin": "モンゴル",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "25",
+              "banzuke": "東前頭8",
+              "name": "正代",
+              "nameOriginal": "しょうだい",
+              "affiliation": "時津風",
+              "origin": "熊本県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "26",
+              "banzuke": "東前頭9",
+              "name": "豪ノ山",
+              "nameOriginal": "ごうのやま",
+              "affiliation": "武隈",
+              "origin": "大阪府",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "27",
+              "banzuke": "西前頭9",
+              "name": "狼雅",
+              "nameOriginal": "ろうが",
+              "affiliation": "二子山",
+              "origin": "ロシア",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "28",
+              "banzuke": "東前頭13",
+              "name": "翔猿",
+              "nameOriginal": "とびざる",
+              "affiliation": "追手風",
+              "origin": "東京都",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "29",
+              "banzuke": "西前頭14",
+              "name": "御嶽海",
+              "nameOriginal": "みたけうみ",
+              "affiliation": "出羽海",
+              "origin": "長野県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "30",
+              "banzuke": "西前頭11",
+              "name": "錦富士",
+              "nameOriginal": "にしきふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "青森県",
+              "total": "6勝6敗3休",
+              "note": "—"
+            },
+            {
+              "rank": "31",
+              "banzuke": "東前頭11",
+              "name": "千代翔馬",
+              "nameOriginal": "ちよしょうま",
+              "affiliation": "九重",
+              "origin": "モンゴル",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "32",
+              "banzuke": "東前頭12",
+              "name": "翠富士",
+              "nameOriginal": "みどりふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "静岡県",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "33",
+              "banzuke": "東前頭15",
+              "name": "竜電",
+              "nameOriginal": "りゅうでん",
+              "affiliation": "高田川",
+              "origin": "山梨県",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "34",
+              "banzuke": "西前頭3",
+              "name": "伯乃富士",
+              "nameOriginal": "はくのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "鳥取県",
+              "total": "5勝8敗2休",
+              "note": "—"
+            },
+            {
+              "rank": "35",
+              "banzuke": "東前頭3",
+              "name": "隆の勝",
+              "nameOriginal": "たかのしょう",
+              "affiliation": "常盤山",
+              "origin": "千葉県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "36",
+              "banzuke": "東前頭5",
+              "name": "玉鷲",
+              "nameOriginal": "たまわし",
+              "affiliation": "片男波",
+              "origin": "モンゴル",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "37",
+              "banzuke": "東小結",
+              "name": "王鵬",
+              "nameOriginal": "おうほう",
+              "affiliation": "大嶽",
+              "origin": "東京都",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "38",
+              "banzuke": "東前頭1",
+              "name": "一山本",
+              "nameOriginal": "いちやまもと",
+              "affiliation": "放駒",
+              "origin": "北海道",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "39",
+              "banzuke": "東前頭2",
+              "name": "宇良",
+              "nameOriginal": "うら",
+              "affiliation": "木瀬",
+              "origin": "大阪府",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "40",
+              "banzuke": "西前頭8",
+              "name": "金峰山",
+              "nameOriginal": "きんぼうざん",
+              "affiliation": "木瀬",
+              "origin": "カザフスタン",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "41",
+              "banzuke": "西前頭13",
+              "name": "友風",
+              "nameOriginal": "ともかぜ",
+              "affiliation": "中村",
+              "origin": "神奈川県",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "42",
+              "banzuke": "西前頭17",
+              "name": "羽出山",
+              "nameOriginal": "はつやま",
+              "affiliation": "玉ノ井",
+              "origin": "東京都",
+              "total": "2勝13敗",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 42,
+            "sumVerified": 42,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "awards",
+          "label": "幕内優勝・三賞・十両優勝",
+          "discipline": "b-202601",
+          "showInPodium": false,
+          "officialTitle": "令和8年一月場所（初場所） 優勝・三賞",
+          "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "賞・区分",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "四股名",
+              "align": "left"
+            },
+            {
+              "key": "banzuke",
+              "label": "番付",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "部屋",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "成績",
+              "align": "right",
+              "primary": true
+            }
+          ],
+          "rows": [
+            {
+              "rank": "幕内優勝",
+              "name": "安青錦",
+              "banzuke": "西大関",
+              "affiliation": "安治川",
+              "total": "12勝3敗"
+            },
+            {
+              "rank": "殊勲賞",
+              "name": "義ノ富士",
+              "banzuke": "西前頭1",
+              "affiliation": "伊勢ヶ濱",
+              "total": "8勝7敗"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "霧島",
+              "banzuke": "東関脇",
+              "affiliation": "音羽山",
+              "total": "11勝4敗"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "熱海富士",
+              "banzuke": "西前頭4",
+              "affiliation": "伊勢ヶ濱",
+              "total": "12勝3敗"
+            },
+            {
+              "rank": "技能賞",
+              "name": "該当者なし",
+              "banzuke": "—",
+              "affiliation": "—",
+              "total": "—"
+            },
+            {
+              "rank": "十両優勝",
+              "name": "若ノ勝",
+              "banzuke": "東十11",
+              "affiliation": "常盤山",
+              "total": "12勝3敗"
+            }
+          ],
+          "checks": {
+            "totalRows": 6,
+            "sumVerified": 6,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sumo-2026-03",
+      "group": "local",
+      "groupLabel": "地方場所（大阪・名古屋・福岡）",
+      "name": "大相撲 令和8年三月場所（春場所）",
+      "shortName": "三月場所（春場所）",
+      "officialName": "令和8年三月場所（春場所）",
+      "startDate": "2026-03-08",
+      "endDate": "2026-03-22",
+      "dateDisplay": "2026年3月8日〜22日",
+      "location": "大阪府大阪市",
+      "venue": "エディオンアリーナ大阪",
+      "organizer": "公益財団法人日本相撲協会",
+      "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+      "sourceLabel": "日本相撲協会 公式星取表",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "makuuchi",
+          "label": "幕内 全力士成績（全42名）",
+          "discipline": "b-202603",
+          "showInPodium": true,
+          "officialTitle": "令和8年三月場所（春場所） 幕内星取・番付",
+          "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "banzuke",
+              "label": "番付",
+              "align": "left"
+            },
+            {
+              "key": "name",
+              "label": "四股名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "部屋",
+              "align": "left"
+            },
+            {
+              "key": "origin",
+              "label": "出身",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "成績",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "優勝・三賞・金星",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "banzuke": "東関脇",
+              "name": "霧島",
+              "nameOriginal": "きりしま",
+              "affiliation": "音羽山",
+              "origin": "モンゴル",
+              "total": "12勝3敗",
+              "note": "幕内最高優勝・殊勲賞"
+            },
+            {
+              "rank": "2",
+              "banzuke": "東横綱",
+              "name": "豊昇龍",
+              "nameOriginal": "ほうしょうりゅう",
+              "affiliation": "立浪",
+              "origin": "モンゴル",
+              "total": "11勝4敗",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "banzuke": "西前頭5",
+              "name": "琴勝峰",
+              "nameOriginal": "ことしょうほう",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "11勝4敗",
+              "note": "敢闘賞"
+            },
+            {
+              "rank": "4",
+              "banzuke": "西大関",
+              "name": "琴櫻",
+              "nameOriginal": "ことざくら",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "banzuke": "東前頭10",
+              "name": "豪ノ山",
+              "nameOriginal": "ごうのやま",
+              "affiliation": "武隈",
+              "origin": "大阪府",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "banzuke": "西前頭13",
+              "name": "藤青雲",
+              "nameOriginal": "ふじせいうん",
+              "affiliation": "藤島",
+              "origin": "熊本県",
+              "total": "10勝5敗",
+              "note": "敢闘賞"
+            },
+            {
+              "rank": "7",
+              "banzuke": "東前頭14",
+              "name": "千代翔馬",
+              "nameOriginal": "ちよしょうま",
+              "affiliation": "九重",
+              "origin": "モンゴル",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "banzuke": "東前頭16",
+              "name": "朝白龍",
+              "nameOriginal": "あさはくりゅう",
+              "affiliation": "高砂",
+              "origin": "モンゴル",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "9",
+              "banzuke": "西小結",
+              "name": "熱海富士",
+              "nameOriginal": "あたみふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "静岡県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "banzuke": "西前頭4",
+              "name": "隆の勝",
+              "nameOriginal": "たかのしょう",
+              "affiliation": "湊川",
+              "origin": "千葉県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "banzuke": "東前頭6",
+              "name": "一山本",
+              "nameOriginal": "いちやまもと",
+              "affiliation": "放駒",
+              "origin": "北海道",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "banzuke": "東前頭12",
+              "name": "朝紅龍",
+              "nameOriginal": "あさこうりゅう",
+              "affiliation": "高砂",
+              "origin": "大阪府",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "banzuke": "西前頭14",
+              "name": "錦富士",
+              "nameOriginal": "にしきふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "青森県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "banzuke": "西前頭16",
+              "name": "金峰山",
+              "nameOriginal": "きんぼうざん",
+              "affiliation": "木瀬",
+              "origin": "カザフスタン",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "15",
+              "banzuke": "西前頭17",
+              "name": "琴栄峰",
+              "nameOriginal": "ことえいほう",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "16",
+              "banzuke": "東前頭1",
+              "name": "若隆景",
+              "nameOriginal": "わかたかかげ",
+              "affiliation": "荒汐",
+              "origin": "福島県",
+              "total": "8勝6敗1休",
+              "note": "—"
+            },
+            {
+              "rank": "17",
+              "banzuke": "東前頭2",
+              "name": "藤ノ川",
+              "nameOriginal": "ふじのかわ",
+              "affiliation": "伊勢ノ海",
+              "origin": "京都府",
+              "total": "8勝7敗",
+              "note": "技能賞"
+            },
+            {
+              "rank": "18",
+              "banzuke": "西前頭8",
+              "name": "正代",
+              "nameOriginal": "しょうだい",
+              "affiliation": "時津風",
+              "origin": "熊本県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "19",
+              "banzuke": "西前頭12",
+              "name": "朝乃山",
+              "nameOriginal": "あさのやま",
+              "affiliation": "高砂",
+              "origin": "富山県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "20",
+              "banzuke": "西前頭15",
+              "name": "御嶽海",
+              "nameOriginal": "みたけうみ",
+              "affiliation": "出羽海",
+              "origin": "長野県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "21",
+              "banzuke": "東大関",
+              "name": "安青錦",
+              "nameOriginal": "あおにしき",
+              "affiliation": "安治川",
+              "origin": "ウクライナ",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "22",
+              "banzuke": "西関脇",
+              "name": "高安",
+              "nameOriginal": "たかやす",
+              "affiliation": "田子ノ浦",
+              "origin": "茨城県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "23",
+              "banzuke": "西前頭1",
+              "name": "義ノ富士",
+              "nameOriginal": "よしのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "熊本県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "24",
+              "banzuke": "東前頭3",
+              "name": "平戸海",
+              "nameOriginal": "ひらどうみ",
+              "affiliation": "境川",
+              "origin": "長崎県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "25",
+              "banzuke": "西前頭3",
+              "name": "王鵬",
+              "nameOriginal": "おうほう",
+              "affiliation": "大嶽",
+              "origin": "東京都",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "26",
+              "banzuke": "東前頭4",
+              "name": "大栄翔",
+              "nameOriginal": "だいえいしょう",
+              "affiliation": "追手風",
+              "origin": "埼玉県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "27",
+              "banzuke": "東前頭17",
+              "name": "藤凌駕",
+              "nameOriginal": "ふじりょうが",
+              "affiliation": "藤島",
+              "origin": "愛知県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "28",
+              "banzuke": "東前頭7",
+              "name": "欧勝馬",
+              "nameOriginal": "おうしょうま",
+              "affiliation": "鳴戸",
+              "origin": "モンゴル",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "29",
+              "banzuke": "東前頭11",
+              "name": "獅司",
+              "nameOriginal": "しし",
+              "affiliation": "雷",
+              "origin": "ウクライナ",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "30",
+              "banzuke": "東前頭13",
+              "name": "翔猿",
+              "nameOriginal": "とびざる",
+              "affiliation": "追手風",
+              "origin": "東京都",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "31",
+              "banzuke": "西前頭7",
+              "name": "伯乃富士",
+              "nameOriginal": "はくのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "鳥取県",
+              "total": "5勝6敗4休",
+              "note": "—"
+            },
+            {
+              "rank": "32",
+              "banzuke": "東前頭8",
+              "name": "宇良",
+              "nameOriginal": "うら",
+              "affiliation": "木瀬",
+              "origin": "大阪府",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "33",
+              "banzuke": "東前頭9",
+              "name": "時疾風",
+              "nameOriginal": "ときはやて",
+              "affiliation": "時津風",
+              "origin": "宮城県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "34",
+              "banzuke": "西前頭9",
+              "name": "玉鷲",
+              "nameOriginal": "たまわし",
+              "affiliation": "片男波",
+              "origin": "モンゴル",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "35",
+              "banzuke": "西前頭10",
+              "name": "狼雅",
+              "nameOriginal": "ろうが",
+              "affiliation": "二子山",
+              "origin": "ロシア",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "36",
+              "banzuke": "西前頭11",
+              "name": "欧勝海",
+              "nameOriginal": "おうしょううみ",
+              "affiliation": "鳴戸",
+              "origin": "石川県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "37",
+              "banzuke": "東前頭5",
+              "name": "阿炎",
+              "nameOriginal": "あび",
+              "affiliation": "錣山",
+              "origin": "埼玉県",
+              "total": "4勝6敗5休",
+              "note": "—"
+            },
+            {
+              "rank": "38",
+              "banzuke": "西前頭2",
+              "name": "美ノ海",
+              "nameOriginal": "ちゅらのうみ",
+              "affiliation": "木瀬",
+              "origin": "沖縄県",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "39",
+              "banzuke": "東小結",
+              "name": "若元春",
+              "nameOriginal": "わかもとはる",
+              "affiliation": "荒汐",
+              "origin": "福島県",
+              "total": "3勝12敗",
+              "note": "—"
+            },
+            {
+              "rank": "40",
+              "banzuke": "西前頭6",
+              "name": "阿武剋",
+              "nameOriginal": "おうのかつ",
+              "affiliation": "阿武松",
+              "origin": "モンゴル",
+              "total": "1勝6敗8休",
+              "note": "—"
+            },
+            {
+              "rank": "41",
+              "banzuke": "東前頭15",
+              "name": "翠富士",
+              "nameOriginal": "みどりふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "静岡県",
+              "total": "0勝0敗15休",
+              "note": "—"
+            },
+            {
+              "rank": "42",
+              "banzuke": "西横綱",
+              "name": "大の里",
+              "nameOriginal": "おおのさと",
+              "affiliation": "二所ノ関",
+              "origin": "石川県",
+              "total": "0勝4敗11休",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 42,
+            "sumVerified": 42,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "awards",
+          "label": "幕内優勝・三賞・十両優勝",
+          "discipline": "b-202603",
+          "showInPodium": false,
+          "officialTitle": "令和8年三月場所（春場所） 優勝・三賞",
+          "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "賞・区分",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "四股名",
+              "align": "left"
+            },
+            {
+              "key": "banzuke",
+              "label": "番付",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "部屋",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "成績",
+              "align": "right",
+              "primary": true
+            }
+          ],
+          "rows": [
+            {
+              "rank": "幕内優勝",
+              "name": "霧島",
+              "banzuke": "東関脇",
+              "affiliation": "音羽山",
+              "total": "12勝3敗"
+            },
+            {
+              "rank": "殊勲賞",
+              "name": "霧島",
+              "banzuke": "東関脇",
+              "affiliation": "音羽山",
+              "total": "12勝3敗"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "琴勝峰",
+              "banzuke": "西前頭5",
+              "affiliation": "佐渡ヶ嶽",
+              "total": "11勝4敗"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "藤青雲",
+              "banzuke": "西前頭13",
+              "affiliation": "藤島",
+              "total": "10勝5敗"
+            },
+            {
+              "rank": "技能賞",
+              "name": "藤ノ川",
+              "banzuke": "東前頭2",
+              "affiliation": "伊勢ノ海",
+              "total": "8勝7敗"
+            },
+            {
+              "rank": "十両優勝",
+              "name": "出羽ノ龍",
+              "banzuke": "東十10",
+              "affiliation": "出羽海",
+              "total": "11勝4敗"
+            }
+          ],
+          "checks": {
+            "totalRows": 6,
+            "sumVerified": 6,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sumo-2026-05",
+      "group": "tokyo",
+      "groupLabel": "東京場所（両国国技館）",
+      "name": "大相撲 令和8年五月場所（夏場所）",
+      "shortName": "五月場所（夏場所）",
+      "officialName": "令和8年五月場所（夏場所）",
+      "startDate": "2026-05-10",
+      "endDate": "2026-05-24",
+      "dateDisplay": "2026年5月10日〜24日",
+      "location": "東京都墨田区",
+      "venue": "両国国技館",
+      "organizer": "公益財団法人日本相撲協会",
+      "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+      "sourceLabel": "日本相撲協会 公式星取表",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "makuuchi",
+          "label": "幕内 全力士成績（全40名）",
+          "discipline": "b-202605",
+          "showInPodium": true,
+          "officialTitle": "令和8年五月場所（夏場所） 幕内星取・番付",
+          "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "banzuke",
+              "label": "番付",
+              "align": "left"
+            },
+            {
+              "key": "name",
+              "label": "四股名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "部屋",
+              "align": "left"
+            },
+            {
+              "key": "origin",
+              "label": "出身",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "成績",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "優勝・三賞・金星",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "banzuke": "東小結",
+              "name": "若隆景",
+              "nameOriginal": "わかたかかげ",
+              "affiliation": "荒汐",
+              "origin": "福島県",
+              "total": "12勝3敗",
+              "note": "幕内最高優勝・技能賞"
+            },
+            {
+              "rank": "2",
+              "banzuke": "東前頭2",
+              "name": "義ノ富士",
+              "nameOriginal": "よしのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "熊本県",
+              "total": "11勝4敗",
+              "note": "敢闘賞"
+            },
+            {
+              "rank": "3",
+              "banzuke": "西前頭10",
+              "name": "伯乃富士",
+              "nameOriginal": "はくのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "鳥取県",
+              "total": "11勝4敗",
+              "note": "敢闘賞"
+            },
+            {
+              "rank": "4",
+              "banzuke": "東前頭11",
+              "name": "宇良",
+              "nameOriginal": "うら",
+              "affiliation": "木瀬",
+              "origin": "大阪府",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "banzuke": "東前頭13",
+              "name": "琴栄峰",
+              "nameOriginal": "ことえいほう",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "banzuke": "東関脇",
+              "name": "熱海富士",
+              "nameOriginal": "あたみふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "静岡県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "banzuke": "西関脇",
+              "name": "琴勝峰",
+              "nameOriginal": "ことしょうほう",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "banzuke": "西前頭3",
+              "name": "王鵬",
+              "nameOriginal": "おうほう",
+              "affiliation": "大嶽",
+              "origin": "東京都",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "9",
+              "banzuke": "東前頭6",
+              "name": "美ノ海",
+              "nameOriginal": "ちゅらのうみ",
+              "affiliation": "木瀬",
+              "origin": "沖縄県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "banzuke": "西前頭14",
+              "name": "狼雅",
+              "nameOriginal": "ろうが",
+              "affiliation": "二子山",
+              "origin": "ロシア",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "banzuke": "東前頭15",
+              "name": "翔猿",
+              "nameOriginal": "とびざる",
+              "affiliation": "追手風",
+              "origin": "東京都",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "banzuke": "東前頭16",
+              "name": "若ノ勝",
+              "nameOriginal": "わかのしょう",
+              "affiliation": "湊川",
+              "origin": "栃木県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "banzuke": "西前頭4",
+              "name": "豪ノ山",
+              "nameOriginal": "ごうのやま",
+              "affiliation": "武隈",
+              "origin": "大阪府",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "banzuke": "東前頭8",
+              "name": "欧勝馬",
+              "nameOriginal": "おうしょうま",
+              "affiliation": "鳴戸",
+              "origin": "モンゴル",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "15",
+              "banzuke": "東前頭14",
+              "name": "御嶽海",
+              "nameOriginal": "みたけうみ",
+              "affiliation": "出羽海",
+              "origin": "長野県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "16",
+              "banzuke": "東前頭10",
+              "name": "朝乃山",
+              "nameOriginal": "あさのやま",
+              "affiliation": "高砂",
+              "origin": "富山県",
+              "total": "7勝5敗3休",
+              "note": "—"
+            },
+            {
+              "rank": "17",
+              "banzuke": "東前頭1",
+              "name": "藤ノ川",
+              "nameOriginal": "ふじのかわ",
+              "affiliation": "伊勢ノ海",
+              "origin": "京都府",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "18",
+              "banzuke": "西前頭1",
+              "name": "隆の勝",
+              "nameOriginal": "たかのしょう",
+              "affiliation": "湊川",
+              "origin": "千葉県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "19",
+              "banzuke": "東前頭3",
+              "name": "平戸海",
+              "nameOriginal": "ひらどうみ",
+              "affiliation": "境川",
+              "origin": "長崎県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "20",
+              "banzuke": "東前頭4",
+              "name": "大栄翔",
+              "nameOriginal": "だいえいしょう",
+              "affiliation": "追手風",
+              "origin": "埼玉県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "21",
+              "banzuke": "西前頭6",
+              "name": "藤青雲",
+              "nameOriginal": "ふじせいうん",
+              "affiliation": "藤島",
+              "origin": "熊本県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "22",
+              "banzuke": "西前頭2",
+              "name": "一山本",
+              "nameOriginal": "いちやまもと",
+              "affiliation": "放駒",
+              "origin": "北海道",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "23",
+              "banzuke": "西前頭5",
+              "name": "正代",
+              "nameOriginal": "しょうだい",
+              "affiliation": "時津風",
+              "origin": "熊本県",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "24",
+              "banzuke": "西前頭11",
+              "name": "金峰山",
+              "nameOriginal": "きんぼうざん",
+              "affiliation": "木瀬",
+              "origin": "カザフスタン",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "25",
+              "banzuke": "東前頭12",
+              "name": "獅司",
+              "nameOriginal": "しし",
+              "affiliation": "雷",
+              "origin": "ウクライナ",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "26",
+              "banzuke": "東前頭5",
+              "name": "若元春",
+              "nameOriginal": "わかもとはる",
+              "affiliation": "荒汐",
+              "origin": "福島県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "27",
+              "banzuke": "東前頭7",
+              "name": "千代翔馬",
+              "nameOriginal": "ちよしょうま",
+              "affiliation": "九重",
+              "origin": "モンゴル",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "28",
+              "banzuke": "西前頭8",
+              "name": "朝白龍",
+              "nameOriginal": "あさはくりゅう",
+              "affiliation": "高砂",
+              "origin": "モンゴル",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "29",
+              "banzuke": "東前頭9",
+              "name": "阿炎",
+              "nameOriginal": "あび",
+              "affiliation": "錣山",
+              "origin": "埼玉県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "30",
+              "banzuke": "西前頭9",
+              "name": "錦富士",
+              "nameOriginal": "にしきふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "青森県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "31",
+              "banzuke": "西前頭16",
+              "name": "竜電",
+              "nameOriginal": "りゅうでん",
+              "affiliation": "高田川",
+              "origin": "山梨県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "32",
+              "banzuke": "西前頭12",
+              "name": "時疾風",
+              "nameOriginal": "ときはやて",
+              "affiliation": "時津風",
+              "origin": "宮城県",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "33",
+              "banzuke": "西前頭15",
+              "name": "欧勝海",
+              "nameOriginal": "おうしょううみ",
+              "affiliation": "鳴戸",
+              "origin": "石川県",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "34",
+              "banzuke": "西前頭7",
+              "name": "朝紅龍",
+              "nameOriginal": "あさこうりゅう",
+              "affiliation": "高砂",
+              "origin": "大阪府",
+              "total": "3勝4敗8休",
+              "note": "—"
+            },
+            {
+              "rank": "35",
+              "banzuke": "東大関",
+              "name": "琴櫻",
+              "nameOriginal": "ことざくら",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "3勝9敗3休",
+              "note": "—"
+            },
+            {
+              "rank": "36",
+              "banzuke": "西小結",
+              "name": "高安",
+              "nameOriginal": "たかやす",
+              "affiliation": "田子ノ浦",
+              "origin": "茨城県",
+              "total": "2勝2敗11休",
+              "note": "—"
+            },
+            {
+              "rank": "37",
+              "banzuke": "西前頭13",
+              "name": "玉鷲",
+              "nameOriginal": "たまわし",
+              "affiliation": "片男波",
+              "origin": "モンゴル",
+              "total": "2勝13敗",
+              "note": "—"
+            },
+            {
+              "rank": "38",
+              "banzuke": "西横綱",
+              "name": "大の里",
+              "nameOriginal": "おおのさと",
+              "affiliation": "二所ノ関",
+              "origin": "石川県",
+              "total": "0勝0敗15休",
+              "note": "—"
+            },
+            {
+              "rank": "39",
+              "banzuke": "西大関",
+              "name": "安青錦",
+              "nameOriginal": "あおにしき",
+              "affiliation": "安治川",
+              "origin": "ウクライナ",
+              "total": "0勝0敗15休",
+              "note": "—"
+            },
+            {
+              "rank": "40",
+              "banzuke": "東横綱",
+              "name": "豊昇龍",
+              "nameOriginal": "ほうしょうりゅう",
+              "affiliation": "立浪",
+              "origin": "モンゴル",
+              "total": "0勝2敗13休",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 40,
+            "sumVerified": 40,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "awards",
+          "label": "幕内優勝・三賞・十両優勝",
+          "discipline": "b-202605",
+          "showInPodium": false,
+          "officialTitle": "令和8年五月場所（夏場所） 優勝・三賞",
+          "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "賞・区分",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "四股名",
+              "align": "left"
+            },
+            {
+              "key": "banzuke",
+              "label": "番付",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "部屋",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "成績",
+              "align": "right",
+              "primary": true
+            }
+          ],
+          "rows": [
+            {
+              "rank": "幕内優勝",
+              "name": "若隆景",
+              "banzuke": "東小結",
+              "affiliation": "荒汐",
+              "total": "12勝3敗"
+            },
+            {
+              "rank": "殊勲賞",
+              "name": "該当者なし",
+              "banzuke": "—",
+              "affiliation": "—",
+              "total": "—"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "義ノ富士",
+              "banzuke": "東前頭2",
+              "affiliation": "伊勢ヶ濱",
+              "total": "11勝4敗"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "伯乃富士",
+              "banzuke": "西前頭10",
+              "affiliation": "伊勢ヶ濱",
+              "total": "11勝4敗"
+            },
+            {
+              "rank": "技能賞",
+              "name": "若隆景",
+              "banzuke": "東小結",
+              "affiliation": "荒汐",
+              "total": "12勝3敗"
+            },
+            {
+              "rank": "十両優勝",
+              "name": "一意",
+              "banzuke": "東十6",
+              "affiliation": "木瀬",
+              "total": "12勝3敗"
+            }
+          ],
+          "checks": {
+            "totalRows": 6,
+            "sumVerified": 6,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sumo-2026-07",
+      "group": "local",
+      "groupLabel": "地方場所（大阪・名古屋・福岡）",
+      "name": "大相撲 令和8年七月場所（名古屋場所）",
+      "shortName": "七月場所（名古屋場所）",
+      "officialName": "令和8年七月場所（名古屋場所）",
+      "startDate": "2026-07-12",
+      "endDate": "2026-07-26",
+      "dateDisplay": "2026年7月12日〜26日",
+      "location": "愛知県名古屋市",
+      "venue": "IGアリーナ",
+      "organizer": "公益財団法人日本相撲協会",
+      "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+      "sourceLabel": "日本相撲協会 公式星取表",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "makuuchi",
+          "label": "幕内 全力士成績（全42名）",
+          "discipline": "b-202607",
+          "showInPodium": true,
+          "officialTitle": "令和8年七月場所（名古屋場所） 幕内星取・番付",
+          "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "banzuke",
+              "label": "番付",
+              "align": "left"
+            },
+            {
+              "key": "name",
+              "label": "四股名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "部屋",
+              "align": "left"
+            },
+            {
+              "key": "origin",
+              "label": "出身",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "成績",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "優勝・三賞・金星",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "banzuke": "西関脇",
+              "name": "安青錦",
+              "nameOriginal": "あおにしき",
+              "affiliation": "安治川",
+              "origin": "ウクライナ",
+              "total": "12勝3敗",
+              "note": "幕内最高優勝・技能賞"
+            },
+            {
+              "rank": "2",
+              "banzuke": "東大関",
+              "name": "霧島",
+              "nameOriginal": "きりしま",
+              "affiliation": "音羽山",
+              "origin": "モンゴル",
+              "total": "12勝3敗",
+              "note": "優勝同点（決定戦進出）"
+            },
+            {
+              "rank": "3",
+              "banzuke": "東関脇",
+              "name": "熱海富士",
+              "nameOriginal": "あたみふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "静岡県",
+              "total": "12勝3敗",
+              "note": "優勝同点（決定戦進出）・敢闘賞"
+            },
+            {
+              "rank": "4",
+              "banzuke": "東前頭7",
+              "name": "琴栄峰",
+              "nameOriginal": "ことえいほう",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "11勝4敗",
+              "note": "敢闘賞"
+            },
+            {
+              "rank": "5",
+              "banzuke": "西前頭7",
+              "name": "高安",
+              "nameOriginal": "たかやす",
+              "affiliation": "田子ノ浦",
+              "origin": "茨城県",
+              "total": "11勝4敗",
+              "note": "敢闘賞"
+            },
+            {
+              "rank": "6",
+              "banzuke": "東前頭4",
+              "name": "大栄翔",
+              "nameOriginal": "だいえいしょう",
+              "affiliation": "追手風",
+              "origin": "埼玉県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "banzuke": "東前頭9",
+              "name": "藤凌駕",
+              "nameOriginal": "ふじりょうが",
+              "affiliation": "藤島",
+              "origin": "愛知県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "banzuke": "東前頭13",
+              "name": "錦富士",
+              "nameOriginal": "にしきふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "青森県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "9",
+              "banzuke": "西前頭13",
+              "name": "尊富士",
+              "nameOriginal": "たけるふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "青森県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "banzuke": "西前頭14",
+              "name": "獅司",
+              "nameOriginal": "しし",
+              "affiliation": "雷",
+              "origin": "ウクライナ",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "banzuke": "西横綱",
+              "name": "大の里",
+              "nameOriginal": "おおのさと",
+              "affiliation": "二所ノ関",
+              "origin": "石川県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "banzuke": "西前頭3",
+              "name": "伯乃富士",
+              "nameOriginal": "はくのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "鳥取県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "banzuke": "西前頭8",
+              "name": "狼雅",
+              "nameOriginal": "ろうが",
+              "affiliation": "二子山",
+              "origin": "ロシア",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "banzuke": "東前頭10",
+              "name": "朝乃山",
+              "nameOriginal": "あさのやま",
+              "affiliation": "高砂",
+              "origin": "富山県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "15",
+              "banzuke": "東前頭14",
+              "name": "金峰山",
+              "nameOriginal": "きんぼうざん",
+              "affiliation": "木瀬",
+              "origin": "カザフスタン",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "16",
+              "banzuke": "西前頭16",
+              "name": "朝紅龍",
+              "nameOriginal": "あさこうりゅう",
+              "affiliation": "高砂",
+              "origin": "大阪府",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "17",
+              "banzuke": "西大関",
+              "name": "琴櫻",
+              "nameOriginal": "ことざくら",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "18",
+              "banzuke": "東前頭1",
+              "name": "藤ノ川",
+              "nameOriginal": "ふじのかわ",
+              "affiliation": "伊勢ノ海",
+              "origin": "京都府",
+              "total": "8勝7敗",
+              "note": "殊勲賞"
+            },
+            {
+              "rank": "19",
+              "banzuke": "東横綱",
+              "name": "豊昇龍",
+              "nameOriginal": "ほうしょうりゅう",
+              "affiliation": "立浪",
+              "origin": "モンゴル",
+              "total": "7勝7敗1休",
+              "note": "—"
+            },
+            {
+              "rank": "20",
+              "banzuke": "東前頭2",
+              "name": "豪ノ山",
+              "nameOriginal": "ごうのやま",
+              "affiliation": "武隈",
+              "origin": "大阪府",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "21",
+              "banzuke": "西前頭2",
+              "name": "美ノ海",
+              "nameOriginal": "ちゅらのうみ",
+              "affiliation": "木瀬",
+              "origin": "沖縄県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "22",
+              "banzuke": "西前頭5",
+              "name": "欧勝馬",
+              "nameOriginal": "おうしょうま",
+              "affiliation": "鳴戸",
+              "origin": "モンゴル",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "23",
+              "banzuke": "西前頭6",
+              "name": "藤青雲",
+              "nameOriginal": "ふじせいうん",
+              "affiliation": "藤島",
+              "origin": "熊本県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "24",
+              "banzuke": "東前頭12",
+              "name": "朝白龍",
+              "nameOriginal": "あさはくりゅう",
+              "affiliation": "高砂",
+              "origin": "モンゴル",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "25",
+              "banzuke": "西前頭12",
+              "name": "阿炎",
+              "nameOriginal": "あび",
+              "affiliation": "錣山",
+              "origin": "埼玉県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "26",
+              "banzuke": "西関脇",
+              "name": "琴勝峰",
+              "nameOriginal": "ことしょうほう",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "27",
+              "banzuke": "東小結",
+              "name": "義ノ富士",
+              "nameOriginal": "よしのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "熊本県",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "28",
+              "banzuke": "西前頭1",
+              "name": "隆の勝",
+              "nameOriginal": "たかのしょう",
+              "affiliation": "湊川",
+              "origin": "千葉県",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "29",
+              "banzuke": "西前頭4",
+              "name": "一山本",
+              "nameOriginal": "いちやまもと",
+              "affiliation": "放駒",
+              "origin": "北海道",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "30",
+              "banzuke": "東前頭8",
+              "name": "若元春",
+              "nameOriginal": "わかもとはる",
+              "affiliation": "荒汐",
+              "origin": "福島県",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "31",
+              "banzuke": "東前頭16",
+              "name": "大青山",
+              "nameOriginal": "だいせいざん",
+              "affiliation": "荒汐",
+              "origin": "中国",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "32",
+              "banzuke": "東前頭11",
+              "name": "若ノ勝",
+              "nameOriginal": "わかのしょう",
+              "affiliation": "湊川",
+              "origin": "栃木県",
+              "total": "5勝2敗8休",
+              "note": "—"
+            },
+            {
+              "rank": "33",
+              "banzuke": "東前頭5",
+              "name": "宇良",
+              "nameOriginal": "うら",
+              "affiliation": "木瀬",
+              "origin": "大阪府",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "34",
+              "banzuke": "東前頭6",
+              "name": "正代",
+              "nameOriginal": "しょうだい",
+              "affiliation": "時津風",
+              "origin": "熊本県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "35",
+              "banzuke": "西前頭9",
+              "name": "翔猿",
+              "nameOriginal": "とびざる",
+              "affiliation": "追手風",
+              "origin": "東京都",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "36",
+              "banzuke": "西前頭10",
+              "name": "千代翔馬",
+              "nameOriginal": "ちよしょうま",
+              "affiliation": "九重",
+              "origin": "モンゴル",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "37",
+              "banzuke": "西前頭15",
+              "name": "一意",
+              "nameOriginal": "かずま",
+              "affiliation": "木瀬",
+              "origin": "大阪府",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "38",
+              "banzuke": "東前頭3",
+              "name": "平戸海",
+              "nameOriginal": "ひらどうみ",
+              "affiliation": "境川",
+              "origin": "長崎県",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "39",
+              "banzuke": "東前頭15",
+              "name": "阿武剋",
+              "nameOriginal": "おうのかつ",
+              "affiliation": "阿武松",
+              "origin": "モンゴル",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "40",
+              "banzuke": "西小結",
+              "name": "王鵬",
+              "nameOriginal": "おうほう",
+              "affiliation": "大嶽",
+              "origin": "東京都",
+              "total": "2勝13敗",
+              "note": "—"
+            },
+            {
+              "rank": "41",
+              "banzuke": "西前頭11",
+              "name": "御嶽海",
+              "nameOriginal": "みたけうみ",
+              "affiliation": "出羽海",
+              "origin": "長野県",
+              "total": "2勝13敗",
+              "note": "—"
+            },
+            {
+              "rank": "42",
+              "banzuke": "東関脇",
+              "name": "若隆景",
+              "nameOriginal": "わかたかかげ",
+              "affiliation": "荒汐",
+              "origin": "福島県",
+              "total": "0勝0敗15休",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 42,
+            "sumVerified": 42,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "awards",
+          "label": "幕内優勝・三賞・十両優勝",
+          "discipline": "b-202607",
+          "showInPodium": false,
+          "officialTitle": "令和8年七月場所（名古屋場所） 優勝・三賞",
+          "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "賞・区分",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "四股名",
+              "align": "left"
+            },
+            {
+              "key": "banzuke",
+              "label": "番付",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "部屋",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "成績",
+              "align": "right",
+              "primary": true
+            }
+          ],
+          "rows": [
+            {
+              "rank": "幕内優勝",
+              "name": "安青錦",
+              "banzuke": "西関脇",
+              "affiliation": "安治川",
+              "total": "12勝3敗"
+            },
+            {
+              "rank": "殊勲賞",
+              "name": "藤ノ川",
+              "banzuke": "東前頭1",
+              "affiliation": "伊勢ノ海",
+              "total": "8勝7敗"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "熱海富士",
+              "banzuke": "東関脇",
+              "affiliation": "伊勢ヶ濱",
+              "total": "12勝3敗"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "琴栄峰",
+              "banzuke": "東前頭7",
+              "affiliation": "佐渡ヶ嶽",
+              "total": "11勝4敗"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "高安",
+              "banzuke": "西前頭7",
+              "affiliation": "田子ノ浦",
+              "total": "11勝4敗"
+            },
+            {
+              "rank": "技能賞",
+              "name": "安青錦",
+              "banzuke": "西関脇",
+              "affiliation": "安治川",
+              "total": "12勝3敗"
+            },
+            {
+              "rank": "十両優勝",
+              "name": "湘南乃海",
+              "banzuke": "東十6",
+              "affiliation": "高田川",
+              "total": "11勝4敗"
+            }
+          ],
+          "checks": {
+            "totalRows": 7,
+            "sumVerified": 7,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sumo-2026-09",
+      "group": "tokyo",
+      "groupLabel": "東京場所（両国国技館）",
+      "name": "大相撲 令和8年九月場所（秋場所）",
+      "shortName": "九月場所（秋場所）",
+      "officialName": "令和8年九月場所（秋場所）",
+      "startDate": "2026-09-13",
+      "endDate": "2026-09-27",
+      "dateDisplay": "2026年9月13日〜27日",
+      "location": "東京都墨田区",
+      "venue": "両国国技館",
+      "organizer": "公益財団法人日本相撲協会",
+      "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+      "sourceLabel": "日本相撲協会 公式星取表",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "makuuchi",
+          "label": "幕内 全力士成績（全40名）",
+          "discipline": "b-202609",
+          "showInPodium": true,
+          "officialTitle": "令和8年九月場所（秋場所） 幕内星取・番付",
+          "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "banzuke",
+              "label": "番付",
+              "align": "left"
+            },
+            {
+              "key": "name",
+              "label": "四股名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "部屋",
+              "align": "left"
+            },
+            {
+              "key": "origin",
+              "label": "出身",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "成績",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "優勝・三賞・金星",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "banzuke": "東横綱",
+              "name": "大の里",
+              "nameOriginal": "おおのさと",
+              "affiliation": "二所ノ関",
+              "origin": "石川県",
+              "total": "12勝3敗",
+              "note": "幕内最高優勝"
+            },
+            {
+              "rank": "2",
+              "banzuke": "西関脇",
+              "name": "藤ノ川",
+              "nameOriginal": "ふじのかわ",
+              "affiliation": "伊勢ノ海",
+              "origin": "京都府",
+              "total": "11勝4敗",
+              "note": "敢闘賞"
+            },
+            {
+              "rank": "3",
+              "banzuke": "西前頭3",
+              "name": "美ノ海",
+              "nameOriginal": "ちゅらのうみ",
+              "affiliation": "木瀬",
+              "origin": "沖縄県",
+              "total": "10勝5敗",
+              "note": "敢闘賞"
+            },
+            {
+              "rank": "4",
+              "banzuke": "東前頭6",
+              "name": "朝乃山",
+              "nameOriginal": "あさのやま",
+              "affiliation": "高砂",
+              "origin": "富山県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "banzuke": "東前頭9",
+              "name": "宇良",
+              "nameOriginal": "うら",
+              "affiliation": "木瀬",
+              "origin": "大阪府",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "banzuke": "東前頭11",
+              "name": "若元春",
+              "nameOriginal": "わかもとはる",
+              "affiliation": "荒汐",
+              "origin": "福島県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "banzuke": "西大関",
+              "name": "琴櫻",
+              "nameOriginal": "ことざくら",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "banzuke": "西前頭2",
+              "name": "義ノ富士",
+              "nameOriginal": "よしのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "熊本県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "9",
+              "banzuke": "東前頭7",
+              "name": "藤青雲",
+              "nameOriginal": "ふじせいうん",
+              "affiliation": "藤島",
+              "origin": "熊本県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "banzuke": "東前頭8",
+              "name": "尊富士",
+              "nameOriginal": "たけるふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "青森県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "banzuke": "西前頭8",
+              "name": "平戸海",
+              "nameOriginal": "ひらどうみ",
+              "affiliation": "境川",
+              "origin": "長崎県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "banzuke": "西前頭10",
+              "name": "金峰山",
+              "nameOriginal": "きんぼうざん",
+              "affiliation": "木瀬",
+              "origin": "カザフスタン",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "banzuke": "東前頭13",
+              "name": "朝紅龍",
+              "nameOriginal": "あさこうりゅう",
+              "affiliation": "高砂",
+              "origin": "大阪府",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "banzuke": "西前頭16",
+              "name": "寿之富士",
+              "nameOriginal": "としのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "モンゴル",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "15",
+              "banzuke": "東大関",
+              "name": "霧島",
+              "nameOriginal": "きりしま",
+              "affiliation": "音羽山",
+              "origin": "モンゴル",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "16",
+              "banzuke": "東関脇",
+              "name": "熱海富士",
+              "nameOriginal": "あたみふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "静岡県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "17",
+              "banzuke": "西前頭4",
+              "name": "藤凌駕",
+              "nameOriginal": "ふじりょうが",
+              "affiliation": "藤島",
+              "origin": "愛知県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "18",
+              "banzuke": "西前頭12",
+              "name": "朝白龍",
+              "nameOriginal": "あさはくりゅう",
+              "affiliation": "高砂",
+              "origin": "モンゴル",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "19",
+              "banzuke": "西前頭13",
+              "name": "阿炎",
+              "nameOriginal": "あび",
+              "affiliation": "錣山",
+              "origin": "埼玉県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "20",
+              "banzuke": "東前頭15",
+              "name": "朝翠龍",
+              "nameOriginal": "あさすいりゅう",
+              "affiliation": "高砂",
+              "origin": "大阪府",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "21",
+              "banzuke": "西前頭15",
+              "name": "時疾風",
+              "nameOriginal": "ときはやて",
+              "affiliation": "時津風",
+              "origin": "宮城県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "22",
+              "banzuke": "東前頭2",
+              "name": "高安",
+              "nameOriginal": "たかやす",
+              "affiliation": "田子ノ浦",
+              "origin": "茨城県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "23",
+              "banzuke": "西前頭7",
+              "name": "錦富士",
+              "nameOriginal": "にしきふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "青森県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "24",
+              "banzuke": "西前頭9",
+              "name": "獅司",
+              "nameOriginal": "しし",
+              "affiliation": "雷",
+              "origin": "ウクライナ",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "25",
+              "banzuke": "東前頭10",
+              "name": "王鵬",
+              "nameOriginal": "おうほう",
+              "affiliation": "大嶽",
+              "origin": "東京都",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "26",
+              "banzuke": "東前頭3",
+              "name": "豪ノ山",
+              "nameOriginal": "ごうのやま",
+              "affiliation": "武隈",
+              "origin": "大阪府",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "27",
+              "banzuke": "東前頭5",
+              "name": "狼雅",
+              "nameOriginal": "ろうが",
+              "affiliation": "二子山",
+              "origin": "ロシア",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "28",
+              "banzuke": "西前頭5",
+              "name": "欧勝馬",
+              "nameOriginal": "おうしょうま",
+              "affiliation": "鳴戸",
+              "origin": "モンゴル",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "29",
+              "banzuke": "東前頭1",
+              "name": "琴勝峰",
+              "nameOriginal": "ことしょうほう",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "5勝7敗3休",
+              "note": "—"
+            },
+            {
+              "rank": "30",
+              "banzuke": "東小結",
+              "name": "伯乃富士",
+              "nameOriginal": "はくのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "鳥取県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "31",
+              "banzuke": "西小結",
+              "name": "大栄翔",
+              "nameOriginal": "だいえいしょう",
+              "affiliation": "追手風",
+              "origin": "埼玉県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "32",
+              "banzuke": "西前頭1",
+              "name": "琴栄峰",
+              "nameOriginal": "ことえいほう",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "33",
+              "banzuke": "西前頭14",
+              "name": "千代翔馬",
+              "nameOriginal": "ちよしょうま",
+              "affiliation": "九重",
+              "origin": "モンゴル",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "34",
+              "banzuke": "東前頭4",
+              "name": "隆の勝",
+              "nameOriginal": "たかのしょう",
+              "affiliation": "湊川",
+              "origin": "千葉県",
+              "total": "4勝9敗2休",
+              "note": "—"
+            },
+            {
+              "rank": "35",
+              "banzuke": "西前頭6",
+              "name": "一山本",
+              "nameOriginal": "いちやまもと",
+              "affiliation": "放駒",
+              "origin": "北海道",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "36",
+              "banzuke": "東前頭14",
+              "name": "翔猿",
+              "nameOriginal": "とびざる",
+              "affiliation": "追手風",
+              "origin": "東京都",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "37",
+              "banzuke": "西前頭11",
+              "name": "正代",
+              "nameOriginal": "しょうだい",
+              "affiliation": "時津風",
+              "origin": "熊本県",
+              "total": "3勝12敗",
+              "note": "—"
+            },
+            {
+              "rank": "38",
+              "banzuke": "西横綱",
+              "name": "豊昇龍",
+              "nameOriginal": "ほうしょうりゅう",
+              "affiliation": "立浪",
+              "origin": "モンゴル",
+              "total": "0勝0敗15休",
+              "note": "—"
+            },
+            {
+              "rank": "39",
+              "banzuke": "東前頭12",
+              "name": "若隆景",
+              "nameOriginal": "わかたかかげ",
+              "affiliation": "荒汐",
+              "origin": "福島県",
+              "total": "0勝0敗15休",
+              "note": "—"
+            },
+            {
+              "rank": "40",
+              "banzuke": "東前頭16",
+              "name": "若ノ勝",
+              "nameOriginal": "わかのしょう",
+              "affiliation": "湊川",
+              "origin": "栃木県",
+              "total": "0勝0敗15休",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 40,
+            "sumVerified": 40,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "awards",
+          "label": "幕内優勝・三賞・十両優勝",
+          "discipline": "b-202609",
+          "showInPodium": false,
+          "officialTitle": "令和8年九月場所（秋場所） 優勝・三賞",
+          "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "賞・区分",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "四股名",
+              "align": "left"
+            },
+            {
+              "key": "banzuke",
+              "label": "番付",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "部屋",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "成績",
+              "align": "right",
+              "primary": true
+            }
+          ],
+          "rows": [
+            {
+              "rank": "幕内優勝",
+              "name": "大の里",
+              "banzuke": "東横綱",
+              "affiliation": "二所ノ関",
+              "total": "12勝3敗"
+            },
+            {
+              "rank": "殊勲賞",
+              "name": "該当者なし",
+              "banzuke": "—",
+              "affiliation": "—",
+              "total": "—"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "藤ノ川",
+              "banzuke": "西関脇",
+              "affiliation": "伊勢ノ海",
+              "total": "11勝4敗"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "美ノ海",
+              "banzuke": "西前頭3",
+              "affiliation": "木瀬",
+              "total": "10勝5敗"
+            },
+            {
+              "rank": "技能賞",
+              "name": "該当者なし",
+              "banzuke": "—",
+              "affiliation": "—",
+              "total": "—"
+            },
+            {
+              "rank": "十両優勝",
+              "name": "北の若",
+              "banzuke": "東十6",
+              "affiliation": "八角",
+              "total": "11勝4敗"
+            }
+          ],
+          "checks": {
+            "totalRows": 6,
+            "sumVerified": 6,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "sumo-2026-11",
+      "group": "local",
+      "groupLabel": "地方場所（大阪・名古屋・福岡）",
+      "name": "大相撲 令和8年十一月場所（九州場所）",
+      "shortName": "十一月場所（九州場所）",
+      "officialName": "令和8年十一月場所（九州場所）",
+      "startDate": "2026-11-08",
+      "endDate": "2026-11-22",
+      "dateDisplay": "2026年11月8日〜22日",
+      "location": "福岡県福岡市",
+      "venue": "福岡国際センター",
+      "organizer": "公益財団法人日本相撲協会",
+      "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+      "sourceLabel": "日本相撲協会 公式星取表",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "makuuchi",
+          "label": "幕内 全力士成績（全40名）",
+          "discipline": "b-202611",
+          "showInPodium": true,
+          "officialTitle": "令和8年十一月場所（九州場所） 幕内星取・番付",
+          "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "banzuke",
+              "label": "番付",
+              "align": "left"
+            },
+            {
+              "key": "name",
+              "label": "四股名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "部屋",
+              "align": "left"
+            },
+            {
+              "key": "origin",
+              "label": "出身",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "成績",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "優勝・三賞・金星",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "banzuke": "東横綱",
+              "name": "大の里",
+              "nameOriginal": "おおのさと",
+              "affiliation": "二所ノ関",
+              "origin": "石川県",
+              "total": "13勝2敗",
+              "note": "幕内最高優勝"
+            },
+            {
+              "rank": "2",
+              "banzuke": "東前頭7",
+              "name": "若元春",
+              "nameOriginal": "わかもとはる",
+              "affiliation": "荒汐",
+              "origin": "福島県",
+              "total": "13勝2敗",
+              "note": "優勝同点（決定戦進出）・技能賞"
+            },
+            {
+              "rank": "3",
+              "banzuke": "西関脇",
+              "name": "熱海富士",
+              "nameOriginal": "あたみふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "静岡県",
+              "total": "11勝4敗",
+              "note": "殊勲賞"
+            },
+            {
+              "rank": "4",
+              "banzuke": "西前頭7",
+              "name": "金峰山",
+              "nameOriginal": "きんぼうざん",
+              "affiliation": "木瀬",
+              "origin": "カザフスタン",
+              "total": "11勝4敗",
+              "note": "敢闘賞"
+            },
+            {
+              "rank": "5",
+              "banzuke": "西前頭11",
+              "name": "朝白龍",
+              "nameOriginal": "あさはくりゅう",
+              "affiliation": "高砂",
+              "origin": "モンゴル",
+              "total": "11勝4敗",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "banzuke": "東前頭1",
+              "name": "朝乃山",
+              "nameOriginal": "あさのやま",
+              "affiliation": "高砂",
+              "origin": "富山県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "banzuke": "東前頭8",
+              "name": "狼雅",
+              "nameOriginal": "ろうが",
+              "affiliation": "二子山",
+              "origin": "ロシア",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "banzuke": "東前頭11",
+              "name": "隆の勝",
+              "nameOriginal": "たかのしょう",
+              "affiliation": "湊川",
+              "origin": "千葉県",
+              "total": "10勝5敗",
+              "note": "—"
+            },
+            {
+              "rank": "9",
+              "banzuke": "東前頭15",
+              "name": "玉鷲",
+              "nameOriginal": "たまわし",
+              "affiliation": "片男波",
+              "origin": "モンゴル",
+              "total": "10勝5敗",
+              "note": "敢闘賞"
+            },
+            {
+              "rank": "10",
+              "banzuke": "西横綱",
+              "name": "豊昇龍",
+              "nameOriginal": "ほうしょうりゅう",
+              "affiliation": "立浪",
+              "origin": "モンゴル",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "banzuke": "西前頭1",
+              "name": "藤凌駕",
+              "nameOriginal": "ふじりょうが",
+              "affiliation": "藤島",
+              "origin": "愛知県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "banzuke": "西前頭10",
+              "name": "王鵬",
+              "nameOriginal": "おうほう",
+              "affiliation": "大嶽",
+              "origin": "東京都",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "banzuke": "東前頭12",
+              "name": "一山本",
+              "nameOriginal": "いちやまもと",
+              "affiliation": "放駒",
+              "origin": "北海道",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "banzuke": "西前頭15",
+              "name": "北の若",
+              "nameOriginal": "きたのわか",
+              "affiliation": "八角",
+              "origin": "山形県",
+              "total": "9勝6敗",
+              "note": "—"
+            },
+            {
+              "rank": "15",
+              "banzuke": "西大関",
+              "name": "琴櫻",
+              "nameOriginal": "ことざくら",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "16",
+              "banzuke": "西前頭5",
+              "name": "豪ノ山",
+              "nameOriginal": "ごうのやま",
+              "affiliation": "武隈",
+              "origin": "大阪府",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "17",
+              "banzuke": "東前頭6",
+              "name": "琴勝峰",
+              "nameOriginal": "ことしょうほう",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "18",
+              "banzuke": "西前頭8",
+              "name": "錦富士",
+              "nameOriginal": "にしきふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "青森県",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "19",
+              "banzuke": "東前頭13",
+              "name": "寿之富士",
+              "nameOriginal": "としのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "モンゴル",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "20",
+              "banzuke": "西前頭14",
+              "name": "出羽ノ龍",
+              "nameOriginal": "でわのりゅう",
+              "affiliation": "出羽海",
+              "origin": "モンゴル",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "21",
+              "banzuke": "西前頭16",
+              "name": "旭海雄",
+              "nameOriginal": "きょくかいゆう",
+              "affiliation": "大島",
+              "origin": "モンゴル",
+              "total": "8勝7敗",
+              "note": "—"
+            },
+            {
+              "rank": "22",
+              "banzuke": "西前頭6",
+              "name": "琴栄峰",
+              "nameOriginal": "ことえいほう",
+              "affiliation": "佐渡ヶ嶽",
+              "origin": "千葉県",
+              "total": "7勝2敗6休",
+              "note": "—"
+            },
+            {
+              "rank": "23",
+              "banzuke": "東大関",
+              "name": "安青錦",
+              "nameOriginal": "あおにしき",
+              "affiliation": "安治川",
+              "origin": "ウクライナ",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "24",
+              "banzuke": "東関脇",
+              "name": "藤ノ川",
+              "nameOriginal": "ふじのかわ",
+              "affiliation": "伊勢ノ海",
+              "origin": "京都府",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "25",
+              "banzuke": "西小結",
+              "name": "義ノ富士",
+              "nameOriginal": "よしのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "熊本県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "26",
+              "banzuke": "西前頭2",
+              "name": "藤青雲",
+              "nameOriginal": "ふじせいうん",
+              "affiliation": "藤島",
+              "origin": "熊本県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "27",
+              "banzuke": "東前頭9",
+              "name": "欧勝馬",
+              "nameOriginal": "おうしょうま",
+              "affiliation": "鳴戸",
+              "origin": "モンゴル",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "28",
+              "banzuke": "東前頭16",
+              "name": "嵐富士",
+              "nameOriginal": "あらしふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "福岡県",
+              "total": "7勝8敗",
+              "note": "—"
+            },
+            {
+              "rank": "29",
+              "banzuke": "東前頭2",
+              "name": "宇良",
+              "nameOriginal": "うら",
+              "affiliation": "木瀬",
+              "origin": "大阪府",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "30",
+              "banzuke": "西前頭12",
+              "name": "阿炎",
+              "nameOriginal": "あび",
+              "affiliation": "錣山",
+              "origin": "埼玉県",
+              "total": "6勝9敗",
+              "note": "—"
+            },
+            {
+              "rank": "31",
+              "banzuke": "西前頭3",
+              "name": "伯乃富士",
+              "nameOriginal": "はくのふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "鳥取県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "32",
+              "banzuke": "東前頭4",
+              "name": "尊富士",
+              "nameOriginal": "たけるふじ",
+              "affiliation": "伊勢ヶ濱",
+              "origin": "青森県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "33",
+              "banzuke": "西前頭4",
+              "name": "大栄翔",
+              "nameOriginal": "だいえいしょう",
+              "affiliation": "追手風",
+              "origin": "埼玉県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "34",
+              "banzuke": "東前頭14",
+              "name": "時疾風",
+              "nameOriginal": "ときはやて",
+              "affiliation": "時津風",
+              "origin": "宮城県",
+              "total": "5勝10敗",
+              "note": "—"
+            },
+            {
+              "rank": "35",
+              "banzuke": "東小結",
+              "name": "美ノ海",
+              "nameOriginal": "ちゅらのうみ",
+              "affiliation": "木瀬",
+              "origin": "沖縄県",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "36",
+              "banzuke": "東前頭5",
+              "name": "平戸海",
+              "nameOriginal": "ひらどうみ",
+              "affiliation": "境川",
+              "origin": "長崎県",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "37",
+              "banzuke": "西前頭13",
+              "name": "朝翠龍",
+              "nameOriginal": "あさすいりゅう",
+              "affiliation": "高砂",
+              "origin": "大阪府",
+              "total": "4勝11敗",
+              "note": "—"
+            },
+            {
+              "rank": "38",
+              "banzuke": "東前頭3",
+              "name": "高安",
+              "nameOriginal": "たかやす",
+              "affiliation": "田子ノ浦",
+              "origin": "茨城県",
+              "total": "3勝12敗",
+              "note": "—"
+            },
+            {
+              "rank": "39",
+              "banzuke": "西前頭9",
+              "name": "朝紅龍",
+              "nameOriginal": "あさこうりゅう",
+              "affiliation": "高砂",
+              "origin": "大阪府",
+              "total": "1勝10敗4休",
+              "note": "—"
+            },
+            {
+              "rank": "40",
+              "banzuke": "東前頭10",
+              "name": "獅司",
+              "nameOriginal": "しし",
+              "affiliation": "雷",
+              "origin": "ウクライナ",
+              "total": "0勝11敗4休",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 40,
+            "sumVerified": 40,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "awards",
+          "label": "幕内優勝・三賞・十両優勝",
+          "discipline": "b-202611",
+          "showInPodium": false,
+          "officialTitle": "令和8年十一月場所（九州場所） 優勝・三賞",
+          "sourceUrl": "https://www.sumo.or.jp/ResultData/hoshitori/1/1/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "賞・区分",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "四股名",
+              "align": "left"
+            },
+            {
+              "key": "banzuke",
+              "label": "番付",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "部屋",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "成績",
+              "align": "right",
+              "primary": true
+            }
+          ],
+          "rows": [
+            {
+              "rank": "幕内優勝",
+              "name": "大の里",
+              "banzuke": "東横綱",
+              "affiliation": "二所ノ関",
+              "total": "13勝2敗"
+            },
+            {
+              "rank": "殊勲賞",
+              "name": "熱海富士",
+              "banzuke": "西関脇",
+              "affiliation": "伊勢ヶ濱",
+              "total": "11勝4敗"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "金峰山",
+              "banzuke": "西前頭7",
+              "affiliation": "木瀬",
+              "total": "11勝4敗"
+            },
+            {
+              "rank": "敢闘賞",
+              "name": "玉鷲",
+              "banzuke": "東前頭15",
+              "affiliation": "片男波",
+              "total": "10勝5敗"
+            },
+            {
+              "rank": "技能賞",
+              "name": "若元春",
+              "banzuke": "東前頭7",
+              "affiliation": "荒汐",
+              "total": "13勝2敗"
+            },
+            {
+              "rank": "十両優勝",
+              "name": "若隆景",
+              "banzuke": "西十5",
+              "affiliation": "荒汐",
+              "total": "14勝1敗"
+            }
+          ],
+          "checks": {
+            "totalRows": 6,
+            "sumVerified": 6,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    }
+  ]
+}
