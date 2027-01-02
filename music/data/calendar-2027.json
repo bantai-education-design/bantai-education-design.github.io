@@ -3,9 +3,35 @@
   "year": 2027,
   "verifiedAt": "2027-01-02",
   "title": "2027年 音楽コンクール年間予定・日程カレンダー",
-  "subtitle": "吹奏楽・合唱・マーチングバンド・カラーガード・学校合奏・クラシック個人・国際コンクールの2027年（令和9年）公式日程・会場・主催団体要項リンクを時系列で一覧できます。",
+  "subtitle": "吹奏楽・合唱・マーチング・カラーガード・バトン・管弦楽・和太鼓・お囃子・箏曲・軽音楽・クラシック・国際コンクールの2027年公式日程を時系列で一覧できます。",
   "note": "各大会の日程・会場・申込締切は2027年1月2日時点の主催者公式発表に基づいています。変更や詳細要項は必ず各主催団体の公式サイトをご確認ください。",
   "items": [
+    {
+      "id": "jbta-54-nationals-2027",
+      "name": "第54回 バトントワーリング全国大会",
+      "genre": "baton-twirling",
+      "genreLabel": "バトントワーリング",
+      "accent": "#fbbf24",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-10",
+      "monthLabel": "2027年1月",
+      "dateDisplay": "1月9日（土）学校部門／10日（日）一般部門",
+      "region": "kanto",
+      "location": "千葉県千葉市（幕張メッセ イベントホール）",
+      "targets": [
+        "elem",
+        "junior",
+        "high",
+        "univ",
+        "general"
+      ],
+      "targetLabel": "小学・中学・高校・大学・一般（U-12〜OPEN）",
+      "organizer": "一般社団法人日本バトン協会",
+      "summary": "全国予選を突破した約150団体が集う国内最高峰の団体全国大会。学校部門（文部科学大臣賞）と一般部門（内閣総理大臣賞）を2日間開催。",
+      "officialUrl": "https://www.baton-jp.org/page412322.html",
+      "officialLabel": "日本バトン協会 公式要項・タイムスケジュール",
+      "recordUrl": "/music/records/baton-twirling/2026/"
+    },
     {
       "id": "jmba-10-cgmp-2027",
       "name": "第10回 カラーガード・マーチングパーカッション全国大会",
@@ -83,6 +109,30 @@
       "recordUrl": "/music/records/wind-band/2026/#ajba-49-ensemble-2026"
     },
     {
+      "id": "taiko-junior-29-2027",
+      "name": "第29回 日本太鼓ジュニアコンクール",
+      "genre": "japanese-traditional",
+      "genreLabel": "和太鼓・お囃子・箏曲",
+      "accent": "#fb923c",
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "monthLabel": "2027年3月",
+      "dateDisplay": "3月下旬予定（詳細は日本太鼓財団公式発表を確認）",
+      "region": "kanto",
+      "location": "全国大会会場（日本太鼓財団公式発表に準拠）",
+      "targets": [
+        "elem",
+        "junior",
+        "high"
+      ],
+      "targetLabel": "18歳以下のジュニア和太鼓団体",
+      "organizer": "公益財団法人日本太鼓財団",
+      "summary": "全国各地および海外から予選を勝ち抜いたジュニア和太鼓団体が内閣総理大臣賞・文部科学大臣賞を目指して競演します。",
+      "officialUrl": "https://www.nippon-taiko.or.jp/",
+      "officialLabel": "日本太鼓財団 公式サイト",
+      "recordUrl": "/music/records/japanese-traditional/2026/#taiko-junior-28-2026"
+    },
+    {
       "id": "queen-elisabeth-voice-2027",
       "name": "2027年 エリザベート王妃国際音楽コンクール（声楽部門）",
       "genre": "international",
@@ -106,6 +156,29 @@
       "recordUrl": "/music/records/international/2026/#queen-elisabeth-cello-2026"
     },
     {
+      "id": "fukuyama-koto-45-2027",
+      "name": "第45回 全国小・中学生箏曲コンクール",
+      "genre": "japanese-traditional",
+      "genreLabel": "和太鼓・お囃子・箏曲",
+      "accent": "#fb923c",
+      "startDate": "2027-07-18",
+      "endDate": "2027-07-18",
+      "monthLabel": "2027年7月",
+      "dateDisplay": "7月中旬予定（詳細日程は公式要項を確認）",
+      "region": "chugoku",
+      "location": "広島県福山市（ふくやま芸術文化ホール リーデンローズ）",
+      "targets": [
+        "elem",
+        "junior"
+      ],
+      "targetLabel": "小学生・中学生（個人・団体）",
+      "organizer": "公益財団法人ふくやま芸術文化財団・福山市ほか",
+      "summary": "琴の生産量日本一を誇る広島県福山市で開催される、小・中学生対象の全国規模の箏曲コンクール。",
+      "officialUrl": "https://www.fukuyama.or.jp/",
+      "officialLabel": "ふくやま芸術文化ホール公式",
+      "recordUrl": "/music/records/japanese-traditional/2026/#fukuyama-koto-44-2026"
+    },
+    {
       "id": "ishikawa-soubun-2027",
       "name": "第51回 全国高等学校総合文化祭（2027いしかわ総文）音楽各部門",
       "genre": "orchestra",
@@ -126,6 +199,28 @@
       "officialUrl": "https://www.kobunren.or.jp/",
       "officialLabel": "全国高等学校文化連盟 公式",
       "recordUrl": "/music/records/orchestra/2026/"
+    },
+    {
+      "id": "keion-contest-14-2027",
+      "name": "第14回 全国高等学校軽音楽コンテスト",
+      "genre": "light-music",
+      "genreLabel": "軽音楽",
+      "accent": "#38bdf8",
+      "startDate": "2027-08-18",
+      "endDate": "2027-08-19",
+      "monthLabel": "2027年8月",
+      "dateDisplay": "8月中旬予定（詳細日程は連盟公式発表を確認）",
+      "region": "kanto",
+      "location": "全国大会会場（全国高等学校軽音楽連盟公式発表に準拠）",
+      "targets": [
+        "high"
+      ],
+      "targetLabel": "高校生（軽音楽部・同好会）",
+      "organizer": "全国高等学校軽音楽連盟",
+      "summary": "各都道府県の高校軽音楽連盟代表バンドが集結し、オリジナル楽曲やアンサンブル演奏の完成度を競う夏の全国大会。",
+      "officialUrl": "https://www.zenkoku-keion.com/",
+      "officialLabel": "全国高等学校軽音楽連盟 公式",
+      "recordUrl": "/music/records/light-music/2026/#keion-contest-13-2026"
     },
     {
       "id": "ptna-51-2027",
