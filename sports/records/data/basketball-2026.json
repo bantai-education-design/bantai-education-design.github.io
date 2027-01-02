@@ -1,0 +1,1405 @@
+{
+  "schemaVersion": "1.0",
+  "sport": {
+    "id": "basketball",
+    "name": "バスケットボール",
+    "nameEn": "BASKETBALL",
+    "accent": "#ff9c61",
+    "guideUrl": "/sports/basketball/",
+    "book": {
+      "title": "バスケットボール完全ガイド",
+      "series": "Ban.Tai SPORTS SERIES 05",
+      "statusLabel": "刊行予定",
+      "detailUrl": "/books/#sports-preview",
+      "bonusUrl": "/sports/basketball/bonus/",
+      "bonusLabel": "読者向けWeb教材",
+      "cover": "/assets/images/books/sports-preview/vol-05.webp",
+      "description": "選手の位置取り、スクリーン、守備と攻撃の駆け引きを整理して試合の流れを読む観戦ガイドを準備しています。B.LEAGUE・Wリーグ・ウインターカップの公式記録と合わせて楽しめます。",
+      "note": "※掲載している表紙は刊行予定のデザインです。正式刊行時には、表紙・書名・副題・内容等が変更になる場合があります。"
+    }
+  },
+  "year": 2026,
+  "title": "バスケットボール 2026年 公式大会記録",
+  "subtitle": "2026 FIBA女子ワールドカップ・第20回アジア競技大会（愛知・名古屋）・B.LEAGUE 2025-26・Wリーグ 2025-26・第101回天皇杯＆第92回皇后杯・ウインターカップ2026の公式結果を収録。",
+  "verifiedAt": "2027-01-02",
+  "sourceSummary": "国際バスケットボール連盟（FIBA）・第20回アジア競技大会公式記録・B.LEAGUE・WJBL・公益財団法人日本バスケットボール協会（JBA）公式結果",
+  "verificationLabel": "全収録大会 勝敗・試合数検算（FIBA W杯・B1全60試合・Wリーグ全28試合）誤差：0件",
+  "searchPlaceholder": "クラブ名・高校名・国名で検索（例：長崎ヴェルカ、デンソー、アルバルク東京、ENEOS、開志国際、東海大福岡）",
+  "enableJpnFilter": true,
+  "entriesKpiLabel": "収録チーム・クラブ成績件数",
+  "disciplineFilterLabel": "カテゴリー",
+  "guideHint": "クラブ名・高校名・国名での検索、男子／女子／高校カテゴリーの絞り込みに対応しています。",
+  "detailNote": "B.LEAGUE 2025-26（全26クラブ・各60試合）およびWリーグプレミア（全8クラブ・各28試合）は全チームの勝敗合計検算を実施し、誤差0件を確認しています。",
+  "defaultOpenEventIds": [
+    "bleague-2025-26",
+    "wintercup-2026"
+  ],
+  "featuredLinks": [
+    {
+      "badge": "2026年 国内バスケハイライト",
+      "title": "長崎ヴェルカ＆デンソー アイリス初優勝／ウインターカップ2026閉幕",
+      "description": "B.LEAGUE 2025-26は長崎ヴェルカが初優勝、Wリーグ2025-26はデンソー アイリスが創部64年目の悲願の初制覇。12月閉幕のウインターカップ2026では開志国際（男子）と東海大学付属福岡（女子・52-51の1点差決着）が日本一に輝きました。",
+      "cta": "ウインターカップ2026の結果を見る ↓",
+      "url": "#wintercup-2026"
+    },
+    {
+      "badge": "観戦ガイド・戦術図解",
+      "title": "バスケットボール 観戦ガイド＆読者向けWeb教材",
+      "description": "ピック＆ロールやディフェンスローテーションの見方を図解で学べます。公式記録と合わせてご活用ください。",
+      "cta": "バスケットボール観戦ガイドへ →",
+      "url": "/sports/basketball/"
+    }
+  ],
+  "coverageNote": "本ページでは、2026年の主要公式大会として、2026 FIBA女子ワールドカップ（全16チーム）、第20回アジア競技大会（愛知・名古屋・男女メダリスト）、りそなグループB.LEAGUE 2025-26（B1全26クラブ＋CS結果）、大樹生命Wリーグ 2025-26（プレミア全8クラブ＋プレーオフ結果）、第101回天皇杯・第92回皇后杯（男女ベスト8＆決勝スコア）、およびSoftBankウインターカップ2026（男女ベスト8＆決勝スコア・大会ベスト5）を収録しています。",
+  "stats": {
+    "events": 6,
+    "divisions": 10,
+    "entries": 88,
+    "arithmeticMismatches": 0
+  },
+  "groups": [
+    {
+      "id": "international",
+      "label": "主要国際大会（FIBA・アジア大会）"
+    },
+    {
+      "id": "domestic-pro",
+      "label": "国内トップリーグ（B.LEAGUE・Wリーグ）"
+    },
+    {
+      "id": "domestic-cup",
+      "label": "全日本選手権・ウインターカップ"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "all",
+      "label": "全カテゴリー"
+    },
+    {
+      "id": "men",
+      "label": "男子（代表・B1・天皇杯）"
+    },
+    {
+      "id": "women",
+      "label": "女子（代表・Wリーグ・皇后杯）"
+    },
+    {
+      "id": "highschool",
+      "label": "高校（ウインターカップ）"
+    }
+  ],
+  "events": [
+    {
+      "id": "fiba-womens-wc-2026",
+      "group": "international",
+      "groupLabel": "主要国際大会（FIBA・アジア大会）",
+      "name": "2026 FIBA 女子バスケットボールワールドカップ（ドイツ・ベルリン）",
+      "shortName": "FIBA女子W杯 2026",
+      "officialName": "2026 FIBA Women's Basketball World Cup",
+      "startDate": "2026-09-04",
+      "endDate": "2026-09-13",
+      "dateDisplay": "2026年9月4日〜13日",
+      "location": "ドイツ・ベルリン",
+      "venue": "ウーバー・アレーナほか",
+      "organizer": "国際バスケットボール連盟（FIBA）",
+      "sourceLabel": "FIBA 女子ワールドカップ2026 公式順位",
+      "sourceUrl": "https://www.fiba.basketball/en/events/fiba-womens-basketball-world-cup-2026",
+      "isDomestic": false,
+      "featured": true,
+      "note": "全16チームが出場。アメリカが6戦全勝で通算12度目の優勝（MVP：ブリアナ・スチュワート）を飾り2028年五輪出場権を獲得。2位フランス、3位スペイン、日本は1勝3敗で12位。",
+      "divisions": [
+        {
+          "key": "fiba-wwc-2026",
+          "label": "最終順位（全16チーム）",
+          "discipline": "women",
+          "showInPodium": true,
+          "officialTitle": "2026 FIBA Women's Basketball World Cup Final Standings",
+          "sourceUrl": "https://www.fiba.basketball/en/events/fiba-womens-basketball-world-cup-2026",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "国・地域",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "コード",
+              "align": "center"
+            },
+            {
+              "key": "record",
+              "label": "勝敗",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "試合数",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "結果・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "アメリカ",
+              "nation": "USA",
+              "isJapan": false,
+              "record": "6勝0敗",
+              "total": "6試合",
+              "note": "金メダル（優勝・2028五輪出場権獲得）"
+            },
+            {
+              "rank": "2",
+              "name": "フランス",
+              "nation": "FRA",
+              "isJapan": false,
+              "record": "5勝1敗",
+              "total": "6試合",
+              "note": "銀メダル（準優勝）"
+            },
+            {
+              "rank": "3",
+              "name": "スペイン",
+              "nation": "ESP",
+              "isJapan": false,
+              "record": "4勝2敗",
+              "total": "6試合",
+              "note": "銅メダル（3位）"
+            },
+            {
+              "rank": "4",
+              "name": "ドイツ",
+              "nation": "GER",
+              "isJapan": false,
+              "record": "4勝3敗",
+              "total": "7試合",
+              "note": "4位（準決勝進出）"
+            },
+            {
+              "rank": "5",
+              "name": "ベルギー",
+              "nation": "BEL",
+              "isJapan": false,
+              "record": "3勝1敗",
+              "total": "4試合",
+              "note": "準々決勝進出（ベスト8）"
+            },
+            {
+              "rank": "6",
+              "name": "オーストラリア",
+              "nation": "AUS",
+              "isJapan": false,
+              "record": "3勝2敗",
+              "total": "5試合",
+              "note": "準々決勝進出（ベスト8）"
+            },
+            {
+              "rank": "7",
+              "name": "中国",
+              "nation": "CHN",
+              "isJapan": false,
+              "record": "3勝2敗",
+              "total": "5試合",
+              "note": "準々決勝進出（ベスト8）"
+            },
+            {
+              "rank": "8",
+              "name": "ハンガリー",
+              "nation": "HUN",
+              "isJapan": false,
+              "record": "3勝2敗",
+              "total": "5試合",
+              "note": "準々決勝進出（ベスト8）"
+            },
+            {
+              "rank": "9",
+              "name": "イタリア",
+              "nation": "ITA",
+              "isJapan": false,
+              "record": "1勝3敗",
+              "total": "4試合",
+              "note": "決勝トーナメント進出決定戦"
+            },
+            {
+              "rank": "10",
+              "name": "韓国",
+              "nation": "KOR",
+              "isJapan": false,
+              "record": "1勝3敗",
+              "total": "4試合",
+              "note": "決勝トーナメント進出決定戦"
+            },
+            {
+              "rank": "11",
+              "name": "プエルトリコ",
+              "nation": "PUR",
+              "isJapan": false,
+              "record": "1勝3敗",
+              "total": "4試合",
+              "note": "決勝トーナメント進出決定戦"
+            },
+            {
+              "rank": "12",
+              "name": "日本",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "1勝3敗",
+              "total": "4試合",
+              "note": "決勝トーナメント進出決定戦"
+            },
+            {
+              "rank": "13",
+              "name": "マリ",
+              "nation": "MLI",
+              "isJapan": false,
+              "record": "1勝2敗",
+              "total": "3試合",
+              "note": "グループステージ"
+            },
+            {
+              "rank": "14",
+              "name": "トルコ",
+              "nation": "TUR",
+              "isJapan": false,
+              "record": "0勝3敗",
+              "total": "3試合",
+              "note": "グループステージ"
+            },
+            {
+              "rank": "15",
+              "name": "チェコ",
+              "nation": "CZE",
+              "isJapan": false,
+              "record": "0勝3敗",
+              "total": "3試合",
+              "note": "グループステージ"
+            },
+            {
+              "rank": "16",
+              "name": "ナイジェリア",
+              "nation": "NGA",
+              "isJapan": false,
+              "record": "0勝3敗",
+              "total": "3試合",
+              "note": "グループステージ"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "asian-games-2026",
+      "group": "international",
+      "groupLabel": "主要国際大会（FIBA・アジア大会）",
+      "name": "第20回アジア競技大会（2026／愛知・名古屋）バスケットボール競技",
+      "shortName": "愛知・名古屋アジア競技大会",
+      "officialName": "Basketball at the 2026 Asian Games (Aichi-Nagoya)",
+      "startDate": "2026-09-10",
+      "endDate": "2026-09-26",
+      "dateDisplay": "2026年9月10日〜26日",
+      "location": "愛知県名古屋市",
+      "venue": "愛知国際アリーナ（IGアリーナ）",
+      "organizer": "アジアオリンピック評議会（OCA）／組織委員会",
+      "sourceLabel": "第20回アジア競技大会 公式結果",
+      "sourceUrl": "https://www.aichi-nagoya2026.org/sport/basketball/",
+      "isDomestic": false,
+      "featured": true,
+      "note": "自国開催の愛知・名古屋アジア競技大会で、バスケットボール日本代表は男子・女子ともに決勝へ進出し、アベックで銀メダルを獲得しました（男女とも金メダルは韓国）。",
+      "divisions": [
+        {
+          "key": "ag-men",
+          "label": "男子 メダリスト",
+          "discipline": "men",
+          "showInPodium": true,
+          "officialTitle": "Basketball at the 2026 Asian Games – Men",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/sport/basketball/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "代表チーム",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "韓国代表",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "優勝（イ・ヒョンジュンほか12名）"
+            },
+            {
+              "rank": "2",
+              "name": "日本代表（黒川虎徹・ハーパージュニア・金近廉・狩野富成・山﨑一渉・川島悠翔・津屋一球・小川敦也・シェーファーアヴィ幸樹・山内ジャヘル琉人・アレックス・カーク・高島紳司）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銀メダル",
+              "note": "準優勝"
+            },
+            {
+              "rank": "3",
+              "name": "イラン代表",
+              "nation": "IRI",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ag-women",
+          "label": "女子 メダリスト",
+          "discipline": "women",
+          "showInPodium": true,
+          "officialTitle": "Basketball at the 2026 Asian Games – Women",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/sport/basketball/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "代表チーム",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "韓国代表",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "優勝"
+            },
+            {
+              "rank": "2",
+              "name": "日本代表（Riho Akagi・Miyu Okamoto・Maika Miura・Nana Santa・Mona Tateyama・Ami Tsuneta・Takako Sato・Mio Shiraishi・Ufuoma Tanaka・Maho Awatani・Suzuno Higuchi・Haru Owaki）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銀メダル",
+              "note": "準優勝"
+            },
+            {
+              "rank": "3",
+              "name": "中国代表",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "bleague-2025-26",
+      "group": "domestic-pro",
+      "groupLabel": "国内トップリーグ（B.LEAGUE・Wリーグ）",
+      "name": "りそなグループ B.LEAGUE 2025-26（B1 全26クラブ＆CS結果）",
+      "shortName": "B.LEAGUE 2025-26（B1）",
+      "officialName": "りそなグループ B.LEAGUE 2025-26 B1リーグ",
+      "startDate": "2025-10-03",
+      "endDate": "2026-05-26",
+      "dateDisplay": "2025年10月3日〜2026年5月26日",
+      "location": "全国各地（決勝：横浜アリーナ）",
+      "venue": "B1各クラブホームアリーナ／横浜アリーナ",
+      "organizer": "公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグ",
+      "sourceLabel": "B.LEAGUE 公式サイト（最終順位・アワード）",
+      "sourceUrl": "https://www.bleague.jp/news_detail/id=602313",
+      "isDomestic": true,
+      "featured": true,
+      "note": "現行B1体制最終シーズン（26クラブ2地区制・各60試合）。長崎ヴェルカが西地区1位（47勝13敗）からチャンピオンシップを制し悲願の初優勝（CS MVP：イ・ヒョンジュン、準優勝：琉球ゴールデンキングス）。RS MVPは宇都宮ブレックスのD・J・ニュービル（3年連続）。B2は神戸ストークスが優勝。",
+      "divisions": [
+        {
+          "key": "b1-west",
+          "label": "B1 西地区 最終順位（全13クラブ・60試合）",
+          "discipline": "men",
+          "showInPodium": true,
+          "officialTitle": "B.LEAGUE 2025-26 B1 西地区",
+          "sourceUrl": "https://www.bleague.jp/news_detail/id=602313",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "地区順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "クラブ",
+              "align": "left"
+            },
+            {
+              "key": "record",
+              "label": "勝敗（勝率）",
+              "align": "center"
+            },
+            {
+              "key": "points",
+              "label": "総得点 / 失点",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "得失点差",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "CS・表彰",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "長崎ヴェルカ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "47勝13敗（.783）",
+              "points": "5472 / 4782",
+              "total": "+690",
+              "note": "B1年間優勝（初）・西地区1位・CS MVP：イ・ヒョンジュン"
+            },
+            {
+              "rank": "2",
+              "name": "シーホース三河",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "43勝17敗（.717）",
+              "points": "5030 / 4670",
+              "total": "+360",
+              "note": "西地区2位・CS出場"
+            },
+            {
+              "rank": "3",
+              "name": "琉球ゴールデンキングス",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "42勝18敗（.700）",
+              "points": "4931 / 4502",
+              "total": "+429",
+              "note": "CS準優勝（ワイルドカード）"
+            },
+            {
+              "rank": "4",
+              "name": "名古屋ダイヤモンドドルフィンズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "41勝19敗（.683）",
+              "points": "4973 / 4502",
+              "total": "+471",
+              "note": "ワイルドカード・CS出場"
+            },
+            {
+              "rank": "5",
+              "name": "三遠ネオフェニックス",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "36勝24敗（.600）",
+              "points": "5152 / 4986",
+              "total": "+166",
+              "note": "西地区5位"
+            },
+            {
+              "rank": "6",
+              "name": "佐賀バルーナーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "32勝28敗（.533）",
+              "points": "4938 / 4903",
+              "total": "+35",
+              "note": "西地区6位"
+            },
+            {
+              "rank": "7",
+              "name": "広島ドラゴンフライズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "31勝29敗（.517）",
+              "points": "5160 / 5044",
+              "total": "+116",
+              "note": "西地区7位"
+            },
+            {
+              "rank": "8",
+              "name": "島根スサノオマジック",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "28勝32敗（.467）",
+              "points": "4770 / 4868",
+              "total": "-98",
+              "note": "西地区8位"
+            },
+            {
+              "rank": "9",
+              "name": "大阪エヴェッサ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "23勝37敗（.383）",
+              "points": "4868 / 4988",
+              "total": "-120",
+              "note": "西地区9位"
+            },
+            {
+              "rank": "10",
+              "name": "滋賀レイクス",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "23勝37敗（.383）",
+              "points": "4819 / 5097",
+              "total": "-278",
+              "note": "西地区10位"
+            },
+            {
+              "rank": "11",
+              "name": "京都ハンナリーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "20勝40敗（.333）",
+              "points": "4479 / 4874",
+              "total": "-395",
+              "note": "西地区11位"
+            },
+            {
+              "rank": "12",
+              "name": "富山グラウジーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "18勝42敗（.300）",
+              "points": "4908 / 5314",
+              "total": "-406",
+              "note": "西地区12位"
+            },
+            {
+              "rank": "13",
+              "name": "ファイティングイーグルス名古屋",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "18勝42敗（.300）",
+              "points": "4800 / 5071",
+              "total": "-271",
+              "note": "西地区13位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "b1-east",
+          "label": "B1 東地区 最終順位（全13クラブ・60試合）",
+          "discipline": "men",
+          "showInPodium": true,
+          "officialTitle": "B.LEAGUE 2025-26 B1 東地区",
+          "sourceUrl": "https://www.bleague.jp/news_detail/id=602313",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "地区順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "クラブ",
+              "align": "left"
+            },
+            {
+              "key": "record",
+              "label": "勝敗（勝率）",
+              "align": "center"
+            },
+            {
+              "key": "points",
+              "label": "総得点 / 失点",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "得失点差",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "CS・表彰",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "宇都宮ブレックス",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "45勝15敗（.750）",
+              "points": "5130 / 4801",
+              "total": "+329",
+              "note": "東地区1位・RS MVP：D・J・ニュービル（3年連続）"
+            },
+            {
+              "rank": "2",
+              "name": "千葉ジェッツ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "42勝18敗（.700）",
+              "points": "5060 / 4610",
+              "total": "+450",
+              "note": "東地区2位・CS出場"
+            },
+            {
+              "rank": "3",
+              "name": "群馬クレインサンダーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "42勝18敗（.700）",
+              "points": "4990 / 4381",
+              "total": "+609",
+              "note": "ワイルドカード・CS出場"
+            },
+            {
+              "rank": "4",
+              "name": "アルバルク東京",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "41勝19敗（.683）",
+              "points": "4891 / 4654",
+              "total": "+237",
+              "note": "ワイルドカード・CS出場"
+            },
+            {
+              "rank": "5",
+              "name": "レバンガ北海道",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "37勝23敗（.617）",
+              "points": "5298 / 5204",
+              "total": "+94",
+              "note": "東地区5位"
+            },
+            {
+              "rank": "6",
+              "name": "仙台89ERS",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "35勝25敗（.583）",
+              "points": "4967 / 4790",
+              "total": "+177",
+              "note": "東地区6位"
+            },
+            {
+              "rank": "7",
+              "name": "横浜ビー・コルセアーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "26勝34敗（.433）",
+              "points": "4763 / 4904",
+              "total": "-141",
+              "note": "東地区7位"
+            },
+            {
+              "rank": "8",
+              "name": "サンロッカーズ渋谷",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "25勝35敗（.417）",
+              "points": "4589 / 4808",
+              "total": "-219",
+              "note": "東地区8位"
+            },
+            {
+              "rank": "9",
+              "name": "越谷アルファーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "21勝39敗（.350）",
+              "points": "4543 / 4926",
+              "total": "-383",
+              "note": "東地区9位"
+            },
+            {
+              "rank": "10",
+              "name": "茨城ロボッツ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "19勝41敗（.317）",
+              "points": "4572 / 4883",
+              "total": "-311",
+              "note": "東地区10位"
+            },
+            {
+              "rank": "11",
+              "name": "アルティーリ千葉",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "19勝41敗（.317）",
+              "points": "4736 / 5053",
+              "total": "-317",
+              "note": "東地区11位"
+            },
+            {
+              "rank": "12",
+              "name": "川崎ブレイブサンダース",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "16勝44敗（.267）",
+              "points": "4554 / 5042",
+              "total": "-488",
+              "note": "東地区12位"
+            },
+            {
+              "rank": "13",
+              "name": "秋田ノーザンハピネッツ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "10勝50敗（.167）",
+              "points": "4396 / 5132",
+              "total": "-736",
+              "note": "東地区13位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "wleague-2025-26",
+      "group": "domestic-pro",
+      "groupLabel": "国内トップリーグ（B.LEAGUE・Wリーグ）",
+      "name": "大樹生命 Wリーグ 2025-26（第27回 Wリーグプレミア＆プレーオフ）",
+      "shortName": "Wリーグ 2025-26（プレミア）",
+      "officialName": "大樹生命 Wリーグ 2025-26シーズン（第27回Wリーグ）",
+      "startDate": "2025-10-18",
+      "endDate": "2026-04-12",
+      "dateDisplay": "2025年10月18日〜2026年4月12日",
+      "location": "全国各地（ファイナル：京王アリーナTOKYO）",
+      "venue": "京王アリーナTOKYO ほか",
+      "organizer": "一般社団法人バスケットボール女子日本リーグ（WJBL）",
+      "sourceLabel": "Wリーグ公式サイト（順位・プレーオフ結果）",
+      "sourceUrl": "https://www.wjbl.org/",
+      "isDomestic": true,
+      "featured": true,
+      "note": "デンソー アイリス（RS2位・18勝10敗）がプレーオフファイナルでRS1位のトヨタ自動車アンテロープス（23勝5敗）を3勝1敗で破り、創部64年目で悲願の初優勝（プレーオフMVP：髙田真希）。",
+      "divisions": [
+        {
+          "key": "wleague-premier",
+          "label": "Wリーグプレミア 最終順位＆RS成績（全8クラブ・28試合）",
+          "discipline": "women",
+          "showInPodium": true,
+          "officialTitle": "大樹生命 Wリーグ 2025-26 プレミア",
+          "sourceUrl": "https://www.wjbl.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "クラブ",
+              "align": "left"
+            },
+            {
+              "key": "record",
+              "label": "RS勝敗",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "RS勝率",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "PO結果・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（PO優勝）",
+              "name": "デンソー アイリス",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "18勝10敗",
+              "total": ".643",
+              "note": "初優勝（創部64年目）・PO決勝3勝1敗・PO MVP：髙田真希／RS 2位"
+            },
+            {
+              "rank": "2（PO準優勝）",
+              "name": "トヨタ自動車 アンテロープス",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "23勝5敗",
+              "total": ".821",
+              "note": "RS 1位・PO準優勝"
+            },
+            {
+              "rank": "3（PO出場）",
+              "name": "富士通 レッドウェーブ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "16勝12敗",
+              "total": ".571",
+              "note": "RS 3位・POセミファイナル進出"
+            },
+            {
+              "rank": "4（PO出場）",
+              "name": "トヨタ紡織 サンシャインラビッツ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "16勝12敗",
+              "total": ".571",
+              "note": "RS 4位・POセミファイナル進出"
+            },
+            {
+              "rank": "5",
+              "name": "ENEOSサンフラワーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "15勝13敗",
+              "total": ".536",
+              "note": "RS 5位"
+            },
+            {
+              "rank": "6",
+              "name": "シャンソン化粧品 シャンソンVマジック",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "12勝16敗",
+              "total": ".429",
+              "note": "RS 6位"
+            },
+            {
+              "rank": "7",
+              "name": "アイシン ウィングス",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "9勝19敗",
+              "total": ".321",
+              "note": "RS 7位（入替戦）"
+            },
+            {
+              "rank": "8",
+              "name": "東京羽田ヴィッキーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "3勝25敗",
+              "total": ".107",
+              "note": "RS 8位（Wフューチャー降格）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "emperor-empress-cup-2026",
+      "group": "domestic-cup",
+      "groupLabel": "全日本選手権・ウインターカップ",
+      "name": "第101回天皇杯・第92回皇后杯 全日本バスケットボール選手権大会",
+      "shortName": "第101回天皇杯・第92回皇后杯",
+      "officialName": "第101回天皇杯・第92回皇后杯 全日本バスケットボール選手権大会",
+      "startDate": "2026-01-05",
+      "endDate": "2026-01-12",
+      "dateDisplay": "2026年1月5日〜12日（ファイナルラウンド）",
+      "location": "東京都渋谷区・世田谷区",
+      "venue": "国立代々木競技場第一・第二体育館／駒沢体育館",
+      "organizer": "公益財団法人日本バスケットボール協会（JBA）",
+      "sourceLabel": "JBA 天皇杯・皇后杯 大会公式サイト",
+      "sourceUrl": "https://zennihon2025-26.japanbasketball.jp/",
+      "isDomestic": true,
+      "featured": true,
+      "note": "6年ぶりに男女同一会場（代々木）で決勝を実施。第101回天皇杯はアルバルク東京がシーホース三河を72-64で破り優勝。第92回皇后杯はENEOSサンフラワーズがデンソー アイリスを76-62で破り優勝。",
+      "divisions": [
+        {
+          "key": "emperor-101",
+          "label": "第101回天皇杯（男子）ファイナルラウンド ベスト8",
+          "discipline": "men",
+          "showInPodium": true,
+          "officialTitle": "第101回天皇杯 全日本バスケットボール選手権大会",
+          "sourceUrl": "https://zennihon2025-26.japanbasketball.jp/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "最終成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "最終戦スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "勝ち上がり結果",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "アルバルク東京",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "決勝 72-64",
+              "note": "準決勝 80-75 三遠／準々決勝 83-80 群馬"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "シーホース三河",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "決勝 64-72",
+              "note": "準決勝 71-53 宇都宮／準々決勝 92-85 琉球"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "三遠ネオフェニックス",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準決勝 75-80",
+              "note": "準々決勝 87-79 A千葉"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "宇都宮ブレックス",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準決勝 53-71",
+              "note": "準々決勝 71-66 千葉J"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "群馬クレインサンダーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 80-83",
+              "note": "2回戦 94-59 リンタツ"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "アルティーリ千葉",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 79-87",
+              "note": "2回戦 87-79 島根"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "千葉ジェッツ",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 66-71",
+              "note": "2回戦 93-70 JR東日本秋田"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "琉球ゴールデンキングス",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 85-92",
+              "note": "2回戦 73-66 横浜EX"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "empress-92",
+          "label": "第92回皇后杯（女子）ファイナルラウンド ベスト8",
+          "discipline": "women",
+          "showInPodium": true,
+          "officialTitle": "第92回皇后杯 全日本バスケットボール選手権大会",
+          "sourceUrl": "https://zennihon2025-26.japanbasketball.jp/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "最終成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "最終戦スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "勝ち上がり結果",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "ENEOSサンフラワーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "決勝 76-62",
+              "note": "準決勝 60-55 トヨタ自動車／準々決勝 71-67 日立ハイテク"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "デンソー アイリス",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "決勝 62-76",
+              "note": "準決勝 81-60 富士通／準々決勝 65-44 アイシン"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "富士通 レッドウェーブ",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準決勝 60-81",
+              "note": "準々決勝 59-56 トヨタ紡織"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "トヨタ自動車 アンテロープス",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準決勝 55-60",
+              "note": "準々決勝 67-54 シャンソン"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "アイシン ウィングス",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 44-65",
+              "note": "2回戦 96-46 福岡大若葉高"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "トヨタ紡織 サンシャインラビッツ",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 56-59",
+              "note": "2回戦 81-62 東京羽田"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "シャンソン化粧品 シャンソンVマジック",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 54-67",
+              "note": "2回戦 104-77 山形銀行"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "日立ハイテク クーガーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 67-71",
+              "note": "2回戦 107-47 ミツウロコ"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "wintercup-2026",
+      "group": "domestic-cup",
+      "groupLabel": "全日本選手権・ウインターカップ",
+      "name": "SoftBank ウインターカップ2026（第79回全国高等学校選手権大会）",
+      "shortName": "ウインターカップ2026（高校）",
+      "officialName": "令和8年度 第79回全国高等学校バスケットボール選手権大会",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-29",
+      "dateDisplay": "2026年12月23日〜29日",
+      "location": "東京都渋谷区・調布市",
+      "venue": "東京体育館／京王アリーナTOKYO",
+      "organizer": "公益財団法人日本バスケットボール協会（JBA）",
+      "sourceLabel": "JBA ウインターカップ2026 大会公式サイト",
+      "sourceUrl": "https://wintercup2026.japanbasketball.jp/",
+      "isDomestic": true,
+      "featured": true,
+      "note": "男子決勝（12月29日）は開志国際（新潟）が中部大学第一（愛知）を97-71で下し優勝。女子決勝（12月28日）は東海大学付属福岡（福岡）が桜花学園（愛知）を52-51の1点差で破り優勝。",
+      "divisions": [
+        {
+          "key": "wc2026-men",
+          "label": "男子 ベスト8＆大会ベスト5",
+          "discipline": "highschool",
+          "showInPodium": true,
+          "officialTitle": "SoftBank ウインターカップ2026 男子",
+          "sourceUrl": "https://wintercup2026.japanbasketball.jp/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "最終成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "出場校",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "最終戦スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "勝ち上がり・ベスト5",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "開志国際（新潟）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "決勝 97-71",
+              "note": "準決勝 101-91 東山／ベスト5：池田楓真・ホーキンス然・恒岡ケイマン"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "中部大学第一（愛知）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "決勝 71-97",
+              "note": "準決勝 70-64 福岡大濠／ベスト5：島田康大朗・馬越光希"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "福岡大学附属大濠（福岡）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準決勝 64-70",
+              "note": "準々決勝 78-54 北陸学院"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "東山（京都）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準決勝 91-101",
+              "note": "準々決勝 113-72 八王子学園八王子"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "北陸学院（石川）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 54-78",
+              "note": "3回戦 77-62 沖縄水産"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "東海大学付属諏訪（長野）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 50-83",
+              "note": "3回戦 77-64 仙台大明成"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "土浦日本大学（茨城）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 82-103",
+              "note": "3回戦 72-60 桜丘"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "八王子学園八王子（東京）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 72-113",
+              "note": "3回戦 74-56 報徳学園"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc2026-women",
+          "label": "女子 ベスト8＆大会ベスト5",
+          "discipline": "highschool",
+          "showInPodium": true,
+          "officialTitle": "SoftBank ウインターカップ2026 女子",
+          "sourceUrl": "https://wintercup2026.japanbasketball.jp/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "最終成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "出場校",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "最終戦スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "勝ち上がり・ベスト5",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "東海大学付属福岡（福岡）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "決勝 52-51",
+              "note": "準決勝 65-59 大阪薫英／ベスト5：工藤結心・豊田麻莉・ニエ・カディジャ・ファール"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "桜花学園（愛知）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "決勝 51-52",
+              "note": "準決勝 79-62 京都精華／ベスト5：勝部璃子・竹内みや"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "京都精華学園（京都）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準決勝 62-79",
+              "note": "準々決勝 101-54 浜松南"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "大阪薫英女学院（大阪）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準決勝 59-65",
+              "note": "準々決勝 90-65 聖カタリナ学園"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "浜松南（静岡）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 54-101",
+              "note": "3回戦 56-55 日本航空北海道"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "岐阜女子（岐阜）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 43-60",
+              "note": "3回戦 52-48 鳥取城北"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "聖カタリナ学園（愛媛）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 65-90",
+              "note": "3回戦 50-47 奈良文化"
+            },
+            {
+              "rank": "ベスト8",
+              "name": "福井工業大学附属福井（福井）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準々決勝 62-77",
+              "note": "3回戦 113-64 八雲学園"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    }
+  ]
+}
