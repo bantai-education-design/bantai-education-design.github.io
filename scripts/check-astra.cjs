@@ -34,7 +34,7 @@ fs.mkdirSync(dir,{recursive:true});
     await page.setViewportSize({width:1440,height:1000});
     await page.goto(origin+path,{waitUntil:'domcontentloaded'});
     await page.locator('.bt-bar').waitFor();
-    assert.equal(await nav.locator('a.bt-link').count(),7);
+    assert.equal(await nav.locator('a.bt-link').count(),8);
     assert.equal(await nav.locator('[aria-current]').count(),1);
     if(path==='/'){
      await button.waitFor();
