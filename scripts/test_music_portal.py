@@ -75,8 +75,10 @@ def main() -> int:
     for rel in [
         "music/index.html",
         "music/records/index.html",
+        "music/preschool/index.html",
         "music/elementary/index.html",
         "music/general/index.html",
+        "music/guide/index.html",
         "music/calendar/index.html",
         "music/events/index.html",
     ]:

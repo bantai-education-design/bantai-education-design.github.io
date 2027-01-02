@@ -15,6 +15,8 @@ DATA_DIR = ROOT / "music" / "data"
 REGISTRY_PATH = DATA_DIR / "registry.json"
 CALENDAR_PATH = DATA_DIR / "calendar-2027.json"
 EVENTS_PATH = DATA_DIR / "events-2027.json"
+PRESCHOOL_PATH = DATA_DIR / "preschool.json"
+GUIDE_PATH = DATA_DIR / "guide.json"
 
 GA4_SNIPPET = """  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPGJ0R2KXR"></script>
@@ -61,11 +63,13 @@ def esc(s: object) -> str:
 def render_header(current: str) -> str:
     links = [
         ("/music/", "音楽HOME", "home"),
-        ("/music/records/", "大会公式記録", "records"),
-        ("/music/elementary/", "小学生向け", "elementary"),
-        ("/music/general/", "一般・大人向け", "general"),
-        ("/music/calendar/", "コンクール予定", "calendar"),
-        ("/music/events/", "音楽イベント", "events"),
+        ("/music/records/", "公式記録", "records"),
+        ("/music/preschool/", "幼児・リトミック", "preschool"),
+        ("/music/elementary/", "小学生", "elementary"),
+        ("/music/general/", "一般・大人", "general"),
+        ("/music/guide/", "楽器図鑑・楽典", "guide"),
+        ("/music/calendar/", "予定", "calendar"),
+        ("/music/events/", "イベント", "events"),
     ]
     nav_html = "\n        ".join(
         f'<a href="{href}"{" aria-current=\"page\"" if key == current else ""}>{label}</a>'
@@ -94,9 +98,10 @@ def render_footer() -> str:
         <nav class="music-footer-links" aria-label="フッターナビゲーション">
           <a href="/music/">音楽HOME</a>
           <a href="/music/records/">大会公式記録</a>
+          <a href="/music/preschool/">幼児・リトミック</a>
           <a href="/music/elementary/">小学生・親子向け</a>
           <a href="/music/general/">一般・社会人・シニア向け</a>
-          <a href="/music/records/marching-colorguard/2026/">マーチング・カラーガード</a>
+          <a href="/music/guide/">楽器図鑑＆やさしい楽典</a>
           <a href="/music/calendar/">コンクール予定</a>
           <a href="/music/events/">音楽イベント</a>
           <a href="/products/music-tools/">五線紙・音楽教材</a>
@@ -225,9 +230,10 @@ def render_portal_top(reg: dict, cal: dict, evs: dict, editions_map: dict) -> st
             <p class="m-meta-note">最終照合日：{esc(reg['updatedAt'])} ／ すべての大会結果・日程は主催団体の一次公式発表に基づき整備しています。</p>
             <div class="m-hero-actions">
               <a class="m-btn" href="/music/records/">2026年 公式大会記録を見る →</a>
+              <a class="m-btn m-btn-ghost" href="/music/preschool/">幼児・リトミック</a>
               <a class="m-btn m-btn-ghost" href="/music/elementary/">小学生・親子向け</a>
-              <a class="m-btn m-btn-ghost" href="/music/general/">一般・大人・シニア向け</a>
-              <a class="m-btn m-btn-ghost" href="/music/calendar/">2027年 コンクール予定</a>
+              <a class="m-btn m-btn-ghost" href="/music/general/">一般・大人・シニア</a>
+              <a class="m-btn m-btn-ghost" href="/music/guide/">楽器図鑑・楽典</a>
             </div>
           </div>
           <div class="m-kpi-grid" aria-label="収録状況">
@@ -268,6 +274,18 @@ def render_portal_top(reg: dict, cal: dict, evs: dict, editions_map: dict) -> st
           </article>
         </div>
         <div class="m-grid-2" style="margin-top:20px">
+          <article class="m-card m-card--accent" style="--card-accent:#f59e0b">
+            <span class="m-badge m-badge--gold">未就学児・幼児向けガイド</span>
+            <h3>幼児リトミック＆0歳からの音楽体験</h3>
+            <p>0〜2歳・3〜4歳・5〜6歳の発達段階に合わせたリトミックと家庭の音遊び、0歳から入場できる2027年親子コンサート、はじめての五線紙教材をまとめて解説しています。</p>
+            <div class="m-card-foot"><a class="m-btn" href="/music/preschool/">幼児・リトミックページを見る →</a></div>
+          </article>
+          <article class="m-card m-card--accent" style="--card-accent:#38bdf8">
+            <span class="m-badge">初心者・学びの図鑑＆コラム</span>
+            <h3>楽器図鑑（全19系統）＆やさしい楽典</h3>
+            <p>木管・金管・弦楽器・打楽器＆カラーフラッグ・和楽器（箏・和太鼓・お囃子）・軽音楽の図鑑と、音符・拍子・音階・強弱・和音・間を学べる6章の楽典コラムを収録。</p>
+            <div class="m-card-foot"><a class="m-btn" href="/music/guide/">楽器図鑑＆楽典ガイドを見る →</a></div>
+          </article>
           <article class="m-card m-card--accent" style="--card-accent:#10b981">
             <span class="m-badge m-badge--live">小学生・親子向け特設ガイド</span>
             <h3>小学生が参加・鑑賞できる音楽大会とコンサート</h3>
@@ -1079,6 +1097,238 @@ def render_audience_page(mode: str, reg: dict, cal: dict, evs: dict) -> str:
     return wrap_page(title, desc, url_path, mode, body, accent)
 
 
+def render_preschool_page(pre: dict) -> str:
+    stage_cards = []
+    for st in pre["stages"]:
+        acts = "\n".join(f"              <li>{esc(a)}</li>" for a in st["activities"])
+        stage_cards.append(f"""          <article class="m-card m-card--accent" style="--card-accent:{esc(pre['accent'])}">
+            <span class="m-badge m-badge--gold">{esc(st['age'])} ｜ {esc(st['tag'])}</span>
+            <h3>{esc(st['title'])}</h3>
+            <p>{esc(st['body'])}</p>
+            <ul class="m-guide-points" style="margin-top:8px">
+{acts}
+            </ul>
+          </article>""")
+
+    gcards = []
+    for sec in pre["guideSections"]:
+        paras = "\n".join(f"            <p>{esc(p)}</p>" for p in sec["body"])
+        lis = "\n".join(f"              <li><strong>{esc(pt['label'])}</strong>{esc(pt['detail'])}</li>" for pt in sec["points"])
+        gcards.append(f"""          <article class="m-guide-card">
+            <p class="m-eyebrow" style="color:#4324c7;margin:0">{esc(sec['eyebrow'])}</p>
+            <h3>{esc(sec['title'])}</h3>
+{paras}
+            <ul class="m-guide-points">
+{lis}
+            </ul>
+          </article>""")
+
+    ccards = []
+    for c in pre["concerts2027"]:
+        ccards.append(f"""          <article class="m-card m-card--accent" style="--card-accent:#10b981">
+            <span class="m-badge m-badge--live">{esc(c['age'])}</span>
+            <h3>{esc(c['title'])}</h3>
+            <p style="font-size:.84rem;color:#4324c7;font-weight:700">{esc(c['season'])}</p>
+            <p>{esc(c['detail'])}</p>
+            <div class="m-card-foot">
+              <a class="m-link-pill" href="{esc(c['url'])}" target="_blank" rel="noopener noreferrer">{esc(c['label'])} ↗</a>
+            </div>
+          </article>""")
+
+    body = f"""    <section class="m-hero">
+      <div class="wrap">
+        <nav class="m-crumb" aria-label="現在位置">
+          <a href="/">Ban.Tai 公式HP</a><span aria-hidden="true">›</span><a href="/music/">Ban.Tai MUSIC</a><span aria-hidden="true">›</span><span aria-current="page">幼児・未就学児（リトミック＆音楽体験）</span>
+        </nav>
+        <div class="m-hero-grid">
+          <div>
+            <p class="m-eyebrow">{esc(pre['eyebrow'])}</p>
+            <h1>{esc(pre['title'])}</h1>
+            <p class="m-lead">{esc(pre['subtitle'])}</p>
+            <p class="m-meta-note">最終更新日：{esc(pre['updatedAt'])} ／ ご家庭での音遊びから音楽教室・親子コンサート選びまで実践的にまとめています。</p>
+            <div class="m-hero-actions">
+              <a class="m-btn" href="#preschool-stages">年齢別の音楽体験を見る →</a>
+              <a class="m-btn m-btn-ghost" href="/music/elementary/">小学生・親子向けへ</a>
+              <a class="m-btn m-btn-ghost" href="/music/guide/">楽器図鑑＆やさしい楽典</a>
+            </div>
+          </div>
+          <div class="m-kpi-grid">
+            <div class="m-kpi"><strong>0〜6歳</strong><span>3段階の発達別ガイド</span></div>
+            <div class="m-kpi"><strong>3本柱</strong><span>リトミックの基礎解説</span></div>
+            <div class="m-kpi"><strong>{len(pre['concerts2027'])}</strong><span>2027年 幼児向け注目企画</span></div>
+            <div class="m-kpi"><strong>連動</strong><span>幼児向け五線紙ツール</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section" id="preschool-stages">
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">BY AGE STAGE (0-6 YEARS)</p>
+          <h2>年齢別・幼児期の音楽体験とご家庭の音遊び</h2>
+          <p>発達の段階に合わせて無理なく楽しめるリズム遊び・聴く体験・就学前準備の目安です。</p>
+        </div>
+        <div class="m-grid-3">
+{chr(10).join(stage_cards)}
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section m-guide-section">
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">EURHYTHMICS &amp; PARENT GUIDE</p>
+          <h2>リトミックの仕組みと教室選び・家庭での関わり方</h2>
+          <p>「耳で聴き、身体で感じ、自分で表現する」幼児期音楽教育の核心をわかりやすく解説します。</p>
+        </div>
+        <div class="m-guide-grid">
+{chr(10).join(gcards)}
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section">
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">2027 CONCERTS &amp; DEBUT STAGES</p>
+          <h2>2027年 0歳・未就学児から参加できる音楽イベント・入門ステージ</h2>
+          <p>赤ちゃんや幼児でも安心して本格的な生演奏やピアノの舞台を体験できる2027年の主要企画です。</p>
+        </div>
+        <div class="m-grid-3">
+{chr(10).join(ccards)}
+        </div>
+        <div class="m-toolbar" style="margin-top:24px;margin-bottom:0">
+          <div class="m-status-bar" style="border-top:0;padding-top:0">
+            <span>幼児期からの音楽学習に役立つ関連ページ：</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <a class="m-link-pill" href="/products/music-tools/">幼児向け広い五線紙を作る（五線紙作成メーカー） →</a>
+              <a class="m-link-pill" href="/columns/first-music-staff-method/">コラム：はじめての五線紙の学び方 →</a>
+              <a class="m-link-pill" href="/music/elementary/">小学生・親子向けガイドへ →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>"""
+
+    return wrap_page(pre["title"], pre["subtitle"], "/music/preschool/", "preschool", body, pre["accent"])
+
+
+def render_guide_page(gd: dict) -> str:
+    cat_pills = "".join(
+        f'<button type="button" class="m-pill{" is-active" if c["id"]=="all" else ""}" data-sfilter-type="genre" data-sfilter-value="{esc(c["id"])}" aria-pressed="{"true" if c["id"]=="all" else "false"}">{esc(c["label"])}</button>'
+        for c in gd["categories"]
+    )
+    inst_cards = []
+    for ins in gd["instruments"]:
+        inst_cards.append(f"""          <article class="m-guide-card" data-schedule-item data-genre="{esc(ins['cat'])}" data-targets="all" data-region="all" data-fee="all">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+              <span class="m-badge m-badge--gold">{esc(ins['catLabel'])}</span>
+              <span style="font-size:.76rem;color:#525c7a;font-weight:700">{esc(ins['nameEn'])}</span>
+            </div>
+            <h3>{esc(ins['name'])}</h3>
+            <ul class="m-guide-points">
+              <li><strong>音域・編成の特徴</strong>{esc(ins['range'])}</li>
+              <li><strong>音色と魅力</strong>{esc(ins['timbre'])}</li>
+              <li><strong>合奏・舞台での役割</strong>{esc(ins['role'])}</li>
+              <li><strong>活躍する主な分野</strong>{esc(ins['genres'])}</li>
+              <li><strong>初めて触れる・聴くときのポイント</strong>{esc(ins['tip'])}</li>
+            </ul>
+          </article>""")
+
+    theory_cards = []
+    for ch in gd["theoryChapters"]:
+        paras = "\n".join(f"            <p>{esc(p)}</p>" for p in ch["body"])
+        theory_cards.append(f"""          <article class="m-guide-card">
+            <p class="m-eyebrow" style="color:#4324c7;margin:0">{esc(ch['num'])} / MUSIC THEORY</p>
+            <h3>{esc(ch['title'])}</h3>
+            <p style="font-weight:700;color:#11172d">{esc(ch['lead'])}</p>
+{paras}
+            <ul class="m-guide-points">
+              <li><strong>{esc(ch['boxTitle'])}</strong>{esc(ch['boxText'])}</li>
+            </ul>
+          </article>""")
+
+    body = f"""    <section class="m-hero">
+      <div class="wrap">
+        <nav class="m-crumb" aria-label="現在位置">
+          <a href="/">Ban.Tai 公式HP</a><span aria-hidden="true">›</span><a href="/music/">Ban.Tai MUSIC</a><span aria-hidden="true">›</span><span aria-current="page">楽器図鑑＆やさしい楽典</span>
+        </nav>
+        <div class="m-hero-grid">
+          <div>
+            <p class="m-eyebrow">{esc(gd['eyebrow'])}</p>
+            <h1>{esc(gd['title'])}</h1>
+            <p class="m-lead">{esc(gd['subtitle'])}</p>
+            <p class="m-meta-note">最終更新日：{esc(gd['updatedAt'])} ／ 部活動の楽器選び、コンクール鑑賞の予習、大人の学び直しまで幅広く活用できます。</p>
+            <div class="m-hero-actions">
+              <a class="m-btn" href="#instrument-encyclopedia">楽器・手具図鑑を見る（全{len(gd['instruments'])}系統） →</a>
+              <a class="m-btn m-btn-ghost" href="#music-theory">やさしい楽典コラム（全{len(gd['theoryChapters'])}章）</a>
+              <a class="m-btn m-btn-ghost" href="/products/music-tools/">五線紙作成ツール</a>
+            </div>
+          </div>
+          <div class="m-kpi-grid">
+            <div class="m-kpi"><strong>{len(gd['instruments'])}</strong><span>収録楽器・手具系統</span></div>
+            <div class="m-kpi"><strong>6</strong><span>楽器カテゴリ分類</span></div>
+            <div class="m-kpi"><strong>{len(gd['theoryChapters'])}章</strong><span>やさしい楽典コラム</span></div>
+            <div class="m-kpi"><strong>全世代</strong><span>幼児〜大人まで対応</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section" id="instrument-encyclopedia" data-music-schedule>
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">INSTRUMENT &amp; EQUIPMENT ENCYCLOPEDIA</p>
+          <h2>分野別 楽器・手具図鑑（全{len(gd['instruments'])}系統）</h2>
+          <p>木管・金管・弦楽器・打楽器＆マーチング手具・和楽器・軽音楽まで、カテゴリ切替やキーワード検索で音色と役割を調べられます。</p>
+        </div>
+        <div class="m-toolbar">
+          <div class="m-filter-row">
+            <span class="m-filter-label">カテゴリ</span>
+            {cat_pills}
+          </div>
+          <div class="m-search-row">
+            <input class="m-search-input" type="search" data-schedule-search placeholder="楽器名・手具・キーワードで検索（例：フルート、ホルン、カラーフラッグ、箏、和太鼓、篠笛、ベース）" aria-label="楽器図鑑を検索">
+            <button type="button" class="m-action-btn" data-sreset>条件を戻す</button>
+          </div>
+          <div class="m-status-bar">
+            <span data-schedule-status role="status" aria-live="polite">表示中：{len(gd['instruments'])}件（全{len(gd['instruments'])}件）</span>
+            <a class="m-link-pill" href="#music-theory">やさしい楽典コラムへ ↓</a>
+          </div>
+        </div>
+        <div class="m-guide-grid">
+{chr(10).join(inst_cards)}
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section m-guide-section" id="music-theory">
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">EASY MUSIC THEORY COLUMN</p>
+          <h2>やさしい楽典コラム ― 音楽のきほん全6章</h2>
+          <p>音符と拍子、五線と音部記号、音階と調、強弱と速度、和音と純正律、フレーズと「間」まで、演奏にも鑑賞にもすぐ役立つ基礎をまとめました。</p>
+        </div>
+        <div class="m-guide-grid">
+{chr(10).join(theory_cards)}
+        </div>
+        <div class="m-toolbar" style="margin-top:24px;margin-bottom:0">
+          <div class="m-status-bar" style="border-top:0;padding-top:0">
+            <span>楽典の学習を実践につなげる：</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <a class="m-link-pill" href="/products/music-tools/">楽譜・五線紙 作成メーカーを見る →</a>
+              <a class="m-link-pill" href="/columns/first-music-staff-method/">はじめての五線紙コラムを読む →</a>
+              <a class="m-link-pill" href="/music/records/">全9ジャンルの公式記録へ →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>"""
+
+    return wrap_page(gd["title"], gd["subtitle"], "/music/guide/", "guide", body, gd["accent"])
+
+
 def write_or_check(path: Path, content: str, check: bool) -> bool:
     if check:
         if not path.is_file():
@@ -1103,6 +1353,8 @@ def main() -> int:
     reg = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
     cal = json.loads(CALENDAR_PATH.read_text(encoding="utf-8"))
     evs = json.loads(EVENTS_PATH.read_text(encoding="utf-8"))
+    pre = json.loads(PRESCHOOL_PATH.read_text(encoding="utf-8"))
+    gd = json.loads(GUIDE_PATH.read_text(encoding="utf-8"))
 
     editions_map: dict[str, dict] = {}
     ok = True
@@ -1118,8 +1370,10 @@ def main() -> int:
 
     ok &= write_or_check(ROOT / "music" / "index.html", render_portal_top(reg, cal, evs, editions_map), args.check)
     ok &= write_or_check(ROOT / "music" / "records" / "index.html", render_records_hub(reg, editions_map), args.check)
+    ok &= write_or_check(ROOT / "music" / "preschool" / "index.html", render_preschool_page(pre), args.check)
     ok &= write_or_check(ROOT / "music" / "elementary" / "index.html", render_audience_page("elementary", reg, cal, evs), args.check)
     ok &= write_or_check(ROOT / "music" / "general" / "index.html", render_audience_page("general", reg, cal, evs), args.check)
+    ok &= write_or_check(ROOT / "music" / "guide" / "index.html", render_guide_page(gd), args.check)
     ok &= write_or_check(ROOT / "music" / "calendar" / "index.html", render_calendar_page(cal), args.check)
     ok &= write_or_check(ROOT / "music" / "events" / "index.html", render_events_page(evs), args.check)
     return 0 if ok else 1
