@@ -1,0 +1,1542 @@
+{
+  "schemaVersion": "1.0",
+  "sport": {
+    "id": "volleyball",
+    "name": "バレーボール",
+    "nameEn": "VOLLEYBALL",
+    "accent": "#f8cf65",
+    "guideUrl": "/sports/volleyball/",
+    "book": {
+      "title": "バレーボール完全ガイド",
+      "series": "Ban.Tai SPORTS SERIES 04",
+      "statusLabel": "刊行予定",
+      "detailUrl": "/books/#sports-preview",
+      "bonusUrl": "/sports/reader-resources/#volleyball",
+      "bonusLabel": "読者特典の準備状況",
+      "cover": "/assets/images/books/sports-preview/vol-04.webp",
+      "description": "サーブ、レシーブ、攻撃の連携、ローテーションと守備体系をわかりやすく紐解く一冊を準備しています。VNLやSV.LEAGUEの公式記録とあわせて観戦の視点を深められます。",
+      "note": "※掲載している表紙は刊行予定のデザインです。正式刊行時には、表紙・書名・副題・内容等が変更になる場合があります。"
+    }
+  },
+  "year": 2026,
+  "title": "バレーボール 2026年 公式大会記録",
+  "subtitle": "2026年FIVBネーションズリーグ（VNL）・アジア選手権（男子北九州優勝＆LA28五輪出場権獲得／女子銅メダル）・愛知・名古屋アジア競技大会（男女銀メダル）・2025-26 SV.LEAGUEの公式成績を収録。",
+  "verifiedAt": "2027-01-02",
+  "sourceSummary": "国際バレーボール連盟（FIVB／Volleyball World）・アジアバレーボール連盟（AVC）・第20回アジア競技大会公式記録・一般社団法人SVリーグ（JVL）公式アーカイブ",
+  "verificationLabel": "全収録大会 勝敗・試合数検算（アジア大会・SV.LEAGUE全44試合）誤差：0件",
+  "searchPlaceholder": "国名・クラブ名・順位で検索（例：日本、大阪ブルテオン、SAGA久光、サントリー、NEC川崎、ポーランド）",
+  "enableJpnFilter": true,
+  "entriesKpiLabel": "収録チーム・クラブ順位件数",
+  "disciplineFilterLabel": "部門",
+  "guideHint": "国名やSV.LEAGUEクラブ名での検索、男子／女子の絞り込み、日本関連のみ表示に対応しています。",
+  "detailNote": "SV.LEAGUEの最終順位はチャンピオンシップ結果に基づき決定され、表内にはレギュラーシーズン全44試合の勝敗・得失セット・ポイントも併記しています。",
+  "defaultOpenEventIds": [
+    "avc-2026",
+    "svleague-2025-26"
+  ],
+  "featuredLinks": [
+    {
+      "badge": "2026年 男子代表ハイライト",
+      "title": "アジア男子選手権（福岡・北九州）6戦全勝で優勝＆2028五輪出場権獲得",
+      "description": "2026年9月に北九州市で開催されたアジア男子バレーボール選手権で、日本代表が6戦全勝・通算11度目の優勝（MVP：髙橋藍）を果たし、2028年ロサンゼルス五輪出場権を獲得。続く愛知・名古屋アジア競技大会でも男女そろって銀メダルを獲得しました。",
+      "cta": "アジア選手権の記録を見る ↓",
+      "url": "#avc-2026"
+    },
+    {
+      "badge": "観戦ガイド・戦術ラボ",
+      "title": "バレーボール 観戦ガイド（ローテーション・守備体系）",
+      "description": "FIVB 2025–2028年公式規則のポイントやラリー場面の読み方を学べます。VNL・SV.LEAGUEの公式記録と合わせてご活用ください。",
+      "cta": "バレーボール観戦ガイドへ →",
+      "url": "/sports/volleyball/"
+    }
+  ],
+  "coverageNote": "本ページでは、2026年までに日程・順位が確定した主要公式大会として、2026 FIVBネーションズリーグ（男女全18チーム）、2026 AVCアジア選手権（男女全12チーム）、第20回アジア競技大会（愛知・名古屋・男子全16／女子全14チーム）、および2025-26大同生命SV.LEAGUE（男子全10／女子全14クラブ）を収録しています。なお、令和8年度天皇杯・皇后杯全日本バレーボール選手権大会は2026年12月に準決勝まで実施済み（男子決勝：サントリーサンバーズ大阪 vs 大阪ブルテオン、女子決勝：大阪マーヴェラス vs SAGA久光スプリングス）で、決勝戦は2027年3月6日・7日に東京体育館で開催予定です。",
+  "stats": {
+    "events": 4,
+    "divisions": 8,
+    "entries": 114,
+    "arithmeticMismatches": 0
+  },
+  "groups": [
+    {
+      "id": "international",
+      "label": "主要国際大会（FIVB・AVC・アジア大会）"
+    },
+    {
+      "id": "domestic",
+      "label": "国内トップリーグ（SV.LEAGUE）"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "all",
+      "label": "男女すべて"
+    },
+    {
+      "id": "men",
+      "label": "男子"
+    },
+    {
+      "id": "women",
+      "label": "女子"
+    }
+  ],
+  "events": [
+    {
+      "id": "vnl-2026",
+      "group": "international",
+      "groupLabel": "主要国際大会（FIVB・AVC・アジア大会）",
+      "name": "2026 FIVB バレーボールネーションズリーグ（VNL 2026）",
+      "shortName": "VNL 2026（男女）",
+      "officialName": "2026 FIVB Volleyball Nations League",
+      "startDate": "2026-06-03",
+      "endDate": "2026-08-02",
+      "dateDisplay": "2026年6月3日〜8月2日",
+      "location": "中国・寧波（男子決勝）／マカオ（女子決勝）ほか",
+      "venue": "世界各地10会場",
+      "organizer": "国際バレーボール連盟（FIVB）",
+      "sourceLabel": "Volleyball World（VNL 2026 公式順位）",
+      "sourceUrl": "https://en.volleyballworld.com/volleyball/competitions/volleyball-nations-league/",
+      "isDomestic": false,
+      "featured": true,
+      "note": "男女各18チームが出場。男子はポーランドが3度目の優勝（MVP：トマシュ・フォルナル）、日本はファイナルラウンド4位。女子はトルコが2度目の優勝（MVP：メリッサ・バルガス）、日本は7位。",
+      "divisions": [
+        {
+          "key": "vnl-men",
+          "label": "男子 最終順位（全18チーム）",
+          "discipline": "men",
+          "showInPodium": true,
+          "officialTitle": "2026 FIVB Men's Volleyball Nations League Final Standing",
+          "sourceUrl": "https://en.volleyballworld.com/volleyball/competitions/volleyball-nations-league/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "国・地域",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "コード",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "最終順位",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "ポーランド",
+              "nation": "POL",
+              "isJapan": false,
+              "total": "1位",
+              "note": "金メダル（優勝）"
+            },
+            {
+              "rank": "2",
+              "name": "アメリカ",
+              "nation": "USA",
+              "isJapan": false,
+              "total": "2位",
+              "note": "銀メダル（準優勝）"
+            },
+            {
+              "rank": "3",
+              "name": "スロベニア",
+              "nation": "SLO",
+              "isJapan": false,
+              "total": "3位",
+              "note": "銅メダル（3位）"
+            },
+            {
+              "rank": "4",
+              "name": "日本",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "4位",
+              "note": "ファイナルラウンド4位"
+            },
+            {
+              "rank": "5",
+              "name": "イタリア",
+              "nation": "ITA",
+              "isJapan": false,
+              "total": "5位",
+              "note": "ファイナルラウンド進出"
+            },
+            {
+              "rank": "6",
+              "name": "トルコ",
+              "nation": "TUR",
+              "isJapan": false,
+              "total": "6位",
+              "note": "ファイナルラウンド進出"
+            },
+            {
+              "rank": "7",
+              "name": "ウクライナ",
+              "nation": "UKR",
+              "isJapan": false,
+              "total": "7位",
+              "note": "ファイナルラウンド進出"
+            },
+            {
+              "rank": "8",
+              "name": "中国",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "8位",
+              "note": "ファイナルラウンド進出"
+            },
+            {
+              "rank": "9",
+              "name": "ブルガリア",
+              "nation": "BUL",
+              "isJapan": false,
+              "total": "9位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "10",
+              "name": "ブラジル",
+              "nation": "BRA",
+              "isJapan": false,
+              "total": "10位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "11",
+              "name": "フランス",
+              "nation": "FRA",
+              "isJapan": false,
+              "total": "11位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "12",
+              "name": "セルビア",
+              "nation": "SRB",
+              "isJapan": false,
+              "total": "12位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "13",
+              "name": "ドイツ",
+              "nation": "GER",
+              "isJapan": false,
+              "total": "13位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "14",
+              "name": "ベルギー",
+              "nation": "BEL",
+              "isJapan": false,
+              "total": "14位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "15",
+              "name": "イラン",
+              "nation": "IRI",
+              "isJapan": false,
+              "total": "15位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "16",
+              "name": "アルゼンチン",
+              "nation": "ARG",
+              "isJapan": false,
+              "total": "16位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "17",
+              "name": "キューバ",
+              "nation": "CUB",
+              "isJapan": false,
+              "total": "17位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "18",
+              "name": "カナダ",
+              "nation": "CAN",
+              "isJapan": false,
+              "total": "18位",
+              "note": "降格"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "vnl-women",
+          "label": "女子 最終順位（全18チーム）",
+          "discipline": "women",
+          "showInPodium": true,
+          "officialTitle": "2026 FIVB Women's Volleyball Nations League Final Standing",
+          "sourceUrl": "https://en.volleyballworld.com/volleyball/competitions/volleyball-nations-league/standings/women/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "国・地域",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "コード",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "最終順位",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "トルコ",
+              "nation": "TUR",
+              "isJapan": false,
+              "total": "1位",
+              "note": "金メダル（優勝）"
+            },
+            {
+              "rank": "2",
+              "name": "ブラジル",
+              "nation": "BRA",
+              "isJapan": false,
+              "total": "2位",
+              "note": "銀メダル（準優勝）"
+            },
+            {
+              "rank": "3",
+              "name": "イタリア",
+              "nation": "ITA",
+              "isJapan": false,
+              "total": "3位",
+              "note": "銅メダル（3位）"
+            },
+            {
+              "rank": "4",
+              "name": "中国",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "4位",
+              "note": "ファイナルラウンド4位"
+            },
+            {
+              "rank": "5",
+              "name": "アメリカ",
+              "nation": "USA",
+              "isJapan": false,
+              "total": "5位",
+              "note": "ファイナルラウンド進出"
+            },
+            {
+              "rank": "6",
+              "name": "カナダ",
+              "nation": "CAN",
+              "isJapan": false,
+              "total": "6位",
+              "note": "ファイナルラウンド進出"
+            },
+            {
+              "rank": "7",
+              "name": "日本",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "7位",
+              "note": "ファイナルラウンド進出"
+            },
+            {
+              "rank": "8",
+              "name": "オランダ",
+              "nation": "NED",
+              "isJapan": false,
+              "total": "8位",
+              "note": "ファイナルラウンド進出"
+            },
+            {
+              "rank": "9",
+              "name": "ポーランド",
+              "nation": "POL",
+              "isJapan": false,
+              "total": "9位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "10",
+              "name": "チェコ",
+              "nation": "CZE",
+              "isJapan": false,
+              "total": "10位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "11",
+              "name": "セルビア",
+              "nation": "SRB",
+              "isJapan": false,
+              "total": "11位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "12",
+              "name": "ドイツ",
+              "nation": "GER",
+              "isJapan": false,
+              "total": "12位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "13",
+              "name": "ベルギー",
+              "nation": "BEL",
+              "isJapan": false,
+              "total": "13位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "14",
+              "name": "タイ",
+              "nation": "THA",
+              "isJapan": false,
+              "total": "14位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "15",
+              "name": "ドミニカ共和国",
+              "nation": "DOM",
+              "isJapan": false,
+              "total": "15位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "16",
+              "name": "ウクライナ",
+              "nation": "UKR",
+              "isJapan": false,
+              "total": "16位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "17",
+              "name": "フランス",
+              "nation": "FRA",
+              "isJapan": false,
+              "total": "17位",
+              "note": "予選ラウンド出場"
+            },
+            {
+              "rank": "18",
+              "name": "ブルガリア",
+              "nation": "BUL",
+              "isJapan": false,
+              "total": "18位",
+              "note": "降格"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "avc-2026",
+      "group": "international",
+      "groupLabel": "主要国際大会（FIVB・AVC・アジア大会）",
+      "name": "2026年 アジアバレーボール選手権大会（福岡・北九州／中国・天津）",
+      "shortName": "アジア選手権 2026（男女）",
+      "officialName": "2026 AVC Volleyball Continental Championships",
+      "startDate": "2026-08-21",
+      "endDate": "2026-09-13",
+      "dateDisplay": "女子：8月21日〜30日／男子：9月4日〜13日",
+      "location": "福岡県北九州市（男子）／中国・天津（女子）",
+      "venue": "北九州市・天津市",
+      "organizer": "アジアバレーボール連盟（AVC）",
+      "sourceLabel": "Volleyball World・AVC公式順位",
+      "sourceUrl": "https://en.volleyballworld.com/volleyball/competitions/avc-men-continental/standings/",
+      "isDomestic": false,
+      "featured": true,
+      "note": "男子（福岡・北九州開催）は日本が6戦全勝で通算11度目のアジア制覇を達成し、2028年ロサンゼルス五輪出場権を獲得（MVP：髙橋藍）。女子（中国・天津開催）はタイが優勝、中国が2位、日本が5勝1敗で3位銅メダル。",
+      "divisions": [
+        {
+          "key": "avc-men",
+          "label": "男子 最終順位（全12チーム・福岡北九州開催）",
+          "discipline": "men",
+          "showInPodium": true,
+          "officialTitle": "2026 AVC Men's Volleyball Continental Championship",
+          "sourceUrl": "https://en.volleyballworld.com/volleyball/competitions/avc-men-continental/standings/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "国・地域",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "コード",
+              "align": "center"
+            },
+            {
+              "key": "record",
+              "label": "勝敗",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "総得点 / 失点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "日本",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "6勝0敗（6試合）",
+              "total": "471 / 329",
+              "note": "金メダル（優勝・2028五輪出場権獲得）"
+            },
+            {
+              "rank": "2",
+              "name": "イラン",
+              "nation": "IRI",
+              "isJapan": false,
+              "record": "5勝1敗（6試合）",
+              "total": "507 / 448",
+              "note": "銀メダル（準優勝）"
+            },
+            {
+              "rank": "3",
+              "name": "韓国",
+              "nation": "KOR",
+              "isJapan": false,
+              "record": "4勝2敗（6試合）",
+              "total": "506 / 508",
+              "note": "銅メダル（3位）"
+            },
+            {
+              "rank": "4",
+              "name": "オーストラリア",
+              "nation": "AUS",
+              "isJapan": false,
+              "record": "3勝3敗（6試合）",
+              "total": "460 / 448",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "タイ",
+              "nation": "THA",
+              "isJapan": false,
+              "record": "3勝1敗（4試合）",
+              "total": "357 / 331",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "中国",
+              "nation": "CHN",
+              "isJapan": false,
+              "record": "2勝2敗（4試合）",
+              "total": "343 / 323",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "チャイニーズ・タイペイ",
+              "nation": "TPE",
+              "isJapan": false,
+              "record": "1勝3敗（4試合）",
+              "total": "346 / 371",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "インド",
+              "nation": "IND",
+              "isJapan": false,
+              "record": "1勝3敗（4試合）",
+              "total": "261 / 294",
+              "note": "—"
+            },
+            {
+              "rank": "9",
+              "name": "バーレーン",
+              "nation": "BHR",
+              "isJapan": false,
+              "record": "1勝2敗（3試合）",
+              "total": "187 / 208",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "name": "オマーン",
+              "nation": "OMA",
+              "isJapan": false,
+              "record": "0勝3敗（3試合）",
+              "total": "177 / 245",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "name": "カタール",
+              "nation": "QAT",
+              "isJapan": false,
+              "record": "0勝3敗（3試合）",
+              "total": "176 / 228",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "name": "ニュージーランド",
+              "nation": "NZL",
+              "isJapan": false,
+              "record": "0勝3敗（3試合）",
+              "total": "167 / 225",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "avc-women",
+          "label": "女子 最終順位（全12チーム・中国天津開催）",
+          "discipline": "women",
+          "showInPodium": true,
+          "officialTitle": "2026 AVC Women's Volleyball Continental Championship",
+          "sourceUrl": "https://en.volleyballworld.com/volleyball/competitions/avc-women-continental/standings/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "国・地域",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "コード",
+              "align": "center"
+            },
+            {
+              "key": "record",
+              "label": "勝敗",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "総得点 / 失点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "タイ",
+              "nation": "THA",
+              "isJapan": false,
+              "record": "6勝0敗（6試合）",
+              "total": "517 / 414",
+              "note": "金メダル（優勝・2028五輪出場権獲得）"
+            },
+            {
+              "rank": "2",
+              "name": "中国",
+              "nation": "CHN",
+              "isJapan": false,
+              "record": "5勝1敗（6試合）",
+              "total": "473 / 309",
+              "note": "銀メダル（準優勝）"
+            },
+            {
+              "rank": "3",
+              "name": "日本",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "5勝1敗（6試合）",
+              "total": "469 / 371",
+              "note": "銅メダル（3位）"
+            },
+            {
+              "rank": "4",
+              "name": "イラン",
+              "nation": "IRI",
+              "isJapan": false,
+              "record": "3勝3敗（6試合）",
+              "total": "427 / 374",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "インドネシア",
+              "nation": "INA",
+              "isJapan": false,
+              "record": "2勝2敗（4試合）",
+              "total": "269 / 292",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "韓国",
+              "nation": "KOR",
+              "isJapan": false,
+              "record": "2勝2敗（4試合）",
+              "total": "321 / 310",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "ベトナム",
+              "nation": "VIE",
+              "isJapan": false,
+              "record": "1勝3敗（4試合）",
+              "total": "269 / 289",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "チャイニーズ・タイペイ",
+              "nation": "TPE",
+              "isJapan": false,
+              "record": "1勝3敗（4試合）",
+              "total": "246 / 267",
+              "note": "—"
+            },
+            {
+              "rank": "9",
+              "name": "カザフスタン",
+              "nation": "KAZ",
+              "isJapan": false,
+              "record": "1勝2敗（3試合）",
+              "total": "216 / 233",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "name": "香港",
+              "nation": "HKG",
+              "isJapan": false,
+              "record": "0勝3敗（3試合）",
+              "total": "147 / 245",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "name": "オーストラリア",
+              "nation": "AUS",
+              "isJapan": false,
+              "record": "0勝3敗（3試合）",
+              "total": "164 / 225",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "name": "イラク",
+              "nation": "IRQ",
+              "isJapan": false,
+              "record": "0勝3敗（3試合）",
+              "total": "56 / 225",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "asian-games-2026",
+      "group": "international",
+      "groupLabel": "主要国際大会（FIVB・AVC・アジア大会）",
+      "name": "第20回アジア競技大会（2026／愛知・名古屋）バレーボール競技",
+      "shortName": "愛知・名古屋アジア競技大会",
+      "officialName": "Volleyball at the 2026 Asian Games (Aichi-Nagoya)",
+      "startDate": "2026-09-16",
+      "endDate": "2026-10-03",
+      "dateDisplay": "2026年9月16日〜10月3日",
+      "location": "愛知県岡崎市・小牧市",
+      "venue": "岡崎中央総合公園総合体育館／パークアリーナ小牧",
+      "organizer": "アジアオリンピック評議会（OCA）／組織委員会",
+      "sourceLabel": "第20回アジア競技大会 公式結果",
+      "sourceUrl": "https://www.aichi-nagoya2026.org/sport/volleyball/",
+      "isDomestic": false,
+      "featured": true,
+      "note": "自国開催の愛知・名古屋アジア競技大会で、日本代表は男子（5勝1敗）・女子（4勝1敗）ともに決勝へ進出し、男女アベックで銀メダルを獲得しました。",
+      "divisions": [
+        {
+          "key": "ag-men",
+          "label": "男子 最終順位（全16チーム）",
+          "discipline": "men",
+          "showInPodium": true,
+          "officialTitle": "Volleyball at the 2026 Asian Games – Men's tournament",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/sport/volleyball/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "国・地域",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "コード",
+              "align": "center"
+            },
+            {
+              "key": "record",
+              "label": "勝敗",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "試合数",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "イラン",
+              "nation": "IRI",
+              "isJapan": false,
+              "record": "6勝0敗",
+              "total": "6試合",
+              "note": "金メダル（優勝）"
+            },
+            {
+              "rank": "2",
+              "name": "日本",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "5勝1敗",
+              "total": "6試合",
+              "note": "銀メダル（準優勝）"
+            },
+            {
+              "rank": "3",
+              "name": "パキスタン",
+              "nation": "PAK",
+              "isJapan": false,
+              "record": "4勝2敗",
+              "total": "6試合",
+              "note": "銅メダル（3位）"
+            },
+            {
+              "rank": "4",
+              "name": "中国",
+              "nation": "CHN",
+              "isJapan": false,
+              "record": "4勝2敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "タイ",
+              "nation": "THA",
+              "isJapan": false,
+              "record": "4勝2敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "インド",
+              "nation": "IND",
+              "isJapan": false,
+              "record": "4勝2敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "韓国",
+              "nation": "KOR",
+              "isJapan": false,
+              "record": "3勝3敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "カタール",
+              "nation": "QAT",
+              "isJapan": false,
+              "record": "2勝4敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "9",
+              "name": "チャイニーズ・タイペイ",
+              "nation": "TPE",
+              "isJapan": false,
+              "record": "4勝2敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "name": "ベトナム",
+              "nation": "VIE",
+              "isJapan": false,
+              "record": "3勝3敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "name": "カザフスタン",
+              "nation": "KAZ",
+              "isJapan": false,
+              "record": "3勝3敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "name": "インドネシア",
+              "nation": "INA",
+              "isJapan": false,
+              "record": "2勝4敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "name": "フィリピン",
+              "nation": "PHI",
+              "isJapan": false,
+              "record": "2勝4敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "name": "キルギス",
+              "nation": "KGZ",
+              "isJapan": false,
+              "record": "1勝5敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "15",
+              "name": "ウズベキスタン",
+              "nation": "UZB",
+              "isJapan": false,
+              "record": "1勝5敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "16",
+              "name": "香港",
+              "nation": "HKG",
+              "isJapan": false,
+              "record": "0勝6敗",
+              "total": "6試合",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ag-women",
+          "label": "女子 最終順位（全14チーム）",
+          "discipline": "women",
+          "showInPodium": true,
+          "officialTitle": "Volleyball at the 2026 Asian Games – Women's tournament",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/sport/volleyball/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "国・地域",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "コード",
+              "align": "center"
+            },
+            {
+              "key": "record",
+              "label": "勝敗",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "試合数",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "中国",
+              "nation": "CHN",
+              "isJapan": false,
+              "record": "5勝0敗",
+              "total": "5試合",
+              "note": "金メダル（優勝）"
+            },
+            {
+              "rank": "2",
+              "name": "日本",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "4勝1敗",
+              "total": "5試合",
+              "note": "銀メダル（準優勝）"
+            },
+            {
+              "rank": "3",
+              "name": "タイ",
+              "nation": "THA",
+              "isJapan": false,
+              "record": "5勝1敗",
+              "total": "6試合",
+              "note": "銅メダル（3位）"
+            },
+            {
+              "rank": "4",
+              "name": "韓国",
+              "nation": "KOR",
+              "isJapan": false,
+              "record": "4勝2敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "チャイニーズ・タイペイ",
+              "nation": "TPE",
+              "isJapan": false,
+              "record": "4勝2敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "インドネシア",
+              "nation": "INA",
+              "isJapan": false,
+              "record": "2勝3敗",
+              "total": "5試合",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "ベトナム",
+              "nation": "VIE",
+              "isJapan": false,
+              "record": "3勝3敗",
+              "total": "6試合",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "カザフスタン",
+              "nation": "KAZ",
+              "isJapan": false,
+              "record": "1勝4敗",
+              "total": "5試合",
+              "note": "—"
+            },
+            {
+              "rank": "9",
+              "name": "フィリピン",
+              "nation": "PHI",
+              "isJapan": false,
+              "record": "3勝2敗",
+              "total": "5試合",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "name": "香港",
+              "nation": "HKG",
+              "isJapan": false,
+              "record": "2勝3敗",
+              "total": "5試合",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "name": "モンゴル",
+              "nation": "MGL",
+              "isJapan": false,
+              "record": "2勝3敗",
+              "total": "5試合",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "name": "ネパール",
+              "nation": "NEP",
+              "isJapan": false,
+              "record": "1勝4敗",
+              "total": "5試合",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "name": "キルギス",
+              "nation": "KGZ",
+              "isJapan": false,
+              "record": "1勝4敗",
+              "total": "5試合",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "name": "カタール",
+              "nation": "QAT",
+              "isJapan": false,
+              "record": "0勝5敗",
+              "total": "5試合",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "svleague-2025-26",
+      "group": "domestic",
+      "groupLabel": "国内トップリーグ（SV.LEAGUE）",
+      "name": "2025-26 大同生命 SV.LEAGUE（男子・女子 最終順位＆RS成績）",
+      "shortName": "2025-26 SV.LEAGUE（男女）",
+      "officialName": "2025-26 大同生命 SV.LEAGUE MEN / WOMEN",
+      "startDate": "2025-10-10",
+      "endDate": "2026-05-17",
+      "dateDisplay": "2025年10月〜2026年5月",
+      "location": "全国各地",
+      "venue": "SV.LEAGUE各クラブホームアリーナ",
+      "organizer": "一般社団法人SVリーグ（JVL）",
+      "sourceLabel": "SV.LEAGUE 公式アーカイブ",
+      "sourceUrl": "https://archive.svleague.jp/ja/sv_men/recordn/match/",
+      "isDomestic": true,
+      "featured": true,
+      "note": "男子は大阪ブルテオンがチャンピオンシップを制し年間王者（CS MVP：西田有志、RS1位＆RS MVP：サントリーサンバーズ大阪・ドミトリー・ムセルスキー）。女子はSAGA久光スプリングスが年間優勝（CS MVP：西村弥菜美、RS1位＆RS MVP：NECレッドロケッツ川崎・佐藤淑乃）。",
+      "divisions": [
+        {
+          "key": "sv-men",
+          "label": "2025-26 SV.LEAGUE MEN 最終順位（全10クラブ・RS全44試合）",
+          "discipline": "men",
+          "showInPodium": true,
+          "officialTitle": "2025-26 大同生命 SV.LEAGUE MEN 最終順位",
+          "sourceUrl": "https://archive.svleague.jp/ja/sv_men/recordn/match/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "最終順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "クラブ",
+              "align": "left"
+            },
+            {
+              "key": "record",
+              "label": "RS勝敗",
+              "align": "center"
+            },
+            {
+              "key": "sets",
+              "label": "RS得失セット",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "RSポイント",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "CS結果・RS順位",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "大阪ブルテオン",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "38勝6敗",
+              "sets": "120-42",
+              "total": "109 pt",
+              "note": "チャンピオンシップ優勝／RS 2位（109pt）"
+            },
+            {
+              "rank": "2",
+              "name": "サントリーサンバーズ大阪",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "40勝4敗",
+              "sets": "122-31",
+              "total": "117 pt",
+              "note": "チャンピオンシップ準優勝／RS 1位（117pt）"
+            },
+            {
+              "rank": "3",
+              "name": "ジェイテクトSTINGS愛知",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "29勝15敗",
+              "sets": "97-73",
+              "total": "80 pt",
+              "note": "RS 3位（80pt）／CS出場"
+            },
+            {
+              "rank": "4",
+              "name": "ウルフドッグス名古屋",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "25勝19敗",
+              "sets": "96-74",
+              "total": "75 pt",
+              "note": "RS 4位（75pt）／CS出場"
+            },
+            {
+              "rank": "5",
+              "name": "広島サンダーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "21勝23敗",
+              "sets": "80-77",
+              "total": "67 pt",
+              "note": "RS 5位（67pt）／CS出場"
+            },
+            {
+              "rank": "6",
+              "name": "東京グレートベアーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "21勝23敗",
+              "sets": "85-88",
+              "total": "66 pt",
+              "note": "RS 6位（66pt）／CS出場"
+            },
+            {
+              "rank": "7",
+              "name": "日本製鉄堺ブレイザーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "17勝27敗",
+              "sets": "72-95",
+              "total": "51 pt",
+              "note": "RS 7位（51pt）"
+            },
+            {
+              "rank": "8",
+              "name": "東レアローズ静岡",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "13勝31敗",
+              "sets": "59-110",
+              "total": "38 pt",
+              "note": "RS 8位（38pt）"
+            },
+            {
+              "rank": "9",
+              "name": "ヴォレアス北海道",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "11勝33敗",
+              "sets": "52-109",
+              "total": "35 pt",
+              "note": "RS 9位（35pt）"
+            },
+            {
+              "rank": "10",
+              "name": "VC長野トライデンツ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "5勝39敗",
+              "sets": "36-120",
+              "total": "22 pt",
+              "note": "RS 10位（22pt）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "sv-women",
+          "label": "2025-26 SV.LEAGUE WOMEN 最終順位（全14クラブ・RS全44試合）",
+          "discipline": "women",
+          "showInPodium": true,
+          "officialTitle": "2025-26 大同生命 SV.LEAGUE WOMEN 最終順位",
+          "sourceUrl": "https://archive.svleague.jp/ja/sv_women/recordn/match/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "最終順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "クラブ",
+              "align": "left"
+            },
+            {
+              "key": "record",
+              "label": "RS勝敗",
+              "align": "center"
+            },
+            {
+              "key": "sets",
+              "label": "RS得失セット",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "RSポイント",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "CS結果・RS順位",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "SAGA久光スプリングス",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "36勝8敗",
+              "sets": "115-54",
+              "total": "99 pt",
+              "note": "チャンピオンシップ優勝／RS 2位（99pt）"
+            },
+            {
+              "rank": "2",
+              "name": "大阪マーヴェラス",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "30勝14敗",
+              "sets": "109-62",
+              "total": "91 pt",
+              "note": "チャンピオンシップ準優勝／RS 4位（91pt）"
+            },
+            {
+              "rank": "3",
+              "name": "NECレッドロケッツ川崎",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "36勝8敗",
+              "sets": "119-51",
+              "total": "104 pt",
+              "note": "RS 1位（104pt）／CS出場"
+            },
+            {
+              "rank": "4",
+              "name": "PFUブルーキャッツ石川かほく",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "31勝13敗",
+              "sets": "111-59",
+              "total": "96 pt",
+              "note": "RS 3位（96pt）／CS出場"
+            },
+            {
+              "rank": "5",
+              "name": "ヴィクトリーナ姫路",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "28勝16敗",
+              "sets": "100-67",
+              "total": "82 pt",
+              "note": "RS 5位（82pt）／CS出場"
+            },
+            {
+              "rank": "6",
+              "name": "クインシーズ刈谷",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "26勝18敗",
+              "sets": "102-68",
+              "total": "84 pt",
+              "note": "RS 6位（84pt）／CS出場"
+            },
+            {
+              "rank": "7",
+              "name": "群馬グリーンウイングス",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "25勝19敗",
+              "sets": "90-79",
+              "total": "73 pt",
+              "note": "RS 7位（73pt）／CS出場"
+            },
+            {
+              "rank": "8",
+              "name": "埼玉上尾メディックス",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "23勝21敗",
+              "sets": "84-93",
+              "total": "62 pt",
+              "note": "RS 8位（62pt）／CS出場"
+            },
+            {
+              "rank": "9",
+              "name": "デンソーエアリービーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "22勝22敗",
+              "sets": "87-80",
+              "total": "68 pt",
+              "note": "RS 9位（68pt）"
+            },
+            {
+              "rank": "10",
+              "name": "Astemoリヴァーレ茨城",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "18勝26敗",
+              "sets": "75-94",
+              "total": "58 pt",
+              "note": "RS 10位（58pt）"
+            },
+            {
+              "rank": "11",
+              "name": "KUROBEアクアフェアリーズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "17勝27敗",
+              "sets": "75-99",
+              "total": "50 pt",
+              "note": "RS 11位（50pt）"
+            },
+            {
+              "rank": "12",
+              "name": "岡山シーガルズ",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "7勝37敗",
+              "sets": "41-116",
+              "total": "25 pt",
+              "note": "RS 12位（25pt）"
+            },
+            {
+              "rank": "13",
+              "name": "東レアローズ滋賀",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "6勝38敗",
+              "sets": "40-122",
+              "total": "21 pt",
+              "note": "RS 13位（21pt）"
+            },
+            {
+              "rank": "14",
+              "name": "アランマーレ山形",
+              "nation": "JPN",
+              "isJapan": true,
+              "record": "3勝41敗",
+              "sets": "20-124",
+              "total": "11 pt",
+              "note": "RS 14位（11pt）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    }
+  ]
+}
