@@ -453,17 +453,28 @@ def render_edition_page(data: dict, url_path: str) -> str:
 """
         if data.get("enableJpnFilter", True) else ""
     )
-    entries_kpi_label = "チーム・区間賞の公式記録" if sport["id"] == "ekiden" else "全出場選手・組の公式記録"
-    disc_label = "大会" if sport["id"] == "ekiden" else "種目"
+    entries_kpi_label = (
+        "チーム・区間賞の公式記録" if sport["id"] == "ekiden"
+        else ("全決勝・種目別の公式記録" if sport["id"] == "gymnastics" else "全出場選手・組の公式記録")
+    )
+    disc_label = "大会" if sport["id"] == "ekiden" else "種目・区分"
     guide_hint = (
         "各大会の上位3校は常時表示、全出場チームの成績と全区間賞を下の表で閲覧できます。"
         if sport["id"] == "ekiden"
-        else "各大会の上位3位は常時表示、全出場選手の順位・SP/RD・FS/FD得点は種目欄を開いて閲覧できます。"
+        else (
+            "各大会の上位3位を常時表示し、各種目の全順位・D/Eスコア・種目別得点を下の表で閲覧できます。"
+            if sport["id"] == "gymnastics"
+            else "各大会の上位3位は常時表示、全出場選手の順位・SP/RD・FS/FD得点は種目欄を開いて閲覧できます。"
+        )
     )
     detail_note = (
         "すべての出場チームについて「往路＋復路＝総合タイム」または「全区間タイム合計＝総合タイム」を一次公式記録と自動検算し、誤差0件を確認しています。過去大会の推移や全区間記録の比較は全国大学駅伝データベースもご活用ください。"
         if sport["id"] == "ekiden"
-        else "各種目の得点表にある「SP」「FS」「RD」「FD」欄は「セグメント得点（セグメント順位）」を表します。すべての出場選手について「SP/RD得点＋FS/FD得点＝総合得点」を一次公式リザルトと自動検算し、誤差0件を確認しています。採点詳細プロトコル（要素別GOE・ジャッジスコア）は各大会の公式リザルトリンク先でご確認いただけます。"
+        else (
+            "すべての決勝記録について「種目合計＝総合」「Dスコア＋Eスコア＋着地加点−減点＝得点」「予選＋決勝＝総合」「持越点＋最終日＝最終総合」「跳馬1本目・2本目平均（女子別方向加点+0.2含む）＝決定点」を一次公式PDFと自動検算し、誤差0件を確認しています。"
+            if sport["id"] == "gymnastics"
+            else "各種目の得点表にある「SP」「FS」「RD」「FD」欄は「セグメント得点（セグメント順位）」を表します。すべての出場選手について「SP/RD得点＋FS/FD得点＝総合得点」を一次公式リザルトと自動検算し、誤差0件を確認しています。採点詳細プロトコル（要素別GOE・ジャッジスコア）は各大会の公式リザルトリンク先でご確認いただけます。"
+        )
     )
 
     return f"""<!doctype html>
@@ -680,7 +691,7 @@ def render_hub_page(registry: dict, loaded_editions: dict[str, dict]) -> str:
         <div>
           <p class="eyebrow">OFFICIAL RECORDS ARCHIVE</p>
           <h1>公式記録アーカイブ</h1>
-          <p class="lead">国際競技連盟（ISU等）および国内統括団体（JSF・IUAU・関東学連等）の一次公式リザルトに基づき、主要大会の全順位・公式記録を種目別・年度別に整理して収録しています。フィギュアスケート2026年（全21大会）および大学駅伝2026年（男子三大・女子二大 全5大会）を公開しており、今後ほかの競技へ順次拡充します。</p>
+          <p class="lead">国際競技連盟（ISU・FIG等）および国内統括団体（JSF・IUAU・日本体操協会等）の一次公式リザルトに基づき、主要大会の全順位・公式記録を種目別・年度別に整理して収録しています。フィギュアスケート2026年（全21大会）、大学駅伝2026年（男子三大・女子二大 全5大会）、体操競技2026年（世界体操・全日本・NHK杯 全5大会）を公開しており、今後ほかの競技へ順次拡充します。</p>
           <p class="rec-meta-line">
             <span>最終更新：{esc(registry['updatedAt'])}</span>
             <span>共通データ仕様で全競技へ拡張対応</span>

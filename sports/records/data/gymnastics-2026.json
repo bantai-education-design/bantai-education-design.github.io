@@ -1,0 +1,6071 @@
+{
+  "schemaVersion": "1.0",
+  "sport": {
+    "id": "gymnastics",
+    "name": "体操",
+    "nameEn": "ARTISTIC GYMNASTICS",
+    "accent": "#e6b1ff",
+    "guideUrl": "/sports/gymnastics/",
+    "book": {
+      "title": "体操大全&観戦ガイド",
+      "series": "Ban.Tai SPORTS SERIES 08",
+      "detailUrl": "/books/#gymnastics-guide",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HVBWG8FM",
+      "bonusUrl": "/sports/gymnastics/#books",
+      "cover": "/assets/images/books/gymnastics-guide-cover.webp",
+      "description": "2025–2028年版採点規則を軸に、DスコアとEスコアの違い、着地ボーナス加点、男女10種目の代表技を図解。公式記録と合わせて読むと、得点差の理由がさらに立体的に見えます。"
+    }
+  },
+  "year": 2026,
+  "title": "体操競技 2026年 公式大会記録（世界体操・全日本・NHK杯）",
+  "subtitle": "日本女子団体が1966年大会以来60年ぶりの銅メダルを獲得した第54回世界体操競技選手権（ロッテルダム大会）をはじめ、第80回全日本個人総合・第65回NHK杯・第80回全日本団体・種目別選手権の全公式記録を一次PDFから収録。",
+  "verifiedAt": "2027-01-02",
+  "sourceSummary": "国際体操連盟（FIG公式リザルトPDF）・公益財団法人日本体操協会（公式記録PDF）",
+  "verificationLabel": "種目合計・D+E+加減点・予選+決勝 検算誤差：0件",
+  "searchPlaceholder": "選手名（和名・英語）・チーム名・国名・大会名で検索（例：杉原、岸、岡村、西山、橋本、岡、徳洲会）",
+  "enableJpnFilter": true,
+  "defaultOpenEventIds": [
+    "wc-rotterdam-2026"
+  ],
+  "featuredLinks": [
+    {
+      "badge": "歴史的快挙・60年ぶりメダル",
+      "title": "女子団体 60年ぶりの銅メダル獲得！（世界体操ロッテルダム・164.063点）",
+      "description": "1966年ドルトムント大会以来60年ぶり、日本女子史上3度目の世界選手権団体表彰台。杉原愛子・岸里奈・岡村真・中村遥香・西山実沙の5選手で2028年ロサンゼルス五輪の団体出場枠も獲得しました。",
+      "url": "#wc-rotterdam-2026",
+      "cta": "女子団体決勝の全種目スコアを見る ↓"
+    },
+    {
+      "badge": "男子も世界王者・LA28枠獲得",
+      "title": "男子団体 金メダル（251.928点）＆ 橋本大輝 個人総合4度目金メダル（85.998点）",
+      "description": "男子団体は土井陵輔・橋本大輝・川上翔平・前田楓丞・岡慎之助で世界一に輝き、男女そろってLA28五輪団体出場枠を獲得。種目別鉄棒でも岡慎之助が銀メダルを獲得しました。",
+      "url": "#wc-rotterdam-2026",
+      "cta": "世界体操 全14種目決勝を見る ↓"
+    }
+  ],
+  "coverageNote": "2026年（令和8年・2026年度）に開催された第54回世界体操競技選手権大会（オランダ・ロッテルダム、男女団体・個人総合・種目別全14決勝）および日本体操協会主催の国内主要4大会（第80回全日本個人総合・第65回NHK杯・第80回全日本団体・第80回全日本種目別）の公式記録を一次公式PDFから抽出・検算して収録しています。2027年1月2日時点で2027年度（2027年4月以降）の体操公式大会は未開催のため、2026年（2026年度）確定分を掲載しています。世界体操のロシア選手の国表記はFIG一次公式PDFの表記（RUS）に従っています。",
+  "stats": {
+    "events": 5,
+    "divisions": 30,
+    "entries": 367,
+    "arithmeticMismatches": 0
+  },
+  "groups": [
+    {
+      "id": "world",
+      "label": "国際主要選手権（第54回世界体操）"
+    },
+    {
+      "id": "domestic",
+      "label": "国内主要公式大会（全日本・NHK杯）"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "all",
+      "label": "全区分"
+    },
+    {
+      "id": "women-team",
+      "label": "女子団体"
+    },
+    {
+      "id": "men-team",
+      "label": "男子団体"
+    },
+    {
+      "id": "women-aa",
+      "label": "女子個人総合"
+    },
+    {
+      "id": "men-aa",
+      "label": "男子個人総合"
+    },
+    {
+      "id": "women-app",
+      "label": "女子種目別"
+    },
+    {
+      "id": "men-app",
+      "label": "男子種目別"
+    }
+  ],
+  "events": [
+    {
+      "id": "wc-rotterdam-2026",
+      "group": "world",
+      "groupLabel": "国際主要選手権（FIG）",
+      "name": "第54回世界体操競技選手権大会（ロッテルダム大会）",
+      "shortName": "第54回世界体操選手権",
+      "officialName": "54th FIG Artistic Gymnastics World Championships",
+      "startDate": "2026-10-17",
+      "endDate": "2026-10-25",
+      "dateDisplay": "2026年10月17日〜25日",
+      "location": "オランダ・ロッテルダム",
+      "venue": "Rotterdam Ahoy",
+      "organizer": "国際体操連盟（FIG）",
+      "sourceUrl": "https://jpn-gym.or.jp/event/event-7583/",
+      "sourceLabel": "日本体操協会 大会結果ページ（FIG公式PDF）",
+      "isDomestic": false,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "w-team",
+          "label": "女子 団体総合決勝（日本 60年ぶり銅メダル・LA28枠獲得）",
+          "discipline": "women-team",
+          "showInPodium": true,
+          "officialTitle": "54th World Championships 女子 団体総合決勝（日本 60年ぶり銅メダル・LA28枠獲得）",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261021_NED_Rotterdam_54th_World_Championships_wteamF.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "国・チーム",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "合計",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "vt",
+              "label": "跳馬",
+              "align": "right"
+            },
+            {
+              "key": "ub",
+              "label": "段違い平行棒",
+              "align": "right"
+            },
+            {
+              "key": "bb",
+              "label": "平均台",
+              "align": "right"
+            },
+            {
+              "key": "fx",
+              "label": "ゆか",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "中国",
+              "nameOriginal": "People's Republic of China",
+              "affiliation": "CHN",
+              "countryCode": "CHN",
+              "isJapan": false,
+              "total": "165.764",
+              "vt": "40.966 (5)",
+              "ub": "42.466 (2)",
+              "bb": "43.366 (1)",
+              "fx": "38.966 (6)"
+            },
+            {
+              "rank": "2",
+              "name": "アメリカ",
+              "nameOriginal": "United States of America",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "165.531",
+              "vt": "42.633 (1)",
+              "ub": "42.766 (1)",
+              "bb": "39.199 (5)",
+              "fx": "40.933 (1)"
+            },
+            {
+              "rank": "3",
+              "name": "日本",
+              "nameOriginal": "JPN（岸 里奈・中村 遥香・西山 実沙・岡村 真・杉原 愛子）",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "164.063",
+              "vt": "42.132 (2)",
+              "ub": "40.432 (5)",
+              "bb": "41.066 (3)",
+              "fx": "40.433 (2)"
+            },
+            {
+              "rank": "4",
+              "name": "フランス",
+              "nameOriginal": "France",
+              "affiliation": "FRA",
+              "countryCode": "FRA",
+              "isJapan": false,
+              "total": "161.130",
+              "vt": "39.933 (7)",
+              "ub": "39.732 (6)",
+              "bb": "41.366 (2)",
+              "fx": "40.099 (3)"
+            },
+            {
+              "rank": "5",
+              "name": "ブラジル",
+              "nameOriginal": "Brazil",
+              "affiliation": "BRA",
+              "countryCode": "BRA",
+              "isJapan": false,
+              "total": "159.730",
+              "vt": "41.433 (4)",
+              "ub": "39.132 (8)",
+              "bb": "40.532 (4)",
+              "fx": "38.633 (7)"
+            },
+            {
+              "rank": "6",
+              "name": "ロシア(FIG公式表記)",
+              "nameOriginal": "Russian Federation",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "159.394",
+              "vt": "40.299 (6)",
+              "ub": "41.332 (4)",
+              "bb": "38.498 (6)",
+              "fx": "39.265 (4)"
+            },
+            {
+              "rank": "7",
+              "name": "イタリア",
+              "nameOriginal": "Italy",
+              "affiliation": "ITA",
+              "countryCode": "ITA",
+              "isJapan": false,
+              "total": "158.129",
+              "vt": "39.632 (8)",
+              "ub": "42.166 (3)",
+              "bb": "37.732 (8)",
+              "fx": "38.599 (8)"
+            },
+            {
+              "rank": "8",
+              "name": "カナダ",
+              "nameOriginal": "Canada",
+              "affiliation": "CAN",
+              "countryCode": "CAN",
+              "isJapan": false,
+              "total": "158.096",
+              "vt": "41.565 (3)",
+              "ub": "39.599 (7)",
+              "bb": "37.866 (7)",
+              "fx": "39.066 (5)"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "m-team",
+          "label": "男子 団体総合決勝（日本 金メダル・LA28枠獲得）",
+          "discipline": "men-team",
+          "showInPodium": true,
+          "officialTitle": "54th World Championships 男子 団体総合決勝（日本 金メダル・LA28枠獲得）",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261020_NED_Rotterdam_54th_World_Championships_MteamF.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "国・チーム",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "合計",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "fx",
+              "label": "ゆか",
+              "align": "right"
+            },
+            {
+              "key": "ph",
+              "label": "あん馬",
+              "align": "right"
+            },
+            {
+              "key": "sr",
+              "label": "つり輪",
+              "align": "right"
+            },
+            {
+              "key": "vt",
+              "label": "跳馬",
+              "align": "right"
+            },
+            {
+              "key": "pb",
+              "label": "平行棒",
+              "align": "right"
+            },
+            {
+              "key": "hb",
+              "label": "鉄棒",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "日本",
+              "nameOriginal": "JPN（土井 陵輔・橋本 大輝・川上 翔平・前田 楓丞・岡 慎之助）",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "251.928",
+              "fx": "41.299 (4)",
+              "ph": "42.332 (1)",
+              "sr": "40.933 (3)",
+              "vt": "42.966 (2)",
+              "pb": "42.099 (4)",
+              "hb": "42.299 (2)"
+            },
+            {
+              "rank": "2",
+              "name": "ロシア(FIG公式表記)",
+              "nameOriginal": "Russian Federation",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "250.329",
+              "fx": "41.333 (2)",
+              "ph": "41.166 (6)",
+              "sr": "39.666 (4)",
+              "vt": "42.666 (3)",
+              "pb": "42.933 (2)",
+              "hb": "42.565 (1)"
+            },
+            {
+              "rank": "3",
+              "name": "中国",
+              "nameOriginal": "People's Republic of China",
+              "affiliation": "CHN",
+              "countryCode": "CHN",
+              "isJapan": false,
+              "total": "249.193",
+              "fx": "39.699 (8)",
+              "ph": "41.132 (7)",
+              "sr": "42.766 (1)",
+              "vt": "40.998 (8)",
+              "pb": "43.366 (1)",
+              "hb": "41.232 (4)"
+            },
+            {
+              "rank": "4",
+              "name": "イギリス",
+              "nameOriginal": "Great Britain",
+              "affiliation": "GBR",
+              "countryCode": "GBR",
+              "isJapan": false,
+              "total": "247.395",
+              "fx": "41.300 (3)",
+              "ph": "41.965 (2)",
+              "sr": "41.899 (2)",
+              "vt": "43.499 (1)",
+              "pb": "39.999 (7)",
+              "hb": "38.733 (8)"
+            },
+            {
+              "rank": "5",
+              "name": "スイス",
+              "nameOriginal": "Switzerland",
+              "affiliation": "SUI",
+              "countryCode": "SUI",
+              "isJapan": false,
+              "total": "246.497",
+              "fx": "40.333 (5)",
+              "ph": "41.700 (4)",
+              "sr": "39.433 (6)",
+              "vt": "41.699 (6)",
+              "pb": "42.766 (3)",
+              "hb": "40.566 (5)"
+            },
+            {
+              "rank": "6",
+              "name": "アメリカ",
+              "nameOriginal": "United States of America",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "245.161",
+              "fx": "41.466 (1)",
+              "ph": "41.499 (5)",
+              "sr": "39.565 (5)",
+              "vt": "42.133 (4)",
+              "pb": "41.599 (5)",
+              "hb": "38.899 (7)"
+            },
+            {
+              "rank": "7",
+              "name": "オランダ",
+              "nameOriginal": "Netherlands",
+              "affiliation": "NED",
+              "countryCode": "NED",
+              "isJapan": false,
+              "total": "241.294",
+              "fx": "39.832 (7)",
+              "ph": "41.866 (3)",
+              "sr": "38.299 (8)",
+              "vt": "41.766 (5)",
+              "pb": "40.599 (6)",
+              "hb": "38.932 (6)"
+            },
+            {
+              "rank": "8",
+              "name": "コロンビア",
+              "nameOriginal": "Colombia",
+              "affiliation": "COL",
+              "countryCode": "COL",
+              "isJapan": false,
+              "total": "240.093",
+              "fx": "40.066 (6)",
+              "ph": "38.565 (8)",
+              "sr": "39.266 (7)",
+              "vt": "41.365 (7)",
+              "pb": "39.232 (8)",
+              "hb": "41.599 (3)"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "m-aa",
+          "label": "男子 個人総合決勝（橋本大輝 金メダル・4度目）",
+          "discipline": "men-aa",
+          "showInPodium": true,
+          "officialTitle": "54th World Championships 男子 個人総合決勝（橋本大輝 金メダル・4度目）",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261022_NED_Rotterdam_54th_World_Championships_MAAF.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "合計",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "fx",
+              "label": "ゆか",
+              "align": "right"
+            },
+            {
+              "key": "ph",
+              "label": "あん馬",
+              "align": "right"
+            },
+            {
+              "key": "sr",
+              "label": "つり輪",
+              "align": "right"
+            },
+            {
+              "key": "vt",
+              "label": "跳馬",
+              "align": "right"
+            },
+            {
+              "key": "pb",
+              "label": "平行棒",
+              "align": "right"
+            },
+            {
+              "key": "hb",
+              "label": "鉄棒",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "橋本 大輝",
+              "nameOriginal": "HASHIMOTO Daiki",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "85.998",
+              "fx": "13.666 (10)",
+              "ph": "14.500 (1)",
+              "sr": "13.900 (3)",
+              "vt": "14.466 (3)",
+              "pb": "14.700 (1)",
+              "hb": "14.766 (1)"
+            },
+            {
+              "rank": "2",
+              "name": "ヤン・ハオナン",
+              "nameOriginal": "YANG Haonan",
+              "affiliation": "CHN",
+              "countryCode": "CHN",
+              "isJapan": false,
+              "total": "84.199",
+              "fx": "13.700 (8)",
+              "ph": "13.900 (5)",
+              "sr": "14.100 (1)",
+              "vt": "14.400 (4)",
+              "pb": "14.566 (4)",
+              "hb": "13.533 (10)"
+            },
+            {
+              "rank": "3",
+              "name": "ジョー・フレイザー",
+              "nameOriginal": "FRASER Joe",
+              "affiliation": "GBR",
+              "countryCode": "GBR",
+              "isJapan": false,
+              "total": "83.531",
+              "fx": "13.266 (14)",
+              "ph": "14.033 (4)",
+              "sr": "13.900 (3)",
+              "vt": "13.866 (14)",
+              "pb": "14.566 (4)",
+              "hb": "13.900 (4)"
+            },
+            {
+              "rank": "4",
+              "name": "MARINOV Daniel",
+              "nameOriginal": "",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "83.297",
+              "fx": "13.566 (12)",
+              "ph": "13.766 (8)",
+              "sr": "13.366 (6)",
+              "vt": "14.366 (5)",
+              "pb": "14.500 (6)",
+              "hb": "13.733 (7)"
+            },
+            {
+              "rank": "5",
+              "name": "BARAJAS Angel",
+              "nameOriginal": "",
+              "affiliation": "COL",
+              "countryCode": "COL",
+              "isJapan": false,
+              "total": "83.232",
+              "fx": "13.833 (5)",
+              "ph": "13.800 (7)",
+              "sr": "13.100 (9)",
+              "vt": "14.100 (7)",
+              "pb": "14.333 (7)",
+              "hb": "14.066 (3)"
+            },
+            {
+              "rank": "6",
+              "name": "ジェイク・ジャーマン",
+              "nameOriginal": "JARMAN Jake",
+              "affiliation": "GBR",
+              "countryCode": "GBR",
+              "isJapan": false,
+              "total": "82.865",
+              "fx": "13.933 (3)",
+              "ph": "13.366 (11)",
+              "sr": "13.066 (10)",
+              "vt": "14.900 (1)",
+              "pb": "14.200 (9)",
+              "hb": "13.400 (12)"
+            },
+            {
+              "rank": "7",
+              "name": "DUKHNO Arsenii",
+              "nameOriginal": "",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "82.697",
+              "fx": "14.666 (1)",
+              "ph": "14.100 (2)",
+              "sr": "12.933 (13)",
+              "vt": "14.766 (2)",
+              "pb": "14.666 (3)",
+              "hb": "11.566 (22)"
+            },
+            {
+              "rank": "8",
+              "name": "岡 慎之助",
+              "nameOriginal": "OKA Shinnosuke",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "82.165",
+              "fx": "13.966 (2)",
+              "ph": "13.866 (6)",
+              "sr": "14.000 (2)",
+              "vt": "12.700 (23)",
+              "pb": "14.300 (8)",
+              "hb": "13.333 (13)"
+            },
+            {
+              "rank": "9",
+              "name": "フレデリック・リチャード",
+              "nameOriginal": "RICHARD Frederick",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "82.165",
+              "fx": "13.866 (4)",
+              "ph": "12.900 (15)",
+              "sr": "13.566 (5)",
+              "vt": "13.533 (17)",
+              "pb": "14.100 (10)",
+              "hb": "14.200 (2)"
+            },
+            {
+              "rank": "10",
+              "name": "SEIFERT Noe",
+              "nameOriginal": "",
+              "affiliation": "SUI",
+              "countryCode": "SUI",
+              "isJapan": false,
+              "total": "81.198",
+              "fx": "13.666 (9)",
+              "ph": "13.666 (10)",
+              "sr": "13.033 (11)",
+              "vt": "13.500 (18)",
+              "pb": "13.733 (14)",
+              "hb": "13.600 (8)"
+            },
+            {
+              "rank": "11",
+              "name": "KOVTUN Illia",
+              "nameOriginal": "",
+              "affiliation": "CRO",
+              "countryCode": "CRO",
+              "isJapan": false,
+              "total": "80.264",
+              "fx": "12.466 (20)",
+              "ph": "12.466 (17)",
+              "sr": "12.866 (14)",
+              "vt": "13.933 (12)",
+              "pb": "14.700 (2)",
+              "hb": "13.833 (5)"
+            },
+            {
+              "rank": "12",
+              "name": "LEYKIN Danila",
+              "nameOriginal": "",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "79.665",
+              "fx": "13.800 (6)",
+              "ph": "13.033 (13)",
+              "sr": "12.400 (18)",
+              "vt": "13.533 (16)",
+              "pb": "13.433 (18)",
+              "hb": "13.466 (11)"
+            },
+            {
+              "rank": "13",
+              "name": "ABBADINI Yumin",
+              "nameOriginal": "",
+              "affiliation": "ITA",
+              "countryCode": "ITA",
+              "isJapan": false,
+              "total": "79.632",
+              "fx": "13.766 (7)",
+              "ph": "14.100 (3)",
+              "sr": "12.700 (16)",
+              "vt": "13.400 (19)",
+              "pb": "13.333 (19)",
+              "hb": "12.333 (20)"
+            },
+            {
+              "rank": "14",
+              "name": "EDER Timo",
+              "nameOriginal": "",
+              "affiliation": "GER",
+              "countryCode": "GER",
+              "isJapan": false,
+              "total": "79.632",
+              "fx": "13.133 (16)",
+              "ph": "13.300 (12)",
+              "sr": "12.366 (19)",
+              "vt": "14.000 (11)",
+              "pb": "13.533 (16)",
+              "hb": "13.300 (16)"
+            },
+            {
+              "rank": "15",
+              "name": "SAKOUHI Nael",
+              "nameOriginal": "",
+              "affiliation": "FRA",
+              "countryCode": "FRA",
+              "isJapan": false,
+              "total": "79.498",
+              "fx": "13.366 (13)",
+              "ph": "13.000 (14)",
+              "sr": "12.533 (17)",
+              "vt": "14.033 (8)",
+              "pb": "13.266 (20)",
+              "hb": "13.300 (15)"
+            },
+            {
+              "rank": "16",
+              "name": "LANGENEGGER Florian",
+              "nameOriginal": "",
+              "affiliation": "SUI",
+              "countryCode": "SUI",
+              "isJapan": false,
+              "total": "77.798",
+              "fx": "13.600 (11)",
+              "ph": "10.933 (23)",
+              "sr": "12.233 (21)",
+              "vt": "13.900 (13)",
+              "pb": "14.066 (11)",
+              "hb": "13.066 (17)"
+            },
+            {
+              "rank": "17",
+              "name": "MANSARD Anthony",
+              "nameOriginal": "",
+              "affiliation": "FRA",
+              "countryCode": "FRA",
+              "isJapan": false,
+              "total": "77.533",
+              "fx": "13.233 (15)",
+              "ph": "11.100 (22)",
+              "sr": "12.200 (22)",
+              "vt": "14.000 (9)",
+              "pb": "13.200 (21)",
+              "hb": "13.800 (6)"
+            },
+            {
+              "rank": "18",
+              "name": "MARTINEZ Victor",
+              "nameOriginal": "",
+              "affiliation": "BEL",
+              "countryCode": "BEL",
+              "isJapan": false,
+              "total": "77.465",
+              "fx": "11.700 (23)",
+              "ph": "12.133 (18)",
+              "sr": "12.833 (15)",
+              "vt": "14.266 (6)",
+              "pb": "13.700 (15)",
+              "hb": "12.833 (18)"
+            },
+            {
+              "rank": "19",
+              "name": "ZAKUTNEY Samuel",
+              "nameOriginal": "",
+              "affiliation": "CAN",
+              "countryCode": "CAN",
+              "isJapan": false,
+              "total": "77.432",
+              "fx": "12.866 (18)",
+              "ph": "12.800 (16)",
+              "sr": "12.000 (23)",
+              "vt": "13.333 (20)",
+              "pb": "13.800 (13)",
+              "hb": "12.633 (19)"
+            },
+            {
+              "rank": "20",
+              "name": "FAVERUS Elijah",
+              "nameOriginal": "",
+              "affiliation": "NED",
+              "countryCode": "NED",
+              "isJapan": false,
+              "total": "76.264",
+              "fx": "12.766 (19)",
+              "ph": "13.766 (9)",
+              "sr": "12.966 (12)",
+              "vt": "13.300 (21)",
+              "pb": "12.200 (23)",
+              "hb": "11.266 (24)"
+            },
+            {
+              "rank": "21",
+              "name": "MESZAROS Krisztofer",
+              "nameOriginal": "",
+              "affiliation": "HUN",
+              "countryCode": "HUN",
+              "isJapan": false,
+              "total": "75.165",
+              "fx": "11.900 (22)",
+              "ph": "12.000 (20)",
+              "sr": "12.366 (20)",
+              "vt": "12.033 (24)",
+              "pb": "13.533 (17)",
+              "hb": "13.333 (14)"
+            },
+            {
+              "rank": "22",
+              "name": "GRUENBERG Jermain",
+              "nameOriginal": "",
+              "affiliation": "NED",
+              "countryCode": "NED",
+              "isJapan": false,
+              "total": "74.697",
+              "fx": "12.966 (17)",
+              "ph": "10.500 (24)",
+              "sr": "11.966 (24)",
+              "vt": "12.866 (22)",
+              "pb": "12.833 (22)",
+              "hb": "13.566 (9)"
+            },
+            {
+              "rank": "23",
+              "name": "IDRISSOV Nurtan",
+              "nameOriginal": "",
+              "affiliation": "KAZ",
+              "countryCode": "KAZ",
+              "isJapan": false,
+              "total": "74.397",
+              "fx": "12.266 (21)",
+              "ph": "12.066 (19)",
+              "sr": "13.366 (7)",
+              "vt": "13.866 (14)",
+              "pb": "11.433 (24)",
+              "hb": "11.400 (23)"
+            },
+            {
+              "rank": "24",
+              "name": "VERA Camilo",
+              "nameOriginal": "",
+              "affiliation": "COL",
+              "countryCode": "COL",
+              "isJapan": false,
+              "total": "73.899",
+              "fx": "9.833 (24)",
+              "ph": "11.200 (21)",
+              "sr": "13.233 (8)",
+              "vt": "14.000 (9)",
+              "pb": "13.933 (12)",
+              "hb": "11.700 (21)"
+            }
+          ],
+          "checks": {
+            "totalRows": 24,
+            "sumVerified": 24,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "w-aa",
+          "label": "女子 個人総合決勝（全24選手）",
+          "discipline": "women-aa",
+          "showInPodium": true,
+          "officialTitle": "54th World Championships 女子 個人総合決勝（全24選手）",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261023_NED_Rotterdam_54th_World_Championships_WAAF.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "合計",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "vt",
+              "label": "跳馬",
+              "align": "right"
+            },
+            {
+              "key": "ub",
+              "label": "段違い平行棒",
+              "align": "right"
+            },
+            {
+              "key": "bb",
+              "label": "平均台",
+              "align": "right"
+            },
+            {
+              "key": "fx",
+              "label": "ゆか",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "スカイ・ブレイクリー",
+              "nameOriginal": "BLAKELY Skye",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "55.733",
+              "vt": "14.200 (2)",
+              "ub": "14.400 (3)",
+              "bb": "14.200 (3)",
+              "fx": "12.933 (16)"
+            },
+            {
+              "rank": "2",
+              "name": "ROSHCHINA Liudmila",
+              "nameOriginal": "",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "55.199",
+              "vt": "14.033 (4)",
+              "ub": "14.333 (6)",
+              "bb": "13.433 (9)",
+              "fx": "13.400 (3)"
+            },
+            {
+              "rank": "3",
+              "name": "KE Qinqin",
+              "nameOriginal": "",
+              "affiliation": "CHN",
+              "countryCode": "CHN",
+              "isJapan": false,
+              "total": "55.032",
+              "vt": "14.033 (4)",
+              "ub": "13.900 (9)",
+              "bb": "13.833 (5)",
+              "fx": "13.266 (7)"
+            },
+            {
+              "rank": "4",
+              "name": "カイリア・ネムール",
+              "nameOriginal": "NEMOUR Kaylia",
+              "affiliation": "ALG",
+              "countryCode": "ALG",
+              "isJapan": false,
+              "total": "54.998",
+              "vt": "12.366 (23)",
+              "ub": "14.866 (1)",
+              "bb": "14.500 (1)",
+              "fx": "13.266 (7)"
+            },
+            {
+              "rank": "5",
+              "name": "杉原 愛子",
+              "nameOriginal": "SUGIHARA Aiko",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "54.765",
+              "vt": "14.266 (1)",
+              "ub": "13.533 (14)",
+              "bb": "13.566 (7)",
+              "fx": "13.400 (2)"
+            },
+            {
+              "rank": "6",
+              "name": "COLAS Elena",
+              "nameOriginal": "",
+              "affiliation": "FRA",
+              "countryCode": "FRA",
+              "isJapan": false,
+              "total": "54.666",
+              "vt": "13.200 (16)",
+              "ub": "14.433 (2)",
+              "bb": "13.933 (4)",
+              "fx": "13.100 (12)"
+            },
+            {
+              "rank": "7",
+              "name": "クレア・ピース",
+              "nameOriginal": "PEASE Claire",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "54.232",
+              "vt": "14.133 (3)",
+              "ub": "13.833 (10)",
+              "bb": "12.533 (15)",
+              "fx": "13.733 (1)"
+            },
+            {
+              "rank": "8",
+              "name": "PETISCO Alba",
+              "nameOriginal": "",
+              "affiliation": "ESP",
+              "countryCode": "ESP",
+              "isJapan": false,
+              "total": "54.198",
+              "vt": "13.633 (12)",
+              "ub": "13.766 (12)",
+              "bb": "13.466 (8)",
+              "fx": "13.333 (4)"
+            },
+            {
+              "rank": "9",
+              "name": "チャン・チンイン",
+              "nameOriginal": "ZHANG Qingying",
+              "affiliation": "CHN",
+              "countryCode": "CHN",
+              "isJapan": false,
+              "total": "54.098",
+              "vt": "13.066 (22)",
+              "ub": "13.933 (8)",
+              "bb": "14.233 (2)",
+              "fx": "12.866 (18)"
+            },
+            {
+              "rank": "10",
+              "name": "PEROTTI Giulia",
+              "nameOriginal": "",
+              "affiliation": "ITA",
+              "countryCode": "ITA",
+              "isJapan": false,
+              "total": "54.098",
+              "vt": "13.100 (18)",
+              "ub": "14.366 (4)",
+              "bb": "13.766 (6)",
+              "fx": "12.866 (19)"
+            },
+            {
+              "rank": "11",
+              "name": "VISSER Naomi",
+              "nameOriginal": "",
+              "affiliation": "NED",
+              "countryCode": "NED",
+              "isJapan": false,
+              "total": "52.866",
+              "vt": "13.200 (16)",
+              "ub": "14.033 (7)",
+              "bb": "12.533 (14)",
+              "fx": "13.100 (13)"
+            },
+            {
+              "rank": "12",
+              "name": "SARAIVA Flavia",
+              "nameOriginal": "",
+              "affiliation": "BRA",
+              "countryCode": "BRA",
+              "isJapan": false,
+              "total": "52.799",
+              "vt": "13.066 (19)",
+              "ub": "13.300 (17)",
+              "bb": "13.233 (11)",
+              "fx": "13.200 (9)"
+            },
+            {
+              "rank": "13",
+              "name": "KINSELLA Alice",
+              "nameOriginal": "",
+              "affiliation": "GBR",
+              "countryCode": "GBR",
+              "isJapan": false,
+              "total": "52.765",
+              "vt": "13.833 (8)",
+              "ub": "13.466 (15)",
+              "bb": "12.166 (18)",
+              "fx": "13.300 (5)"
+            },
+            {
+              "rank": "14",
+              "name": "TONELLI Sofia",
+              "nameOriginal": "",
+              "affiliation": "ITA",
+              "countryCode": "ITA",
+              "isJapan": false,
+              "total": "52.666",
+              "vt": "13.500 (13)",
+              "ub": "13.300 (16)",
+              "bb": "13.300 (10)",
+              "fx": "12.566 (21)"
+            },
+            {
+              "rank": "15",
+              "name": "岸 里奈",
+              "nameOriginal": "KISHI Rina",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "52.632",
+              "vt": "13.900 (7)",
+              "ub": "13.066 (20)",
+              "bb": "12.500 (16)",
+              "fx": "13.166 (10)"
+            },
+            {
+              "rank": "16",
+              "name": "BLACK Elsabeth",
+              "nameOriginal": "",
+              "affiliation": "CAN",
+              "countryCode": "CAN",
+              "isJapan": false,
+              "total": "52.532",
+              "vt": "13.433 (14)",
+              "ub": "13.833 (11)",
+              "bb": "12.366 (17)",
+              "fx": "12.900 (17)"
+            },
+            {
+              "rank": "17",
+              "name": "PRAT Maiana",
+              "nameOriginal": "",
+              "affiliation": "FRA",
+              "countryCode": "FRA",
+              "isJapan": false,
+              "total": "52.066",
+              "vt": "13.666 (10)",
+              "ub": "12.200 (23)",
+              "bb": "12.900 (12)",
+              "fx": "13.300 (6)"
+            },
+            {
+              "rank": "18",
+              "name": "MARTIN Abigail",
+              "nameOriginal": "",
+              "affiliation": "GBR",
+              "countryCode": "GBR",
+              "isJapan": false,
+              "total": "51.599",
+              "vt": "13.800 (9)",
+              "ub": "13.166 (18)",
+              "bb": "11.500 (20)",
+              "fx": "13.133 (11)"
+            },
+            {
+              "rank": "19",
+              "name": "GLOTOVA Alena",
+              "nameOriginal": "",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "51.165",
+              "vt": "13.066 (19)",
+              "ub": "14.333 (5)",
+              "bb": "11.066 (21)",
+              "fx": "12.700 (20)"
+            },
+            {
+              "rank": "20",
+              "name": "VAELEN Lisa",
+              "nameOriginal": "",
+              "affiliation": "BEL",
+              "countryCode": "BEL",
+              "isJapan": false,
+              "total": "50.966",
+              "vt": "14.033 (6)",
+              "ub": "12.833 (22)",
+              "bb": "11.000 (23)",
+              "fx": "13.100 (14)"
+            },
+            {
+              "rank": "21",
+              "name": "OLIVEIRA Lorrane",
+              "nameOriginal": "",
+              "affiliation": "BRA",
+              "countryCode": "BRA",
+              "isJapan": false,
+              "total": "50.932",
+              "vt": "13.066 (19)",
+              "ub": "13.700 (13)",
+              "bb": "11.066 (22)",
+              "fx": "13.100 (15)"
+            },
+            {
+              "rank": "22",
+              "name": "MAYER Greta",
+              "nameOriginal": "",
+              "affiliation": "HUN",
+              "countryCode": "HUN",
+              "isJapan": false,
+              "total": "50.632",
+              "vt": "13.400 (15)",
+              "ub": "13.033 (21)",
+              "bb": "12.033 (19)",
+              "fx": "12.166 (23)"
+            },
+            {
+              "rank": "23",
+              "name": "SCOTT Breanna",
+              "nameOriginal": "",
+              "affiliation": "AUS",
+              "countryCode": "AUS",
+              "isJapan": false,
+              "total": "50.532",
+              "vt": "12.066 (24)",
+              "ub": "13.100 (19)",
+              "bb": "12.900 (13)",
+              "fx": "12.466 (22)"
+            },
+            {
+              "rank": "24",
+              "name": "REDICK Lia Grace",
+              "nameOriginal": "",
+              "affiliation": "CAN",
+              "countryCode": "CAN",
+              "isJapan": false,
+              "total": "48.231",
+              "vt": "13.666 (10)",
+              "ub": "12.033 (24)",
+              "bb": "10.466 (24)",
+              "fx": "12.066 (24)"
+            }
+          ],
+          "checks": {
+            "totalRows": 24,
+            "sumVerified": 24,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-m-fx",
+          "label": "男子 種目別 ゆか",
+          "discipline": "men-app",
+          "showInPodium": false,
+          "officialTitle": "54th World Championships Men's Floor Exercise Final",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261024_NED_Rotterdam_54th_World_Championships_AF1.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "フレデリック・リチャード",
+              "nameOriginal": "RICHARD Frederick",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "14.633",
+              "d": "5.700",
+              "e": "8.833",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "2",
+              "name": "ジェイク・ジャーマン",
+              "nameOriginal": "JARMAN Jake",
+              "affiliation": "GBR",
+              "countryCode": "GBR",
+              "isJapan": false,
+              "total": "14.600",
+              "d": "6.300",
+              "e": "8.300",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "アルテム・ドルゴピャト",
+              "nameOriginal": "DOLGOPYAT Artem",
+              "affiliation": "ISR",
+              "countryCode": "ISR",
+              "isJapan": false,
+              "total": "14.466",
+              "d": "5.800",
+              "e": "8.666",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "土井 陵輔",
+              "nameOriginal": "DOI Ryosuke",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.366",
+              "d": "5.800",
+              "e": "8.566",
+              "note": "着地加点+0.1・減点-0.1"
+            },
+            {
+              "rank": "5",
+              "name": "SHARAMKOU Yahor",
+              "nameOriginal": "",
+              "affiliation": "BLR",
+              "countryCode": "BLR",
+              "isJapan": false,
+              "total": "14.000",
+              "d": "5.800",
+              "e": "8.200",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "DUKHNO Arsenii",
+              "nameOriginal": "",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "13.666",
+              "d": "5.900",
+              "e": "8.066",
+              "note": "減点-0.3"
+            },
+            {
+              "rank": "7",
+              "name": "BERKOVICH Noam",
+              "nameOriginal": "",
+              "affiliation": "ISR",
+              "countryCode": "ISR",
+              "isJapan": false,
+              "total": "13.500",
+              "d": "5.700",
+              "e": "8.000",
+              "note": "減点-0.2"
+            },
+            {
+              "rank": "8",
+              "name": "カルロス・ユーロ",
+              "nameOriginal": "YULO Carlos Edriel",
+              "affiliation": "PHI",
+              "countryCode": "PHI",
+              "isJapan": false,
+              "total": "13.233",
+              "d": "5.800",
+              "e": "7.633",
+              "note": "着地加点+0.1・減点-0.3"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-m-ph",
+          "label": "男子 種目別 あん馬",
+          "discipline": "men-app",
+          "showInPodium": false,
+          "officialTitle": "54th World Championships Men's Pommel Horse Final",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261024_NED_Rotterdam_54th_World_Championships_AF1.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "MANUKYAN Hamlet",
+              "nameOriginal": "",
+              "affiliation": "ARM",
+              "countryCode": "ARM",
+              "isJapan": false,
+              "total": "15.300",
+              "d": "5.900",
+              "e": "9.400",
+              "note": "—"
+            },
+            {
+              "rank": "2",
+              "name": "TARGHETTA Gabriele",
+              "nameOriginal": "",
+              "affiliation": "ITA",
+              "countryCode": "ITA",
+              "isJapan": false,
+              "total": "15.233",
+              "d": "5.900",
+              "e": "9.333",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "KHACHATRYAN Mamikon",
+              "nameOriginal": "",
+              "affiliation": "ARM",
+              "countryCode": "ARM",
+              "isJapan": false,
+              "total": "15.000",
+              "d": "5.800",
+              "e": "9.200",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "KURBANOV Nariman",
+              "nameOriginal": "",
+              "affiliation": "KAZ",
+              "countryCode": "KAZ",
+              "isJapan": false,
+              "total": "14.933",
+              "d": "5.800",
+              "e": "9.133",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "HOOPES Patrick",
+              "nameOriginal": "",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "14.933",
+              "d": "6.100",
+              "e": "8.833",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "HUR Woong",
+              "nameOriginal": "",
+              "affiliation": "KOR",
+              "countryCode": "KOR",
+              "isJapan": false,
+              "total": "14.833",
+              "d": "6.000",
+              "e": "9.133",
+              "note": "減点-0.3"
+            },
+            {
+              "rank": "7",
+              "name": "van der AA Kilan",
+              "nameOriginal": "",
+              "affiliation": "BEL",
+              "countryCode": "BEL",
+              "isJapan": false,
+              "total": "14.733",
+              "d": "5.700",
+              "e": "9.033",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "橋本 大輝",
+              "nameOriginal": "HASHIMOTO Daiki",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.466",
+              "d": "4.800",
+              "e": "8.666",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-m-sr",
+          "label": "男子 種目別 つり輪",
+          "discipline": "men-app",
+          "showInPodium": false,
+          "officialTitle": "54th World Championships Men's Rings Final",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261024_NED_Rotterdam_54th_World_Championships_AF1.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "LAN Xingyu",
+              "nameOriginal": "",
+              "affiliation": "CHN",
+              "countryCode": "CHN",
+              "isJapan": false,
+              "total": "14.766",
+              "d": "6.000",
+              "e": "8.766",
+              "note": "—"
+            },
+            {
+              "rank": "2",
+              "name": "PETROUNIAS Eleftherios",
+              "nameOriginal": "",
+              "affiliation": "GRE",
+              "countryCode": "GRE",
+              "isJapan": false,
+              "total": "14.333",
+              "d": "5.700",
+              "e": "8.533",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "3",
+              "name": "AVETISYAN Artur",
+              "nameOriginal": "",
+              "affiliation": "ARM",
+              "countryCode": "ARM",
+              "isJapan": false,
+              "total": "14.233",
+              "d": "5.400",
+              "e": "8.833",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "岡 慎之助",
+              "nameOriginal": "OKA Shinnosuke",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.133",
+              "d": "5.100",
+              "e": "8.933",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "5",
+              "name": "ZAIKA Ilia",
+              "nameOriginal": "",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "14.100",
+              "d": "5.700",
+              "e": "8.400",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "KOSAK Mehmet Ayberk",
+              "nameOriginal": "",
+              "affiliation": "TUR",
+              "countryCode": "TUR",
+              "isJapan": false,
+              "total": "13.800",
+              "d": "5.500",
+              "e": "8.300",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "TULLOCH Courtney",
+              "nameOriginal": "",
+              "affiliation": "GBR",
+              "countryCode": "GBR",
+              "isJapan": false,
+              "total": "13.366",
+              "d": "5.700",
+              "e": "7.666",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "CUYLE Glen",
+              "nameOriginal": "",
+              "affiliation": "BEL",
+              "countryCode": "BEL",
+              "isJapan": false,
+              "total": "12.833",
+              "d": "5.300",
+              "e": "7.533",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-w-vt",
+          "label": "女子 種目別 跳馬",
+          "discipline": "women-app",
+          "showInPodium": false,
+          "officialTitle": "54th World Championships Women's Vault Final",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261024_NED_Rotterdam_54th_World_Championships_AF1.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決定点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "v1",
+              "label": "1本目",
+              "align": "right"
+            },
+            {
+              "key": "v2",
+              "label": "2本目",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "レベッカ・アンドラージ",
+              "nameOriginal": "ANDRADE Rebeca",
+              "affiliation": "BRA",
+              "countryCode": "BRA",
+              "isJapan": false,
+              "total": "14.466",
+              "v1": "14.400",
+              "v2": "14.133",
+              "note": "別方向加点+0.2"
+            },
+            {
+              "rank": "2",
+              "name": "クレア・ピース",
+              "nameOriginal": "PEASE Claire",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "14.233",
+              "v1": "14.366",
+              "v2": "13.700",
+              "note": "別方向加点+0.2"
+            },
+            {
+              "rank": "3",
+              "name": "スカイ・ブレイクリー",
+              "nameOriginal": "BLAKELY Skye",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "14.166",
+              "v1": "14.100",
+              "v2": "13.833",
+              "note": "別方向加点+0.2"
+            },
+            {
+              "rank": "4",
+              "name": "FONTAINE Lia-Monica",
+              "nameOriginal": "",
+              "affiliation": "CAN",
+              "countryCode": "CAN",
+              "isJapan": false,
+              "total": "14.083",
+              "v1": "14.000",
+              "v2": "13.766",
+              "note": "別方向加点+0.2"
+            },
+            {
+              "rank": "5",
+              "name": "BLACK Elsabeth",
+              "nameOriginal": "",
+              "affiliation": "CAN",
+              "countryCode": "CAN",
+              "isJapan": false,
+              "total": "13.966",
+              "v1": "14.066",
+              "v2": "13.466",
+              "note": "別方向加点+0.2"
+            },
+            {
+              "rank": "6",
+              "name": "MATA Victoria",
+              "nameOriginal": "",
+              "affiliation": "MEX",
+              "countryCode": "MEX",
+              "isJapan": false,
+              "total": "13.933",
+              "v1": "14.366",
+              "v2": "13.100",
+              "note": "別方向加点+0.2"
+            },
+            {
+              "rank": "7",
+              "name": "",
+              "nameOriginal": "",
+              "affiliation": "YEO",
+              "countryCode": "YEO",
+              "isJapan": false,
+              "total": "13.716",
+              "v1": "14.600",
+              "v2": "12.833",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "MARTIN Abigail",
+              "nameOriginal": "",
+              "affiliation": "GBR",
+              "countryCode": "GBR",
+              "isJapan": false,
+              "total": "13.716",
+              "v1": "13.600",
+              "v2": "13.433",
+              "note": "別方向加点+0.2"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-w-ub",
+          "label": "女子 種目別 段違い平行棒",
+          "discipline": "women-app",
+          "showInPodium": false,
+          "officialTitle": "54th World Championships Women's Uneven Bars Final",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261024_NED_Rotterdam_54th_World_Championships_AF1.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "カイリア・ネムール",
+              "nameOriginal": "NEMOUR Kaylia",
+              "affiliation": "ALG",
+              "countryCode": "ALG",
+              "isJapan": false,
+              "total": "15.333",
+              "d": "7.000",
+              "e": "8.333",
+              "note": "—"
+            },
+            {
+              "rank": "2",
+              "name": "KEVRIC Helen",
+              "nameOriginal": "",
+              "affiliation": "GER",
+              "countryCode": "GER",
+              "isJapan": false,
+              "total": "14.833",
+              "d": "6.400",
+              "e": "8.433",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "スカイ・ブレイクリー",
+              "nameOriginal": "BLAKELY Skye",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "14.600",
+              "d": "6.200",
+              "e": "8.400",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "COLAS Elena",
+              "nameOriginal": "",
+              "affiliation": "FRA",
+              "countryCode": "FRA",
+              "isJapan": false,
+              "total": "14.533",
+              "d": "6.300",
+              "e": "8.233",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "VISSER Naomi",
+              "nameOriginal": "",
+              "affiliation": "NED",
+              "countryCode": "NED",
+              "isJapan": false,
+              "total": "14.366",
+              "d": "6.300",
+              "e": "8.066",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "GLOTOVA Alena",
+              "nameOriginal": "",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "14.233",
+              "d": "6.200",
+              "e": "8.033",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "PEROTTI Giulia",
+              "nameOriginal": "",
+              "affiliation": "ITA",
+              "countryCode": "ITA",
+              "isJapan": false,
+              "total": "13.266",
+              "d": "5.900",
+              "e": "7.366",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "IORIO Elisa",
+              "nameOriginal": "",
+              "affiliation": "ITA",
+              "countryCode": "ITA",
+              "isJapan": false,
+              "total": "12.500",
+              "d": "5.700",
+              "e": "6.800",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-m-vt",
+          "label": "男子 種目別 跳馬",
+          "discipline": "men-app",
+          "showInPodium": false,
+          "officialTitle": "54th World Championships Men's Vault Final",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261025_NED_Rotterdam_54th_World_Championships_AF2.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決定点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "v1",
+              "label": "1本目",
+              "align": "right"
+            },
+            {
+              "key": "v2",
+              "label": "2本目",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "アルトゥール・ダフチャン",
+              "nameOriginal": "DAVTYAN Artur",
+              "affiliation": "ARM",
+              "countryCode": "ARM",
+              "isJapan": false,
+              "total": "14.850",
+              "v1": "14.800",
+              "v2": "14.900",
+              "note": "—"
+            },
+            {
+              "rank": "2",
+              "name": "ジェイク・ジャーマン",
+              "nameOriginal": "JARMAN Jake",
+              "affiliation": "GBR",
+              "countryCode": "GBR",
+              "isJapan": false,
+              "total": "14.650",
+              "v1": "14.900",
+              "v2": "14.400",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "SPONEVIK Sebastian",
+              "nameOriginal": "",
+              "affiliation": "NOR",
+              "countryCode": "NOR",
+              "isJapan": false,
+              "total": "14.366",
+              "v1": "14.333",
+              "v2": "14.400",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "CHEPURNYI Nazar",
+              "nameOriginal": "",
+              "affiliation": "UKR",
+              "countryCode": "UKR",
+              "isJapan": false,
+              "total": "14.350",
+              "v1": "14.300",
+              "v2": "14.400",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "DUKHNO Arsenii",
+              "nameOriginal": "",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "14.350",
+              "v1": "14.400",
+              "v2": "14.300",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "HEPWORTH Harry",
+              "nameOriginal": "",
+              "affiliation": "GBR",
+              "countryCode": "GBR",
+              "isJapan": false,
+              "total": "14.066",
+              "v1": "14.200",
+              "v2": "13.933",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "カルロス・ユーロ",
+              "nameOriginal": "YULO Carlos Edriel",
+              "affiliation": "PHI",
+              "countryCode": "PHI",
+              "isJapan": false,
+              "total": "13.883",
+              "v1": "13.333",
+              "v2": "14.433",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "川上 翔平",
+              "nameOriginal": "KAWAKAMI Shohei",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.333",
+              "v1": "13.200",
+              "v2": "13.466",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-m-pb",
+          "label": "男子 種目別 平行棒",
+          "discipline": "men-app",
+          "showInPodium": false,
+          "officialTitle": "54th World Championships Men's Parallel Bars Final",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261025_NED_Rotterdam_54th_World_Championships_AF2.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "ゾウ・ジンユアン",
+              "nameOriginal": "ZOU Jingyuan",
+              "affiliation": "CHN",
+              "countryCode": "CHN",
+              "isJapan": false,
+              "total": "15.733",
+              "d": "6.000",
+              "e": "9.633",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "2",
+              "name": "KOVTUN Illia",
+              "nameOriginal": "",
+              "affiliation": "CRO",
+              "countryCode": "CRO",
+              "isJapan": false,
+              "total": "14.900",
+              "d": "6.000",
+              "e": "8.900",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "MARINOV Daniel",
+              "nameOriginal": "",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "14.866",
+              "d": "5.900",
+              "e": "8.966",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "橋本 大輝",
+              "nameOriginal": "HASHIMOTO Daiki",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.600",
+              "d": "5.600",
+              "e": "8.900",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "5",
+              "name": "岡 慎之助",
+              "nameOriginal": "OKA Shinnosuke",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.566",
+              "d": "5.600",
+              "e": "8.966",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "DUKHNO Arsenii",
+              "nameOriginal": "",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "14.100",
+              "d": "5.600",
+              "e": "8.400",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "7",
+              "name": "RUMBUTIS David",
+              "nameOriginal": "",
+              "affiliation": "SWE",
+              "countryCode": "SWE",
+              "isJapan": false,
+              "total": "13.866",
+              "d": "5.400",
+              "e": "8.366",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "8",
+              "name": "SEIFERT Noe",
+              "nameOriginal": "",
+              "affiliation": "SUI",
+              "countryCode": "SUI",
+              "isJapan": false,
+              "total": "12.500",
+              "d": "5.300",
+              "e": "7.200",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-m-hb",
+          "label": "男子 種目別 鉄棒",
+          "discipline": "men-app",
+          "showInPodium": false,
+          "officialTitle": "54th World Championships Men's Horizontal Bar Final",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261025_NED_Rotterdam_54th_World_Championships_AF2.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "TANG Chia-Hung",
+              "nameOriginal": "",
+              "affiliation": "TPE",
+              "countryCode": "TPE",
+              "isJapan": false,
+              "total": "14.966",
+              "d": "6.600",
+              "e": "8.366",
+              "note": "—"
+            },
+            {
+              "rank": "2",
+              "name": "岡 慎之助",
+              "nameOriginal": "OKA Shinnosuke",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.800",
+              "d": "5.800",
+              "e": "8.900",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "3",
+              "name": "NAIDIN Sergei",
+              "nameOriginal": "",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "14.800",
+              "d": "6.400",
+              "e": "8.400",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "川上 翔平",
+              "nameOriginal": "KAWAKAMI Shohei",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.600",
+              "d": "5.900",
+              "e": "8.600",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "5",
+              "name": "MOORE Jesse",
+              "nameOriginal": "",
+              "affiliation": "AUS",
+              "countryCode": "AUS",
+              "isJapan": false,
+              "total": "14.433",
+              "d": "5.600",
+              "e": "8.733",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "6",
+              "name": "VERA Camilo",
+              "nameOriginal": "",
+              "affiliation": "COL",
+              "countryCode": "COL",
+              "isJapan": false,
+              "total": "13.333",
+              "d": "5.600",
+              "e": "7.633",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "7",
+              "name": "BARAJAS Angel",
+              "nameOriginal": "",
+              "affiliation": "COL",
+              "countryCode": "COL",
+              "isJapan": false,
+              "total": "13.333",
+              "d": "6.600",
+              "e": "6.733",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "ABBADINI Yumin",
+              "nameOriginal": "",
+              "affiliation": "ITA",
+              "countryCode": "ITA",
+              "isJapan": false,
+              "total": "12.600",
+              "d": "5.300",
+              "e": "7.300",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-w-bb",
+          "label": "女子 種目別 平均台",
+          "discipline": "women-app",
+          "showInPodium": false,
+          "officialTitle": "54th World Championships Women's Balance Beam Final",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261025_NED_Rotterdam_54th_World_Championships_AF2.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "カイリア・ネムール",
+              "nameOriginal": "NEMOUR Kaylia",
+              "affiliation": "ALG",
+              "countryCode": "ALG",
+              "isJapan": false,
+              "total": "14.566",
+              "d": "6.300",
+              "e": "8.266",
+              "note": "—"
+            },
+            {
+              "rank": "2",
+              "name": "チャン・チンイン",
+              "nameOriginal": "ZHANG Qingying",
+              "affiliation": "CHN",
+              "countryCode": "CHN",
+              "isJapan": false,
+              "total": "14.566",
+              "d": "6.500",
+              "e": "8.066",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "SARAIVA Flavia",
+              "nameOriginal": "",
+              "affiliation": "BRA",
+              "countryCode": "BRA",
+              "isJapan": false,
+              "total": "14.300",
+              "d": "6.100",
+              "e": "8.200",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "COLAS Elena",
+              "nameOriginal": "",
+              "affiliation": "FRA",
+              "countryCode": "FRA",
+              "isJapan": false,
+              "total": "14.100",
+              "d": "5.900",
+              "e": "8.200",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "ESPOSITO Manila",
+              "nameOriginal": "",
+              "affiliation": "ITA",
+              "countryCode": "ITA",
+              "isJapan": false,
+              "total": "14.066",
+              "d": "5.800",
+              "e": "8.266",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "スカイ・ブレイクリー",
+              "nameOriginal": "BLAKELY Skye",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "13.633",
+              "d": "5.900",
+              "e": "7.733",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "チュウ・チユアン",
+              "nameOriginal": "QIU Qiyuan",
+              "affiliation": "CHN",
+              "countryCode": "CHN",
+              "isJapan": false,
+              "total": "13.633",
+              "d": "6.100",
+              "e": "7.533",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "岡村 真",
+              "nameOriginal": "OKAMURA Mana",
+              "affiliation": "JPN",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "12.666",
+              "d": "5.900",
+              "e": "6.766",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-w-fx",
+          "label": "女子 種目別 ゆか",
+          "discipline": "women-app",
+          "showInPodium": false,
+          "officialTitle": "54th World Championships Women's Floor Exercise Final",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/10/A_20261025_NED_Rotterdam_54th_World_Championships_AF2.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "国",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "クレア・ピース",
+              "nameOriginal": "PEASE Claire",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "13.866",
+              "d": "6.100",
+              "e": "7.866",
+              "note": "減点-0.1"
+            },
+            {
+              "rank": "2",
+              "name": "ESPONDA Reese",
+              "nameOriginal": "",
+              "affiliation": "USA",
+              "countryCode": "USA",
+              "isJapan": false,
+              "total": "13.566",
+              "d": "6.000",
+              "e": "7.566",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "PRAT Maiana",
+              "nameOriginal": "",
+              "affiliation": "FRA",
+              "countryCode": "FRA",
+              "isJapan": false,
+              "total": "13.466",
+              "d": "5.600",
+              "e": "7.866",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "MARTIN Abigail",
+              "nameOriginal": "",
+              "affiliation": "GBR",
+              "countryCode": "GBR",
+              "isJapan": false,
+              "total": "13.466",
+              "d": "5.800",
+              "e": "7.666",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "REDICK Lia Grace",
+              "nameOriginal": "",
+              "affiliation": "CAN",
+              "countryCode": "CAN",
+              "isJapan": false,
+              "total": "13.300",
+              "d": "5.400",
+              "e": "7.900",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "FONTAINE Lia-Monica",
+              "nameOriginal": "",
+              "affiliation": "CAN",
+              "countryCode": "CAN",
+              "isJapan": false,
+              "total": "13.200",
+              "d": "5.400",
+              "e": "7.800",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "ROSHCHINA Liudmila",
+              "nameOriginal": "",
+              "affiliation": "RUS",
+              "countryCode": "RUS",
+              "isJapan": false,
+              "total": "13.100",
+              "d": "5.600",
+              "e": "7.500",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "KINSELLA Alice",
+              "nameOriginal": "",
+              "affiliation": "GBR",
+              "countryCode": "GBR",
+              "isJapan": false,
+              "total": "12.966",
+              "d": "5.100",
+              "e": "7.866",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "aj-aa-80-2026",
+      "group": "domestic",
+      "groupLabel": "国内主要公式大会（日本体操協会）",
+      "name": "第80回全日本体操個人総合選手権",
+      "shortName": "第80回全日本個人総合",
+      "officialName": "第80回全日本体操個人総合選手権",
+      "startDate": "2026-04-16",
+      "endDate": "2026-04-19",
+      "dateDisplay": "2026年4月16日〜19日",
+      "location": "群馬県高崎市",
+      "venue": "高崎アリーナ",
+      "organizer": "公益財団法人日本体操協会",
+      "sourceUrl": "https://jpn-gym.or.jp/event/event-783/",
+      "sourceLabel": "日本体操協会 公式結果ページ",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "m-aa",
+          "label": "男子 個人総合決勝",
+          "discipline": "men-aa",
+          "showInPodium": true,
+          "officialTitle": "第80回全日本体操個人総合選手権 男子 個人総合決勝",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/04/A_20260419_NationalChampionships_MAG_f.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "総合得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "qual",
+              "label": "予選",
+              "align": "right"
+            },
+            {
+              "key": "fin",
+              "label": "決勝",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "橋本 大輝",
+              "affiliation": "日本生命／セントラルスポーツ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "170.114",
+              "qual": "85.582",
+              "fin": "84.532"
+            },
+            {
+              "rank": "2",
+              "name": "岡 慎之助",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "169.898",
+              "qual": "84.899",
+              "fin": "84.999"
+            },
+            {
+              "rank": "3",
+              "name": "川上 翔平",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "166.947",
+              "qual": "82.449",
+              "fin": "84.498"
+            },
+            {
+              "rank": "4",
+              "name": "長谷川 毅",
+              "affiliation": "徳洲会体操クラブ／青森県競技力向上対策本部",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "166.298",
+              "qual": "82.933",
+              "fin": "83.365"
+            },
+            {
+              "rank": "5",
+              "name": "土井 陵輔",
+              "affiliation": "セントラルスポーツ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "166.063",
+              "qual": "82.598",
+              "fin": "83.465"
+            },
+            {
+              "rank": "6",
+              "name": "三輪 哲平",
+              "affiliation": "セントラルスポーツ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "165.697",
+              "qual": "82.998",
+              "fin": "82.699"
+            },
+            {
+              "rank": "7",
+              "name": "角皆 友晴",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "165.014",
+              "qual": "82.649",
+              "fin": "82.365"
+            },
+            {
+              "rank": "8",
+              "name": "築山 翔馬",
+              "affiliation": "東体操スクール／浪商学園大体大クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "164.764",
+              "qual": "82.632",
+              "fin": "82.132"
+            },
+            {
+              "rank": "9",
+              "name": "谷川 航",
+              "affiliation": "セントラルスポーツ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "163.762",
+              "qual": "82.831",
+              "fin": "80.931"
+            },
+            {
+              "rank": "10",
+              "name": "福林 玄輝",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "163.398",
+              "qual": "82.232",
+              "fin": "81.166"
+            },
+            {
+              "rank": "11",
+              "name": "村山 恒輝",
+              "affiliation": "NAGANO Gymnastics",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "163.295",
+              "qual": "82.330",
+              "fin": "80.965"
+            },
+            {
+              "rank": "12",
+              "name": "松見 一希",
+              "affiliation": "YELLOW体操教室／仙台大学大学院",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "162.397",
+              "qual": "81.732",
+              "fin": "80.665"
+            },
+            {
+              "rank": "13",
+              "name": "小島 埜和",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "162.362",
+              "qual": "80.565",
+              "fin": "81.797"
+            },
+            {
+              "rank": "14",
+              "name": "藤巻 竣平",
+              "affiliation": "徳洲会体操クラブ／宮崎県スポーツ協会",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "162.329",
+              "qual": "79.297",
+              "fin": "83.032"
+            },
+            {
+              "rank": "15",
+              "name": "北園 丈琉",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "162.297",
+              "qual": "80.431",
+              "fin": "81.866"
+            },
+            {
+              "rank": "16",
+              "name": "谷田 雅治",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "161.598",
+              "qual": "79.499",
+              "fin": "82.099"
+            },
+            {
+              "rank": "17",
+              "name": "佐々木 郁哉",
+              "affiliation": "相好体操クラブ／三重県スポーツ協会",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "161.462",
+              "qual": "80.198",
+              "fin": "81.264"
+            },
+            {
+              "rank": "18",
+              "name": "藤尾 拓海",
+              "affiliation": "青森県競技力向上対策本部",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "161.296",
+              "qual": "80.331",
+              "fin": "80.965"
+            },
+            {
+              "rank": "18",
+              "name": "田邊 友唯",
+              "affiliation": "宮崎ひなたGYM",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "161.296",
+              "qual": "80.465",
+              "fin": "80.831"
+            },
+            {
+              "rank": "20",
+              "name": "青木 翔汰",
+              "affiliation": "ジュンスポーツ北海道",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "160.830",
+              "qual": "80.565",
+              "fin": "80.265"
+            },
+            {
+              "rank": "21",
+              "name": "萱 和磨",
+              "affiliation": "ハヤブサS.C.",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "160.496",
+              "qual": "80.565",
+              "fin": "79.931"
+            },
+            {
+              "rank": "22",
+              "name": "鈴木 茂斗",
+              "affiliation": "あいネットグループ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "160.397",
+              "qual": "80.599",
+              "fin": "79.798"
+            },
+            {
+              "rank": "23",
+              "name": "上山 廉太郎",
+              "affiliation": "徳洲会体操クラブ／青森県競技力向上対策本部",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "160.031",
+              "qual": "79.966",
+              "fin": "80.065"
+            },
+            {
+              "rank": "24",
+              "name": "橘 汐芽",
+              "affiliation": "茗溪クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "159.930",
+              "qual": "79.398",
+              "fin": "80.532"
+            },
+            {
+              "rank": "25",
+              "name": "梅尾 健琉",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "159.929",
+              "qual": "80.398",
+              "fin": "79.531"
+            },
+            {
+              "rank": "26",
+              "name": "赤堀 早朱慶",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "159.629",
+              "qual": "80.298",
+              "fin": "79.331"
+            },
+            {
+              "rank": "26",
+              "name": "阿部 健芯",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "159.629",
+              "qual": "80.531",
+              "fin": "79.098"
+            },
+            {
+              "rank": "28",
+              "name": "青木 勇歩",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "158.362",
+              "qual": "79.732",
+              "fin": "78.630"
+            },
+            {
+              "rank": "29",
+              "name": "末次 耕太朗",
+              "affiliation": "宮崎ひなたGYM",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "157.896",
+              "qual": "79.998",
+              "fin": "77.898"
+            },
+            {
+              "rank": "30",
+              "name": "森川 顕範",
+              "affiliation": "あいネットグループ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "155.095",
+              "qual": "79.098",
+              "fin": "75.997"
+            }
+          ],
+          "checks": {
+            "totalRows": 30,
+            "sumVerified": 30,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "w-aa",
+          "label": "女子 個人総合決勝",
+          "discipline": "women-aa",
+          "showInPodium": true,
+          "officialTitle": "第80回全日本体操個人総合選手権 女子 個人総合決勝",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/04/A_20260418_NationalChampionships_WAG_f.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "総合得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "qual",
+              "label": "予選",
+              "align": "right"
+            },
+            {
+              "key": "fin",
+              "label": "決勝",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "西山 実沙",
+              "affiliation": "なんば体操クラブ／相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "110.332",
+              "qual": "55.566",
+              "fin": "54.766"
+            },
+            {
+              "rank": "2",
+              "name": "岸 里奈",
+              "affiliation": "戸田SC／環太平洋大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "110.231",
+              "qual": "54.632",
+              "fin": "55.599"
+            },
+            {
+              "rank": "3",
+              "name": "岡村 真",
+              "affiliation": "相好体操クラブ／四日市大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "109.430",
+              "qual": "54.998",
+              "fin": "54.432"
+            },
+            {
+              "rank": "4",
+              "name": "南埜 佑芽",
+              "affiliation": "＊",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "108.132",
+              "qual": "53.800",
+              "fin": "54.332"
+            },
+            {
+              "rank": "5",
+              "name": "杉原 愛子",
+              "affiliation": "TRyAS",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "106.965",
+              "qual": "54.766",
+              "fin": "52.199"
+            },
+            {
+              "rank": "6",
+              "name": "宮田 笙子",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "106.864",
+              "qual": "53.865",
+              "fin": "52.999"
+            },
+            {
+              "rank": "7",
+              "name": "牛奥 小羽",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "106.399",
+              "qual": "53.433",
+              "fin": "52.966"
+            },
+            {
+              "rank": "8",
+              "name": "中村 遥香",
+              "affiliation": "なんば体操クラブ／相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "106.363",
+              "qual": "52.831",
+              "fin": "53.532"
+            },
+            {
+              "rank": "9",
+              "name": "冨岡 希咲",
+              "affiliation": "＊",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "104.697",
+              "qual": "52.432",
+              "fin": "52.265"
+            },
+            {
+              "rank": "10",
+              "name": "山口 幸空",
+              "affiliation": "米田功体操クラブ ／星槎国際横浜",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "104.565",
+              "qual": "51.833",
+              "fin": "52.732"
+            },
+            {
+              "rank": "11",
+              "name": "中島 叶夢",
+              "affiliation": "＊",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "104.364",
+              "qual": "52.899",
+              "fin": "51.465"
+            },
+            {
+              "rank": "12",
+              "name": "棟田 琳音",
+              "affiliation": "相好体操クラブ／暁",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "104.131",
+              "qual": "53.065",
+              "fin": "51.066"
+            },
+            {
+              "rank": "13",
+              "name": "登日 みなみ",
+              "affiliation": "NGC sports／相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "104.031",
+              "qual": "52.466",
+              "fin": "51.565"
+            },
+            {
+              "rank": "14",
+              "name": "笠原 有彩",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "103.765",
+              "qual": "52.199",
+              "fin": "51.566"
+            },
+            {
+              "rank": "15",
+              "name": "藤後 七海",
+              "affiliation": "＊",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "103.730",
+              "qual": "51.432",
+              "fin": "52.298"
+            },
+            {
+              "rank": "16",
+              "name": "篠崎 舞空",
+              "affiliation": "加納体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "103.530",
+              "qual": "51.531",
+              "fin": "51.999"
+            },
+            {
+              "rank": "17",
+              "name": "加藤 心々菜",
+              "affiliation": "NGC sports／相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "103.098",
+              "qual": "51.632",
+              "fin": "51.466"
+            },
+            {
+              "rank": "18",
+              "name": "桝井 美咲",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "103.030",
+              "qual": "51.998",
+              "fin": "51.032"
+            },
+            {
+              "rank": "19",
+              "name": "皿田 愛結",
+              "affiliation": "アインス体操クラブ／浪速学院",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "102.798",
+              "qual": "50.665",
+              "fin": "52.133"
+            },
+            {
+              "rank": "20",
+              "name": "森下 有澄",
+              "affiliation": "ZERO体操クラブ／ふじみ野高校",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "102.729",
+              "qual": "52.064",
+              "fin": "50.665"
+            },
+            {
+              "rank": "21",
+              "name": "渡部 葉月",
+              "affiliation": "筑波大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "102.498",
+              "qual": "52.066",
+              "fin": "50.432"
+            },
+            {
+              "rank": "22",
+              "name": "藤後 璃唯紗",
+              "affiliation": "＊",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "101.832",
+              "qual": "50.800",
+              "fin": "51.032"
+            },
+            {
+              "rank": "23",
+              "name": "中島 楓琳",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "101.563",
+              "qual": "50.865",
+              "fin": "50.698"
+            },
+            {
+              "rank": "24",
+              "name": "本田 沙禾",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "101.365",
+              "qual": "50.899",
+              "fin": "50.466"
+            },
+            {
+              "rank": "25",
+              "name": "中濱 汐里",
+              "affiliation": "筑波大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "101.197",
+              "qual": "50.699",
+              "fin": "50.498"
+            },
+            {
+              "rank": "26",
+              "name": "木村 詩子",
+              "affiliation": "バディ塚原体操クラブ／藤村女子高校",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "101.164",
+              "qual": "50.932",
+              "fin": "50.232"
+            },
+            {
+              "rank": "27",
+              "name": "德次 亜優",
+              "affiliation": "国士舘大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "100.964",
+              "qual": "51.065",
+              "fin": "49.899"
+            },
+            {
+              "rank": "28",
+              "name": "炭竈 みと",
+              "affiliation": "レジックスポーツ／名経大市邨",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "100.865",
+              "qual": "51.733",
+              "fin": "49.132"
+            },
+            {
+              "rank": "29",
+              "name": "紺田 希香",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "100.431",
+              "qual": "51.332",
+              "fin": "49.099"
+            },
+            {
+              "rank": "30",
+              "name": "芹田 未果子",
+              "affiliation": "青森県競技力向上対策本部／茗溪クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "100.365",
+              "qual": "51.166",
+              "fin": "49.199"
+            }
+          ],
+          "checks": {
+            "totalRows": 30,
+            "sumVerified": 30,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "nhk-cup-65-2026",
+      "group": "domestic",
+      "groupLabel": "国内主要公式大会（日本体操協会）",
+      "name": "第65回NHK杯体操",
+      "shortName": "第65回NHK杯",
+      "officialName": "第65回NHK杯体操",
+      "startDate": "2026-05-14",
+      "endDate": "2026-05-17",
+      "dateDisplay": "2026年5月14日〜17日",
+      "location": "東京都渋谷区",
+      "venue": "東京体育館",
+      "organizer": "公益財団法人日本体操協会・NHK",
+      "sourceUrl": "https://jpn-gym.or.jp/event/event-7762/",
+      "sourceLabel": "日本体操協会 公式結果ページ",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "m-aa",
+          "label": "男子 個人総合最終結果",
+          "discipline": "men-aa",
+          "showInPodium": true,
+          "officialTitle": "第65回NHK杯体操 男子 個人総合最終結果",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/05/A_20260517_NHK_M_D2.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "最終総合",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "carry",
+              "label": "持越点",
+              "align": "right"
+            },
+            {
+              "key": "day",
+              "label": "最終日得点",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "岡 慎之助",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "341.362",
+              "carry": "255.247",
+              "day": "86.065 (+0.050)"
+            },
+            {
+              "rank": "2",
+              "name": "橋本 大輝",
+              "affiliation": "日本生命／セントラルスポーツ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "340.076",
+              "carry": "256.428",
+              "day": "83.498 (+0.150)"
+            },
+            {
+              "rank": "3",
+              "name": "川上 翔平",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "335.877",
+              "carry": "251.462",
+              "day": "84.265 (+0.150)"
+            },
+            {
+              "rank": "4",
+              "name": "土井 陵輔",
+              "affiliation": "セントラルスポーツ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "331.926",
+              "carry": "249.028",
+              "day": "82.898"
+            },
+            {
+              "rank": "5",
+              "name": "角皆 友晴",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "330.310",
+              "carry": "246.212",
+              "day": "84.098"
+            },
+            {
+              "rank": "6",
+              "name": "長谷川 毅",
+              "affiliation": "徳洲会体操クラブ／青森県競技力向上対策本部",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "329.894",
+              "carry": "248.196",
+              "day": "81.698"
+            },
+            {
+              "rank": "7",
+              "name": "三輪 哲平",
+              "affiliation": "セントラルスポーツ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "328.659",
+              "carry": "247.294",
+              "day": "81.365"
+            },
+            {
+              "rank": "8",
+              "name": "谷川 航",
+              "affiliation": "セントラルスポーツ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "328.259",
+              "carry": "246.128",
+              "day": "82.131"
+            },
+            {
+              "rank": "9",
+              "name": "小島 埜和",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "327.625",
+              "carry": "245.093",
+              "day": "82.532"
+            },
+            {
+              "rank": "10",
+              "name": "福林 玄輝",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "327.362",
+              "carry": "244.963",
+              "day": "82.399"
+            },
+            {
+              "rank": "11",
+              "name": "築山 翔馬",
+              "affiliation": "東体操スクール／浪商学園大体大クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "327.127",
+              "carry": "245.529",
+              "day": "81.598"
+            },
+            {
+              "rank": "12",
+              "name": "北園 丈琉",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "326.762",
+              "carry": "244.596",
+              "day": "82.166"
+            },
+            {
+              "rank": "13",
+              "name": "村山 恒輝",
+              "affiliation": "NAGANO Gymnastics",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "326.026",
+              "carry": "244.727",
+              "day": "81.299"
+            },
+            {
+              "rank": "14",
+              "name": "藤巻 竣平",
+              "affiliation": "徳洲会体操クラブ／宮崎県スポーツ協会",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "325.326",
+              "carry": "244.361",
+              "day": "80.965"
+            },
+            {
+              "rank": "15",
+              "name": "松見 一希",
+              "affiliation": "YELLOW体操教室／仙台大学大学院",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "324.327",
+              "carry": "243.962",
+              "day": "80.365"
+            },
+            {
+              "rank": "16",
+              "name": "萱 和磨",
+              "affiliation": "ハヤブサS.C.",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "322.193",
+              "carry": "240.761",
+              "day": "81.432"
+            },
+            {
+              "rank": "17",
+              "name": "青木 翔汰",
+              "affiliation": "ジュンスポーツ北海道",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "321.593",
+              "carry": "240.794",
+              "day": "80.799"
+            },
+            {
+              "rank": "18",
+              "name": "藤尾 拓海",
+              "affiliation": "青森県競技力向上対策本部",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "321.124",
+              "carry": "240.460",
+              "day": "80.664"
+            },
+            {
+              "rank": "19",
+              "name": "阿部 健芯",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "320.993",
+              "carry": "240.128",
+              "day": "80.865"
+            },
+            {
+              "rank": "20",
+              "name": "橘 汐芽",
+              "affiliation": "茗溪クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "320.925",
+              "carry": "240.928",
+              "day": "79.997"
+            },
+            {
+              "rank": "21",
+              "name": "田邊 友唯",
+              "affiliation": "宮崎ひなたGYM",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "320.060",
+              "carry": "241.395",
+              "day": "78.665"
+            },
+            {
+              "rank": "22",
+              "name": "末次 耕太朗",
+              "affiliation": "宮崎ひなたGYM",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "319.359",
+              "carry": "238.127",
+              "day": "81.232"
+            },
+            {
+              "rank": "23",
+              "name": "梅尾 健琉",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "317.992",
+              "carry": "239.126",
+              "day": "78.866"
+            },
+            {
+              "rank": "24",
+              "name": "赤堀 早朱慶",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "317.657",
+              "carry": "238.593",
+              "day": "79.064"
+            },
+            {
+              "rank": "25",
+              "name": "鈴木 茂斗",
+              "affiliation": "あいネットグループ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "316.594",
+              "carry": "238.195",
+              "day": "78.399"
+            },
+            {
+              "rank": "26",
+              "name": "青木 勇歩",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "314.327",
+              "carry": "234.861",
+              "day": "79.466"
+            },
+            {
+              "rank": "27",
+              "name": "森川 顕範",
+              "affiliation": "あいネットグループ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "311.891",
+              "carry": "234.326",
+              "day": "77.565"
+            },
+            {
+              "rank": "28",
+              "name": "佐々木 郁哉",
+              "affiliation": "相好体操クラブ／三重県スポーツ協会",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "283.759",
+              "carry": "241.427",
+              "day": "42.332"
+            },
+            {
+              "rank": "29",
+              "name": "上山 廉太郎",
+              "affiliation": "徳洲会体操クラブ／青森県競技力向上対策本部",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "241.828",
+              "carry": "201.196",
+              "day": "40.632"
+            }
+          ],
+          "checks": {
+            "totalRows": 29,
+            "sumVerified": 29,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "w-aa",
+          "label": "女子 個人総合最終結果",
+          "discipline": "women-aa",
+          "showInPodium": true,
+          "officialTitle": "第65回NHK杯体操 女子 個人総合最終結果",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/05/A_20260516_NHK_W_D2.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "最終総合",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "carry",
+              "label": "持越点",
+              "align": "right"
+            },
+            {
+              "key": "day",
+              "label": "最終日得点",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "西山 実沙",
+              "affiliation": "なんば体操クラブ-ngc／相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "164.897",
+              "carry": "110.399",
+              "day": "54.498"
+            },
+            {
+              "rank": "2",
+              "name": "岸 里奈",
+              "affiliation": "戸田SC／環太平洋大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "163.512",
+              "carry": "109.114",
+              "day": "54.398"
+            },
+            {
+              "rank": "3",
+              "name": "杉原 愛子",
+              "affiliation": "TRyAS",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "163.079",
+              "carry": "108.814",
+              "day": "54.265"
+            },
+            {
+              "rank": "4",
+              "name": "岡村 真",
+              "affiliation": "相好体操クラブ／四日市大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "161.380",
+              "carry": "108.147",
+              "day": "53.233"
+            },
+            {
+              "rank": "5",
+              "name": "山口 幸空",
+              "affiliation": "米田功体操クラブ ／星槎国際横浜",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "159.180",
+              "carry": "105.548",
+              "day": "53.632"
+            },
+            {
+              "rank": "6",
+              "name": "牛奥 小羽",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "157.929",
+              "carry": "105.865",
+              "day": "52.064"
+            },
+            {
+              "rank": "7",
+              "name": "南埜 佑芽",
+              "affiliation": "※ なんば体操クラブ-ngc／相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "157.897",
+              "carry": "106.398",
+              "day": "51.499"
+            },
+            {
+              "rank": "8",
+              "name": "宮田 笙子",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "156.096",
+              "carry": "103.630",
+              "day": "52.466"
+            },
+            {
+              "rank": "9",
+              "name": "中島 叶夢",
+              "affiliation": "※ レジックスポーツ／名経大市邨",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "155.678",
+              "carry": "103.447",
+              "day": "52.231"
+            },
+            {
+              "rank": "10",
+              "name": "登日 みなみ",
+              "affiliation": "なんば体操クラブ-ngc／相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "155.379",
+              "carry": "103.447",
+              "day": "51.932"
+            },
+            {
+              "rank": "11",
+              "name": "篠崎 舞空",
+              "affiliation": "加納体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "155.163",
+              "carry": "104.197",
+              "day": "50.966"
+            },
+            {
+              "rank": "12",
+              "name": "棟田 琳音",
+              "affiliation": "相好体操クラブ／暁",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "155.063",
+              "carry": "102.897",
+              "day": "52.166"
+            },
+            {
+              "rank": "13",
+              "name": "藤後 七海",
+              "affiliation": "※ なんば体操クラブ-ngc／相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "154.529",
+              "carry": "103.096",
+              "day": "51.433"
+            },
+            {
+              "rank": "14",
+              "name": "中村 遥香",
+              "affiliation": "なんば体操クラブ-ngc／相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "154.378",
+              "carry": "103.480",
+              "day": "50.898"
+            },
+            {
+              "rank": "15",
+              "name": "藤後 璃唯紗",
+              "affiliation": "※ NGC sports／相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "154.313",
+              "carry": "103.014",
+              "day": "51.299"
+            },
+            {
+              "rank": "16",
+              "name": "森下 有澄",
+              "affiliation": "ZERO体操クラブ／ふじみ野高校",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "154.295",
+              "carry": "103.463",
+              "day": "50.832"
+            },
+            {
+              "rank": "17",
+              "name": "桝井 美咲",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "153.145",
+              "carry": "102.780",
+              "day": "50.365"
+            },
+            {
+              "rank": "18",
+              "name": "渡部 葉月",
+              "affiliation": "筑波大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "152.980",
+              "carry": "100.780",
+              "day": "52.200"
+            },
+            {
+              "rank": "19",
+              "name": "冨岡 希咲",
+              "affiliation": "※ アインス体操クラブ／浪速学院",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "152.079",
+              "carry": "102.481",
+              "day": "49.598"
+            },
+            {
+              "rank": "20",
+              "name": "中島 楓琳",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "151.877",
+              "carry": "101.579",
+              "day": "50.298"
+            },
+            {
+              "rank": "21",
+              "name": "笠原 有彩",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "151.578",
+              "carry": "101.580",
+              "day": "49.998"
+            },
+            {
+              "rank": "22",
+              "name": "本田 沙禾",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "151.214",
+              "carry": "101.348",
+              "day": "49.866"
+            },
+            {
+              "rank": "23",
+              "name": "皿田 愛結",
+              "affiliation": "アインス体操クラブ／浪速学院",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "149.531",
+              "carry": "98.998",
+              "day": "50.533"
+            },
+            {
+              "rank": "24",
+              "name": "加藤 心々菜",
+              "affiliation": "なんば体操クラブ-ngc／相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "148.048",
+              "carry": "100.048",
+              "day": "48.000"
+            }
+          ],
+          "checks": {
+            "totalRows": 24,
+            "sumVerified": 24,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "aj-team-80-2026",
+      "group": "domestic",
+      "groupLabel": "国内主要公式大会（日本体操協会）",
+      "name": "第80回全日本体操団体選手権",
+      "shortName": "第80回全日本団体",
+      "officialName": "第80回全日本体操団体選手権",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-05",
+      "dateDisplay": "2026年12月5日",
+      "location": "三重県四日市市",
+      "venue": "相好アリーナ四日市",
+      "organizer": "公益財団法人日本体操協会",
+      "sourceUrl": "https://jpn-gym.or.jp/event/event-0-10/",
+      "sourceLabel": "日本体操協会 公式結果ページ",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "m-team",
+          "label": "男子 団体総合（全15チーム）",
+          "discipline": "men-team",
+          "showInPodium": true,
+          "officialTitle": "第80回全日本体操団体選手権 男子 団体総合（全15チーム）",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261205_MAG_Team_results.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム名",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "合計得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "fx",
+              "label": "ゆか",
+              "align": "right"
+            },
+            {
+              "key": "ph",
+              "label": "あん馬",
+              "align": "right"
+            },
+            {
+              "key": "sr",
+              "label": "つり輪",
+              "align": "right"
+            },
+            {
+              "key": "vt",
+              "label": "跳馬",
+              "align": "right"
+            },
+            {
+              "key": "pb",
+              "label": "平行棒",
+              "align": "right"
+            },
+            {
+              "key": "hb",
+              "label": "鉄棒",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "徳洲会体操クラブ",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "255.996",
+              "fx": "41.566 (1)",
+              "ph": "42.133 (1)",
+              "sr": "41.733 (1)",
+              "vt": "43.199 (2)",
+              "pb": "43.399 (1)",
+              "hb": "43.966 (1)"
+            },
+            {
+              "rank": "2",
+              "name": "セントラルスポーツ",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "249.828",
+              "fx": "41.332 (2)",
+              "ph": "41.733 (2)",
+              "sr": "39.933 (6)",
+              "vt": "42.632 (5)",
+              "pb": "42.533 (2)",
+              "hb": "41.665 (3)"
+            },
+            {
+              "rank": "3",
+              "name": "日本体育大学",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "245.361",
+              "fx": "38.999 (12)",
+              "ph": "41.032 (3)",
+              "sr": "41.433 (2)",
+              "vt": "43.299 (1)",
+              "pb": "41.099 (5)",
+              "hb": "39.499 (8)"
+            },
+            {
+              "rank": "4",
+              "name": "順天堂大学",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "244.994",
+              "fx": "40.632 (5)",
+              "ph": "39.633 (8)",
+              "sr": "40.432 (5)",
+              "vt": "41.066 (12)",
+              "pb": "40.632 (7)",
+              "hb": "42.599 (2)"
+            },
+            {
+              "rank": "5",
+              "name": "宮崎ひなたGYM",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "243.728",
+              "fx": "40.699 (4)",
+              "ph": "40.232 (5)",
+              "sr": "39.666 (8)",
+              "vt": "41.933 (8)",
+              "pb": "40.532 (8)",
+              "hb": "40.666 (4)"
+            },
+            {
+              "rank": "6",
+              "name": "相好体操クラブ",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "241.226",
+              "fx": "37.265 (15)",
+              "ph": "40.799 (4)",
+              "sr": "41.366 (3)",
+              "vt": "42.066 (7)",
+              "pb": "39.765 (9)",
+              "hb": "39.965 (7)"
+            },
+            {
+              "rank": "7",
+              "name": "ジュンスポーツ北海道",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "240.393",
+              "fx": "40.065 (7)",
+              "ph": "40.032 (6)",
+              "sr": "39.932 (7)",
+              "vt": "42.232 (6)",
+              "pb": "38.866 (12)",
+              "hb": "39.266 (9)"
+            },
+            {
+              "rank": "8",
+              "name": "清風体操クラブ",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "239.595",
+              "fx": "40.999 (3)",
+              "ph": "38.499 (11)",
+              "sr": "38.766 (9)",
+              "vt": "39.999 (15)",
+              "pb": "41.166 (4)",
+              "hb": "40.166 (6)"
+            },
+            {
+              "rank": "9",
+              "name": "仙台大学",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "237.726",
+              "fx": "39.366 (10)",
+              "ph": "34.165 (15)",
+              "sr": "40.499 (4)",
+              "vt": "43.132 (3)",
+              "pb": "41.532 (3)",
+              "hb": "39.032 (11)"
+            },
+            {
+              "rank": "10",
+              "name": "日本大学",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "236.661",
+              "fx": "40.599 (6)",
+              "ph": "37.599 (13)",
+              "sr": "38.332 (10)",
+              "vt": "43.032 (4)",
+              "pb": "39.233 (10)",
+              "hb": "37.866 (13)"
+            },
+            {
+              "rank": "11",
+              "name": "船橋市立船橋高等学校",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "236.062",
+              "fx": "39.733 (8)",
+              "ph": "38.832 (9)",
+              "sr": "36.832 (13)",
+              "vt": "41.033 (13)",
+              "pb": "39.166 (11)",
+              "hb": "40.466 (5)"
+            },
+            {
+              "rank": "12",
+              "name": "筑波大学",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "231.727",
+              "fx": "39.432 (9)",
+              "ph": "39.866 (7)",
+              "sr": "36.332 (14)",
+              "vt": "41.532 (9)",
+              "pb": "36.332 (14)",
+              "hb": "38.233 (12)"
+            },
+            {
+              "rank": "13",
+              "name": "駒沢大学",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "231.160",
+              "fx": "38.666 (13)",
+              "ph": "38.832 (9)",
+              "sr": "37.232 (11)",
+              "vt": "41.332 (10)",
+              "pb": "35.999 (15)",
+              "hb": "39.099 (10)"
+            },
+            {
+              "rank": "14",
+              "name": "あいねっと/SSU",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "230.794",
+              "fx": "39.099 (11)",
+              "ph": "38.399 (12)",
+              "sr": "37.032 (12)",
+              "vt": "40.566 (14)",
+              "pb": "40.732 (6)",
+              "hb": "34.966 (15)"
+            },
+            {
+              "rank": "15",
+              "name": "作新学院高等学校",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "224.428",
+              "fx": "38.666 (13)",
+              "ph": "36.066 (14)",
+              "sr": "35.566 (15)",
+              "vt": "41.099 (11)",
+              "pb": "37.466 (13)",
+              "hb": "35.565 (14)"
+            }
+          ],
+          "checks": {
+            "totalRows": 15,
+            "sumVerified": 15,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "w-team",
+          "label": "女子 団体総合（全15チーム）",
+          "discipline": "women-team",
+          "showInPodium": true,
+          "officialTitle": "第80回全日本体操団体選手権 女子 団体総合（全15チーム）",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261205_WAG_Team_results.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム名",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "合計得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "vt",
+              "label": "跳馬",
+              "align": "right"
+            },
+            {
+              "key": "ub",
+              "label": "段違い平行棒",
+              "align": "right"
+            },
+            {
+              "key": "bb",
+              "label": "平均台",
+              "align": "right"
+            },
+            {
+              "key": "fx",
+              "label": "ゆか",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "なんば体操クラブ-ngc/相愛学園",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "165.664",
+              "vt": "42.666 (1)",
+              "ub": "42.100 (1)",
+              "bb": "41.166 (1)",
+              "fx": "39.732 (2)"
+            },
+            {
+              "rank": "2",
+              "name": "米田功体操クラブ",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "164.162",
+              "vt": "41.666 (2)",
+              "ub": "40.599 (3)",
+              "bb": "41.032 (2)",
+              "fx": "40.865 (1)"
+            },
+            {
+              "rank": "3",
+              "name": "日本体育大学",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "157.629",
+              "vt": "39.699 (7)",
+              "ub": "39.432 (4)",
+              "bb": "39.866 (3)",
+              "fx": "38.632 (3)"
+            },
+            {
+              "rank": "4",
+              "name": "順天堂大学",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "155.863",
+              "vt": "41.133 (3)",
+              "ub": "40.966 (2)",
+              "bb": "37.732 (5)",
+              "fx": "36.032 (12)"
+            },
+            {
+              "rank": "5",
+              "name": "レジックスポーツ",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "151.196",
+              "vt": "40.133 (4)",
+              "ub": "38.632 (7)",
+              "bb": "35.132 (11)",
+              "fx": "37.299 (8)"
+            },
+            {
+              "rank": "6",
+              "name": "バディ塚原体操クラブ",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "150.931",
+              "vt": "39.333 (9)",
+              "ub": "38.899 (5)",
+              "bb": "35.133 (10)",
+              "fx": "37.566 (5)"
+            },
+            {
+              "rank": "7",
+              "name": "ZERO体操クラブ",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "150.896",
+              "vt": "39.166 (10)",
+              "ub": "38.766 (6)",
+              "bb": "35.399 (8)",
+              "fx": "37.565 (6)"
+            },
+            {
+              "rank": "8",
+              "name": "ＮＧＣｓｐｏｒｔｓ/相愛学園",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "150.796",
+              "vt": "39.666 (8)",
+              "ub": "35.732 (13)",
+              "bb": "38.032 (4)",
+              "fx": "37.366 (7)"
+            },
+            {
+              "rank": "9",
+              "name": "アインス体操クラブ/浪速高等学校・中学校",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "150.264",
+              "vt": "39.733 (6)",
+              "ub": "37.000 (8)",
+              "bb": "35.699 (7)",
+              "fx": "37.832 (4)"
+            },
+            {
+              "rank": "10",
+              "name": "筑波大学",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "149.661",
+              "vt": "39.899 (5)",
+              "ub": "35.598 (14)",
+              "bb": "37.099 (6)",
+              "fx": "37.065 (9)"
+            },
+            {
+              "rank": "11",
+              "name": "鯖江高等学校",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "147.097",
+              "vt": "39.066 (11)",
+              "ub": "35.833 (12)",
+              "bb": "35.233 (9)",
+              "fx": "36.965 (10)"
+            },
+            {
+              "rank": "12",
+              "name": "日本女子体育大学",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "145.195",
+              "vt": "38.999 (13)",
+              "ub": "36.165 (11)",
+              "bb": "34.299 (13)",
+              "fx": "35.732 (14)"
+            },
+            {
+              "rank": "13",
+              "name": "日本大学",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "144.965",
+              "vt": "39.000 (12)",
+              "ub": "34.766 (15)",
+              "bb": "34.566 (12)",
+              "fx": "36.633 (11)"
+            },
+            {
+              "rank": "14",
+              "name": "加納体操クラブ",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "143.964",
+              "vt": "38.233 (14)",
+              "ub": "36.500 (10)",
+              "bb": "33.332 (15)",
+              "fx": "35.899 (13)"
+            },
+            {
+              "rank": "15",
+              "name": "相好体操クラブ",
+              "affiliation": "国内",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "143.298",
+              "vt": "37.200 (15)",
+              "ub": "36.833 (9)",
+              "bb": "34.166 (14)",
+              "fx": "35.099 (15)"
+            }
+          ],
+          "checks": {
+            "totalRows": 15,
+            "sumVerified": 15,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "aj-app-80-2026",
+      "group": "domestic",
+      "groupLabel": "国内主要公式大会（日本体操協会）",
+      "name": "第80回全日本体操種目別選手権",
+      "shortName": "第80回全日本種目別",
+      "officialName": "第80回全日本体操種目別選手権",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-06",
+      "dateDisplay": "2026年12月3日・6日",
+      "location": "三重県四日市市",
+      "venue": "相好アリーナ四日市",
+      "organizer": "公益財団法人日本体操協会",
+      "sourceUrl": "https://jpn-gym.or.jp/event/event-0-10/",
+      "sourceLabel": "日本体操協会 公式結果ページ",
+      "isDomestic": true,
+      "featured": false,
+      "divisions": [
+        {
+          "key": "aj-m-fx",
+          "label": "男子 種目別 ゆか",
+          "discipline": "men-app",
+          "showInPodium": false,
+          "officialTitle": "第80回全日本体操種目別選手権 男子 種目別 ゆか",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_NationalChampionships_Appf.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "鈴木 一太",
+              "affiliation": "仙台大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.366",
+              "d": "5.900",
+              "e": "8.366",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "2",
+              "name": "築山 翔馬",
+              "affiliation": "東体操スクール/浪商学園大体大クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.333",
+              "d": "5.600",
+              "e": "8.633",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "3",
+              "name": "奥澤 柊斗",
+              "affiliation": "大阪体育大学浪商高等学校/トップスポーツクラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.866",
+              "d": "5.500",
+              "e": "8.366",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "鈴木 良音",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.766",
+              "d": "5.300",
+              "e": "8.466",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "土井 陵輔",
+              "affiliation": "セントラルスポーツ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.433",
+              "d": "5.600",
+              "e": "7.833",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "馬場 央太",
+              "affiliation": "鹿屋体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.400",
+              "d": "5.400",
+              "e": "8.000",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "山﨑 海音",
+              "affiliation": "大阪体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "12.300",
+              "d": "5.200",
+              "e": "7.300",
+              "note": "着地加点+0.1・減点-0.300"
+            },
+            {
+              "rank": "8",
+              "name": "福島 琉斗",
+              "affiliation": "大阪体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "11.366",
+              "d": "5.300",
+              "e": "6.366",
+              "note": "減点-0.300"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj-m-ph",
+          "label": "男子 種目別 あん馬",
+          "discipline": "men-app",
+          "showInPodium": false,
+          "officialTitle": "第80回全日本体操種目別選手権 男子 種目別 あん馬",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_NationalChampionships_Appf.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "石澤 大翔",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.866",
+              "d": "5.900",
+              "e": "8.966",
+              "note": "—"
+            },
+            {
+              "rank": "2",
+              "name": "杉野 正尭",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.666",
+              "d": "6.000",
+              "e": "8.666",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "澤本 隆平",
+              "affiliation": "相好体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.466",
+              "d": "5.700",
+              "e": "8.766",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "橋本 大輝",
+              "affiliation": "日本生命/セントラルスポーツ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.366",
+              "d": "5.700",
+              "e": "8.666",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "津村 涼太",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.333",
+              "d": "5.900",
+              "e": "8.433",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "相馬 広夢",
+              "affiliation": "アスリートクラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.500",
+              "d": "5.900",
+              "e": "7.600",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "淺山 侑大",
+              "affiliation": "TEAMえひめ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.166",
+              "d": "5.900",
+              "e": "7.266",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "加藤 裕斗",
+              "affiliation": "エスシーエス",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "12.866",
+              "d": "5.500",
+              "e": "7.366",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj-m-sr",
+          "label": "男子 種目別 つり輪",
+          "discipline": "men-app",
+          "showInPodium": false,
+          "officialTitle": "第80回全日本体操種目別選手権 男子 種目別 つり輪",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_NationalChampionships_Appf.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "髙橋 一矢",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.500",
+              "d": "5.400",
+              "e": "9.000",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "2",
+              "name": "上田 悠太",
+              "affiliation": "茗溪クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.433",
+              "d": "5.800",
+              "e": "8.633",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "金田 希一",
+              "affiliation": "相好体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.233",
+              "d": "5.400",
+              "e": "8.833",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "板橋 永久",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.033",
+              "d": "5.300",
+              "e": "8.733",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "岡 慎之助",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.900",
+              "d": "5.100",
+              "e": "8.800",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "阿部 健芯",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.500",
+              "d": "4.900",
+              "e": "8.600",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "長谷川 毅",
+              "affiliation": "徳洲会体操クラブ/青森県競技力向上対策本部",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.466",
+              "d": "5.200",
+              "e": "8.266",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "梅尾 健琉",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.433",
+              "d": "5.600",
+              "e": "7.833",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj-m-vt",
+          "label": "男子 種目別 跳馬",
+          "discipline": "men-app",
+          "showInPodium": false,
+          "officialTitle": "第80回全日本体操種目別選手権 男子 種目別 跳馬",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_NationalChampionships_Appf.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "決定点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "v1",
+              "label": "1本目",
+              "align": "right"
+            },
+            {
+              "key": "v2",
+              "label": "2本目",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "川上 翔平",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.566",
+              "v1": "14.533",
+              "v2": "14.600",
+              "note": "—"
+            },
+            {
+              "rank": "2",
+              "name": "宮本 高慶",
+              "affiliation": "仙台大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.350",
+              "v1": "14.400",
+              "v2": "14.300",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "神山 遥人",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.249",
+              "v1": "14.533",
+              "v2": "13.966",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "髙久保 光貴",
+              "affiliation": "日本大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.216",
+              "v1": "14.433",
+              "v2": "14.000",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "岡部 蓮",
+              "affiliation": "ジュンスポーツ北海道",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.216",
+              "v1": "14.033",
+              "v2": "14.400",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "相原 聖",
+              "affiliation": "群馬県立高崎工業高等学校",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.966",
+              "v1": "13.800",
+              "v2": "14.133",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "小野 凉城",
+              "affiliation": "仙台大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.583",
+              "v1": "13.666",
+              "v2": "13.500",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "岩澤 将英",
+              "affiliation": "エルム体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.533",
+              "v1": "14.333",
+              "v2": "12.733",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj-m-pb",
+          "label": "男子 種目別 平行棒",
+          "discipline": "men-app",
+          "showInPodium": false,
+          "officialTitle": "第80回全日本体操種目別選手権 男子 種目別 平行棒",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_NationalChampionships_Appf.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "角皆 友晴",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "15.000",
+              "d": "6.000",
+              "e": "8.900",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "2",
+              "name": "橋本 大輝",
+              "affiliation": "日本生命/セントラルスポーツ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.433",
+              "d": "5.800",
+              "e": "8.533",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "3",
+              "name": "角谷 太樹",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.300",
+              "d": "5.500",
+              "e": "8.800",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "橋口 晴",
+              "affiliation": "あいネットグループ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.000",
+              "d": "5.300",
+              "e": "8.700",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "三輪 哲平",
+              "affiliation": "セントラルスポーツ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.733",
+              "d": "5.700",
+              "e": "8.033",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "岡 慎之助",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.033",
+              "d": "4.900",
+              "e": "8.033",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "7",
+              "name": "戎 燿汰",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "12.766",
+              "d": "4.900",
+              "e": "7.866",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "田中 佑典",
+              "affiliation": "田中体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "12.700",
+              "d": "4.700",
+              "e": "8.000",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj-m-hb",
+          "label": "男子 種目別 鉄棒",
+          "discipline": "men-app",
+          "showInPodium": false,
+          "officialTitle": "第80回全日本体操種目別選手権 男子 種目別 鉄棒",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_NationalChampionships_Appf.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "角皆 友晴",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "15.400",
+              "d": "6.200",
+              "e": "9.100",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "2",
+              "name": "杉野 正尭",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "15.000",
+              "d": "6.600",
+              "e": "8.400",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "岡 慎之助",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.633",
+              "d": "5.900",
+              "e": "8.633",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "4",
+              "name": "築山 翔馬",
+              "affiliation": "東体操スクール/浪商学園大体大クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.300",
+              "d": "6.100",
+              "e": "8.100",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "5",
+              "name": "前田 楓丞",
+              "affiliation": "ハヤブサS.C./リーフ体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.266",
+              "d": "6.900",
+              "e": "7.366",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "長谷川 毅",
+              "affiliation": "徳洲会体操クラブ/青森県競技力向上対策本部",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.933",
+              "d": "5.600",
+              "e": "8.333",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "川上 翔平",
+              "affiliation": "徳洲会体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.533",
+              "d": "5.800",
+              "e": "7.633",
+              "note": "着地加点+0.1"
+            },
+            {
+              "rank": "8",
+              "name": "田中 佑典",
+              "affiliation": "田中体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.100",
+              "d": "4.800",
+              "e": "8.200",
+              "note": "着地加点+0.1"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj-w-vt",
+          "label": "女子 種目別 跳馬",
+          "discipline": "women-app",
+          "showInPodium": false,
+          "officialTitle": "第80回全日本体操種目別選手権 女子 種目別 跳馬",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_NationalChampionships_Appf.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "決定点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "v1",
+              "label": "1本目",
+              "align": "right"
+            },
+            {
+              "key": "v2",
+              "label": "2本目",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "坪井 優奈",
+              "affiliation": "鯖江高等学校",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.400",
+              "v1": "13.900",
+              "v2": "12.900",
+              "note": "—"
+            },
+            {
+              "rank": "2",
+              "name": "伊藤 百花",
+              "affiliation": "相好体操クラブ/暁",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.399",
+              "v1": "13.133",
+              "v2": "13.666",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "大久保 さや",
+              "affiliation": "鯖江高等学校",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.383",
+              "v1": "13.566",
+              "v2": "12.800",
+              "note": "別方向加点+0.2"
+            },
+            {
+              "rank": "4",
+              "name": "登日 みなみ",
+              "affiliation": "なんば体操クラブ-ngc/相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.333",
+              "v1": "13.466",
+              "v2": "13.200",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "水野 さくら",
+              "affiliation": "尼崎市立尼崎高校",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.216",
+              "v1": "12.800",
+              "v2": "13.233",
+              "note": "別方向加点+0.2"
+            },
+            {
+              "rank": "6",
+              "name": "柳町 瀬愛",
+              "affiliation": "弘前学院聖愛高等学校",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.033",
+              "v1": "13.100",
+              "v2": "12.966",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "長田 千愛",
+              "affiliation": "弘前学院聖愛高等学校",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.033",
+              "v1": "13.066",
+              "v2": "12.600",
+              "note": "別方向加点+0.2"
+            },
+            {
+              "rank": "8",
+              "name": "吉田 笑琉",
+              "affiliation": "国士舘大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.016",
+              "v1": "12.500",
+              "v2": "13.133",
+              "note": "別方向加点+0.2"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj-w-ub",
+          "label": "女子 種目別 段違い平行棒",
+          "discipline": "women-app",
+          "showInPodium": false,
+          "officialTitle": "第80回全日本体操種目別選手権 女子 種目別 段違い平行棒",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_NationalChampionships_Appf.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "中島 楓琳",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.466",
+              "d": "6.100",
+              "e": "8.366",
+              "note": "—"
+            },
+            {
+              "rank": "2",
+              "name": "南埜 佑芽",
+              "affiliation": "なんば体操クラブ-ngc/相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.200",
+              "d": "6.500",
+              "e": "7.700",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "江口 遙",
+              "affiliation": "順天堂大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.766",
+              "d": "6.200",
+              "e": "7.566",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "小川 莉昊",
+              "affiliation": "ハヤブサS.C./米田功体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.633",
+              "d": "5.600",
+              "e": "8.033",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "冨岡 希咲",
+              "affiliation": "アインス体操クラブ/浪速中学校",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.566",
+              "d": "5.800",
+              "e": "7.766",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "登日 みなみ",
+              "affiliation": "なんば体操クラブ-ngc/相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.233",
+              "d": "5.500",
+              "e": "7.733",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "西山 実沙",
+              "affiliation": "なんば体操クラブ-ngc/相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.166",
+              "d": "6.400",
+              "e": "6.766",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "中島 叶夢",
+              "affiliation": "レジックスポーツ/名経大市邨",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "10.500",
+              "d": "4.600",
+              "e": "5.900",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj-w-bb",
+          "label": "女子 種目別 平均台",
+          "discipline": "women-app",
+          "showInPodium": false,
+          "officialTitle": "第80回全日本体操種目別選手権 女子 種目別 平均台",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_NationalChampionships_Appf.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "小川 莉昊",
+              "affiliation": "ハヤブサS.C./米田功体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "14.466",
+              "d": "6.100",
+              "e": "8.366",
+              "note": "—"
+            },
+            {
+              "rank": "2",
+              "name": "中島 叶夢",
+              "affiliation": "レジックスポーツ/名経大市邨",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.800",
+              "d": "5.800",
+              "e": "8.000",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "川上 紗輝",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.666",
+              "d": "5.800",
+              "e": "7.866",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "桝井 美咲",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.266",
+              "d": "5.400",
+              "e": "7.866",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "戸張 莉花",
+              "affiliation": "ハヤブサS.C./米田功体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "12.766",
+              "d": "5.000",
+              "e": "7.766",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "岡村 真",
+              "affiliation": "相好体操クラブ/四日市大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "11.800",
+              "d": "5.800",
+              "e": "6.000",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "柴田 葉月",
+              "affiliation": "NGC sports/相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "11.766",
+              "d": "5.500",
+              "e": "6.266",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "西山 実沙",
+              "affiliation": "なんば体操クラブ-ngc/相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "11.066",
+              "d": "4.700",
+              "e": "6.366",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj-w-fx",
+          "label": "女子 種目別 ゆか",
+          "discipline": "women-app",
+          "showInPodium": false,
+          "officialTitle": "第80回全日本体操種目別選手権 女子 種目別 ゆか",
+          "sourceUrl": "https://jpn-gym.or.jp/wp-content/uploads/2026/12/A_20261206_NationalChampionships_Appf.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手名",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "得点",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "d",
+              "label": "Dスコア",
+              "align": "right"
+            },
+            {
+              "key": "e",
+              "label": "Eスコア",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "加減点",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "小川 莉昊",
+              "affiliation": "ハヤブサS.C./米田功体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.900",
+              "d": "5.600",
+              "e": "8.300",
+              "note": "—"
+            },
+            {
+              "rank": "2",
+              "name": "山口 幸空",
+              "affiliation": "ハヤブサS.C./米田功体操クラブ",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.800",
+              "d": "5.300",
+              "e": "8.500",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "岡村 真",
+              "affiliation": "相好体操クラブ/四日市大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.666",
+              "d": "5.500",
+              "e": "8.166",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "藤後 七海",
+              "affiliation": "なんば体操クラブ-ngc/相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.333",
+              "d": "5.600",
+              "e": "7.733",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "中野 愛子",
+              "affiliation": "日本大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.000",
+              "d": "4.900",
+              "e": "8.100",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "西山 実沙",
+              "affiliation": "なんば体操クラブ-ngc/相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "13.000",
+              "d": "5.900",
+              "e": "7.100",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "南埜 佑芽",
+              "affiliation": "なんば体操クラブ-ngc/相愛学園",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "12.766",
+              "d": "5.600",
+              "e": "7.166",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "後藤 瑚乃夏",
+              "affiliation": "日本体育大学",
+              "countryCode": "JPN",
+              "isJapan": true,
+              "total": "12.500",
+              "d": "5.000",
+              "e": "7.500",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 8,
+            "sumVerified": 8,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    }
+  ]
+}
