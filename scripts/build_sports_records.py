@@ -388,6 +388,19 @@ def render_edition_page(data: dict, url_path: str) -> str:
             "description",
             "競技のルール、見どころ、公式記録の読み方を図解で解説しています。公式記録と合わせて読むと、勝負の分かれ目がさらに立体的に見えます。",
         )
+        book_status = b.get("statusLabel", "Kindle版")
+        bonus_label = b.get("bonusLabel", "読者向けWeb教材")
+        amazon_link = (
+            f'\n              <a class="record-link" href="{esc(b["amazonUrl"])}" target="_blank" rel="noopener noreferrer">AmazonでKindle版を見る ↗</a>'
+            if b.get("amazonUrl")
+            else ""
+        )
+        bonus_link = (
+            f'\n              <a class="record-link" href="{esc(b["bonusUrl"])}">{esc(bonus_label)} →</a>'
+            if b.get("bonusUrl")
+            else ""
+        )
+        note_html = f'\n            <p class="note">{esc(b["note"])}</p>' if b.get("note") else ""
         book_section = f"""    <section class="section" id="related-book">
       <div class="wrap">
         <p class="eyebrow">BOOKS &amp; GUIDE</p>
@@ -397,14 +410,12 @@ def render_edition_page(data: dict, url_path: str) -> str:
             <img src="{esc(b['cover'])}" alt="{esc(b['title'])} 表紙" width="800" height="1280" loading="lazy" decoding="async">
           </div>
           <div>
-            <span class="guide-book-badge">{esc(b['series'])} ｜ Kindle版</span>
+            <span class="guide-book-badge">{esc(b['series'])} ｜ {esc(book_status)}</span>
             <h3>{esc(b['title'])}</h3>
-            <p>{esc(book_desc)}</p>
+            <p>{esc(book_desc)}</p>{note_html}
             <div class="guide-book-actions">
               <a class="button" href="{esc(sport['guideUrl'])}">{esc(sport['name'])}観戦ガイドへ →</a>
-              <a class="record-link" href="{esc(b['detailUrl'])}">書籍一覧で詳細を見る →</a>
-              <a class="record-link" href="{esc(b['amazonUrl'])}" target="_blank" rel="noopener noreferrer">AmazonでKindle版を見る ↗</a>
-              <a class="record-link" href="{esc(b['bonusUrl'])}">読者向けWeb教材 →</a>
+              <a class="record-link" href="{esc(b['detailUrl'])}">書籍一覧で詳細を見る →</a>{amazon_link}{bonus_link}
             </div>
           </div>
         </article>
