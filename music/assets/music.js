@@ -16,6 +16,7 @@
 
     function applyRecordsFilter() {
       var q = norm(state.query);
+      var compactQ = q.replace(/\s+/g, "");
       var shownEvents = 0;
       var shownRows = 0;
 
@@ -42,7 +43,7 @@
             var aw = tr.getAttribute("data-award-tier") || "other";
             var awOk = state.award === "all" || aw === state.award;
             var txt = norm(tr.textContent);
-            var qOk = !q || txt.indexOf(q) !== -1;
+            var qOk = !compactQ || txt.indexOf(q) !== -1 || txt.replace(/\s+/g, "").indexOf(compactQ) !== -1;
             var visible = awOk && qOk;
             tr.hidden = !visible;
             if (visible) matchedInDiv++;
@@ -139,13 +140,15 @@
 
     function applyScheduleFilter() {
       var q = norm(sState.query);
+      var compactQ = q.replace(/\s+/g, "");
       var count = 0;
       items.forEach(function (el) {
         var gOk = sState.genre === "all" || (el.getAttribute("data-genre") || "") === sState.genre;
         var tOk = sState.target === "all" || (el.getAttribute("data-targets") || "").indexOf(sState.target) !== -1;
         var rOk = sState.region === "all" || (el.getAttribute("data-region") || "") === sState.region;
         var fOk = sState.fee === "all" || (el.getAttribute("data-fee") || "") === sState.fee;
-        var qOk = !q || norm(el.textContent).indexOf(q) !== -1;
+        var txt = norm(el.textContent);
+        var qOk = !compactQ || txt.indexOf(q) !== -1 || txt.replace(/\s+/g, "").indexOf(compactQ) !== -1;
         var show = gOk && tOk && rOk && fOk && qOk;
         el.hidden = !show;
         if (show) count++;
