@@ -69,7 +69,7 @@ def main() -> int:
             assert "**" not in html_txt, f"Markdown bold marker in {html_path}"
             assert "ga-disable-G-KPGJ0R2KXR" in html_txt, f"Missing GA4 self-exclusion in {html_path}"
 
-    assert published >= 2, "Expected at least 2 published music record editions"
+    assert published >= 5, "Expected all 5 published music record editions"
 
     for rel in ["music/index.html", "music/records/index.html", "music/calendar/index.html", "music/events/index.html"]:
         p = ROOT / rel

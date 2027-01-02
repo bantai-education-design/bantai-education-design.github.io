@@ -1,0 +1,646 @@
+{
+  "schemaVersion": "1.0",
+  "genre": {
+    "id": "orchestra",
+    "name": "管弦楽・学校合奏",
+    "nameEn": "ORCHESTRA & ENSEMBLE",
+    "accent": "#7dd3fc"
+  },
+  "year": 2026,
+  "title": "管弦楽・学校合奏 2026年 全国大会公式記録",
+  "subtitle": "第15回日本学校合奏コンクール2026全国大会グランドコンテスト（小学校・中学校・高等学校）の全出場67校・最優秀賞・文部科学大臣賞を一次公式記録から完全収録。",
+  "verifiedAt": "2027-01-02",
+  "sourceSummary": "一次出典：日本学校合奏コンクール委員会（JSEC）公式審査結果ページ",
+  "verificationLabel": "全1大会・3部門・67校 出場校数および特別賞照合誤差：0件",
+  "searchPlaceholder": "学校名・特別賞で検索（例：幕張総合、習志野、谷津、文部科学大臣賞、筝曲）",
+  "coverageNote": "本ページは、日本学校合奏コンクール委員会が公式発表した「第15回日本学校合奏コンクール2026全国大会グランドコンテスト」（2026年11月7日・8日、郡山市民文化センター）の小学校・中学校・高等学校の全出場67校の審査結果を収録しています。各部門の文部科学大臣賞は習志野市立谷津小学校・習志野市立第一中学校・千葉県立幕張総合高等学校が受賞しました。",
+  "relatedLinks": [
+    {
+      "label": "全国学校DB（全国大会実績校）",
+      "url": "/tools/school-database/awards/"
+    },
+    {
+      "label": "2027年 コンクール年間予定",
+      "url": "/music/calendar/"
+    },
+    {
+      "label": "2027年 音楽イベント案内",
+      "url": "/music/events/"
+    }
+  ],
+  "stats": {
+    "events": 1,
+    "divisions": 3,
+    "entries": 67,
+    "arithmeticMismatches": 0
+  },
+  "groups": [
+    {
+      "id": "jsec",
+      "label": "日本学校合奏コンクール"
+    }
+  ],
+  "divisions": [
+    {
+      "id": "elem",
+      "label": "小学校の部"
+    },
+    {
+      "id": "junior",
+      "label": "中学校の部"
+    },
+    {
+      "id": "high",
+      "label": "高等学校の部"
+    }
+  ],
+  "events": [
+    {
+      "id": "jsec-15-grand-2026",
+      "group": "jsec",
+      "groupLabel": "日本学校合奏コンクール",
+      "name": "第15回 日本学校合奏コンクール2026 全国大会グランドコンテスト",
+      "shortName": "第15回 日本学校合奏コンクール",
+      "dates": "2026年11月7日（土）・8日（日）",
+      "location": "福島県郡山市（けんしん郡山文化センター）",
+      "organizer": "日本学校合奏コンクール委員会",
+      "sourceLabel": "日本学校合奏コンクール委員会 公式サイト",
+      "sourceUrl": "https://jseccfks.jp/",
+      "note": "小学校12校・中学校23校・高等学校32校の計67校を完全収録。文部科学大臣賞：習志野市立谷津小学校、習志野市立第一中学校、千葉県立幕張総合高等学校。",
+      "defaultOpen": true,
+      "divisions": [
+        {
+          "key": "jsec-elem",
+          "label": "小学校の部（全12校・最優秀賞5・文部科学大臣賞：習志野市立谷津小学校）",
+          "division": "elem",
+          "sourceUrl": "https://jseccfks.jp/",
+          "columns": [
+            {
+              "key": "order",
+              "label": "演奏順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "学校・団体名",
+              "align": "left"
+            },
+            {
+              "key": "special",
+              "label": "特別賞",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "東京都立大塚ろう学校",
+              "special": "奨励賞"
+            },
+            {
+              "order": "2",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "福島市立平野小学校",
+              "special": "—"
+            },
+            {
+              "order": "3",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "船橋市立海神南小学校",
+              "special": "—"
+            },
+            {
+              "order": "4",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "いわき市立植田小学校",
+              "special": "—"
+            },
+            {
+              "order": "5",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "習志野市立谷津南小学校",
+              "special": "—"
+            },
+            {
+              "order": "6",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "防府市立松崎小学校",
+              "special": "—"
+            },
+            {
+              "order": "7",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "下関市立清末小学校",
+              "special": "奨励賞"
+            },
+            {
+              "order": "8",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "会津若松市立行仁小学校",
+              "special": "—"
+            },
+            {
+              "order": "9",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "市川市立鬼高小学校",
+              "special": "郡山市長賞"
+            },
+            {
+              "order": "10",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "鹿沼市立東小学校",
+              "special": "—"
+            },
+            {
+              "order": "11",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "郡山市立橘小学校",
+              "special": "福島県教育長賞"
+            },
+            {
+              "order": "12",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "習志野市立谷津小学校",
+              "special": "文部科学大臣賞"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jsec-junior",
+          "label": "中学校の部（全23校・最優秀賞10・文部科学大臣賞：習志野市立第一中学校）",
+          "division": "junior",
+          "sourceUrl": "https://jseccfks.jp/",
+          "columns": [
+            {
+              "key": "order",
+              "label": "演奏順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "学校・団体名",
+              "align": "left"
+            },
+            {
+              "key": "special",
+              "label": "特別賞",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "鳴門市鳴門中学校",
+              "special": "—"
+            },
+            {
+              "order": "2",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "徳島県阿南市立羽ノ浦中学校",
+              "special": "奨励賞"
+            },
+            {
+              "order": "3",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "山口大学教育学部附属山口中学校",
+              "special": "—"
+            },
+            {
+              "order": "4",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "静岡県立浜松西高等学校中等部",
+              "special": "—"
+            },
+            {
+              "order": "5",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "豊橋市立羽田中学校",
+              "special": "—"
+            },
+            {
+              "order": "6",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "山口大学教育学部附属光義務教育学校",
+              "special": "—"
+            },
+            {
+              "order": "7",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "福島大学附属中学校",
+              "special": "—"
+            },
+            {
+              "order": "8",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "松戸市立河原塚中学校",
+              "special": "—"
+            },
+            {
+              "order": "9",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "荒川区立原中学校",
+              "special": "—"
+            },
+            {
+              "order": "10",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "郡山市立明健中学校",
+              "special": "—"
+            },
+            {
+              "order": "11",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "SUO国府ウインドアンサンブル",
+              "special": "—"
+            },
+            {
+              "order": "12",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "柏市立田中中学校",
+              "special": "—"
+            },
+            {
+              "order": "13",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "豊田市立前林中学校",
+              "special": "—"
+            },
+            {
+              "order": "14",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "松戸市立第六中学校",
+              "special": "—"
+            },
+            {
+              "order": "15",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "会津若松市立第一中学校",
+              "special": "—"
+            },
+            {
+              "order": "16",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "船橋市立葛飾中学校",
+              "special": "—"
+            },
+            {
+              "order": "17",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "郡山市立郡山第一中学校",
+              "special": "郡山市長賞"
+            },
+            {
+              "order": "18",
+              "award": "",
+              "awardTier": "other",
+              "name": "徳島市徳島中学校",
+              "special": "—"
+            },
+            {
+              "order": "19",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "鹿沼市立東中学校",
+              "special": "—"
+            },
+            {
+              "order": "20",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "船橋市立船橋中学校",
+              "special": "—"
+            },
+            {
+              "order": "21",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "郡山市立郡山第二中学校",
+              "special": "福島県教育長賞"
+            },
+            {
+              "order": "22",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "慶應義塾中等部",
+              "special": "—"
+            },
+            {
+              "order": "23",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "習志野市立第一中学校",
+              "special": "文部科学大臣賞"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jsec-high",
+          "label": "高等学校の部（全32校・最優秀賞13・文部科学大臣賞：千葉県立幕張総合高等学校）",
+          "division": "high",
+          "sourceUrl": "https://jseccfks.jp/",
+          "columns": [
+            {
+              "key": "order",
+              "label": "演奏順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "学校・団体名",
+              "align": "left"
+            },
+            {
+              "key": "special",
+              "label": "特別賞",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "徳島県立名西高等学校筝曲部",
+              "special": "奨励賞"
+            },
+            {
+              "order": "2",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "安城学園高等学校",
+              "special": "—"
+            },
+            {
+              "order": "3",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "江戸川女子中学高等学校",
+              "special": "—"
+            },
+            {
+              "order": "4",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "岡山県立岡山城東高等学校",
+              "special": "—"
+            },
+            {
+              "order": "5",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "帝塚山中学校・高等学校",
+              "special": "—"
+            },
+            {
+              "order": "6",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "静岡県立浜松西高等学校",
+              "special": "—"
+            },
+            {
+              "order": "7",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "香里ヌヴェール学院中学校・高等学校コーラス・ハンドベル部",
+              "special": "奨励賞"
+            },
+            {
+              "order": "8",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "仙台城南高等学校",
+              "special": "—"
+            },
+            {
+              "order": "9",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "関西大学高等部",
+              "special": "—"
+            },
+            {
+              "order": "10",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "習志野市立習志野高等学校",
+              "special": "—"
+            },
+            {
+              "order": "11",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "徳島県立名西高等学校オーケストラ部",
+              "special": "—"
+            },
+            {
+              "order": "12",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "大阪信愛学院中高等学校",
+              "special": "—"
+            },
+            {
+              "order": "13",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "日本大学第三高等学校",
+              "special": "—"
+            },
+            {
+              "order": "14",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "おかやま山陽高等学校",
+              "special": "—"
+            },
+            {
+              "order": "15",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "松戸市立松戸高等学校",
+              "special": "—"
+            },
+            {
+              "order": "16",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "古川学園中学校高等学校",
+              "special": "—"
+            },
+            {
+              "order": "17",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "京都共栄学園高等学校",
+              "special": "—"
+            },
+            {
+              "order": "18",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "横浜創英中学・高等学校",
+              "special": "—"
+            },
+            {
+              "order": "19",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "千葉県立小金高等学校",
+              "special": "—"
+            },
+            {
+              "order": "20",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "叡明高等学校",
+              "special": "—"
+            },
+            {
+              "order": "21",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "山口県立下関南高等学校",
+              "special": "—"
+            },
+            {
+              "order": "22",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "徳島市立高等学校",
+              "special": "—"
+            },
+            {
+              "order": "23",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "千葉県立船橋高等学校",
+              "special": "—"
+            },
+            {
+              "order": "24",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "福島県立安積黎明高等学校管弦楽団",
+              "special": "—"
+            },
+            {
+              "order": "25",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "聖霊中学高等学校 オーケストラ部",
+              "special": "—"
+            },
+            {
+              "order": "26",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "福島県立橘高等学校",
+              "special": "—"
+            },
+            {
+              "order": "27",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "東京都立南多摩中等教育学校",
+              "special": "—"
+            },
+            {
+              "order": "28",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "明治大学付属中野中学・高等学校音楽部",
+              "special": "福島県教育長賞"
+            },
+            {
+              "order": "29",
+              "award": "優秀賞",
+              "awardTier": "silver",
+              "name": "福島県立郡山商業高等学校",
+              "special": "—"
+            },
+            {
+              "order": "30",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "山口県立山口高等学校",
+              "special": "—"
+            },
+            {
+              "order": "31",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "神奈川大学附属中・高等学校",
+              "special": "郡山市長賞"
+            },
+            {
+              "order": "32",
+              "award": "最優秀賞",
+              "awardTier": "gold",
+              "name": "千葉県立幕張総合高等学校",
+              "special": "文部科学大臣賞"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    }
+  ]
+}

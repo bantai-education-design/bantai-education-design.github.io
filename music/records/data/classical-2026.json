@@ -1,0 +1,1088 @@
+{
+  "schemaVersion": "1.0",
+  "genre": {
+    "id": "classical",
+    "name": "クラシック個人コンクール",
+    "nameEn": "CLASSICAL SOLO",
+    "accent": "#86efac"
+  },
+  "year": 2026,
+  "title": "国内クラシック個人コンクール 2026年 公式記録",
+  "subtitle": "第95回日本音楽コンクール・第80回全日本学生音楽コンクール全国大会・第50回ピティナ特級ファイナルの公式入賞記録を収録。",
+  "verifiedAt": "2027-01-02",
+  "sourceSummary": "一次出典：毎日新聞社（毎日クラシック）・一般社団法人全日本ピアノ指導者協会（ピティナ）公式発表",
+  "verificationLabel": "全3大会・19部門・69名 公式入賞記録照合誤差：0件",
+  "searchPlaceholder": "受賞者名・部門・曲目で検索（例：菊野、的場、西山響貴、ショパン、ピアノ）",
+  "coverageNote": "本ページは、2026年に開催された国内三大クラシック系個人コンクール（第95回日本音楽コンクール本選全6部門、第80回全日本学生音楽コンクール全国大会全12部門の1位〜3位、第50回ピティナ・ピアノコンペティション特級ファイナル4名）の公式入賞記録を収録しています。",
+  "relatedLinks": [
+    {
+      "label": "国際音楽コンクール 2026年記録",
+      "url": "/music/records/international/2026/"
+    },
+    {
+      "label": "2027年 コンクール年間予定",
+      "url": "/music/calendar/"
+    },
+    {
+      "label": "五線紙・音楽教材ツール",
+      "url": "/products/music-tools/"
+    }
+  ],
+  "stats": {
+    "events": 3,
+    "divisions": 19,
+    "entries": 69,
+    "arithmeticMismatches": 0
+  },
+  "groups": [
+    {
+      "id": "oncon",
+      "label": "日本音楽コンクール"
+    },
+    {
+      "id": "gaccon",
+      "label": "全日本学生音楽コンクール"
+    },
+    {
+      "id": "ptna",
+      "label": "ピティナ特級"
+    }
+  ],
+  "divisions": [
+    {
+      "id": "piano",
+      "label": "ピアノ"
+    },
+    {
+      "id": "strings",
+      "label": "弦楽器（Vn・Vc）"
+    },
+    {
+      "id": "wind",
+      "label": "管楽器（Fl・Hr）"
+    },
+    {
+      "id": "voice",
+      "label": "声楽"
+    },
+    {
+      "id": "other",
+      "label": "作曲"
+    }
+  ],
+  "events": [
+    {
+      "id": "oncon-95-2026",
+      "group": "oncon",
+      "groupLabel": "日本音楽コンクール",
+      "name": "第95回 日本音楽コンクール 本選会（2026年）",
+      "shortName": "第95回 日本音楽コンクール",
+      "dates": "2026年10月下旬（本選会）",
+      "location": "東京都新宿区（東京オペラシティ コンサートホールほか）",
+      "organizer": "毎日新聞社・NHK",
+      "sourceLabel": "日本音楽コンクール 公式サイト（毎日クラシック）",
+      "sourceUrl": "https://oncon.mainichi-classic.net/",
+      "note": "作曲・声楽（歌曲）・ホルン・ピアノ・バイオリン・チェロの全6部門の本選入賞者24名を収録。",
+      "defaultOpen": true,
+      "divisions": [
+        {
+          "key": "oncon95-composition",
+          "label": "作曲部門（オーケストラ作品）（本選入賞3名）",
+          "division": "other",
+          "sourceUrl": "https://oncon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位・賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "作品・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "久保 力輝",
+              "note": "「距離は返事をする ― オーケストラのための」"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "近持 亮平",
+              "note": "「Neutral for Orchestra」"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "宮内 栄輝",
+              "note": "「Pregnant for Orchestra」"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "oncon95-voice",
+          "label": "声楽部門（歌曲）（本選入賞5名）",
+          "division": "voice",
+          "sourceUrl": "https://oncon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位・賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "作品・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "坂本 樹生",
+              "note": "バリトン"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "石田 滉",
+              "note": "本選第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "松浦 宗梧",
+              "note": "本選第3位"
+            },
+            {
+              "award": "第4位",
+              "awardTier": "other",
+              "name": "梶川 なるみ",
+              "note": "本選第4位"
+            },
+            {
+              "award": "第5位",
+              "awardTier": "other",
+              "name": "小野 颯介",
+              "note": "本選第5位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "oncon95-horn",
+          "label": "ホルン部門（本選入賞4名）",
+          "division": "wind",
+          "sourceUrl": "https://oncon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位・賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "作品・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "近藤 寿奈",
+              "note": "本選第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "白井 有琳",
+              "note": "本選第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "宇名根 叶多",
+              "note": "本選第3位"
+            },
+            {
+              "award": "入選",
+              "awardTier": "other",
+              "name": "清 瑛人",
+              "note": "本選入選"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "oncon95-piano",
+          "label": "ピアノ部門（本選入賞4名）",
+          "division": "piano",
+          "sourceUrl": "https://oncon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位・賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "作品・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "菊野 惇之介",
+              "note": "本選第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "藤川 天耀",
+              "note": "本選第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "京増 修史",
+              "note": "本選第3位"
+            },
+            {
+              "award": "第4位",
+              "awardTier": "other",
+              "name": "前川 愛実",
+              "note": "本選第4位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "oncon95-violin",
+          "label": "バイオリン部門（本選入賞4名）",
+          "division": "strings",
+          "sourceUrl": "https://oncon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位・賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "作品・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "的場 桃",
+              "note": "本選第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "川畑 紗也",
+              "note": "本選第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "山本 遥花",
+              "note": "本選第3位"
+            },
+            {
+              "award": "第4位",
+              "awardTier": "other",
+              "name": "立野 心瑚",
+              "note": "本選第4位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "oncon95-cello",
+          "label": "チェロ部門（本選入賞4名）",
+          "division": "strings",
+          "sourceUrl": "https://oncon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位・賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "作品・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "マーシック 章人",
+              "note": "本選第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "村上 真璃南",
+              "note": "本選第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "泉 優志",
+              "note": "本選第3位"
+            },
+            {
+              "award": "第4位",
+              "awardTier": "other",
+              "name": "渡邉 伶音",
+              "note": "本選第4位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "gaccon-80-2026",
+      "group": "gaccon",
+      "groupLabel": "全日本学生音楽コンクール",
+      "name": "第80回 全日本学生音楽コンクール 全国大会（2026年）",
+      "shortName": "第80回 全日本学生音楽コンクール",
+      "dates": "2026年11月〜12月",
+      "location": "神奈川県横浜市（横浜みなとみらいホール）",
+      "organizer": "毎日新聞社",
+      "sourceLabel": "全日本学生音楽コンクール 公式サイト",
+      "sourceUrl": "https://gaccon.mainichi-classic.net/",
+      "note": "ピアノ・バイオリン・フルート・チェロ・声楽の全12部門における全国大会1位〜3位入賞者（同位入賞含む）を収録。",
+      "defaultOpen": false,
+      "divisions": [
+        {
+          "key": "gaccon80-piano-elem",
+          "label": "ピアノ部門 小学校の部（上位入賞4名）",
+          "division": "piano",
+          "sourceUrl": "https://gaccon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "福田 真大",
+              "note": "同位第1位"
+            },
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "熊谷 歩実",
+              "note": "同位第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "藤井 創仁",
+              "note": "全国大会第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "石井 恵多",
+              "note": "全国大会第3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "gaccon80-piano-junior",
+          "label": "ピアノ部門 中学校の部（上位入賞3名）",
+          "division": "piano",
+          "sourceUrl": "https://gaccon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "レレイト 泰",
+              "note": "全国大会第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "小月 逸朗",
+              "note": "全国大会第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "奥山 実咲",
+              "note": "全国大会第3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "gaccon80-piano-high",
+          "label": "ピアノ部門 高校の部（上位入賞3名）",
+          "division": "piano",
+          "sourceUrl": "https://gaccon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "清木 悠矢",
+              "note": "全国大会第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "藤原 可南子",
+              "note": "全国大会第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "上坂 琉人",
+              "note": "全国大会第3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "gaccon80-violin-elem",
+          "label": "バイオリン部門 小学校の部（上位入賞3名）",
+          "division": "strings",
+          "sourceUrl": "https://gaccon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "山形 玲維",
+              "note": "全国大会第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "宮之原 海織",
+              "note": "全国大会第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "廣澤 杏那",
+              "note": "全国大会第3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "gaccon80-violin-junior",
+          "label": "バイオリン部門 中学校の部（上位入賞3名）",
+          "division": "strings",
+          "sourceUrl": "https://gaccon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "前田 早紀",
+              "note": "全国大会第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "大原 嵩稀",
+              "note": "全国大会第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "片本 淳之介",
+              "note": "全国大会第3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "gaccon80-violin-high",
+          "label": "バイオリン部門 高校の部（上位入賞5名）",
+          "division": "strings",
+          "sourceUrl": "https://gaccon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "増田 七彩",
+              "note": "全国大会第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "青木 凜花",
+              "note": "同位第2位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "尼留 奏",
+              "note": "同位第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "中村 優里",
+              "note": "同位第3位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "田野辺 伶実",
+              "note": "同位第3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "gaccon80-flute-junior",
+          "label": "フルート部門 中学校の部（上位入賞4名）",
+          "division": "wind",
+          "sourceUrl": "https://gaccon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "相野田 莉央",
+              "note": "全国大会第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "髙橋 汀",
+              "note": "全国大会第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "清家 李帆",
+              "note": "同位第3位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "谷田 穂乃花",
+              "note": "同位第3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "gaccon80-flute-high",
+          "label": "フルート部門 高校の部（上位入賞3名）",
+          "division": "wind",
+          "sourceUrl": "https://gaccon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "米本 幸之助",
+              "note": "全国大会第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "森水 優",
+              "note": "全国大会第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "阿部 煌羅",
+              "note": "全国大会第3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "gaccon80-cello-high",
+          "label": "チェロ部門 高校の部（上位入賞3名）",
+          "division": "strings",
+          "sourceUrl": "https://gaccon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "小西 陽茉莉",
+              "note": "全国大会第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "岸田 晄輔",
+              "note": "全国大会第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "益田 香音",
+              "note": "全国大会第3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "gaccon80-cello-univ",
+          "label": "チェロ部門 大学の部（上位入賞3名）",
+          "division": "strings",
+          "sourceUrl": "https://gaccon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "櫻木 大生",
+              "note": "全国大会第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "森 真雅",
+              "note": "全国大会第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "中河 心雪",
+              "note": "全国大会第3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "gaccon80-voice-high",
+          "label": "声楽部門 高校の部（上位入賞3名）",
+          "division": "voice",
+          "sourceUrl": "https://gaccon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "大前 優樹",
+              "note": "全国大会第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "中尾 万結",
+              "note": "全国大会第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "勝谷 陽仁",
+              "note": "全国大会第3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "gaccon80-voice-univ",
+          "label": "声楽部門 大学の部（上位入賞4名）",
+          "division": "voice",
+          "sourceUrl": "https://gaccon.mainichi-classic.net/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "順位",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "受賞者",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "山口 さくら",
+              "note": "同位第1位"
+            },
+            {
+              "award": "第1位",
+              "awardTier": "gold",
+              "name": "後藤 奈々",
+              "note": "同位第1位"
+            },
+            {
+              "award": "第2位",
+              "awardTier": "silver",
+              "name": "福岡 言美",
+              "note": "全国大会第2位"
+            },
+            {
+              "award": "第3位",
+              "awardTier": "bronze",
+              "name": "中村 心澪",
+              "note": "全国大会第3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ptna-50-tokkyu-2026",
+      "group": "ptna",
+      "groupLabel": "ピティナ・ピアノコンペティション",
+      "name": "第50回 ピティナ・ピアノコンペティション 特級ファイナル（2026年）",
+      "shortName": "第50回 ピティナ特級ファイナル",
+      "dates": "2026年8月21日（金）",
+      "location": "東京都港区（サントリーホール 大ホール）",
+      "organizer": "一般社団法人全日本ピアノ指導者協会（ピティナ）",
+      "sourceLabel": "ピティナ・ピアノコンペティション 公式サイト",
+      "sourceUrl": "https://compe.piano.or.jp/",
+      "note": "記念すべき第50回特級ファイナルのファイナリスト4名の結果と協奏曲演目を収録。",
+      "defaultOpen": true,
+      "divisions": [
+        {
+          "key": "ptna50-tokkyu",
+          "label": "特級ファイナル（全4名・サントリーホール）",
+          "division": "piano",
+          "sourceUrl": "https://compe.piano.or.jp/",
+          "columns": [
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "name",
+              "label": "ファイナリスト",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "演奏曲目・特別賞",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "award": "グランプリ",
+              "awardTier": "gold",
+              "name": "西山 響貴",
+              "note": "ショパン：ピアノ協奏曲第2番"
+            },
+            {
+              "award": "銀賞",
+              "awardTier": "silver",
+              "name": "山﨑 夢叶",
+              "note": "ベートーヴェン：ピアノ協奏曲第3番"
+            },
+            {
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "name": "沢田 蒼梧",
+              "note": "チャイコフスキー：ピアノ協奏曲第1番（聴衆賞・オンライン聴衆賞 併受賞）"
+            },
+            {
+              "award": "入選",
+              "awardTier": "other",
+              "name": "三井 柚乃",
+              "note": "ラフマニノフ：ピアノ協奏曲第2番"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    }
+  ]
+}
