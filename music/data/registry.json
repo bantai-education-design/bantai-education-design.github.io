@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2027-01-02",
+  "portalUrl": "/music/",
+  "recordsHubUrl": "/music/records/",
+  "calendarUrl": "/music/calendar/",
+  "eventsUrl": "/music/events/",
+  "genres": [
+    {
+      "id": "wind-band",
+      "number": "01",
+      "name": "吹奏楽",
+      "nameEn": "WIND BAND",
+      "accent": "#e6c173",
+      "summary": "全日本吹奏楽コンクール・全日本アンサンブルコンテスト・全日本マーチングコンテストの全国大会全出場団体・金銀銅賞の公式記録。",
+      "editions": [
+        {
+          "year": 2026,
+          "label": "2026年 全国大会公式記録（吹奏楽・アンサンブル・マーチング）",
+          "status": "published",
+          "url": "/music/records/wind-band/2026/",
+          "dataFile": "music/records/data/wind-band-2026.json",
+          "highlights": "第74回全日本吹奏楽コンクール全101団体・第49回アンサンブル全77団体・第39回マーチング全68団体（計246団体）"
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "number": "02",
+      "name": "合唱",
+      "nameEn": "CHORUS",
+      "accent": "#b794f4",
+      "summary": "全日本合唱コンクール全国大会（全9部門・特別賞）およびNHK全国学校音楽コンクール（Nコン）の公式記録。",
+      "editions": [
+        {
+          "year": 2026,
+          "label": "2026年 全国大会公式記録（全日本合唱・Nコン）",
+          "status": "published",
+          "url": "/music/records/chorus/2026/",
+          "dataFile": "music/records/data/chorus-2026.json",
+          "highlights": "第79回全日本合唱コンクール全9部門154団体＆文部科学大臣賞・第93回Nコン金銀銅賞（計166団体）"
+        }
+      ]
+    },
+    {
+      "id": "orchestra",
+      "number": "03",
+      "name": "管弦楽・学校合奏",
+      "nameEn": "ORCHESTRA & ENSEMBLE",
+      "accent": "#7dd3fc",
+      "summary": "日本学校合奏コンクール全国大会グランドコンテスト（小・中・高の管弦楽・合奏）の公式記録。",
+      "editions": []
+    },
+    {
+      "id": "classical",
+      "number": "04",
+      "name": "クラシック個人コンクール",
+      "nameEn": "CLASSICAL SOLO",
+      "accent": "#86efac",
+      "summary": "日本音楽コンクール・全日本学生音楽コンクール全国大会・ピティナ・ピアノコンペティション特級の公式記録。",
+      "editions": []
+    },
+    {
+      "id": "international",
+      "number": "05",
+      "name": "国際音楽コンクール",
+      "nameEn": "INTERNATIONAL",
+      "accent": "#f59e8b",
+      "summary": "エリザベート王妃・ミュンヘンARD・ジュネーヴ国際など世界の主要音楽コンクール公式入賞記録。",
+      "editions": []
+    }
+  ]
+}
