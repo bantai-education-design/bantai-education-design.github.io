@@ -1,0 +1,94 @@
+name: Hakone 2027 checkpoint data
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - index.html
+      - sports/index.html
+      - sports/ekiden/**
+      - scripts/update_hakone_2027_live.py
+      - scripts/check-hakone-live.cjs
+      - .github/workflows/hakone-2027-live.yml
+  schedule:
+    - cron: '7,17,27,37,47,57 23 1,2 1 *'
+    - cron: '7,17,27,37,47,57 0-8 2,3 1 *'
+permissions:
+  contents: read
+concurrency:
+  group: hakone-2027-live-data
+  cancel-in-progress: false
+jobs:
+  checkpoint:
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Restrict unattended fetch to race days
+        id: window
+        shell: bash
+        run: |
+          case "$(TZ=Asia/Tokyo date +%Y-%m-%d)" in
+            2027-01-02|2027-01-03) echo "enabled=true" >> "$GITHUB_OUTPUT" ;;
+            *) echo "enabled=false" >> "$GITHUB_OUTPUT" ;;
+          esac
+      - uses: actions/checkout@v4
+        if: steps.window.outputs.enabled == 'true'
+      - name: Obtain and validate latest official checkpoint
+        if: steps.window.outputs.enabled == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          if git ls-remote --exit-code --heads origin hakone-2027-live-data >/dev/null; then
+            git fetch --no-tags origin refs/heads/hakone-2027-live-data
+            git show FETCH_HEAD:live.json > "$RUNNER_TEMP/hakone-previous.json"
+          else
+            cp sports/ekiden/hakone-2027/live-seed.json "$RUNNER_TEMP/hakone-previous.json"
+          fi
+          python3 scripts/update_hakone_2027_live.py --previous "$RUNNER_TEMP/hakone-previous.json" --out "$RUNNER_TEMP/hakone-live.json"
+      - name: Update data-only branch (never main)
+        if: steps.window.outputs.enabled == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin hakone-2027-live-data >/dev/null; then
+            git fetch --no-tags origin refs/heads/hakone-2027-live-data
+            git switch -C hakone-2027-live-data FETCH_HEAD
+          else
+            git switch --orphan hakone-2027-live-data
+          fi
+          cp "$RUNNER_TEMP/hakone-live.json" live.json
+          git add -- live.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update verified Hakone 2027 checkpoint data'
+          git push origin HEAD:refs/heads/hakone-2027-live-data
+
+  ui:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check responsive rankings and navigation
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund --prefix "$RUNNER_TEMP/hakone" playwright-core@1.55.0 @fontsource/noto-sans-jp@5
+          python3 -m http.server 8800 --bind 127.0.0.1 > "$RUNNER_TEMP/hakone-http.log" 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          NODE_PATH="$RUNNER_TEMP/hakone/node_modules" node scripts/check-hakone-live.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hakone-live-screens
+          path: hakone-live-screens/
+          retention-days: 3
