@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2027-01-02",
+  "hubUrl": "/sports/records/",
+  "sports": [
+    {
+      "id": "figure-skating",
+      "number": "04",
+      "name": "フィギュアスケート",
+      "nameEn": "FIGURE SKATING",
+      "accent": "#9eddf8",
+      "guideUrl": "/sports/figure-skating/",
+      "summary": "五輪・世界選手権・四大陸・欧州・世界ジュニア・GPシリーズ＆ファイナル・JGP・全日本選手権の公式結果とSP/RD・FS/FD得点。",
+      "editions": [
+        {
+          "year": 2026,
+          "label": "2026年 公式大会記録",
+          "status": "published",
+          "url": "/sports/records/figure-skating/2026/",
+          "dataFile": "sports/records/data/figure-skating-2026.json",
+          "highlights": "ミラノ・コルティナ冬季五輪、世界選手権、四大陸・欧州・世界ジュニア、GP全6戦・ファイナル、JGP全7戦、全日本・全日本ジュニア（全21大会）"
+        }
+      ]
+    },
+    {
+      "id": "ekiden",
+      "number": "03",
+      "name": "駅伝",
+      "nameEn": "EKIDEN",
+      "accent": "#ffc06b",
+      "guideUrl": "/sports/ekiden/",
+      "summary": "箱根駅伝・出雲駅伝・全日本大学駅伝・高校駅伝・ニューイヤー駅伝の公式記録。",
+      "externalRecords": [
+        {
+          "label": "全国大学駅伝データベース",
+          "url": "/tools/university-database/ekiden/"
+        },
+        {
+          "label": "第103回箱根駅伝（2027）登録表・速報",
+          "url": "/sports/ekiden/hakone-2027/"
+        }
+      ],
+      "editions": [
+        {
+          "year": 2026,
+          "label": "2026年 公式大会記録（準備中）",
+          "status": "planned",
+          "url": null,
+          "dataFile": null
+        }
+      ]
+    },
+    {
+      "id": "sumo",
+      "number": "02",
+      "name": "大相撲",
+      "nameEn": "GRAND SUMO",
+      "accent": "#ff927a",
+      "guideUrl": "/sports/sumo/",
+      "summary": "本場所（年6場所）の幕内優勝・三賞・番付推移の公式記録。",
+      "editions": [
+        {
+          "year": 2026,
+          "label": "2026年 本場所公式記録（準備中）",
+          "status": "planned",
+          "url": null,
+          "dataFile": null
+        }
+      ]
+    },
+    {
+      "id": "gymnastics",
+      "number": "08",
+      "name": "体操",
+      "nameEn": "GYMNASTICS",
+      "accent": "#e6b1ff",
+      "guideUrl": "/sports/gymnastics/",
+      "summary": "世界選手権・全日本選手権・NHK杯の個人総合・種目別公式記録。",
+      "editions": [
+        {
+          "year": 2026,
+          "label": "2026年 公式大会記録（準備中）",
+          "status": "planned",
+          "url": null,
+          "dataFile": null
+        }
+      ]
+    },
+    {
+      "id": "fencing",
+      "number": "01",
+      "name": "フェンシング",
+      "nameEn": "FENCING",
+      "accent": "#c6ccff",
+      "guideUrl": "/sports/fencing/",
+      "summary": "世界選手権・アジア選手権・全日本選手権のフルーレ・エペ・サーブル公式記録。",
+      "editions": []
+    },
+    {
+      "id": "volleyball",
+      "number": "05",
+      "name": "バレーボール",
+      "nameEn": "VOLLEYBALL",
+      "accent": "#f8cf65",
+      "guideUrl": "/sports/volleyball/",
+      "summary": "国際主要大会・VNL・国内リーグ・全国大会の公式記録。",
+      "editions": []
+    },
+    {
+      "id": "basketball",
+      "number": "06",
+      "name": "バスケットボール",
+      "nameEn": "BASKETBALL",
+      "accent": "#ff9c61",
+      "guideUrl": "/sports/basketball/",
+      "summary": "FIBA国際大会・Bリーグ・Wリーグ・ウインターカップの公式記録。",
+      "editions": []
+    },
+    {
+      "id": "badminton",
+      "number": "07",
+      "name": "バドミントン",
+      "nameEn": "BADMINTON",
+      "accent": "#a7e7b0",
+      "guideUrl": "/sports/badminton/",
+      "summary": "世界選手権・BWFワールドツアー・全日本総合の公式記録。",
+      "editions": []
+    }
+  ]
+}
