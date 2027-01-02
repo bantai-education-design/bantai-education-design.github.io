@@ -79,6 +79,7 @@ def main() -> int:
         "music/elementary/index.html",
         "music/general/index.html",
         "music/guide/index.html",
+        "music/practice/index.html",
         "music/calendar/index.html",
         "music/events/index.html",
     ]:
