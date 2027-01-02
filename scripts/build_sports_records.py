@@ -453,12 +453,12 @@ def render_edition_page(data: dict, url_path: str) -> str:
 """
         if data.get("enableJpnFilter", True) else ""
     )
-    entries_kpi_label = (
+    entries_kpi_label = data.get("entriesKpiLabel") or (
         "チーム・区間賞の公式記録" if sport["id"] == "ekiden"
         else ("全決勝・種目別の公式記録" if sport["id"] == "gymnastics" else "全出場選手・組の公式記録")
     )
-    disc_label = "大会" if sport["id"] == "ekiden" else "種目・区分"
-    guide_hint = (
+    disc_label = data.get("disciplineFilterLabel") or ("大会" if sport["id"] == "ekiden" else "種目・区分")
+    guide_hint = data.get("guideHint") or (
         "各大会の上位3校は常時表示、全出場チームの成績と全区間賞を下の表で閲覧できます。"
         if sport["id"] == "ekiden"
         else (
@@ -467,7 +467,7 @@ def render_edition_page(data: dict, url_path: str) -> str:
             else "各大会の上位3位は常時表示、全出場選手の順位・SP/RD・FS/FD得点は種目欄を開いて閲覧できます。"
         )
     )
-    detail_note = (
+    detail_note = data.get("detailNote") or (
         "すべての出場チームについて「往路＋復路＝総合タイム」または「全区間タイム合計＝総合タイム」を一次公式記録と自動検算し、誤差0件を確認しています。過去大会の推移や全区間記録の比較は全国大学駅伝データベースもご活用ください。"
         if sport["id"] == "ekiden"
         else (
@@ -605,6 +605,7 @@ def render_hub_page(registry: dict, loaded_editions: dict[str, dict]) -> str:
     published_count = 0
     total_events = 0
     total_entries = 0
+    published_names = []
     for sp in registry["sports"]:
         for ed in sp.get("editions", []):
             if ed.get("status") == "published" and ed.get("dataFile") in loaded_editions:
@@ -612,6 +613,8 @@ def render_hub_page(registry: dict, loaded_editions: dict[str, dict]) -> str:
                 st = loaded_editions[ed["dataFile"]]["stats"]
                 total_events += st["events"]
                 total_entries += st["entries"]
+                published_names.append(f"{sp['name']}{ed['year']}年（全{st['events']}大会）")
+    hub_lead_list = "、".join(published_names)
 
     cards = []
     for sp in registry["sports"]:
@@ -691,7 +694,7 @@ def render_hub_page(registry: dict, loaded_editions: dict[str, dict]) -> str:
         <div>
           <p class="eyebrow">OFFICIAL RECORDS ARCHIVE</p>
           <h1>公式記録アーカイブ</h1>
-          <p class="lead">国際競技連盟（ISU・FIG等）および国内統括団体（JSF・IUAU・日本体操協会等）の一次公式リザルトに基づき、主要大会の全順位・公式記録を種目別・年度別に整理して収録しています。フィギュアスケート2026年（全21大会）、大学駅伝2026年（男子三大・女子二大 全5大会）、体操競技2026年（世界体操・全日本・NHK杯 全5大会）を公開しており、今後ほかの競技へ順次拡充します。</p>
+          <p class="lead">国際競技連盟（ISU・FIG・FIE・FIVB・FIBA・BWF等）および国内統括団体（JSF・IUAU・日本体操協会・日本相撲協会等）の一次公式記録に基づき、主要大会の順位・記録を種目別・年度別に整理して収録しています。現在、{esc(hub_lead_list)}を公開しています。</p>
           <p class="rec-meta-line">
             <span>最終更新：{esc(registry['updatedAt'])}</span>
             <span>共通データ仕様で全競技へ拡張対応</span>
