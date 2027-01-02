@@ -1,1 +1,0 @@
-この記事の公開用HTMLは index.html。画像は assets/images/columns/school-workstyle-culture-20261209/ に配置。
