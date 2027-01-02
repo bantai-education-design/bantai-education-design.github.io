@@ -1,16 +1,27 @@
 name: Hakone 2027 checkpoint data
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - index.html
+      - sports/index.html
+      - sports/ekiden/**
+      - scripts/update_hakone_2027_live.py
+      - scripts/check-hakone-live.cjs
+      - .github/workflows/hakone-2027-live.yml
   schedule:
     - cron: '7,17,27,37,47,57 23 1,2 1 *'
     - cron: '7,17,27,37,47,57 0-8 2,3 1 *'
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: hakone-2027-live-data
   cancel-in-progress: false
 jobs:
   checkpoint:
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
@@ -56,3 +67,28 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Update verified Hakone 2027 checkpoint data'
           git push origin HEAD:refs/heads/hakone-2027-live-data
+
+  ui:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check responsive rankings and navigation
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund --prefix "$RUNNER_TEMP/hakone" playwright-core@1.55.0
+          python3 -m http.server 8800 --bind 127.0.0.1 > "$RUNNER_TEMP/hakone-http.log" 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          NODE_PATH="$RUNNER_TEMP/hakone/node_modules" node scripts/check-hakone-live.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hakone-live-screens
+          path: hakone-live-screens/
+          retention-days: 3
