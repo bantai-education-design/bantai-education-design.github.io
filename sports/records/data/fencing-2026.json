@@ -1,0 +1,3492 @@
+{
+  "schemaVersion": "1.0",
+  "sport": {
+    "id": "fencing",
+    "name": "フェンシング",
+    "nameEn": "FENCING",
+    "accent": "#c6ccff",
+    "guideUrl": "/sports/fencing/",
+    "book": {
+      "title": "フェンシング大全",
+      "series": "Ban.Tai SPORTS SERIES 01",
+      "statusLabel": "刊行予定",
+      "detailUrl": "/books/#sports-preview",
+      "bonusUrl": "/sports/reader-resources/#fencing",
+      "bonusLabel": "読者特典の準備状況",
+      "cover": "/assets/images/books/sports-preview/vol-01.webp",
+      "description": "フルーレ・エペ・サーブルの違い、技術、判定の理由、観戦の見どころを一冊にまとめる予定です。2026年の公式大会記録と合わせて、一瞬の攻防を読み解く視点をお届けします。",
+      "note": "※掲載している表紙は刊行予定のデザインです。正式刊行時には、表紙・書名・副題・内容等が変更になる場合があります。"
+    }
+  },
+  "year": 2026,
+  "title": "フェンシング 2026年 公式大会記録",
+  "subtitle": "2026年の世界選手権（香港）・第20回アジア競技大会（愛知・名古屋）・アジア選手権（ニューデリー）・第79回全日本選手権（個人戦）の公式結果を種目別・団体別に収録。",
+  "verifiedAt": "2027-01-02",
+  "sourceSummary": "国際フェンシング連盟（FIE）公式データベース・第20回アジア競技大会公式記録・公益社団法人日本フェンシング協会（FJE）公式発表",
+  "verificationLabel": "日本勢メダル集計検算（世界選手権4銅・アジア大会金6銀2銅4・アジア選手権金6銀5銅4）誤差：0件",
+  "searchPlaceholder": "選手名・国名・所属・種目で検索（例：加納虹輝、上野優佳、飯村一輝、江村美咲、フルーレ、ミキハウス）",
+  "enableJpnFilter": true,
+  "entriesKpiLabel": "収録結果・入賞件数",
+  "disciplineFilterLabel": "種目",
+  "guideHint": "選手名・国名・所属での検索、種目別フィルタ、日本勢のみ表示に対応しています。",
+  "detailNote": "国際大会の個人3位は3位決定戦を行わない規定のため銅メダル2名表記です。アジア選手権はFIE公式最終順位の上位8位まで収録しています。",
+  "defaultOpenEventIds": [
+    "worlds-2026",
+    "asian-games-2026"
+  ],
+  "featuredLinks": [
+    {
+      "badge": "2026年 日本代表ハイライト",
+      "title": "アジア選手権＆愛知・名古屋アジア競技大会で両大会とも国別1位",
+      "description": "6月のアジア選手権（ニューデリー）で史上最多15メダル（金6・銀5・銅4）、9月の自国開催・第20回アジア競技大会（愛知・名古屋）でも12メダル（金6・銀2・銅4）を獲得し両大会で国別1位。7月の世界選手権（香港）でも銅メダル4個を獲得しました。",
+      "cta": "アジア競技大会の記録を見る ↓",
+      "url": "#asian-games-2026"
+    },
+    {
+      "badge": "観戦ガイド・3種目の違い",
+      "title": "フェンシング 観戦ガイド（フルーレ・エペ・サーブル）",
+      "description": "有効面や攻撃権の違い、ランプ点灯時の判定体験を分かりやすくまとめています。公式記録と合わせてご活用ください。",
+      "cta": "フェンシング観戦ガイドへ →",
+      "url": "/sports/fencing/"
+    }
+  ],
+  "coverageNote": "本ページでは、2026年に開催されたフェンシングの主要公式大会のうち、世界選手権（香港・全12種目メダリスト）、第20回アジア競技大会（愛知・名古屋・全12種目メダリスト）、アジア選手権（ニューデリー・FIE公式最終順位上位8位）、および第79回全日本選手権個人戦（全6種目決勝結果）を収録しています。第79回全日本選手権団体戦（2026年12月18日〜20日・宮崎県国富町、ミキハウスが男女サーブル史上初アベック優勝等）の全種目最終トーナメント記録は日本フェンシング協会の公式結果ページ（https://fencing-jpn.jp/result/41673/）をご参照ください。",
+  "stats": {
+    "events": 4,
+    "divisions": 42,
+    "entries": 198,
+    "arithmeticMismatches": 0
+  },
+  "groups": [
+    {
+      "id": "international",
+      "label": "主要国際大会（世界・アジア）"
+    },
+    {
+      "id": "domestic",
+      "label": "国内主要大会（全日本）"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "all",
+      "label": "全6種目"
+    },
+    {
+      "id": "foil_m",
+      "label": "男子フルーレ"
+    },
+    {
+      "id": "foil_w",
+      "label": "女子フルーレ"
+    },
+    {
+      "id": "epee_m",
+      "label": "男子エペ"
+    },
+    {
+      "id": "epee_w",
+      "label": "女子エペ"
+    },
+    {
+      "id": "sabre_m",
+      "label": "男子サーブル"
+    },
+    {
+      "id": "sabre_w",
+      "label": "女子サーブル"
+    }
+  ],
+  "events": [
+    {
+      "id": "worlds-2026",
+      "group": "international",
+      "groupLabel": "主要国際大会（世界・アジア）",
+      "name": "2026年 世界フェンシング選手権大会（香港）",
+      "shortName": "世界選手権（香港）",
+      "officialName": "2026 World Fencing Championships",
+      "startDate": "2026-07-22",
+      "endDate": "2026-07-30",
+      "dateDisplay": "2026年7月22日〜30日",
+      "location": "香港",
+      "venue": "アジアワールド・エキスポ",
+      "organizer": "国際フェンシング連盟（FIE）",
+      "sourceLabel": "FIE・大会公式結果（fencing2026.com）",
+      "sourceUrl": "https://www.fencing2026.com/en",
+      "isDomestic": false,
+      "featured": true,
+      "note": "全12種目（男女個人・団体）の公式メダリストを収録。日本勢は個人3銅（男子エペ・山田優、男子フルーレ・飯村一輝、女子フルーレ・上野優佳）と女子フルーレ団体銅の計4個のメダルを獲得。国別1位はイタリア（金4・銀4）。",
+      "divisions": [
+        {
+          "key": "epee_m_indiv",
+          "label": "男子エペ個人",
+          "discipline": "epee_m",
+          "showInPodium": true,
+          "officialTitle": "2026年 世界フェンシング選手権大会 男子エペ個人",
+          "sourceUrl": "https://www.fencing2026.com/en",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Lucas Malcotti",
+              "nation": "SUI",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "スイス"
+            },
+            {
+              "rank": "2",
+              "name": "Davide Di Veroli",
+              "nation": "ITA",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "イタリア"
+            },
+            {
+              "rank": "3",
+              "name": "山田 優（Masaru Yamada）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銅メダル",
+              "note": "日本"
+            },
+            {
+              "rank": "3",
+              "name": "Khalifah Al-Omairi",
+              "nation": "KSA",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "サウジアラビア"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "epee_m_team",
+          "label": "男子エペ団体",
+          "discipline": "epee_m",
+          "showInPodium": false,
+          "officialTitle": "2026年 世界フェンシング選手権大会 男子エペ団体",
+          "sourceUrl": "https://www.fencing2026.com/en",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム・メンバー",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "カザフスタン（Ruslan Kurbanov・Kirill Prokhodov・Yerlik Sertay・Vadim Sharlaimov）",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "カザフスタン（4名編成）"
+            },
+            {
+              "rank": "2",
+              "name": "ウクライナ（Ievgen Makiienko・Nikita Koshman・Mykhailo Krasniuk・Roman Svichkar）",
+              "nation": "UKR",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "ウクライナ（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "エジプト（Mohamed El-Sayed・Mahmoud El-Sayed・Mahmoud Mohsen・Youssef Shamel）",
+              "nation": "EGY",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "エジプト（4名編成）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "foil_m_indiv",
+          "label": "男子フルーレ個人",
+          "discipline": "foil_m",
+          "showInPodium": true,
+          "officialTitle": "2026年 世界フェンシング選手権大会 男子フルーレ個人",
+          "sourceUrl": "https://www.fencing2026.com/en",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Alexander Choupenitch",
+              "nation": "CZE",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "チェコ"
+            },
+            {
+              "rank": "2",
+              "name": "Filippo Macchi",
+              "nation": "ITA",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "イタリア"
+            },
+            {
+              "rank": "3",
+              "name": "Dániel Dósa",
+              "nation": "HUN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "ハンガリー"
+            },
+            {
+              "rank": "3",
+              "name": "飯村 一輝（Kazuki Iimura）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銅メダル",
+              "note": "日本"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "foil_m_team",
+          "label": "男子フルーレ団体",
+          "discipline": "foil_m",
+          "showInPodium": false,
+          "officialTitle": "2026年 世界フェンシング選手権大会 男子フルーレ団体",
+          "sourceUrl": "https://www.fencing2026.com/en",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム・メンバー",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "イタリア（Guillaume Bianchi・Filippo Macchi・Tommaso Marini・Tommaso Martini）",
+              "nation": "ITA",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "イタリア（4名編成）"
+            },
+            {
+              "rank": "2",
+              "name": "香港（Cheung Ka Long・Ryan Choi・Harris Ho・Leung Chin Yu）",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "香港（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "アメリカ（Nick Itkin・Bryce Louie・Alexander Massialas・Marcello Olivares）",
+              "nation": "USA",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "アメリカ（4名編成）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "sabre_m_indiv",
+          "label": "男子サーブル個人",
+          "discipline": "sabre_m",
+          "showInPodium": true,
+          "officialTitle": "2026年 世界フェンシング選手権大会 男子サーブル個人",
+          "sourceUrl": "https://www.fencing2026.com/en",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Pavel Graudyn",
+              "nation": "RUS",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "ロシア"
+            },
+            {
+              "rank": "2",
+              "name": "Do Gyeong-dong",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "韓国"
+            },
+            {
+              "rank": "3",
+              "name": "Radu Nițu",
+              "nation": "ROU",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "ルーマニア"
+            },
+            {
+              "rank": "3",
+              "name": "Mohamed Amer",
+              "nation": "EGY",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "エジプト"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "sabre_m_team",
+          "label": "男子サーブル団体",
+          "discipline": "sabre_m",
+          "showInPodium": false,
+          "officialTitle": "2026年 世界フェンシング選手権大会 男子サーブル団体",
+          "sourceUrl": "https://www.fencing2026.com/en",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム・メンバー",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "フランス（Rémi Garrigue・Jean-Philippe Patrice・Sébastien Patrice・Maxime Pianfetti）",
+              "nation": "FRA",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "フランス（4名編成）"
+            },
+            {
+              "rank": "2",
+              "name": "韓国（Oh Sang-uk・Do Gyeong-dong・Park Sang-won・Hwang Hee-geun）",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "韓国（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "ルーマニア（Vlad Covaliu・George Dragomir・Răzvan Ursachi・Radu Nițu）",
+              "nation": "ROU",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "ルーマニア（4名編成）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "epee_w_indiv",
+          "label": "女子エペ個人",
+          "discipline": "epee_w",
+          "showInPodium": true,
+          "officialTitle": "2026年 世界フェンシング選手権大会 女子エペ個人",
+          "sourceUrl": "https://www.fencing2026.com/en",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Song Se-ra",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "韓国"
+            },
+            {
+              "rank": "2",
+              "name": "Giulia Rizzi",
+              "nation": "ITA",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "イタリア"
+            },
+            {
+              "rank": "3",
+              "name": "Barbara Brych",
+              "nation": "POL",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "ポーランド"
+            },
+            {
+              "rank": "3",
+              "name": "Tang Junyao",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "epee_w_team",
+          "label": "女子エペ団体",
+          "discipline": "epee_w",
+          "showInPodium": false,
+          "officialTitle": "2026年 世界フェンシング選手権大会 女子エペ団体",
+          "sourceUrl": "https://www.fencing2026.com/en",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム・メンバー",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "イタリア（Gaia Caforio・Rossella Fiamingo・Giulia Rizzi・Alberta Santuccio）",
+              "nation": "ITA",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "イタリア（4名編成）"
+            },
+            {
+              "rank": "2",
+              "name": "エストニア（Irina Embrich・Julia Beljajeva・Katrina Lehis・Veronika Zuikova）",
+              "nation": "EST",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "エストニア（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "韓国（Yang Seung-hye・Lee Hye-in・Lim Tae-hee・Song Se-ra）",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "韓国（4名編成）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "foil_w_indiv",
+          "label": "女子フルーレ個人",
+          "discipline": "foil_w",
+          "showInPodium": true,
+          "officialTitle": "2026年 世界フェンシング選手権大会 女子フルーレ個人",
+          "sourceUrl": "https://www.fencing2026.com/en",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Martina Favaretto",
+              "nation": "ITA",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "イタリア"
+            },
+            {
+              "rank": "2",
+              "name": "Arianna Errigo",
+              "nation": "ITA",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "イタリア"
+            },
+            {
+              "rank": "3",
+              "name": "上野 優佳（Yuka Ueno）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銅メダル",
+              "note": "日本"
+            },
+            {
+              "rank": "3",
+              "name": "Alina Poloziuk",
+              "nation": "UKR",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "ウクライナ"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "foil_w_team",
+          "label": "女子フルーレ団体",
+          "discipline": "foil_w",
+          "showInPodium": true,
+          "officialTitle": "2026年 世界フェンシング選手権大会 女子フルーレ団体",
+          "sourceUrl": "https://www.fencing2026.com/en",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム・メンバー",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "イタリア（Martina Batini・Anna Cristino・Arianna Errigo・Martina Favaretto）",
+              "nation": "ITA",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "イタリア（4名編成）"
+            },
+            {
+              "rank": "2",
+              "name": "アメリカ（Josephina Conway・Jaelyn Liu・Lauren Scruggs・Carolina Stutchbury）",
+              "nation": "USA",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "アメリカ（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "日本（東 晟良・菊池 小巻・辻 すみれ・上野 優佳）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銅メダル",
+              "note": "日本（4名編成）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "sabre_w_indiv",
+          "label": "女子サーブル個人",
+          "discipline": "sabre_w",
+          "showInPodium": true,
+          "officialTitle": "2026年 世界フェンシング選手権大会 女子サーブル個人",
+          "sourceUrl": "https://www.fencing2026.com/en",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Larissa Eifler",
+              "nation": "GER",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "ドイツ"
+            },
+            {
+              "rank": "2",
+              "name": "Sara Balzer",
+              "nation": "FRA",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "フランス"
+            },
+            {
+              "rank": "3",
+              "name": "Sugár Katinka Battai",
+              "nation": "HUN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "ハンガリー"
+            },
+            {
+              "rank": "3",
+              "name": "Toscane Tori",
+              "nation": "FRA",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "フランス"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "sabre_w_team",
+          "label": "女子サーブル団体",
+          "discipline": "sabre_w",
+          "showInPodium": false,
+          "officialTitle": "2026年 世界フェンシング選手権大会 女子サーブル団体",
+          "sourceUrl": "https://www.fencing2026.com/en",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム・メンバー",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "ハンガリー（Sugár Katinka Battai・Anna Spiesz・Luca Szűcs・Renáta Katona）",
+              "nation": "HUN",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "ハンガリー（4名編成）"
+            },
+            {
+              "rank": "2",
+              "name": "中国（Pan Qimiao・Rao Xueyi・Wei Jiayi・Zhang Xinyi）",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "中国（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "フランス（Manon Brunet・Sara Balzer・Sarah Noutcha・Toscane Tori）",
+              "nation": "FRA",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "フランス（4名編成）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "asian-games-2026",
+      "group": "international",
+      "groupLabel": "主要国際大会（世界・アジア）",
+      "name": "第20回アジア競技大会（2026／愛知・名古屋）フェンシング競技",
+      "shortName": "愛知・名古屋アジア競技大会",
+      "officialName": "Fencing at the 2026 Asian Games (Aichi-Nagoya)",
+      "startDate": "2026-09-22",
+      "endDate": "2026-09-27",
+      "dateDisplay": "2026年9月22日〜27日",
+      "location": "愛知県常滑市",
+      "venue": "愛知県国際展示場",
+      "organizer": "アジアオリンピック評議会（OCA）／組織委員会",
+      "sourceLabel": "第20回アジア競技大会公式記録・JOC",
+      "sourceUrl": "https://www.aichi-nagoya2026.org/",
+      "isDomestic": false,
+      "featured": true,
+      "note": "自国開催となった第20回アジア競技大会の全12種目メダリストを収録。日本は金6・銀2・銅4の計12メダルを獲得し、韓国（金4）を抑えて競技別メダルランキング1位に輝きました（個人金：加納虹輝・飯村一輝・上野優佳・江村美咲、団体金：男女フルーレ）。",
+      "divisions": [
+        {
+          "key": "epee_m_indiv",
+          "label": "男子エペ個人",
+          "discipline": "epee_m",
+          "showInPodium": true,
+          "officialTitle": "第20回アジア競技大会（2026／愛知・名古屋） 男子エペ個人",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "加納 虹輝（Koki Kano）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "金メダル",
+              "note": "日本"
+            },
+            {
+              "rank": "2",
+              "name": "Kirill Prokhodov",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "カザフスタン"
+            },
+            {
+              "rank": "3",
+              "name": "Fong Hoi Sun",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "香港"
+            },
+            {
+              "rank": "3",
+              "name": "山田 優（Masaru Yamada）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銅メダル",
+              "note": "日本"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "epee_m_team",
+          "label": "男子エペ団体",
+          "discipline": "epee_m",
+          "showInPodium": true,
+          "officialTitle": "第20回アジア競技大会（2026／愛知・名古屋） 男子エペ団体",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム・メンバー",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "カザフスタン（Ruslan Kurbanov・Kirill Prokhodov・Yerlik Sertay・Vadim Sharlaimov）",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "カザフスタン（4名編成）"
+            },
+            {
+              "rank": "2",
+              "name": "韓国（Jang Hyo-min・Kwon O-min・Nam Yeon-ho・Park Sang-young）",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "韓国（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "日本（浅海 聖哉・加納 虹輝・松本 龍・山田 優）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銅メダル",
+              "note": "日本（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "香港（Fong Hoi Sun・Ho Wai Hang・Lau Ho Fung・Ng Ho Tin）",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "香港（4名編成）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "foil_m_indiv",
+          "label": "男子フルーレ個人",
+          "discipline": "foil_m",
+          "showInPodium": true,
+          "officialTitle": "第20回アジア競技大会（2026／愛知・名古屋） 男子フルーレ個人",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "飯村 一輝（Kazuki Iimura）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "金メダル",
+              "note": "日本"
+            },
+            {
+              "rank": "2",
+              "name": "Ryan Choi",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "香港"
+            },
+            {
+              "rank": "3",
+              "name": "松山 恭助（Kyosuke Matsuyama）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銅メダル",
+              "note": "日本"
+            },
+            {
+              "rank": "3",
+              "name": "Youn Jeong-hyun",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "韓国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "foil_m_team",
+          "label": "男子フルーレ団体",
+          "discipline": "foil_m",
+          "showInPodium": true,
+          "officialTitle": "第20回アジア競技大会（2026／愛知・名古屋） 男子フルーレ団体",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム・メンバー",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "日本（西藤 俊哉・飯村 一輝・松山 恭助・馬場 俊輔）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "金メダル",
+              "note": "日本（4名編成）"
+            },
+            {
+              "rank": "2",
+              "name": "香港（Cheung Ka Long・Ryan Choi・Harris Ho・Leung Chin Yu）",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "香港（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "中国（Xu Jie・Lyu Weiqiao・Zeng Zhaoran）",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国（3名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "韓国（Im Cheol-woo・Youn Jeong-hyun・Lee Kwang-hyun・Kim Tae-hwan）",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "韓国（4名編成）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "sabre_m_indiv",
+          "label": "男子サーブル個人",
+          "discipline": "sabre_m",
+          "showInPodium": true,
+          "officialTitle": "第20回アジア競技大会（2026／愛知・名古屋） 男子サーブル個人",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Oh Sang-uk",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "韓国"
+            },
+            {
+              "rank": "2",
+              "name": "Shen Chenpeng",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "中国"
+            },
+            {
+              "rank": "3",
+              "name": "Artyom Sarkissyan",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "カザフスタン"
+            },
+            {
+              "rank": "3",
+              "name": "Ali Pakdaman",
+              "nation": "IRI",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "イラン"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "sabre_m_team",
+          "label": "男子サーブル団体",
+          "discipline": "sabre_m",
+          "showInPodium": true,
+          "officialTitle": "第20回アジア競技大会（2026／愛知・名古屋） 男子サーブル団体",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム・メンバー",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "韓国（Do Gyeong-dong・Hwang Hee-geun・Oh Sang-uk・Park Sang-won）",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "韓国（4名編成）"
+            },
+            {
+              "rank": "2",
+              "name": "日本（小久保 真旺・坪 颯登・津森 志道・吉田 健人）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銀メダル",
+              "note": "日本（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "カザフスタン（Kuanysh Ergashbay・Artyom Sarkissyan・Nazarbay Sattarkhan・Nurmukhammed Zhailybay）",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "カザフスタン（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "香港（Royce Chan・Hugo Ho・Aaron Ho・Leung Tin Ching）",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "香港（4名編成）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "epee_w_indiv",
+          "label": "女子エペ個人",
+          "discipline": "epee_w",
+          "showInPodium": true,
+          "officialTitle": "第20回アジア競技大会（2026／愛知・名古屋） 女子エペ個人",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Song Se-ra",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "韓国"
+            },
+            {
+              "rank": "2",
+              "name": "Kiria Tikanah",
+              "nation": "SGP",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "シンガポール"
+            },
+            {
+              "rank": "3",
+              "name": "寺山 珠樹（Tamaki Terayama）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銅メダル",
+              "note": "日本"
+            },
+            {
+              "rank": "3",
+              "name": "Yang Jingwen",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "epee_w_team",
+          "label": "女子エペ団体",
+          "discipline": "epee_w",
+          "showInPodium": false,
+          "officialTitle": "第20回アジア競技大会（2026／愛知・名古屋） 女子エペ団体",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム・メンバー",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "中国（Tang Junyao・Yu Sihan・Liu Chang・Yang Jingwen）",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "中国（4名編成）"
+            },
+            {
+              "rank": "2",
+              "name": "韓国（Yang Seung-hye・Lim Tae-hee・Song Se-ra・Lee Hye-in）",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "韓国（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "シンガポール（Esther Tan・Kiria Tikanah・Elle Koh・Filzah Hadiyah Nor Anuar）",
+              "nation": "SGP",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "シンガポール（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "カザフスタン（Irina Bakaldina・Sofiya Nikolaichuk・Daria Samodelkina・Vladislava Andreyeva）",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "カザフスタン（4名編成）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "foil_w_indiv",
+          "label": "女子フルーレ個人",
+          "discipline": "foil_w",
+          "showInPodium": true,
+          "officialTitle": "第20回アジア競技大会（2026／愛知・名古屋） 女子フルーレ個人",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "上野 優佳（Yuka Ueno）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "金メダル",
+              "note": "日本"
+            },
+            {
+              "rank": "2",
+              "name": "Park Ji-hee",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "韓国"
+            },
+            {
+              "rank": "3",
+              "name": "Polina Volobueva",
+              "nation": "UZB",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "ウズベキスタン"
+            },
+            {
+              "rank": "3",
+              "name": "Maxine Wong",
+              "nation": "SGP",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "シンガポール"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "foil_w_team",
+          "label": "女子フルーレ団体",
+          "discipline": "foil_w",
+          "showInPodium": true,
+          "officialTitle": "第20回アジア競技大会（2026／愛知・名古屋） 女子フルーレ団体",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム・メンバー",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "日本（東 晟良・菊池 小巻・辻 すみれ・上野 優佳）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "金メダル",
+              "note": "日本（4名編成）"
+            },
+            {
+              "rank": "2",
+              "name": "韓国（Lee Se-joo・Mo Byeo-li・Park Ji-hee・Sim So-eun）",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "韓国（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "中国（Fu Yingying・Huang Qianqian・Song Yue・Zhang Siqi）",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "香港（Daphne Chan・Valerie Cheng・Janelle Leung・Sophia Wu）",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "香港（4名編成）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "sabre_w_indiv",
+          "label": "女子サーブル個人",
+          "discipline": "sabre_w",
+          "showInPodium": true,
+          "officialTitle": "第20回アジア競技大会（2026／愛知・名古屋） 女子サーブル個人",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "江村 美咲（Misaki Emura）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "金メダル",
+              "note": "日本"
+            },
+            {
+              "rank": "2",
+              "name": "Zaynab Dayibekova",
+              "nation": "UZB",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "ウズベキスタン"
+            },
+            {
+              "rank": "3",
+              "name": "Pan Qimiao",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国"
+            },
+            {
+              "rank": "3",
+              "name": "Rao Xueyi",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "sabre_w_team",
+          "label": "女子サーブル団体",
+          "discipline": "sabre_w",
+          "showInPodium": true,
+          "officialTitle": "第20回アジア競技大会（2026／愛知・名古屋） 女子サーブル団体",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム・メンバー",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "韓国（Choi Se-bin・Jeon Ha-young・Kim Jeong-mi・Seo Ji-yeon）",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "韓国（4名編成）"
+            },
+            {
+              "rank": "2",
+              "name": "日本（江村 美咲・金子 優衣奈・尾﨑 世梨・佐野 佑衣）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銀メダル",
+              "note": "日本（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "中国（Pan Qimiao・Rao Xueyi・Wei Jiayi・Zhang Xinyi）",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国（4名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "ウズベキスタン（Zaynab Dayibekova・Fernanda Herrera・Gulistan Perdebaeva・Samira Shokirova）",
+              "nation": "UZB",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "ウズベキスタン（4名編成）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "asian-champs-2026",
+      "group": "international",
+      "groupLabel": "主要国際大会（世界・アジア）",
+      "name": "2026年 アジアフェンシング選手権大会（インド・ニューデリー）",
+      "shortName": "アジア選手権（ニューデリー）",
+      "officialName": "2026 Asian Senior Fencing Championships",
+      "startDate": "2026-06-19",
+      "endDate": "2026-06-24",
+      "dateDisplay": "2026年6月19日〜24日",
+      "location": "インド・ニューデリー",
+      "venue": "バーラト・マンダパム",
+      "organizer": "アジアフェンシング連盟（FCA）／FIE",
+      "sourceLabel": "FIE公式データベース（fie.org）・日本フェンシング協会",
+      "sourceUrl": "https://fie.org/competitions/2026/1010",
+      "isDomestic": false,
+      "featured": true,
+      "note": "全12種目のFIE公式最終順位（上位8名／8チーム）を収録。日本は金6・銀5・銅4の計15メダルを獲得し、アジア選手権における日本史上最多メダル数で国別1位を達成。女子フルーレは個人表彰台独占＆団体6連覇、男子フルーレ団体も2連覇。",
+      "divisions": [
+        {
+          "key": "fie-1010",
+          "label": "男子エペ個人（上位8名・全85名）",
+          "discipline": "epee_m",
+          "showInPodium": true,
+          "officialTitle": "2026年 アジア選手権 男子エペ個人",
+          "sourceUrl": "https://fie.org/competitions/2026/1010",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "FIE獲得pt",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "山田 優（YAMADA Masaru）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "48 pt",
+              "note": "日本／金メダル"
+            },
+            {
+              "rank": "2",
+              "name": "LEE Rang",
+              "nation": "TPE",
+              "isJapan": false,
+              "total": "39 pt",
+              "note": "チャイニーズ・タイペイ／銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "加納 虹輝（KANO Koki）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "30 pt",
+              "note": "日本／銅メダル"
+            },
+            {
+              "rank": "3",
+              "name": "KURBANOV Ruslan",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "カザフスタン／銅メダル"
+            },
+            {
+              "rank": "5",
+              "name": "PROKHODOV Kirill",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "カザフスタン"
+            },
+            {
+              "rank": "6",
+              "name": "ISLAMOV Rustam",
+              "nation": "KGZ",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "キルギス"
+            },
+            {
+              "rank": "7",
+              "name": "XIU Yuhan",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "中国"
+            },
+            {
+              "rank": "8",
+              "name": "CROOK Jacob",
+              "nation": "AUS",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "オーストラリア"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "fie-1016",
+          "label": "男子エペ団体（上位8チーム・全74チーム）",
+          "discipline": "epee_m",
+          "showInPodium": false,
+          "officialTitle": "2026年 アジア選手権 男子エペ団体",
+          "sourceUrl": "https://fie.org/competitions/2026/1016",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "FIE獲得pt",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "カザフスタン代表",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "64 pt",
+              "note": "カザフスタン／金メダル"
+            },
+            {
+              "rank": "2",
+              "name": "日本（加納 虹輝・古俣 聖・山田 優・浅海 聖哉）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "52 pt",
+              "note": "日本／銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "香港代表",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "40 pt",
+              "note": "香港／銅メダル"
+            },
+            {
+              "rank": "4",
+              "name": "韓国代表",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "36 pt",
+              "note": "韓国"
+            },
+            {
+              "rank": "5",
+              "name": "中国代表",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "32 pt",
+              "note": "中国"
+            },
+            {
+              "rank": "6",
+              "name": "ウズベキスタン代表",
+              "nation": "UZB",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "ウズベキスタン"
+            },
+            {
+              "rank": "7",
+              "name": "チャイニーズ・タイペイ代表",
+              "nation": "TPE",
+              "isJapan": false,
+              "total": "28 pt",
+              "note": "チャイニーズ・タイペイ"
+            },
+            {
+              "rank": "8",
+              "name": "サウジアラビア代表",
+              "nation": "KSA",
+              "isJapan": false,
+              "total": "26 pt",
+              "note": "サウジアラビア"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "fie-1012",
+          "label": "男子フルーレ個人（上位8名・全74名）",
+          "discipline": "foil_m",
+          "showInPodium": true,
+          "officialTitle": "2026年 アジア選手権 男子フルーレ個人",
+          "sourceUrl": "https://fie.org/competitions/2026/1012",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "FIE獲得pt",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "松山 恭助（MATSUYAMA Kyosuke）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "48 pt",
+              "note": "日本／金メダル"
+            },
+            {
+              "rank": "2",
+              "name": "飯村 一輝（IIMURA Kazuki）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "39 pt",
+              "note": "日本／銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "YOUN Jeonghyun",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "韓国／銅メダル"
+            },
+            {
+              "rank": "3",
+              "name": "IM Cheolwoo",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "韓国／銅メダル"
+            },
+            {
+              "rank": "5",
+              "name": "CHOI Chun Yin Ryan",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "香港"
+            },
+            {
+              "rank": "6",
+              "name": "CHEUNG Ka Long",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "香港"
+            },
+            {
+              "rank": "7",
+              "name": "馬場 俊輔（BABA Shunsuke）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "21 pt",
+              "note": "日本"
+            },
+            {
+              "rank": "8",
+              "name": "LYU Weiqiao",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "中国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "fie-1018",
+          "label": "男子フルーレ団体（上位8チーム・全63チーム）",
+          "discipline": "foil_m",
+          "showInPodium": true,
+          "officialTitle": "2026年 アジア選手権 男子フルーレ団体",
+          "sourceUrl": "https://fie.org/competitions/2026/1018",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "FIE獲得pt",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "日本（飯村 一輝・馬場 俊輔・松山 恭助・小野 凌駕）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "64 pt",
+              "note": "日本／金メダル／大会2連覇"
+            },
+            {
+              "rank": "2",
+              "name": "香港代表",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "52 pt",
+              "note": "香港／銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "中国代表",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "40 pt",
+              "note": "中国／銅メダル"
+            },
+            {
+              "rank": "4",
+              "name": "韓国代表",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "36 pt",
+              "note": "韓国"
+            },
+            {
+              "rank": "5",
+              "name": "ウズベキスタン代表",
+              "nation": "UZB",
+              "isJapan": false,
+              "total": "32 pt",
+              "note": "ウズベキスタン"
+            },
+            {
+              "rank": "6",
+              "name": "チャイニーズ・タイペイ代表",
+              "nation": "TPE",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "チャイニーズ・タイペイ"
+            },
+            {
+              "rank": "7",
+              "name": "シンガポール代表",
+              "nation": "SGP",
+              "isJapan": false,
+              "total": "28 pt",
+              "note": "シンガポール"
+            },
+            {
+              "rank": "8",
+              "name": "インド代表",
+              "nation": "IND",
+              "isJapan": false,
+              "total": "26 pt",
+              "note": "インド"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "fie-1015",
+          "label": "男子サーブル個人（上位8名・全68名）",
+          "discipline": "sabre_m",
+          "showInPodium": true,
+          "officialTitle": "2026年 アジア選手権 男子サーブル個人",
+          "sourceUrl": "https://fie.org/competitions/2026/1015",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "FIE獲得pt",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "OH Sanguk",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "48 pt",
+              "note": "韓国／金メダル"
+            },
+            {
+              "rank": "2",
+              "name": "LUO Shaotong",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "39 pt",
+              "note": "中国／銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "津森 志道（TSUMORI Shido）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "30 pt",
+              "note": "日本／銅メダル"
+            },
+            {
+              "rank": "3",
+              "name": "DO Gyeongdong",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "韓国／銅メダル"
+            },
+            {
+              "rank": "5",
+              "name": "小久保 真旺（KOKUBO Mao）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "21 pt",
+              "note": "日本"
+            },
+            {
+              "rank": "6",
+              "name": "SHEN Chenpeng",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "中国"
+            },
+            {
+              "rank": "7",
+              "name": "HWANG Heegeun",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "韓国"
+            },
+            {
+              "rank": "8",
+              "name": "CHAN Lok Hei Royce",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "香港"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "fie-1021",
+          "label": "男子サーブル団体（上位8チーム・全54チーム）",
+          "discipline": "sabre_m",
+          "showInPodium": false,
+          "officialTitle": "2026年 アジア選手権 男子サーブル団体",
+          "sourceUrl": "https://fie.org/competitions/2026/1021",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "FIE獲得pt",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "韓国代表",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "64 pt",
+              "note": "韓国／金メダル"
+            },
+            {
+              "rank": "2",
+              "name": "日本代表",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "52 pt",
+              "note": "日本／銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "カザフスタン代表",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "40 pt",
+              "note": "カザフスタン／銅メダル"
+            },
+            {
+              "rank": "4",
+              "name": "中国代表",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "36 pt",
+              "note": "中国"
+            },
+            {
+              "rank": "5",
+              "name": "ウズベキスタン代表",
+              "nation": "UZB",
+              "isJapan": false,
+              "total": "32 pt",
+              "note": "ウズベキスタン"
+            },
+            {
+              "rank": "6",
+              "name": "香港代表",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "香港"
+            },
+            {
+              "rank": "7",
+              "name": "サウジアラビア代表",
+              "nation": "KSA",
+              "isJapan": false,
+              "total": "28 pt",
+              "note": "サウジアラビア"
+            },
+            {
+              "rank": "8",
+              "name": "オーストラリア代表",
+              "nation": "AUS",
+              "isJapan": false,
+              "total": "26 pt",
+              "note": "オーストラリア"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "fie-1013",
+          "label": "女子エペ個人（上位8名・全67名）",
+          "discipline": "epee_w",
+          "showInPodium": true,
+          "officialTitle": "2026年 アジア選手権 女子エペ個人",
+          "sourceUrl": "https://fie.org/competitions/2026/1013",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "FIE獲得pt",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "BAKALDINA Irina",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "48 pt",
+              "note": "カザフスタン／金メダル"
+            },
+            {
+              "rank": "2",
+              "name": "HSIEH Kaylin Sin Yan",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "39 pt",
+              "note": "香港／銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "寺山 珠樹（TERAYAMA Tamaki）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "30 pt",
+              "note": "日本／銅メダル"
+            },
+            {
+              "rank": "3",
+              "name": "SONG Sera",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "韓国／銅メダル"
+            },
+            {
+              "rank": "5",
+              "name": "LIU Chang",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "中国"
+            },
+            {
+              "rank": "6",
+              "name": "YANG Jingwen",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "中国"
+            },
+            {
+              "rank": "7",
+              "name": "KISHIMOTO Rin",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "21 pt",
+              "note": "日本"
+            },
+            {
+              "rank": "8",
+              "name": "LEE Hyein",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "韓国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "fie-1019",
+          "label": "女子エペ団体（上位8チーム・全59チーム）",
+          "discipline": "epee_w",
+          "showInPodium": false,
+          "officialTitle": "2026年 アジア選手権 女子エペ団体",
+          "sourceUrl": "https://fie.org/competitions/2026/1019",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "FIE獲得pt",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "韓国代表",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "64 pt",
+              "note": "韓国／金メダル"
+            },
+            {
+              "rank": "2",
+              "name": "中国代表",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "52 pt",
+              "note": "中国／銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "カザフスタン代表",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "40 pt",
+              "note": "カザフスタン／銅メダル"
+            },
+            {
+              "rank": "4",
+              "name": "シンガポール代表",
+              "nation": "SGP",
+              "isJapan": false,
+              "total": "36 pt",
+              "note": "シンガポール"
+            },
+            {
+              "rank": "5",
+              "name": "香港代表",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "32 pt",
+              "note": "香港"
+            },
+            {
+              "rank": "6",
+              "name": "チャイニーズ・タイペイ代表",
+              "nation": "TPE",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "チャイニーズ・タイペイ"
+            },
+            {
+              "rank": "7",
+              "name": "ウズベキスタン代表",
+              "nation": "UZB",
+              "isJapan": false,
+              "total": "28 pt",
+              "note": "ウズベキスタン"
+            },
+            {
+              "rank": "8",
+              "name": "日本代表",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "26 pt",
+              "note": "日本"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "fie-1014",
+          "label": "女子フルーレ個人（上位8名・全59名）",
+          "discipline": "foil_w",
+          "showInPodium": true,
+          "officialTitle": "2026年 アジア選手権 女子フルーレ個人",
+          "sourceUrl": "https://fie.org/competitions/2026/1014",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "FIE獲得pt",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "上野 優佳（UENO Yuka）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "48 pt",
+              "note": "日本／金メダル／日本勢表彰台独占"
+            },
+            {
+              "rank": "2",
+              "name": "東 晟良（AZUMA Sera）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "39 pt",
+              "note": "日本／銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "菊池 小巻（KIKUCHI Komaki）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "30 pt",
+              "note": "日本／銅メダル"
+            },
+            {
+              "rank": "3",
+              "name": "CHAN Nok Sze Daphne",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "香港／銅メダル"
+            },
+            {
+              "rank": "5",
+              "name": "辻 すみれ（TSUJI Sumire）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "21 pt",
+              "note": "日本"
+            },
+            {
+              "rank": "6",
+              "name": "CHENG Hiu Wai Valerie",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "香港"
+            },
+            {
+              "rank": "7",
+              "name": "MO Byeoli",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "韓国"
+            },
+            {
+              "rank": "8",
+              "name": "FU Yingying",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "中国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "fie-1020",
+          "label": "女子フルーレ団体（上位8チーム・全47チーム）",
+          "discipline": "foil_w",
+          "showInPodium": true,
+          "officialTitle": "2026年 アジア選手権 女子フルーレ団体",
+          "sourceUrl": "https://fie.org/competitions/2026/1020",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "FIE獲得pt",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "日本（菊池 小巻・上野 優佳・東 晟良・辻 すみれ）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "64 pt",
+              "note": "日本／金メダル／大会6連覇"
+            },
+            {
+              "rank": "2",
+              "name": "中国代表",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "52 pt",
+              "note": "中国／銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "韓国代表",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "40 pt",
+              "note": "韓国／銅メダル"
+            },
+            {
+              "rank": "4",
+              "name": "香港代表",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "36 pt",
+              "note": "香港"
+            },
+            {
+              "rank": "5",
+              "name": "シンガポール代表",
+              "nation": "SGP",
+              "isJapan": false,
+              "total": "32 pt",
+              "note": "シンガポール"
+            },
+            {
+              "rank": "6",
+              "name": "チャイニーズ・タイペイ代表",
+              "nation": "TPE",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "チャイニーズ・タイペイ"
+            },
+            {
+              "rank": "7",
+              "name": "カザフスタン代表",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "28 pt",
+              "note": "カザフスタン"
+            },
+            {
+              "rank": "8",
+              "name": "フィリピン代表",
+              "nation": "PHI",
+              "isJapan": false,
+              "total": "26 pt",
+              "note": "フィリピン"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "fie-1011",
+          "label": "女子サーブル個人（上位8名・全45名）",
+          "discipline": "sabre_w",
+          "showInPodium": true,
+          "officialTitle": "2026年 アジア選手権 女子サーブル個人",
+          "sourceUrl": "https://fie.org/competitions/2026/1011",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "FIE獲得pt",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "佐野 佑衣（SANO Yui）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "48 pt",
+              "note": "日本／金メダル"
+            },
+            {
+              "rank": "2",
+              "name": "CHOI Sebin",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "39 pt",
+              "note": "韓国／銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "RAO Xueyi",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "中国／銅メダル"
+            },
+            {
+              "rank": "3",
+              "name": "PERDEBAEVA Gulistan",
+              "nation": "UZB",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "ウズベキスタン／銅メダル"
+            },
+            {
+              "rank": "5",
+              "name": "GULIK Anastassiya",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "カザフスタン"
+            },
+            {
+              "rank": "6",
+              "name": "HENG Juliet Jie Min",
+              "nation": "SGP",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "シンガポール"
+            },
+            {
+              "rank": "7",
+              "name": "PAN Qimiao",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "中国"
+            },
+            {
+              "rank": "8",
+              "name": "SIT Summer Fay",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "21 pt",
+              "note": "香港"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "fie-1017",
+          "label": "女子サーブル団体（上位8チーム・全40チーム）",
+          "discipline": "sabre_w",
+          "showInPodium": false,
+          "officialTitle": "2026年 アジア選手権 女子サーブル団体",
+          "sourceUrl": "https://fie.org/competitions/2026/1017",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "チーム",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "FIE獲得pt",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "メダル・備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "韓国代表",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "64 pt",
+              "note": "韓国／金メダル"
+            },
+            {
+              "rank": "2",
+              "name": "日本（江村 美咲・金子 優衣奈・髙橋 千里香・佐野 佑衣）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "52 pt",
+              "note": "日本／銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "中国代表",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "40 pt",
+              "note": "中国／銅メダル"
+            },
+            {
+              "rank": "4",
+              "name": "ウズベキスタン代表",
+              "nation": "UZB",
+              "isJapan": false,
+              "total": "36 pt",
+              "note": "ウズベキスタン"
+            },
+            {
+              "rank": "5",
+              "name": "香港代表",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "32 pt",
+              "note": "香港"
+            },
+            {
+              "rank": "6",
+              "name": "タイ代表",
+              "nation": "THA",
+              "isJapan": false,
+              "total": "30 pt",
+              "note": "タイ"
+            },
+            {
+              "rank": "7",
+              "name": "カザフスタン代表",
+              "nation": "KAZ",
+              "isJapan": false,
+              "total": "28 pt",
+              "note": "カザフスタン"
+            },
+            {
+              "rank": "8",
+              "name": "シンガポール代表",
+              "nation": "SGP",
+              "isJapan": false,
+              "total": "26 pt",
+              "note": "シンガポール"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "all-japan-79-indiv-2026",
+      "group": "domestic",
+      "groupLabel": "国内主要大会（全日本）",
+      "name": "第79回 全日本フェンシング選手権大会（個人戦）",
+      "shortName": "第79回全日本選手権（個人戦）",
+      "officialName": "第79回全日本フェンシング選手権大会（個人戦）",
+      "startDate": "2026-10-30",
+      "endDate": "2026-11-01",
+      "dateDisplay": "2026年10月30日〜11月1日",
+      "location": "東京都世田谷区",
+      "venue": "駒沢オリンピック公園総合運動場体育館",
+      "organizer": "公益社団法人日本フェンシング協会（FJE）",
+      "sourceLabel": "日本フェンシング協会 公式結果速報",
+      "sourceUrl": "https://fencing-jpn.jp/result/41289/",
+      "isDomestic": true,
+      "featured": true,
+      "note": "全6種目の優勝・準優勝と決勝スコアを収録。加納虹輝（男子エペ）・上野優佳（女子フルーレ）・寺山珠樹（女子エペ）が2連覇、飯村一輝（男子フルーレ）・津森志道（男子サーブル）・金子優衣奈（女子サーブル）が初優勝を達成。",
+      "divisions": [
+        {
+          "key": "aj79-foil_m",
+          "label": "男子フルーレ個人（11月1日）",
+          "discipline": "foil_m",
+          "showInPodium": true,
+          "officialTitle": "第79回全日本フェンシング選手権大会（個人戦） 男子フルーレ個人（11月1日）",
+          "sourceUrl": "https://fencing-jpn.jp/result/41289/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "飯村 一輝",
+              "affiliation": "NTT",
+              "isJapan": true,
+              "total": "15-9",
+              "note": "初優勝"
+            },
+            {
+              "rank": "2",
+              "name": "西藤 俊哉",
+              "affiliation": "セプテーニ・ホールディングス",
+              "isJapan": true,
+              "total": "9-15",
+              "note": "準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj79-foil_w",
+          "label": "女子フルーレ個人（10月30日）",
+          "discipline": "foil_w",
+          "showInPodium": true,
+          "officialTitle": "第79回全日本フェンシング選手権大会（個人戦） 女子フルーレ個人（10月30日）",
+          "sourceUrl": "https://fencing-jpn.jp/result/41289/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "上野 優佳",
+              "affiliation": "エア・ウォーター",
+              "isJapan": true,
+              "total": "15-8",
+              "note": "2連覇・通算4度目"
+            },
+            {
+              "rank": "2",
+              "name": "東 晟良",
+              "affiliation": "共同カイテック",
+              "isJapan": true,
+              "total": "8-15",
+              "note": "準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj79-epee_m",
+          "label": "男子エペ個人（10月30日）",
+          "discipline": "epee_m",
+          "showInPodium": true,
+          "officialTitle": "第79回全日本フェンシング選手権大会（個人戦） 男子エペ個人（10月30日）",
+          "sourceUrl": "https://fencing-jpn.jp/result/41289/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "加納 虹輝",
+              "affiliation": "日本航空（JAL）",
+              "isJapan": true,
+              "total": "15-11",
+              "note": "2連覇・通算4度目"
+            },
+            {
+              "rank": "2",
+              "name": "古俣 聖",
+              "affiliation": "本間組",
+              "isJapan": true,
+              "total": "11-15",
+              "note": "準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj79-epee_w",
+          "label": "女子エペ個人（10月31日）",
+          "discipline": "epee_w",
+          "showInPodium": true,
+          "officialTitle": "第79回全日本フェンシング選手権大会（個人戦） 女子エペ個人（10月31日）",
+          "sourceUrl": "https://fencing-jpn.jp/result/41289/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "寺山 珠樹",
+              "affiliation": "長谷工コーポレーション",
+              "isJapan": true,
+              "total": "15-13",
+              "note": "2連覇"
+            },
+            {
+              "rank": "2",
+              "name": "成田 琉夏",
+              "affiliation": "—",
+              "isJapan": true,
+              "total": "13-15",
+              "note": "準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj79-sabre_m",
+          "label": "男子サーブル個人（10月31日）",
+          "discipline": "sabre_m",
+          "showInPodium": true,
+          "officialTitle": "第79回全日本フェンシング選手権大会（個人戦） 男子サーブル個人（10月31日）",
+          "sourceUrl": "https://fencing-jpn.jp/result/41289/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "津森 志道",
+              "affiliation": "ミキハウス",
+              "isJapan": true,
+              "total": "15-8",
+              "note": "初優勝"
+            },
+            {
+              "rank": "2",
+              "name": "坪 颯登",
+              "affiliation": "日本体育大学",
+              "isJapan": true,
+              "total": "8-15",
+              "note": "準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj79-sabre_w",
+          "label": "女子サーブル個人（11月1日）",
+          "discipline": "sabre_w",
+          "showInPodium": true,
+          "officialTitle": "第79回全日本フェンシング選手権大会（個人戦） 女子サーブル個人（11月1日）",
+          "sourceUrl": "https://fencing-jpn.jp/result/41289/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手",
+              "align": "left"
+            },
+            {
+              "key": "affiliation",
+              "label": "所属",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "金子 優衣奈",
+              "affiliation": "ミキハウス",
+              "isJapan": true,
+              "total": "15-11",
+              "note": "初優勝"
+            },
+            {
+              "rank": "2",
+              "name": "髙橋 千里香",
+              "affiliation": "オリエンタル酵母工業",
+              "isJapan": true,
+              "total": "11-15",
+              "note": "準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    }
+  ]
+}
