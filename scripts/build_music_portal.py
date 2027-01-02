@@ -62,10 +62,10 @@ def render_header(current: str) -> str:
     links = [
         ("/music/", "音楽HOME", "home"),
         ("/music/records/", "大会公式記録", "records"),
-        ("/music/records/marching-colorguard/2026/", "マーチング・カラーガード", "marching"),
+        ("/music/elementary/", "小学生向け", "elementary"),
+        ("/music/general/", "一般・大人向け", "general"),
         ("/music/calendar/", "コンクール予定", "calendar"),
         ("/music/events/", "音楽イベント", "events"),
-        ("/products/music-tools/", "五線紙・教材", "tools"),
     ]
     nav_html = "\n        ".join(
         f'<a href="{href}"{" aria-current=\"page\"" if key == current else ""}>{label}</a>'
@@ -94,6 +94,8 @@ def render_footer() -> str:
         <nav class="music-footer-links" aria-label="フッターナビゲーション">
           <a href="/music/">音楽HOME</a>
           <a href="/music/records/">大会公式記録</a>
+          <a href="/music/elementary/">小学生・親子向け</a>
+          <a href="/music/general/">一般・社会人・シニア向け</a>
           <a href="/music/records/marching-colorguard/2026/">マーチング・カラーガード</a>
           <a href="/music/calendar/">コンクール予定</a>
           <a href="/music/events/">音楽イベント</a>
@@ -223,8 +225,9 @@ def render_portal_top(reg: dict, cal: dict, evs: dict, editions_map: dict) -> st
             <p class="m-meta-note">最終照合日：{esc(reg['updatedAt'])} ／ すべての大会結果・日程は主催団体の一次公式発表に基づき整備しています。</p>
             <div class="m-hero-actions">
               <a class="m-btn" href="/music/records/">2026年 公式大会記録を見る →</a>
+              <a class="m-btn m-btn-ghost" href="/music/elementary/">小学生・親子向け</a>
+              <a class="m-btn m-btn-ghost" href="/music/general/">一般・大人・シニア向け</a>
               <a class="m-btn m-btn-ghost" href="/music/calendar/">2027年 コンクール予定</a>
-              <a class="m-btn m-btn-ghost" href="/music/events/">2027年 音楽イベント案内</a>
             </div>
           </div>
           <div class="m-kpi-grid" aria-label="収録状況">
@@ -262,6 +265,20 @@ def render_portal_top(reg: dict, cal: dict, evs: dict, editions_map: dict) -> st
             <h3>音楽祭・演奏会・講習会案内</h3>
             <p>ベートーヴェン没後200年となる2027年の主要音楽祭、親子・子ども向けオーケストラ公演、全国高総文祭、指導者向け講習会を地域・対象別に探せます。</p>
             <div class="m-card-foot"><a class="m-link-pill" href="/music/events/">音楽イベント案内へ →</a></div>
+          </article>
+        </div>
+        <div class="m-grid-2" style="margin-top:20px">
+          <article class="m-card m-card--accent" style="--card-accent:#10b981">
+            <span class="m-badge m-badge--live">小学生・親子向け特設ガイド</span>
+            <h3>小学生が参加・鑑賞できる音楽大会とコンサート</h3>
+            <p>全日本小学生バンドフェスティバル（全36校）、全日本合唱小学生部門（40団体）、Nコン小学校、マーチング・バトン・学校合奏・箏曲・学生音コン小学校の部、TBSこども音楽コンクール、サントリーホール「こども定期演奏会」までをまとめて解説しています。</p>
+            <div class="m-card-foot"><a class="m-btn" href="/music/elementary/">小学生・親子向けページを見る →</a></div>
+          </article>
+          <article class="m-card m-card--accent" style="--card-accent:#6d4aff">
+            <span class="m-badge">一般・社会人・シニア向け特設ガイド</span>
+            <h3>大人・市民楽団・シニアの音楽大会と生涯音楽ガイド</h3>
+            <p>職場・一般吹奏楽、全日本合唱一般部門、全日本おかあさんコーラス（全67団体・2027年は第50回女声ハーモニーフェス）、マーチング一般＆カラーガード一般、バトンOPEN、ピティナ・グランミューズ（大人ピアノ）、日本太鼓シニア（60歳以上）をまとめて解説しています。</p>
+            <div class="m-card-foot"><a class="m-btn" href="/music/general/">一般・大人・シニア向けページを見る →</a></div>
           </article>
         </div>
       </div>
@@ -808,6 +825,260 @@ def render_events_page(evs: dict) -> str:
     return wrap_page(evs["title"], evs["subtitle"], "/music/events/", "events", body, "#86efac")
 
 
+def render_audience_page(mode: str, reg: dict, cal: dict, evs: dict) -> str:
+    is_elem = mode == "elementary"
+    target_key = "elem" if is_elem else "general"
+    cal_items = [it for it in cal["items"] if target_key in it.get("targets", [])]
+    ev_items = [it for it in evs["items"] if target_key in it.get("targets", [])]
+
+    if is_elem:
+        title = "小学生・親子向け 音楽コンクール・公式記録・コンサート案内"
+        desc = "小学生が出場できる全国大会（バンドフェス・合唱・Nコン・マーチング・バトン・学校合奏・箏曲・和太鼓・ピアノ・バイオリン）の詳しい解説と2026年公式記録、2027年予定・親子コンサート案内。"
+        url_path = "/music/elementary/"
+        accent = "#10b981"
+        eyebrow = "FOR ELEMENTARY STUDENTS & FAMILIES"
+        hero_h1 = "小学生・親子で楽しむ音楽大会とコンサートの案内"
+        hero_lead = "吹奏楽・金管バンド・合唱・マーチング・バトン・合奏・和太鼓・箏曲・ピアノ・バイオリンまで、小学生が主役となる全国大会の詳しい解説、2026年公式記録、2027年予定と親子向けオーケストラ公演をひとつにまとめました。"
+        guide_cards = [
+            (
+                "01 / ELEMENTARY BAND & CHORUS",
+                "学校のクラブや地域団で挑む合奏・合唱の全国舞台",
+                [
+                    "小学生の音楽活動には、学校の吹奏楽部・金管バンド部・合唱部・合奏部のほか、地域の少年少女合唱団やジュニアマーチングバンド、こども箏曲教室・ジュニア和太鼓団体など多様な入口があります。",
+                    "全日本小学生バンドフェスティバル（座奏のステージ部門・動きのあるフロア部門）や全日本合唱コンクール小学生部門、NHK全国学校音楽コンクール（Nコン）、日本学校合奏コンクール、TBSこども音楽コンクールなど、順位だけでなく音楽づくりの到達度を讃える大会が多く、子どもたちの大きな成長の場になっています。"
+                ],
+                [
+                    ("第45回 全日本小学生バンドフェスティバル（2026）", "ステージ部門22校（金賞9）・フロア部門14校（金賞6）の全36団体を吹奏楽2026ページに完全収録。鹿児島市立星峯西小が両部門金賞。"),
+                    ("合唱・学校合奏（2026）", "全日本合唱小学生部門40団体、Nコン小学校金賞（日野市立平山小）、日本学校合奏小学校12校（文部科学大臣賞：習志野市立谷津小）を収録。")
+                ],
+            ),
+            (
+                "02 / MARCHING, BATON & TRADITIONAL",
+                "マーチング・バトン・和太鼓・箏曲 ― 身体と伝統の音楽",
+                [
+                    "音楽と身体表現を融合させた「マーチングバンド全国大会（小学生の部30団体）」や「バトントワーリング全国大会（小学校の部・U-12）」では、広いアリーナいっぱいに描かれる隊形美と子どもたちの集中力が観客を魅了します。",
+                    "また、和太鼓（日本太鼓ジュニアコンクール）や箏曲（全国小・中学生箏曲コンクール・福山）では、小学生の段階から日本の伝統楽器の響きと礼儀・作法に親しむ全国舞台が開かれています。"
+                ],
+                [
+                    ("2026年 小学生の主な最高賞", "バトン小学校最優秀賞：金沢市立鞍月小（金賞・ノードロップ賞）、小中学生箏曲小学校個人金賞：森鳰真緒さん（野村小）、同団体金賞：西予市立野村小。"),
+                    ("2026年 マーチング小学生の部", "第54回全国大会（クロコくんホール）全30団体の金・銀賞をマーチング・カラーガードページに完全収録。")
+                ],
+            ),
+            (
+                "03 / PIANO, VIOLIN & SOLO",
+                "ピアノ・バイオリンの個人コンクールと学びの段階",
+                [
+                    "個人レッスンで学ぶ小学生には、毎日新聞社主催の「全日本学生音楽コンクール（ピアノ・バイオリン小学校の部）」や、未就学児（A2級）から小学1・2年（A1級）、3・4年（B級）、5・6年（C級）まで細かく段階が分かれる「ピティナ・ピアノコンペティション」が代表的な目標となっています。"
+                ],
+                [
+                    ("第80回 全日本学生音楽コンクール（2026）", "ピアノ小学校の部1位：福田真大さん・熊谷歩実さん（同位1位）、バイオリン小学校の部1位：山形玲維さん。"),
+                    ("家庭学習の五線紙ツール", "Ban.Taiの「楽譜・五線紙 作成メーカー」では、小学生が音符を大きく書きやすい広い五線紙を自宅で印刷できます。")
+                ],
+            ),
+            (
+                "04 / FAMILY CONCERTS 2027",
+                "2027年 小学生・親子で生演奏を体験するコンサート",
+                [
+                    "コンクールに出るだけでなく、本格的なホールの生演奏を親子で聴く体験もかけがえのない財産です。2027年はベートーヴェン没後200年にあたり、サントリーホール「こども定期演奏会」（小学校1年生から入場可）やラ・フォル・ジュルネTOKYOの0歳からのコンサート、東京・春・音楽祭の子ども向けプログラムなど全国各地で充実した企画が予定されています。"
+                ],
+                [
+                    ("サントリーホール「こども定期演奏会」2027", "テーマ「音楽が描く世界」。第101回「祭り」、第102回「物語」、第103回「いのち」（12/12 ベートーヴェン没後200年）など全4回公演。")
+                ],
+            ),
+        ]
+        record_links = [
+            ("吹奏楽 2026（小学生バンドフェス全36校）", "/music/records/wind-band/2026/#ajba-45-elem-festival-2026"),
+            ("合唱 2026（全日本合唱小学生40団体・Nコン小）", "/music/records/chorus/2026/"),
+            ("マーチング 2026（小学生の部30団体）", "/music/records/marching-colorguard/2026/"),
+            ("バトントワーリング（小学校・U-12）", "/music/records/baton-twirling/2026/"),
+            ("学校合奏 2026（小学校12校）", "/music/records/orchestra/2026/"),
+            ("和太鼓・箏曲 2026（小中学生箏曲・ジュニア太鼓）", "/music/records/japanese-traditional/2026/"),
+            ("クラシック個人 2026（学生音コン小学校の部）", "/music/records/classical/2026/"),
+            ("五線紙・音楽教材ツール", "/products/music-tools/"),
+        ]
+    else:
+        title = "一般・社会人・シニア向け 音楽大会・公式記録・生涯音楽ガイド"
+        desc = "社会人・市民楽団・女声合唱団・シニアが出場・鑑賞できる全国大会（職場一般吹奏楽・一般合唱・おかあさんコーラス・マーチング一般・バトンOPEN・大人ピアノ・日本太鼓シニア）の詳しい解説と公式記録・2027年予定。"
+        url_path = "/music/general/"
+        accent = "#6d4aff"
+        eyebrow = "FOR ADULTS, COMMUNITY ENSEMBLES & SENIORS"
+        hero_h1 = "一般・社会人・シニアの音楽大会と生涯音楽ガイド"
+        hero_lead = "学校を卒業してからも、仕事や子育て、定年後の時間を通じて音楽を楽しみ続ける社会人とシニアのための特集ページです。職場・一般吹奏楽、一般合唱、おかあさんコーラス（2027年より全日本女声ハーモニーフェスティバル）、マーチング一般、大人ピアノ、60歳以上の日本太鼓シニアまで詳しい解説と公式記録を収録しています。"
+        guide_cards = [
+            (
+                "01 / WORKPLACE & COMMUNITY BANDS",
+                "職場・市民吹奏楽団とマーチング一般の熱気",
+                [
+                    "日本の吹奏楽文化の大きな特徴は、学生時代の部活動で終わらず、企業楽団や市民吹奏楽団として生涯にわたって演奏を続ける層が非常に厚い点にあります。全日本吹奏楽コンクール「職場・一般の部」や「全日本アンサンブルコンテスト」では、仕事後に練習を重ねた社会人が圧巻の音楽表現を聴かせます。",
+                    "マーチングバンド全国大会「一般の部（全20団体）」、カラーガード全国大会「一般の部（全15団体）」、バトントワーリング全国大会「OPEN（年齢制限なし）」でも、学生と社会人が一体となった高難度のショーが展開されます。"
+                ],
+                [
+                    ("2026年 一般部門の主な最高賞", "第54回マーチング一般グランプリ（内閣総理大臣賞）：天理教愛町分教会吹奏楽団（96.20点）、カラーガード一般最優秀賞：創価エアレンデル、バトンOPEN内閣総理大臣賞：GENESIS。"),
+                    ("吹奏楽 職場・一般の部", "第74回全日本吹奏楽コンクール職場・一般の部26団体（金賞10）と第49回アンサンブル職場・一般22団体を完全収録。")
+                ],
+            ),
+            (
+                "02 / COMMUNITY CHORUS & HARMONY",
+                "一般合唱とおかあさんコーラス ― 2027年に第50回の節目",
+                [
+                    "全日本合唱コンクール一般部門は、少人数で緻密な響きを磨く「室内合唱」、女声・男声による「同声合唱」、厚みのある「混声合唱」の3区分に分かれ、全国から集う一般合唱団が競演します。",
+                    "さらに1978年創設の「全日本おかあさんコーラス全国大会」は、地域の女声合唱団にとって憧れの全国舞台です。2026年の第49回福山大会（全67団体）を経て、第50回となる2027年からは「全日本女声ハーモニーフェスティバル」へ名称を改め、横浜みなとみらいホールで3日間にわたり開催されます。"
+                ],
+                [
+                    ("第49回 全日本おかあさんコーラス（2026）", "第1日30団体・第2日37団体の全67団体（ひまわり賞20団体・オーディエンス賞・選考委員奨励賞含む）を合唱2026ページに完全収録。")
+                ],
+            ),
+            (
+                "03 / ADULT PIANO & SENIOR TAIKO",
+                "大人のピアノ「グランミューズ」と60歳以上の日本太鼓シニア",
+                [
+                    "個人で挑戦できる一般・シニア向け全国大会も充実しています。ピティナ・ピアノコンペティションの「グランミューズ部門」は、23歳以上・40歳以上・45歳以上・55歳以上の年齢区分と経歴区分、さらに連弾部門まで用意され、社会人やシニアが愛奏曲で全国大会の舞台を目指せます。",
+                    "和太鼓では、60歳以上の個人・団体のみが出場できる「日本太鼓シニアコンクール」が毎年開催され、長年培った深いバチさばきと音色で「名人位（内閣総理大臣賞）」を競います。"
+                ],
+                [
+                    ("2026年 大人・シニア個人大会の頂点", "第50回ピティナ グランミューズ全国大会 全7カテゴリー第1位（白取晃司・浅田陽子・内山健・田村美和・田邊雅美・大橋亮介・岸田衛＆松隈有咲）、第23回日本太鼓シニア名人位：松波広美さん（愛知）。")
+                ],
+            ),
+            (
+                "04 / CITIZEN ORCHESTRAS & 2027 FESTIVALS",
+                "ベートーヴェン没後200年 ― 2027年の市民参加・鑑賞ガイド",
+                [
+                    "2027年はベートーヴェン没後200年にあたる記念年です。東京・春・音楽祭やラ・フォル・ジュルネTOKYO、セイジ・オザワ松本フェスティバル、霧島国際音楽祭といった一流の音楽祭での鑑賞に加え、秋〜冬にかけて全国各都市で開催される市民参加型の「第九」合唱公演や市民オーケストラ特別公演に自ら参加する絶好の機会となります。"
+                ],
+                [
+                    ("参加公募のタイミング", "年末の市民「第九」合唱団は5月〜8月頃に公募が始まる地域が多いため、春先から地元ホールや合唱連盟の案内を確認しておくと安心です。")
+                ],
+            ),
+        ]
+        record_links = [
+            ("吹奏楽 2026（職場・一般26団体＆アンサンブル22団体）", "/music/records/wind-band/2026/"),
+            ("合唱 2026（おかあさんコーラス67団体＆一般40団体）", "/music/records/chorus/2026/#jca-49-okasan-2026"),
+            ("マーチング・カラーガード 2026（一般20＋15団体）", "/music/records/marching-colorguard/2026/"),
+            ("バトントワーリング（OPEN 19団体）", "/music/records/baton-twirling/2026/"),
+            ("クラシック個人 2026（ピティナ グランミューズ7部門）", "/music/records/classical/2026/#ptna-50-grandmuse-2026"),
+            ("和太鼓 2026（日本太鼓シニア［60歳以上］13賞）", "/music/records/japanese-traditional/2026/#taiko-senior-23-2026"),
+        ]
+
+    gcards = []
+    for eb, h3, paras, pts in guide_cards:
+        p_html = "\n".join(f"            <p>{esc(p)}</p>" for p in paras)
+        lis = "\n".join(f"              <li><strong>{esc(k)}</strong>{esc(v)}</li>" for k, v in pts)
+        gcards.append(f"""          <article class="m-guide-card">
+            <p class="m-eyebrow" style="color:#4324c7;margin:0">{esc(eb)}</p>
+            <h3>{esc(h3)}</h3>
+{p_html}
+            <ul class="m-guide-points">
+{lis}
+            </ul>
+          </article>""")
+
+    rec_pills = "".join(f'<a class="m-link-pill" href="{esc(u)}">{esc(lbl)} →</a>' for lbl, u in record_links)
+
+    def render_sched_cards(items: list[dict], show_rec: bool) -> str:
+        out = []
+        for it in items:
+            gcal = gcal_url(it["name"], it["startDate"], it["endDate"], it["location"], it["officialUrl"])
+            rec_btn = f'<a class="m-cal-btn" href="{esc(it["recordUrl"])}">関連公式記録 →</a>' if (show_rec and it.get("recordUrl")) else ""
+            fee_badge = f'<span class="m-badge m-badge--live">{esc(it["feeLabel"])}</span>' if it.get("feeLabel") else ""
+            out.append(f"""        <article class="m-schedule-card" style="--card-accent:{esc(it['accent'])}" data-schedule-item data-genre="{esc(it['genre'])}" data-targets="{esc(','.join(it['targets']))}" data-region="{esc(it['region'])}" data-fee="{esc(it.get('fee', 'all'))}" data-start="{esc(it['startDate'])}" data-end="{esc(it['endDate'])}">
+          <div class="m-date-box">
+            <span class="m-month">{esc(it['monthLabel'])}</span>
+            <span class="m-days">{esc(it['dateDisplay'])}</span>
+          </div>
+          <div class="m-sched-body">
+            <div class="m-sched-tags">
+              <span class="m-badge" data-live-status>開催予定</span>
+              <span class="m-badge m-badge--gold">{esc(it['genreLabel'])}</span>
+              <span class="m-badge m-badge--silver">{esc(it['targetLabel'])}</span>
+              {fee_badge}
+            </div>
+            <h3>{esc(it['name'])}</h3>
+            <p class="m-sched-meta">会場：{esc(it['location'])} ／ 主催：{esc(it['organizer'])}</p>
+            <p class="m-sched-desc">{esc(it['summary'])}</p>
+          </div>
+          <div class="m-sched-actions">
+            <a class="m-cal-btn" href="{esc(it['officialUrl'])}" target="_blank" rel="noopener noreferrer">{esc(it['officialLabel'])} ↗</a>
+            <a class="m-cal-btn" href="{esc(gcal)}" target="_blank" rel="noopener noreferrer">Googleカレンダーに追加 ↗</a>
+            {rec_btn}
+          </div>
+        </article>""")
+        return "\n".join(out)
+
+    body = f"""    <section class="m-hero">
+      <div class="wrap">
+        <nav class="m-crumb" aria-label="現在位置">
+          <a href="/">Ban.Tai 公式HP</a><span aria-hidden="true">›</span><a href="/music/">Ban.Tai MUSIC</a><span aria-hidden="true">›</span><span aria-current="page">{"小学生・親子向け" if is_elem else "一般・大人・シニア向け"}</span>
+        </nav>
+        <div class="m-hero-grid">
+          <div>
+            <p class="m-eyebrow">{eyebrow}</p>
+            <h1>{esc(hero_h1)}</h1>
+            <p class="m-lead">{esc(hero_lead)}</p>
+            <p class="m-meta-note">最終更新日：{esc(reg['updatedAt'])} ／ すべての大会結果・日程は主催団体の一次公式発表に基づいています。</p>
+            <div class="m-hero-actions">
+              <a class="m-btn" href="#audience-calendar">2027年 対象コンクール予定を見る →</a>
+              <a class="m-btn m-btn-ghost" href="#audience-events">2027年 対象イベント・演奏会</a>
+              <a class="m-btn m-btn-ghost" href="{"/music/general/" if is_elem else "/music/elementary/"}">{"一般・大人向けを見る" if is_elem else "小学生・親子向けを見る"}</a>
+            </div>
+          </div>
+          <div class="m-kpi-grid">
+            <div class="m-kpi"><strong>{len(cal_items)}</strong><span>2027年 対象コンクール</span></div>
+            <div class="m-kpi"><strong>{len(ev_items)}</strong><span>2027年 対象イベント・公演</span></div>
+            <div class="m-kpi"><strong>{len(record_links)}</strong><span>収録公式記録ページ</span></div>
+            <div class="m-kpi"><strong>100%</strong><span>一次公式発表照合済み</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section m-guide-section">
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">DETAILED GUIDE</p>
+          <h2>{"小学生が輝ける音楽の舞台と詳しいガイド" if is_elem else "一般・社会人・シニアの音楽活動と全国大会ガイド"}</h2>
+          <p>{"参加の仕組みから鑑賞の楽しみ方、2026年全国大会のハイライトまで詳しく解説しています。" if is_elem else "生涯にわたって音楽を続けるための全国大会・フェスティバル・市民参加の仕組みを詳しく解説しています。"}</p>
+        </div>
+        <div class="m-guide-grid">
+{chr(10).join(gcards)}
+        </div>
+        <div class="m-toolbar" style="margin-top:24px;margin-bottom:0">
+          <div class="m-status-bar" style="border-top:0;padding-top:0">
+            <span>{"小学生部門を収録している公式記録ページ一覧：" if is_elem else "一般・大人・シニア部門を収録している公式記録ページ一覧："}</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">{rec_pills}</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section" id="audience-calendar" data-music-schedule>
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">2027 CONTEST SCHEDULE</p>
+          <h2>{"2027年 小学生対象の主なコンクール予定" if is_elem else "2027年 一般・社会人・シニア対象の主な大会予定"}（{len(cal_items)}件）</h2>
+          <p>主催団体の公式発表に基づく2027年の対象大会を時系列で一覧しています。</p>
+        </div>
+        <div class="m-schedule-list">
+{render_sched_cards(cal_items, True)}
+        </div>
+      </div>
+    </section>
+
+    <section class="m-section m-section-white" id="audience-events">
+      <div class="wrap">
+        <div class="m-sec-head">
+          <p class="m-eyebrow" style="color:#4324c7">2027 CONCERTS &amp; FESTIVALS</p>
+          <h2>{"2027年 小学生・親子向けイベント・演奏会" if is_elem else "2027年 一般・大人向け音楽祭・演奏会・講習会"}（{len(ev_items)}件）</h2>
+          <p>生演奏の鑑賞や参加・学びの機会としておすすめの2027年注目イベントです。</p>
+        </div>
+        <div class="m-schedule-list">
+{render_sched_cards(ev_items, False)}
+        </div>
+      </div>
+    </section>"""
+
+    return wrap_page(title, desc, url_path, mode, body, accent)
+
+
 def write_or_check(path: Path, content: str, check: bool) -> bool:
     if check:
         if not path.is_file():
@@ -847,6 +1118,8 @@ def main() -> int:
 
     ok &= write_or_check(ROOT / "music" / "index.html", render_portal_top(reg, cal, evs, editions_map), args.check)
     ok &= write_or_check(ROOT / "music" / "records" / "index.html", render_records_hub(reg, editions_map), args.check)
+    ok &= write_or_check(ROOT / "music" / "elementary" / "index.html", render_audience_page("elementary", reg, cal, evs), args.check)
+    ok &= write_or_check(ROOT / "music" / "general" / "index.html", render_audience_page("general", reg, cal, evs), args.check)
     ok &= write_or_check(ROOT / "music" / "calendar" / "index.html", render_calendar_page(cal), args.check)
     ok &= write_or_check(ROOT / "music" / "events" / "index.html", render_events_page(evs), args.check)
     return 0 if ok else 1

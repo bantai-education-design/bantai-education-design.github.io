@@ -8,12 +8,12 @@
   },
   "year": 2026,
   "title": "吹奏楽 2026年 全国大会公式記録",
-  "subtitle": "第74回全日本吹奏楽コンクール・第49回全日本アンサンブルコンテスト・第39回全日本マーチングコンテストの全出場団体・金銀銅賞を一次公式記録から完全収録。",
+  "subtitle": "第74回全日本吹奏楽コンクール・第45回全日本小学生バンドフェスティバル・第49回全日本アンサンブルコンテスト・第39回全日本マーチングコンテストの全出場団体を一次公式記録から完全収録。",
   "verifiedAt": "2027-01-02",
   "sourceSummary": "一次出典：一般社団法人全日本吹奏楽連盟（AJBA）公式審査結果ページ",
-  "verificationLabel": "全3大会・10部門・246団体 出場団体数および受賞照合誤差：0件",
+  "verificationLabel": "全4大会・12部門・282団体 出場団体数および受賞照合誤差：0件",
   "searchPlaceholder": "学校名・団体名・都道府県・支部・編成で検索（例：習志野、東海大菅生、龍谷、ヤマハ、Brass8）",
-  "coverageNote": "本ページは、一般社団法人全日本吹奏楽連盟が公開した2026年（令和8年）全国大会の公式審査結果（吹奏楽コンクール101団体・アンサンブル77団体・マーチング68団体＝計246団体）を収録しています。マーチングバンド全国大会（JMBA）やカラーガード全国大会の公式記録は「マーチングバンド・カラーガード 2026年」ページに独立収録しています。",
+  "coverageNote": "本ページは、一般社団法人全日本吹奏楽連盟が公開した2026年（令和8年）全国大会の公式審査結果（吹奏楽コンクール101団体・小学生バンドフェスティバル36団体・アンサンブル77団体・マーチング68団体＝計282団体）を収録しています。小学生のステージ／フロア部門から職場・一般の部まで幅広い世代の記録を検索できます。",
   "relatedLinks": [
     {
       "label": "マーチングバンド・カラーガード 2026年",
@@ -29,9 +29,9 @@
     }
   ],
   "stats": {
-    "events": 3,
-    "divisions": 10,
-    "entries": 246,
+    "events": 4,
+    "divisions": 12,
+    "entries": 282,
     "arithmeticMismatches": 0
   },
   "groups": [
@@ -46,9 +46,17 @@
     {
       "id": "marching",
       "label": "全日本マーチングコンテスト"
+    },
+    {
+      "id": "elem-festival",
+      "label": "小学生バンドフェス"
     }
   ],
   "divisions": [
+    {
+      "id": "elem",
+      "label": "小学生の部"
+    },
     {
       "id": "junior",
       "label": "中学生の部"
@@ -2766,6 +2774,466 @@
           "checks": {
             "sumMismatch": 0
           }
+        }
+      ]
+    },
+    {
+      "id": "ajba-45-elem-festival-2026",
+      "group": "elem-festival",
+      "groupLabel": "全日本小学生バンドフェスティバル",
+      "name": "第45回 全日本小学生バンドフェスティバル全国大会（2026年）",
+      "shortName": "第45回 全日本小学生バンドフェス",
+      "dates": "2026年10月24日（土）ステージ部門／11月21日（土）フロア部門",
+      "location": "東京都府中市（府中の森芸術劇場）／大阪府大阪市（大阪城ホール）",
+      "organizer": "一般社団法人全日本吹奏楽連盟・朝日新聞社",
+      "sourceLabel": "全日本吹奏楽連盟 小学生バンドフェス公式結果",
+      "sourceUrl": "https://www.ajba.or.jp/competition.html",
+      "note": "小学生対象の全国最大級バンド大会。座奏のステージ部門22団体（金賞9）およびマーチング形式のフロア部門14団体（金賞6）の全36団体を一次公式結果から完全収録。鹿児島市立星峯西小学校が両部門で金賞を受賞。",
+      "defaultOpen": true,
+      "divisions": [
+        {
+          "key": "elem-stage",
+          "label": "ステージ部門（全22団体・金賞9）",
+          "division": "elem",
+          "sourceUrl": "https://www.ajba.or.jp/00ajba/02_festival/shoufes45_s.html",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "branch",
+              "label": "支部",
+              "align": "center"
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "団体名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "部門",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関西",
+              "pref": "大阪府",
+              "name": "池田市立石橋小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "2",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東海",
+              "pref": "長野県",
+              "name": "小諸市立野岸小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "3",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東京都",
+              "pref": "東京都",
+              "name": "武蔵野市立第一小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "4",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "東京都",
+              "pref": "東京都",
+              "name": "武蔵野市立第三小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "5",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "岩手県",
+              "name": "矢巾町立煙山小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "6",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "鹿児島県",
+              "name": "鹿児島市立星峯西小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "7",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "四国",
+              "pref": "徳島県",
+              "name": "徳島市八万南小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "8",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "中国",
+              "pref": "島根県",
+              "name": "出雲市立今市小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "9",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "四国",
+              "pref": "徳島県",
+              "name": "徳島市城東小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "10",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関西",
+              "pref": "奈良県",
+              "name": "生駒市立桜ヶ丘小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "11",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "北斗市立浜分小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "12",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東海",
+              "pref": "長野県",
+              "name": "御代田町立御代田北小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "13",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "北斗市立上磯小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "14",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "北陸",
+              "pref": "富山県",
+              "name": "高岡市立野村小学校・野村ウインドアンサンブル高岡",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "15",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東北",
+              "pref": "岩手県",
+              "name": "盛岡市立城北小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "16",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "中国",
+              "pref": "山口県",
+              "name": "下松ブラスオルケスタ",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "17",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "熊本県",
+              "name": "秋津ジュニアウインドオーケストラ",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "18",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東関東",
+              "pref": "千葉県",
+              "name": "船橋市立習志野台第一小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "19",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "西関東",
+              "pref": "山梨県",
+              "name": "甲斐市立敷島南小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "20",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "東関東",
+              "pref": "神奈川県",
+              "name": "相模原市立谷口台小学校",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "21",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "北陸",
+              "pref": "富山県",
+              "name": "南砺市立福野小学校・なんとジュニアウインドアンサンブル",
+              "note": "ステージ部門（座奏）"
+            },
+            {
+              "order": "22",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "西関東",
+              "pref": "埼玉県",
+              "name": "さいたま市立芝原小学校",
+              "note": "ステージ部門（座奏）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "elem-floor",
+          "label": "フロア部門（全14団体・金賞6）",
+          "division": "elem",
+          "sourceUrl": "https://www.ajba.or.jp/00ajba/02_festival/shoufes45_f.html",
+          "columns": [
+            {
+              "key": "order",
+              "label": "出演順",
+              "align": "center"
+            },
+            {
+              "key": "award",
+              "label": "賞",
+              "align": "center",
+              "isAward": true
+            },
+            {
+              "key": "branch",
+              "label": "支部",
+              "align": "center"
+            },
+            {
+              "key": "pref",
+              "label": "都道府県",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "団体名",
+              "align": "left"
+            },
+            {
+              "key": "note",
+              "label": "部門",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "order": "1",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "九州",
+              "pref": "福岡県",
+              "name": "福岡市立舞松原小学校",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "2",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東北",
+              "pref": "山形県",
+              "name": "山形市立滝山小学校",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "3",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "西関東",
+              "pref": "埼玉県",
+              "name": "さいたま市立上里小学校",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "4",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "中国",
+              "pref": "広島県",
+              "name": "東広島市立寺西小学校",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "5",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東海",
+              "pref": "岐阜県",
+              "name": "かかみの音楽フォレストさくらマーチングバンド",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "6",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東北",
+              "pref": "岩手県",
+              "name": "滝沢市立鵜飼小学校",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "7",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東関東",
+              "pref": "茨城県",
+              "name": "水戸市立石川小学校",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "8",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "関西",
+              "pref": "大阪府",
+              "name": "池田市立呉服小学校",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "9",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "九州",
+              "pref": "鹿児島県",
+              "name": "鹿児島市立星峯西小学校",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "10",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "小清水町立小清水小学校",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "11",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "四国",
+              "pref": "徳島県",
+              "name": "徳島市国府小学校",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "12",
+              "award": "金賞",
+              "awardTier": "gold",
+              "branch": "東関東",
+              "pref": "千葉県",
+              "name": "習志野市立大久保小学校",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "13",
+              "award": "銀賞",
+              "awardTier": "silver",
+              "branch": "東京都",
+              "pref": "東京都",
+              "name": "台東区立富士小学校",
+              "note": "フロア部門（パレード・ドリル）"
+            },
+            {
+              "order": "14",
+              "award": "銅賞",
+              "awardTier": "bronze",
+              "branch": "北海道",
+              "pref": "北海道",
+              "name": "遠軽小学校・東小学校・南小学校合同バンド",
+              "note": "フロア部門（パレード・ドリル）"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    }
+  ],
+  "guideHeading": "吹奏楽コンクールと小学生・一般バンドの詳しい解説",
+  "guideLead": "小学生バンドフェスティバル（ステージ・フロア）から中学・高校・大学、そして社会人が集う職場・一般の部まで、全日本吹奏楽連盟の全国大会の仕組みを解説します。",
+  "guideSections": [
+    {
+      "eyebrow": "01 / ELEMENTARY BANDS",
+      "title": "小学生の全国舞台「全日本小学生バンドフェスティバル」",
+      "body": [
+        "小学生の吹奏楽・金管バンドを対象とした全国大会が「全日本小学生バンドフェスティバル」です。座奏で美しい響きと表現力を競う「ステージ部門（府中の森芸術劇場）」と、広いアリーナで隊形変化や動きを交える「フロア部門（大阪城ホール）」の2部門で構成されています。",
+        "コンクール形式の順位付けではなく、金・銀・銅の到達度評価によって子どもたちの音楽づくりを讃えるのが特徴で、2026年の第45回大会では全国11支部から36小学校・ジュニアバンドが出場しました。"
+      ],
+      "points": [
+        {
+          "label": "小学校吹奏楽・金管バンドの魅力",
+          "detail": "木管・金管・打楽器が揃う吹奏楽編成に加え、トランペット・コルネット・ユーフォニアム中心の英国式・スクール金管バンドも多く活躍しています。"
+        }
+      ]
+    },
+    {
+      "eyebrow": "02 / WORKPLACE & COMMUNITY",
+      "title": "社会人が生涯楽しむ「職場・一般の部」とアンサンブル",
+      "body": [
+        "全日本吹奏楽コンクールの「職場・一般の部」には、企業吹奏楽団や地域に根ざした市民吹奏楽団が全国から集います。仕事や家庭と両立しながらプロのオーケストラに迫る緻密な合奏を追求する団体も多く、学生時代を終えてからも音楽を続けられる生涯学習の象徴となっています。",
+        "また、3〜8名の小編成で室内楽の妙味を競う「全日本アンサンブルコンテスト」にも職場・一般の部が設けられ、少数精鋭のアンサンブルが披露されています。"
+      ],
+      "points": [
+        {
+          "label": "対象別ガイドへ",
+          "detail": "小学生・親子向けの全体像は「小学生向けページ（/music/elementary/）」、社会人・市民楽団の全体像は「一般・大人向けページ（/music/general/）」でも一覧できます。"
         }
       ]
     }
