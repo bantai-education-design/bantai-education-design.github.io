@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://bantai-education-design.github.io"
 REGISTRY_PATH = ROOT / "sports" / "records" / "data" / "registry.json"
-CSS_VER = "20270102-records"
+CSS_VER = "20270102-ekiden"
 
 COUNTRY_JA = {
     "JPN": "日本", "USA": "アメリカ", "CAN": "カナダ", "FRA": "フランス",
@@ -256,14 +256,15 @@ def render_division_details(ev: dict, div: dict, default_open: bool) -> str:
 
     open_attr = " open" if default_open else ""
     def_attr = "1" if default_open else "0"
+    summary_suffix = "" if "（" in div["label"] else "（全順位・公式記録）"
     return f"""              <details class="rec-division" data-division data-discipline="{esc(div['discipline'])}" data-default-open="{def_attr}"{open_attr}>
                 <summary>
-                  <span>{esc(div['label'])}（全順位・公式得点）</span>
+                  <span>{esc(div['label'])}{summary_suffix}</span>
                   <span class="rec-div-summary-meta"><span data-div-match-count>{len(div['rows'])}件</span></span>
                 </summary>
                 <div class="rec-table-wrap">
                   <table class="rec-table">
-                    <caption class="skip">{esc(ev['name'])} {esc(div['label'])} 全順位・公式得点</caption>
+                    <caption class="skip">{esc(ev['name'])} {esc(div['label'])} 公式記録</caption>
                     <thead><tr>{thead}</tr></thead>
                     <tbody>
                       {"".join(body_rows)}
@@ -271,8 +272,8 @@ def render_division_details(ev: dict, div: dict, default_open: bool) -> str:
                   </table>
                 </div>
                 <div class="rec-div-footer">
-                  <span>公式種目名：{esc(div.get('officialTitle', div['label']))}</span>
-                  <span>出典：<a href="{esc(div['sourceUrl'])}" target="_blank" rel="noopener noreferrer">公式順位表 ↗</a>{seg_links}</span>
+                  <span>公式区分：{esc(div.get('officialTitle', div['label']))}</span>
+                  <span>出典：<a href="{esc(div['sourceUrl'])}" target="_blank" rel="noopener noreferrer">一次公式記録 ↗</a>{seg_links}</span>
                 </div>
               </details>"""
 
@@ -309,6 +310,7 @@ def render_edition_page(data: dict, url_path: str) -> str:
         )
 
     # Group blocks & event cards
+    default_open_ids = set(data.get("defaultOpenEventIds") or ["owg-2026"])
     group_blocks_html = []
     for g in data["groups"]:
         evs = [e for e in data["events"] if e["group"] == g["id"]]
@@ -321,12 +323,25 @@ def render_edition_page(data: dict, url_path: str) -> str:
             if ev.get("featured"):
                 badges.append('<span class="rec-badge rec-badge--major">主要大会</span>')
             if ev.get("isDomestic"):
-                badges.append('<span class="rec-badge rec-badge--dom">国内選手権</span>')
+                badges.append('<span class="rec-badge rec-badge--dom">国内大会</span>')
             venue_part = f' ／ 会場：{esc(ev["venue"])}' if ev.get("venue") else ""
-            podiums = "".join(render_podium_box(div) for div in ev["divisions"])
-            # Default open the Olympic Winter Games full tables for immediate richness while keeping initial DOM light
-            default_open = ev["id"] == "owg-2026"
-            divs_html = "\n".join(render_division_details(ev, div, default_open) for div in ev["divisions"])
+            podium_divs = [div for div in ev["divisions"] if div.get("showInPodium", True)]
+            podiums = "".join(render_podium_box(div) for div in podium_divs)
+            podium_block = (
+                f'            <div class="rec-podium-grid" aria-label="{esc(ev["shortName"])} 上位結果サマリー">\n              {podiums}\n            </div>\n'
+                if podiums else ""
+            )
+            divs_html = "\n".join(
+                render_division_details(
+                    ev,
+                    div,
+                    (ev["id"] in default_open_ids) and (div.get("showInPodium", True) or len(evs) <= 5 and div["key"] == "overall"),
+                )
+                for div in ev["divisions"]
+            )
+            special_btn = ""
+            if ev.get("specialPageUrl"):
+                special_btn = f'<a class="rec-special-link" href="{esc(ev["specialPageUrl"])}">{esc(ev.get("specialPageLabel", "特別ページを見る →"))}</a>'
             feat_cls = " is-featured" if ev.get("featured") else ""
             cards_html.append(f"""          <article class="rec-event-card{feat_cls}" id="{esc(ev['id'])}" data-event-card data-event-group="{esc(ev['group'])}" data-event-search="{esc(ev_search)}">
             <div class="rec-event-head">
@@ -335,22 +350,44 @@ def render_edition_page(data: dict, url_path: str) -> str:
                 <h3>{esc(ev['name'])}</h3>
                 <p class="rec-event-meta">開催：{esc(ev['dateDisplay'])} ｜ 開催地：{esc(ev['location'])}{venue_part} ｜ 主催：{esc(ev['organizer'])}</p>
               </div>
-              <a class="rec-source-link" href="{esc(ev['sourceUrl'])}" target="_blank" rel="noopener noreferrer">{esc(ev['sourceLabel'])} ↗</a>
+              <div class="rec-event-actions">
+                {special_btn}
+                <a class="rec-source-link" href="{esc(ev['sourceUrl'])}" target="_blank" rel="noopener noreferrer">{esc(ev['sourceLabel'])} ↗</a>
+              </div>
             </div>
-            <div class="rec-podium-grid" aria-label="{esc(ev['shortName'])} 表彰台サマリー">
-              {podiums}
-            </div>
-{divs_html}
+{podium_block}{divs_html}
           </article>""")
         group_blocks_html.append(f"""        <div class="rec-group-block" data-group-block>
           <h2 class="rec-group-heading">{esc(g['label'])}（{len(evs)}大会）</h2>
 {chr(10).join(cards_html)}
         </div>""")
 
+    # Featured links bar (e.g. Hakone special page, University Ekiden DB)
+    featured_section = ""
+    if data.get("featuredLinks"):
+        fl_cards = []
+        for fl in data["featuredLinks"]:
+            fl_cards.append(f"""          <article class="rec-featured-card">
+            <span class="rec-featured-badge">{esc(fl['badge'])}</span>
+            <h2>{esc(fl['title'])}</h2>
+            <p>{esc(fl['description'])}</p>
+            <a class="rec-featured-cta" href="{esc(fl['url'])}">{esc(fl['cta'])}</a>
+          </article>""")
+        featured_section = f"""    <section class="rec-featured-section" aria-label="特別ページ・関連データベース">
+      <div class="wrap rec-featured-grid">
+{chr(10).join(fl_cards)}
+      </div>
+    </section>
+"""
+
     # Book card section if available
     book_section = ""
     if sport.get("book"):
         b = sport["book"]
+        book_desc = b.get(
+            "description",
+            "競技のルール、見どころ、公式記録の読み方を図解で解説しています。公式記録と合わせて読むと、勝負の分かれ目がさらに立体的に見えます。",
+        )
         book_section = f"""    <section class="section" id="related-book">
       <div class="wrap">
         <p class="eyebrow">BOOKS &amp; GUIDE</p>
@@ -362,7 +399,7 @@ def render_edition_page(data: dict, url_path: str) -> str:
           <div>
             <span class="guide-book-badge">{esc(b['series'])} ｜ Kindle版</span>
             <h3>{esc(b['title'])}</h3>
-            <p>採点の仕組み、ジャンプ・スピンの見分け方、公式記録の読み方を図解で解説しています。公式記録と合わせて読むと、得点差の理由がさらに立体的に見えます。</p>
+            <p>{esc(book_desc)}</p>
             <div class="guide-book-actions">
               <a class="button" href="{esc(sport['guideUrl'])}">{esc(sport['name'])}観戦ガイドへ →</a>
               <a class="record-link" href="{esc(b['detailUrl'])}">書籍一覧で詳細を見る →</a>
@@ -400,6 +437,33 @@ def render_edition_page(data: dict, url_path: str) -> str:
         },
         ensure_ascii=False,
         indent=2,
+    )
+
+    source_summary = data.get("sourceSummary", "国際スケート連盟（ISU）・日本スケート連盟（JSF）")
+    verify_label = data.get("verificationLabel", f"SP/RD＋FS/FD＝総合 検算誤差：{stats['arithmeticMismatches']}件")
+    search_ph = data.get(
+        "searchPlaceholder",
+        "選手名（和名・英語）・国名（JPN/USA等）・所属・大会名で検索（例：鍵山、中井、島田、五輪）",
+    )
+    jpn_toggle_html = (
+        """          <label class="rec-toggle-jpn">
+            <input type="checkbox" data-filter-jpn>
+            <span>日本選手（JPN）のみ</span>
+          </label>
+"""
+        if data.get("enableJpnFilter", True) else ""
+    )
+    entries_kpi_label = "チーム・区間賞の公式記録" if sport["id"] == "ekiden" else "全出場選手・組の公式記録"
+    disc_label = "大会" if sport["id"] == "ekiden" else "種目"
+    guide_hint = (
+        "各大会の上位3校は常時表示、全出場チームの成績と全区間賞を下の表で閲覧できます。"
+        if sport["id"] == "ekiden"
+        else "各大会の上位3位は常時表示、全出場選手の順位・SP/RD・FS/FD得点は種目欄を開いて閲覧できます。"
+    )
+    detail_note = (
+        "すべての出場チームについて「往路＋復路＝総合タイム」または「全区間タイム合計＝総合タイム」を一次公式記録と自動検算し、誤差0件を確認しています。過去大会の推移や全区間記録の比較は全国大学駅伝データベースもご活用ください。"
+        if sport["id"] == "ekiden"
+        else "各種目の得点表にある「SP」「FS」「RD」「FD」欄は「セグメント得点（セグメント順位）」を表します。すべての出場選手について「SP/RD得点＋FS/FD得点＝総合得点」を一次公式リザルトと自動検算し、誤差0件を確認しています。採点詳細プロトコル（要素別GOE・ジャッジスコア）は各大会の公式リザルトリンク先でご確認いただけます。"
     )
 
     return f"""<!doctype html>
@@ -450,21 +514,21 @@ def render_edition_page(data: dict, url_path: str) -> str:
           <h1>{esc(title)}</h1>
           <p class="lead">{esc(subtitle)}</p>
           <p class="rec-meta-line">
-            <span>一次出典：国際スケート連盟（ISU）・日本スケート連盟（JSF）</span>
+            <span>一次出典：{esc(source_summary)}</span>
             <span>最終照合日：{esc(data['verifiedAt'])}</span>
-            <span>SP/RD＋FS/FD＝総合 検算誤差：{stats['arithmeticMismatches']}件</span>
+            <span>{esc(verify_label)}</span>
           </p>
         </div>
         <div class="rec-kpi-grid" aria-label="収録件数サマリー">
           <div class="rec-kpi"><span class="rec-kpi-value">{stats['events']}</span><span class="rec-kpi-label">収録公式大会数</span></div>
-          <div class="rec-kpi"><span class="rec-kpi-value">{stats['divisions']}</span><span class="rec-kpi-label">種目区分数</span></div>
-          <div class="rec-kpi"><span class="rec-kpi-value">{stats['entries']:,}</span><span class="rec-kpi-label">全出場選手・組の公式記録</span></div>
-          <div class="rec-kpi"><span class="rec-kpi-value">100%</span><span class="rec-kpi-label">一次公式リザルト照合済み</span></div>
+          <div class="rec-kpi"><span class="rec-kpi-value">{stats['divisions']}</span><span class="rec-kpi-label">記録区分数</span></div>
+          <div class="rec-kpi"><span class="rec-kpi-value">{stats['entries']:,}</span><span class="rec-kpi-label">{entries_kpi_label}</span></div>
+          <div class="rec-kpi"><span class="rec-kpi-value">100%</span><span class="rec-kpi-label">一次公式記録照合済み</span></div>
         </div>
       </div>
     </section>
 
-    <section class="rec-controls-section" aria-label="公式記録の絞り込みと検索">
+{featured_section}    <section class="rec-controls-section" aria-label="公式記録の絞り込みと検索">
       <div class="wrap rec-controls">
         <div class="rec-control-row">
           <span class="rec-control-label">大会区分</span>
@@ -473,32 +537,28 @@ def render_edition_page(data: dict, url_path: str) -> str:
           </div>
         </div>
         <div class="rec-control-row">
-          <span class="rec-control-label">種目</span>
-          <div class="rec-chip-group" role="group" aria-label="種目で絞り込む">
+          <span class="rec-control-label">{disc_label}</span>
+          <div class="rec-chip-group" role="group" aria-label="{disc_label}で絞り込む">
             {"".join(disc_chips)}
           </div>
         </div>
         <div class="rec-search-bar">
-          <label class="skip" for="rec-search-input">選手名・国名・所属・大会名で検索</label>
-          <input id="rec-search-input" class="rec-search-input" type="search" data-records-search placeholder="選手名（和名・英語）・国名（JPN/USA等）・所属・大会名で検索（例：鍵山、中井、島田、五輪）">
-          <label class="rec-toggle-jpn">
-            <input type="checkbox" data-filter-jpn>
-            <span>日本選手（JPN）のみ</span>
-          </label>
-          <button type="button" class="rec-action-btn" data-records-expand>すべて展開</button>
+          <label class="skip" for="rec-search-input">公式記録を検索</label>
+          <input id="rec-search-input" class="rec-search-input" type="search" data-records-search placeholder="{esc(search_ph)}">
+{jpn_toggle_html}          <button type="button" class="rec-action-btn" data-records-expand>すべて展開</button>
           <button type="button" class="rec-action-btn" data-records-collapse>折りたたむ</button>
           <button type="button" class="rec-action-btn" data-records-reset>条件を戻す</button>
         </div>
         <p class="rec-status-line">
-          <span data-records-status aria-live="polite">表示中：{stats['events']}大会・{stats['divisions']}種目区分・{stats['entries']:,}件の公式記録</span>
-          <span>各大会の上位3位は常時表示、全出場選手の順位・SP/RD・FS/FD得点は種目欄を開いて閲覧できます。</span>
+          <span data-records-status aria-live="polite">表示中：{stats['events']}大会・{stats['divisions']}区分・{stats['entries']:,}件の公式記録</span>
+          <span>{guide_hint}</span>
         </p>
       </div>
     </section>
 
     <section class="rec-toc-section" aria-labelledby="rec-toc-heading">
       <div class="wrap">
-        <h2 id="rec-toc-heading">収録21大会 クイック目次</h2>
+        <h2 id="rec-toc-heading">収録{stats['events']}大会 クイック目次</h2>
         <div class="rec-toc-grid">
 {chr(10).join(toc_links)}
         </div>
@@ -513,7 +573,7 @@ def render_edition_page(data: dict, url_path: str) -> str:
         </div>
         <aside class="rec-note-box" aria-label="収録範囲と出典について">
           <p><strong>収録範囲とデータの確認方法</strong>：{esc(data['coverageNote'])}</p>
-          <p>各種目の得点表にある「SP」「FS」「RD」「FD」欄は「セグメント得点（セグメント順位）」を表します。すべての出場選手について「SP/RD得点＋FS/FD得点＝総合得点」を一次公式リザルトと自動検算し、誤差0件を確認しています。採点詳細プロトコル（要素別GOE・ジャッジスコア）は各大会の公式リザルトリンク先でご確認いただけます。</p>
+          <p>{detail_note}</p>
         </aside>
       </div>
     </section>
@@ -620,7 +680,7 @@ def render_hub_page(registry: dict, loaded_editions: dict[str, dict]) -> str:
         <div>
           <p class="eyebrow">OFFICIAL RECORDS ARCHIVE</p>
           <h1>公式記録アーカイブ</h1>
-          <p class="lead">国際競技連盟（ISU等）および国内統括団体（JSF・JAAF等）の一次公式リザルトに基づき、主要大会の全順位・公式得点を種目別・年度別に整理して収録しています。第1弾としてフィギュアスケート2026年全21大会を公開し、今後ほかの競技へ順次拡充します。</p>
+          <p class="lead">国際競技連盟（ISU等）および国内統括団体（JSF・IUAU・関東学連等）の一次公式リザルトに基づき、主要大会の全順位・公式記録を種目別・年度別に整理して収録しています。フィギュアスケート2026年（全21大会）および大学駅伝2026年（男子三大・女子二大 全5大会）を公開しており、今後ほかの競技へ順次拡充します。</p>
           <p class="rec-meta-line">
             <span>最終更新：{esc(registry['updatedAt'])}</span>
             <span>共通データ仕様で全競技へ拡張対応</span>
