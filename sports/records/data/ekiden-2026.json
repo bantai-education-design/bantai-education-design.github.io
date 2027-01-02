@@ -1,0 +1,1994 @@
+{
+  "schemaVersion": "1.0",
+  "sport": {
+    "id": "ekiden",
+    "name": "駅伝",
+    "nameEn": "UNIVERSITY EKIDEN",
+    "accent": "#ffc06b",
+    "guideUrl": "/sports/ekiden/",
+    "book": {
+      "title": "駅伝完全ガイド",
+      "series": "Ban.Tai SPORTS SERIES 03",
+      "detailUrl": "/books/#ekiden-guide",
+      "amazonUrl": "https://www.amazon.co.jp/dp/B0HVXLYC37",
+      "bonusUrl": "/sports/ekiden/bonus/",
+      "cover": "/assets/images/books/ekiden-202612/cover.webp"
+    }
+  },
+  "year": 2026,
+  "title": "大学駅伝 2026年 公式大会記録（男子三大・女子二大）",
+  "subtitle": "2026年に確定した大学男子三大駅伝（第102回箱根・第38回出雲・第58回全日本）と大学女子二大駅伝（第44回全日本大学女子・2026富士山女子）の全出場チーム成績と全区間賞を一次公式記録から収録。",
+  "verifiedAt": "2027-01-02",
+  "sourceSummary": "関東学生陸上競技連盟（箱根駅伝公式）・公益社団法人日本学生陸上競技連合（IUAU公式記録PDF）",
+  "verificationLabel": "往路＋復路／全区間タイム合計＝総合タイム 検算誤差：0件",
+  "searchPlaceholder": "大学名・チーム名・大会名で検索（例：青山学院、早稲田、國學院、名城、大東文化、箱根）",
+  "enableJpnFilter": false,
+  "defaultOpenEventIds": [
+    "hakone-102-2026",
+    "izumo-38-2026",
+    "zennihon-58-2026",
+    "wzennihon-44-2026",
+    "wfujisan-2026"
+  ],
+  "featuredLinks": [
+    {
+      "badge": "箱根駅伝 特別ページ",
+      "title": "第103回箱根駅伝（2027年1月2日・3日）観戦ガイド・区間エントリー・中継所速報",
+      "description": "現在開催中の第103回大会（2027年）は専用ページで全10区間の見どころ・当日変更・速報を掲載しています。",
+      "url": "/sports/ekiden/hakone-2027/",
+      "cta": "箱根駅伝 特別ページへ →"
+    },
+    {
+      "badge": "歴代データベース",
+      "title": "全国大学駅伝データベース（男子三大・女子二大 歴代記録）",
+      "description": "過去20年分の大会推移・大学別成績・全区間タイムを横断比較できる専用データベースです。",
+      "url": "/tools/university-database/ekiden/",
+      "cta": "大学駅伝DBを開く →"
+    }
+  ],
+  "coverageNote": "2026年（令和8年）1月〜12月に開催・確定した大学男子三大駅伝（第102回箱根駅伝・第38回出雲駅伝・第58回全日本大学駅伝）および大学女子二大駅伝（第44回全日本大学女子駅伝・2026全日本大学女子選抜駅伝＝富士山女子駅伝）の全出場チームの総合成績と全区間賞を一次公式記録から収録しています。2027年1月2日・3日開催の第103回箱根駅伝は専用の箱根駅伝特別ページ（/sports/ekiden/hakone-2027/）で案内しています。個人走者の全区間検索はデータ方針（DATA_POLICY 10-1）に基づき、大学・大会単位の閲覧と区間賞の掲載としています。",
+  "stats": {
+    "events": 5,
+    "divisions": 10,
+    "entries": 158,
+    "arithmeticMismatches": 0
+  },
+  "groups": [
+    {
+      "id": "men-big3",
+      "label": "大学男子 三大駅伝"
+    },
+    {
+      "id": "women-big2",
+      "label": "大学女子 二大駅伝"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "all",
+      "label": "全5大会"
+    },
+    {
+      "id": "men-hakone",
+      "label": "箱根駅伝"
+    },
+    {
+      "id": "men-izumo",
+      "label": "出雲駅伝"
+    },
+    {
+      "id": "men-zennihon",
+      "label": "全日本大学駅伝"
+    },
+    {
+      "id": "women-zennihon",
+      "label": "全日本大学女子"
+    },
+    {
+      "id": "women-fujisan",
+      "label": "富士山女子駅伝"
+    }
+  ],
+  "events": [
+    {
+      "id": "hakone-102-2026",
+      "group": "men-big3",
+      "groupLabel": "大学男子 三大駅伝",
+      "name": "第102回東京箱根間往復大学駅伝競走（箱根駅伝）",
+      "shortName": "第102回箱根駅伝",
+      "officialName": "第102回東京箱根間往復大学駅伝競走",
+      "startDate": "2026-01-02",
+      "endDate": "2026-01-03",
+      "dateDisplay": "2026年1月2日・3日",
+      "location": "東京・大手町〜神奈川・箱根芦ノ湖（往復10区間 217.1km）",
+      "venue": "",
+      "organizer": "関東学生陸上競技連盟",
+      "sourceUrl": "https://www.hakone-ekiden.jp/record/record02.php?tn=106",
+      "sourceLabel": "箱根駅伝公式サイト（第102回記録）",
+      "specialPageUrl": "/sports/ekiden/hakone-2027/",
+      "specialPageLabel": "第103回箱根駅伝（2027）特別ページを見る →",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "overall",
+          "label": "総合成績・往路／復路（全21チーム）",
+          "discipline": "men-hakone",
+          "showInPodium": true,
+          "officialTitle": "第102回箱根駅伝 総合成績",
+          "sourceUrl": "https://www.hakone-ekiden.jp/record/record02.php?tn=106",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "大学・チーム",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "総合タイム",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "outbound",
+              "label": "往路 (順位)",
+              "align": "right"
+            },
+            {
+              "key": "inbound",
+              "label": "復路 (順位)",
+              "align": "right"
+            },
+            {
+              "key": "diff",
+              "label": "トップ差",
+              "align": "right"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "青山学院大学",
+              "total": "10:37:34",
+              "outbound": "5:18:08 (1)",
+              "inbound": "5:19:26 (1)",
+              "diff": "—",
+              "note": "大会新（総合・復路）・シード権獲得・区間賞3"
+            },
+            {
+              "rank": "2",
+              "name": "國學院大學",
+              "total": "10:40:07",
+              "outbound": "5:20:02 (4)",
+              "inbound": "5:20:05 (2)",
+              "diff": "+2:33",
+              "note": "シード権獲得・区間賞2"
+            },
+            {
+              "rank": "3",
+              "name": "順天堂大学",
+              "total": "10:43:55",
+              "outbound": "5:21:49 (6)",
+              "inbound": "5:22:06 (4)",
+              "diff": "+6:21",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "4",
+              "name": "早稲田大学",
+              "total": "10:44:29",
+              "outbound": "5:18:26 (2)",
+              "inbound": "5:26:03 (8)",
+              "diff": "+6:55",
+              "note": "シード権獲得・区間賞1"
+            },
+            {
+              "rank": "5",
+              "name": "中央大学",
+              "total": "10:44:31",
+              "outbound": "5:19:44 (3)",
+              "inbound": "5:24:47 (6)",
+              "diff": "+6:57",
+              "note": "シード権獲得・区間賞1"
+            },
+            {
+              "rank": "6",
+              "name": "駒澤大学",
+              "total": "10:44:50",
+              "outbound": "5:23:00 (7)",
+              "inbound": "5:21:50 (3)",
+              "diff": "+7:16",
+              "note": "シード権獲得・区間賞1"
+            },
+            {
+              "rank": "7",
+              "name": "城西大学",
+              "total": "10:46:17",
+              "outbound": "5:20:20 (5)",
+              "inbound": "5:25:57 (7)",
+              "diff": "+8:43",
+              "note": "シード権獲得・区間賞1"
+            },
+            {
+              "rank": "8",
+              "name": "創価大学",
+              "total": "10:51:40",
+              "outbound": "5:24:02 (8)",
+              "inbound": "5:27:38 (13)",
+              "diff": "+14:06",
+              "note": "シード権獲得・区間賞1"
+            },
+            {
+              "rank": "9",
+              "name": "帝京大学",
+              "total": "10:53:15",
+              "outbound": "5:30:25 (17)",
+              "inbound": "5:22:50 (5)",
+              "diff": "+15:41",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "10",
+              "name": "日本大学",
+              "total": "10:53:56",
+              "outbound": "5:25:00 (9)",
+              "inbound": "5:28:56 (16)",
+              "diff": "+16:22",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "11",
+              "name": "中央学院大学",
+              "total": "10:54:51",
+              "outbound": "5:26:22 (11)",
+              "inbound": "5:28:29 (14)",
+              "diff": "+17:17",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "name": "東海大学",
+              "total": "10:55:01",
+              "outbound": "5:26:10 (10)",
+              "inbound": "5:28:51 (15)",
+              "diff": "+17:27",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "name": "神奈川大学",
+              "total": "10:55:09",
+              "outbound": "5:28:25 (14)",
+              "inbound": "5:26:44 (10)",
+              "diff": "+17:35",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "name": "東洋大学",
+              "total": "10:56:27",
+              "outbound": "5:28:55 (15)",
+              "inbound": "5:27:32 (12)",
+              "diff": "+18:53",
+              "note": "—"
+            },
+            {
+              "rank": "15",
+              "name": "日本体育大学",
+              "total": "10:56:42",
+              "outbound": "5:30:04 (16)",
+              "inbound": "5:26:38 (9)",
+              "diff": "+19:08",
+              "note": "—"
+            },
+            {
+              "rank": "16",
+              "name": "東京国際大学",
+              "total": "10:58:16",
+              "outbound": "5:30:45 (19)",
+              "inbound": "5:27:31 (11)",
+              "diff": "+20:42",
+              "note": "—"
+            },
+            {
+              "rank": "17",
+              "name": "山梨学院大学",
+              "total": "10:58:20",
+              "outbound": "5:27:28 (12)",
+              "inbound": "5:30:52 (17)",
+              "diff": "+20:46",
+              "note": "—"
+            },
+            {
+              "rank": "18",
+              "name": "東京農業大学",
+              "total": "11:01:12",
+              "outbound": "5:28:02 (13)",
+              "inbound": "5:33:10 (19)",
+              "diff": "+23:38",
+              "note": "—"
+            },
+            {
+              "rank": "19",
+              "name": "大東文化大学",
+              "total": "11:04:57",
+              "outbound": "5:30:43 (18)",
+              "inbound": "5:34:14 (20)",
+              "diff": "+27:23",
+              "note": "—"
+            },
+            {
+              "rank": "20",
+              "name": "立教大学",
+              "total": "11:05:58",
+              "outbound": "5:33:05 (20)",
+              "inbound": "5:32:53 (18)",
+              "diff": "+28:24",
+              "note": "—"
+            },
+            {
+              "rank": "OP",
+              "name": "関東学生連合",
+              "total": "10:57:35",
+              "outbound": "5:32:02 (参考)",
+              "inbound": "5:25:33 (参考)",
+              "diff": "+20:01",
+              "note": "オープン参加（参考記録）"
+            }
+          ],
+          "checks": {
+            "totalRows": 21,
+            "sumVerified": 21,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "leg-winners",
+          "label": "全10区間 区間賞",
+          "discipline": "men-hakone",
+          "showInPodium": false,
+          "officialTitle": "第102回箱根駅伝 区間賞",
+          "sourceUrl": "https://www.hakone-ekiden.jp/record/record02.php?tn=106",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "区間",
+              "align": "center"
+            },
+            {
+              "key": "distance",
+              "label": "距離",
+              "align": "right"
+            },
+            {
+              "key": "name",
+              "label": "大学・チーム",
+              "align": "left"
+            },
+            {
+              "key": "runner",
+              "label": "区間賞走者",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "区間タイム",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1区",
+              "distance": "21.3km",
+              "name": "國學院大學",
+              "runner": "青木 瑠郁",
+              "total": "1:00:28",
+              "note": "—"
+            },
+            {
+              "rank": "2区",
+              "distance": "23.1km",
+              "name": "城西大学",
+              "runner": "キムタイ",
+              "total": "1:05:09",
+              "note": "—"
+            },
+            {
+              "rank": "3区",
+              "distance": "21.4km",
+              "name": "中央大学",
+              "runner": "本間 颯",
+              "total": "1:00:08",
+              "note": "—"
+            },
+            {
+              "rank": "4区",
+              "distance": "20.9km",
+              "name": "早稲田大学",
+              "runner": "鈴木 琉胤",
+              "total": "1:00:01",
+              "note": "—"
+            },
+            {
+              "rank": "5区",
+              "distance": "20.8km",
+              "name": "青山学院大学",
+              "runner": "黒田 朝日",
+              "total": "1:07:16",
+              "note": "—"
+            },
+            {
+              "rank": "6区",
+              "distance": "20.8km",
+              "name": "創価大学",
+              "runner": "小池 莉希",
+              "total": "56:48",
+              "note": "—"
+            },
+            {
+              "rank": "7区",
+              "distance": "21.3km",
+              "name": "國學院大學",
+              "runner": "高山 豪起",
+              "total": "1:00:54",
+              "note": "—"
+            },
+            {
+              "rank": "8区",
+              "distance": "21.4km",
+              "name": "青山学院大学",
+              "runner": "塩出 翔太",
+              "total": "1:03:45",
+              "note": "—"
+            },
+            {
+              "rank": "9区",
+              "distance": "23.1km",
+              "name": "青山学院大学",
+              "runner": "佐藤 有一",
+              "total": "1:07:38",
+              "note": "—"
+            },
+            {
+              "rank": "10区",
+              "distance": "23.0km",
+              "name": "駒澤大学",
+              "runner": "佐藤 圭汰",
+              "total": "1:07:31",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 10,
+            "sumVerified": 10,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "izumo-38-2026",
+      "group": "men-big3",
+      "groupLabel": "大学男子 三大駅伝",
+      "name": "第38回出雲全日本大学選抜駅伝競走（出雲駅伝）",
+      "shortName": "第38回出雲駅伝",
+      "officialName": "第38回出雲全日本大学選抜駅伝競走（出雲駅伝）",
+      "startDate": "2026-10-12",
+      "endDate": "2026-10-12",
+      "dateDisplay": "2026年10月12日",
+      "location": "島根県出雲市（6区間 45.1km）",
+      "venue": "",
+      "organizer": "日本学生陸上競技連合・出雲市",
+      "sourceUrl": "https://www.iuau.jp/ev2026/msenbatu/38izumo_result.pdf",
+      "sourceLabel": "日本学生陸上競技連合 公式競技結果PDF",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "overall",
+          "label": "総合成績（全22チーム）",
+          "discipline": "men-izumo",
+          "showInPodium": true,
+          "officialTitle": "第38回出雲駅伝 総合成績",
+          "sourceUrl": "https://www.iuau.jp/ev2026/msenbatu/38izumo_result.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "大学・チーム",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "総合タイム",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "diff",
+              "label": "トップ差",
+              "align": "right"
+            },
+            {
+              "key": "awards",
+              "label": "区間賞",
+              "align": "center"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "早稲田大学",
+              "total": "2:05:56",
+              "diff": "—",
+              "awards": "4区間",
+              "note": "大会新・区間新3"
+            },
+            {
+              "rank": "2",
+              "name": "國學院大學",
+              "total": "2:06:54",
+              "diff": "+0:58",
+              "awards": "—",
+              "note": "区間新2"
+            },
+            {
+              "rank": "3",
+              "name": "アイビーリーグ選抜",
+              "total": "2:07:24",
+              "diff": "+1:28",
+              "awards": "—",
+              "note": "区間新1"
+            },
+            {
+              "rank": "4",
+              "name": "順天堂大学",
+              "total": "2:07:33",
+              "diff": "+1:37",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "中央大学",
+              "total": "2:07:36",
+              "diff": "+1:40",
+              "awards": "—",
+              "note": "区間新1"
+            },
+            {
+              "rank": "6",
+              "name": "帝京大学",
+              "total": "2:07:41",
+              "diff": "+1:45",
+              "awards": "—",
+              "note": "区間新1"
+            },
+            {
+              "rank": "7",
+              "name": "駒澤大学",
+              "total": "2:07:45",
+              "diff": "+1:49",
+              "awards": "1区間",
+              "note": "—"
+            },
+            {
+              "rank": "8",
+              "name": "日本大学",
+              "total": "2:08:15",
+              "diff": "+2:19",
+              "awards": "1区間",
+              "note": "区間新2"
+            },
+            {
+              "rank": "9",
+              "name": "創価大学",
+              "total": "2:08:31",
+              "diff": "+2:35",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "name": "城西大学",
+              "total": "2:09:22",
+              "diff": "+3:26",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "name": "青山学院大学",
+              "total": "2:09:53",
+              "diff": "+3:57",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "name": "関西大学",
+              "total": "2:15:55",
+              "diff": "+9:59",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "name": "札幌学院大学",
+              "total": "2:16:34",
+              "diff": "+10:38",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "name": "東北学連選抜",
+              "total": "2:16:37",
+              "diff": "+10:41",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "15",
+              "name": "皇學館大学",
+              "total": "2:16:38",
+              "diff": "+10:42",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "16",
+              "name": "信州大学",
+              "total": "2:17:09",
+              "diff": "+11:13",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "17",
+              "name": "京都産業大学",
+              "total": "2:17:32",
+              "diff": "+11:36",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "18",
+              "name": "広島経済大学",
+              "total": "2:18:46",
+              "diff": "+12:50",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "19",
+              "name": "第一工科大学",
+              "total": "2:19:13",
+              "diff": "+13:17",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "20",
+              "name": "金沢学院大学",
+              "total": "2:20:38",
+              "diff": "+14:42",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "21",
+              "name": "北海道大学",
+              "total": "2:28:21",
+              "diff": "+22:25",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "OP",
+              "name": "中国四国学連選抜",
+              "total": "2:19:11",
+              "diff": "+13:15",
+              "awards": "—",
+              "note": "オープン参加"
+            }
+          ],
+          "checks": {
+            "totalRows": 22,
+            "sumVerified": 22,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "leg-winners",
+          "label": "全6区間 区間賞",
+          "discipline": "men-izumo",
+          "showInPodium": false,
+          "officialTitle": "第38回出雲駅伝 区間賞",
+          "sourceUrl": "https://www.iuau.jp/ev2026/msenbatu/38izumo_result.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "区間",
+              "align": "center"
+            },
+            {
+              "key": "distance",
+              "label": "距離",
+              "align": "right"
+            },
+            {
+              "key": "name",
+              "label": "大学・チーム",
+              "align": "left"
+            },
+            {
+              "key": "runner",
+              "label": "区間賞走者",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "区間タイム",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1区",
+              "distance": "8.0km",
+              "name": "駒澤大学",
+              "runner": "鈴木 大翔",
+              "total": "22:42",
+              "note": "—"
+            },
+            {
+              "rank": "2区",
+              "distance": "5.8km",
+              "name": "早稲田大学",
+              "runner": "本田 桜二郎",
+              "total": "15:42",
+              "note": "—"
+            },
+            {
+              "rank": "3区",
+              "distance": "8.5km",
+              "name": "日本大学",
+              "runner": "シャドラック キップケメイ",
+              "total": "22:56",
+              "note": "区間新"
+            },
+            {
+              "rank": "4区",
+              "distance": "6.2km",
+              "name": "早稲田大学",
+              "runner": "新妻 遼己",
+              "total": "17:10",
+              "note": "区間新"
+            },
+            {
+              "rank": "5区",
+              "distance": "6.4km",
+              "name": "早稲田大学",
+              "runner": "山口 竣平",
+              "total": "17:35",
+              "note": "区間新"
+            },
+            {
+              "rank": "6区",
+              "distance": "10.2km",
+              "name": "早稲田大学",
+              "runner": "工藤 慎作",
+              "total": "29:00",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 6,
+            "sumVerified": 6,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "zennihon-58-2026",
+      "group": "men-big3",
+      "groupLabel": "大学男子 三大駅伝",
+      "name": "秩父宮賜杯 第58回全日本大学駅伝対校選手権大会",
+      "shortName": "第58回全日本大学駅伝",
+      "officialName": "秩父宮賜杯 第58回全日本大学駅伝対校選手権大会",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-01",
+      "dateDisplay": "2026年11月1日",
+      "location": "愛知県名古屋市・熱田神宮〜三重県伊勢市・伊勢神宮（8区間 106.8km）",
+      "venue": "",
+      "organizer": "日本学生陸上競技連合・朝日新聞社・テレビ朝日・メ〜テレ",
+      "sourceUrl": "https://www.iuau.jp/ev2026/58meki/58meki_result.pdf",
+      "sourceLabel": "日本学生陸上競技連合 公式競技結果PDF",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "overall",
+          "label": "総合成績（全27チーム）",
+          "discipline": "men-zennihon",
+          "showInPodium": true,
+          "officialTitle": "第58回全日本大学駅伝 総合成績",
+          "sourceUrl": "https://www.iuau.jp/ev2026/58meki/58meki_result.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "大学・チーム",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "総合タイム",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "diff",
+              "label": "トップ差",
+              "align": "right"
+            },
+            {
+              "key": "awards",
+              "label": "区間賞",
+              "align": "center"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "早稲田大学",
+              "total": "5:03:31",
+              "diff": "—",
+              "awards": "4区間",
+              "note": "大会新・シード権獲得・区間新3"
+            },
+            {
+              "rank": "2",
+              "name": "國學院大學",
+              "total": "5:07:05",
+              "diff": "+3:34",
+              "awards": "2区間",
+              "note": "シード権獲得・区間新1"
+            },
+            {
+              "rank": "3",
+              "name": "創価大学",
+              "total": "5:09:28",
+              "diff": "+5:57",
+              "awards": "—",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "4",
+              "name": "青山学院大学",
+              "total": "5:10:16",
+              "diff": "+6:45",
+              "awards": "1区間",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "5",
+              "name": "中央大学",
+              "total": "5:11:29",
+              "diff": "+7:58",
+              "awards": "—",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "6",
+              "name": "駒澤大学",
+              "total": "5:11:29",
+              "diff": "+7:58",
+              "awards": "—",
+              "note": "シード権獲得・区間新1"
+            },
+            {
+              "rank": "7",
+              "name": "大東文化大学",
+              "total": "5:11:32",
+              "diff": "+8:01",
+              "awards": "—",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "8",
+              "name": "帝京大学",
+              "total": "5:12:02",
+              "diff": "+8:31",
+              "awards": "1区間",
+              "note": "シード権獲得・区間新1"
+            },
+            {
+              "rank": "9",
+              "name": "順天堂大学",
+              "total": "5:12:20",
+              "diff": "+8:49",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "name": "日本大学",
+              "total": "5:14:03",
+              "diff": "+10:32",
+              "awards": "1区間",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "name": "東海大学",
+              "total": "5:15:34",
+              "diff": "+12:03",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "name": "神奈川大学",
+              "total": "5:15:49",
+              "diff": "+12:18",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "name": "中央学院大学",
+              "total": "5:16:25",
+              "diff": "+12:54",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "name": "山梨学院大学",
+              "total": "5:16:40",
+              "diff": "+13:09",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "15",
+              "name": "東洋大学",
+              "total": "5:19:51",
+              "diff": "+16:20",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "16",
+              "name": "関西学院大学",
+              "total": "5:26:42",
+              "diff": "+23:11",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "17",
+              "name": "大阪経済大学",
+              "total": "5:28:11",
+              "diff": "+24:40",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "18",
+              "name": "立命館大学",
+              "total": "5:28:44",
+              "diff": "+25:13",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "19",
+              "name": "札幌学院大学",
+              "total": "5:28:46",
+              "diff": "+25:15",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "20",
+              "name": "京都産業大学",
+              "total": "5:29:50",
+              "diff": "+26:19",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "21",
+              "name": "愛知工業大学",
+              "total": "5:31:52",
+              "diff": "+28:21",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "22",
+              "name": "広島経済大学",
+              "total": "5:32:11",
+              "diff": "+28:40",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "23",
+              "name": "信州大学",
+              "total": "5:35:21",
+              "diff": "+31:50",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "24",
+              "name": "志學館大学",
+              "total": "5:37:12",
+              "diff": "+33:41",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "25",
+              "name": "東北大学",
+              "total": "5:43:01",
+              "diff": "+39:30",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "OP",
+              "name": "日本学連選抜",
+              "total": "5:23:41",
+              "diff": "+20:10",
+              "awards": "—",
+              "note": "オープン参加"
+            },
+            {
+              "rank": "OP",
+              "name": "東海学連選抜",
+              "total": "5:27:56",
+              "diff": "+24:25",
+              "awards": "—",
+              "note": "オープン参加"
+            }
+          ],
+          "checks": {
+            "totalRows": 27,
+            "sumVerified": 27,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "leg-winners",
+          "label": "全8区間 区間賞",
+          "discipline": "men-zennihon",
+          "showInPodium": false,
+          "officialTitle": "第58回全日本大学駅伝 区間賞",
+          "sourceUrl": "https://www.iuau.jp/ev2026/58meki/58meki_result.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "区間",
+              "align": "center"
+            },
+            {
+              "key": "distance",
+              "label": "距離",
+              "align": "right"
+            },
+            {
+              "key": "name",
+              "label": "大学・チーム",
+              "align": "left"
+            },
+            {
+              "key": "runner",
+              "label": "区間賞走者",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "区間タイム",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1区",
+              "distance": "9.5km",
+              "name": "青山学院大学",
+              "runner": "榅山 一颯",
+              "total": "27:45",
+              "note": "—"
+            },
+            {
+              "rank": "2区",
+              "distance": "11.1km",
+              "name": "早稲田大学",
+              "runner": "増子 陽太",
+              "total": "30:51",
+              "note": "同タイム区間賞・区間新"
+            },
+            {
+              "rank": "2区",
+              "distance": "11.1km",
+              "name": "帝京大学",
+              "runner": "楠岡 由浩",
+              "total": "30:51",
+              "note": "同タイム区間賞・区間新"
+            },
+            {
+              "rank": "3区",
+              "distance": "11.9km",
+              "name": "早稲田大学",
+              "runner": "新妻 遼己",
+              "total": "32:45",
+              "note": "区間新"
+            },
+            {
+              "rank": "4区",
+              "distance": "11.8km",
+              "name": "國學院大學",
+              "runner": "飯國 新太",
+              "total": "33:15",
+              "note": "—"
+            },
+            {
+              "rank": "5区",
+              "distance": "12.4km",
+              "name": "早稲田大学",
+              "runner": "鈴木 琉胤",
+              "total": "34:31",
+              "note": "区間新"
+            },
+            {
+              "rank": "6区",
+              "distance": "12.8km",
+              "name": "國學院大學",
+              "runner": "吉田 蔵之介",
+              "total": "36:41",
+              "note": "区間新"
+            },
+            {
+              "rank": "7区",
+              "distance": "17.6km",
+              "name": "日本大学",
+              "runner": "シャドラック キップケメイ",
+              "total": "49:45",
+              "note": "—"
+            },
+            {
+              "rank": "8区",
+              "distance": "19.7km",
+              "name": "早稲田大学",
+              "runner": "工藤 慎作",
+              "total": "56:20",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 9,
+            "sumVerified": 9,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "wzennihon-44-2026",
+      "group": "women-big2",
+      "groupLabel": "大学女子 二大駅伝",
+      "name": "第44回全日本大学女子駅伝対校選手権大会（杜の都駅伝）",
+      "shortName": "第44回全日本大学女子駅伝",
+      "officialName": "第44回全日本大学女子駅伝対校選手権大会（杜の都駅伝）",
+      "startDate": "2026-10-25",
+      "endDate": "2026-10-25",
+      "dateDisplay": "2026年10月25日",
+      "location": "宮城県仙台市・弘進ゴムアスリートパーク仙台発着（6区間 38.0km）",
+      "venue": "",
+      "organizer": "公益社団法人日本学生陸上競技連合・読売新聞社",
+      "sourceUrl": "https://www.iuau.jp/ev2026/44weki/44weki_result.pdf",
+      "sourceLabel": "日本学生陸上競技連合 公式記録集PDF",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "overall",
+          "label": "総合成績（全27チーム）",
+          "discipline": "women-zennihon",
+          "showInPodium": true,
+          "officialTitle": "第44回全日本大学女子駅伝 総合成績",
+          "sourceUrl": "https://www.iuau.jp/ev2026/44weki/44weki_result.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "大学・チーム",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "総合タイム",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "diff",
+              "label": "トップ差",
+              "align": "right"
+            },
+            {
+              "key": "awards",
+              "label": "区間賞",
+              "align": "center"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "名城大学",
+              "total": "2:02:21",
+              "diff": "—",
+              "awards": "3区間",
+              "note": "大会新・シード権獲得・区間新1"
+            },
+            {
+              "rank": "2",
+              "name": "大東文化大学",
+              "total": "2:03:31",
+              "diff": "+1:10",
+              "awards": "—",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "3",
+              "name": "城西大学",
+              "total": "2:05:02",
+              "diff": "+2:41",
+              "awards": "2区間",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "4",
+              "name": "東北福祉大学",
+              "total": "2:05:27",
+              "diff": "+3:06",
+              "awards": "—",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "5",
+              "name": "順天堂大学",
+              "total": "2:05:51",
+              "diff": "+3:30",
+              "awards": "—",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "6",
+              "name": "筑波大学",
+              "total": "2:06:20",
+              "diff": "+3:59",
+              "awards": "—",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "7",
+              "name": "日本体育大学",
+              "total": "2:06:25",
+              "diff": "+4:04",
+              "awards": "—",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "8",
+              "name": "大阪学院大学",
+              "total": "2:06:45",
+              "diff": "+4:24",
+              "awards": "—",
+              "note": "シード権獲得"
+            },
+            {
+              "rank": "9",
+              "name": "立命館大学",
+              "total": "2:07:15",
+              "diff": "+4:54",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "name": "東洋大学",
+              "total": "2:07:18",
+              "diff": "+4:57",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "name": "帝京科学大学",
+              "total": "2:07:41",
+              "diff": "+5:20",
+              "awards": "1区間",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "name": "玉川大学",
+              "total": "2:07:41",
+              "diff": "+5:20",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "name": "大阪芸術大学",
+              "total": "2:09:18",
+              "diff": "+6:57",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "name": "白鷗大学",
+              "total": "2:09:54",
+              "diff": "+7:33",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "15",
+              "name": "関西大学",
+              "total": "2:10:10",
+              "diff": "+7:49",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "16",
+              "name": "東京農業大学",
+              "total": "2:11:28",
+              "diff": "+9:07",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "17",
+              "name": "京都産業大学",
+              "total": "2:12:15",
+              "diff": "+9:54",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "18",
+              "name": "福岡大学",
+              "total": "2:12:23",
+              "diff": "+10:02",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "19",
+              "name": "佛教大学",
+              "total": "2:13:11",
+              "diff": "+10:50",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "20",
+              "name": "拓殖大学",
+              "total": "2:13:22",
+              "diff": "+11:01",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "21",
+              "name": "日本福祉大学",
+              "total": "2:14:02",
+              "diff": "+11:41",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "22",
+              "name": "新潟医療福祉大学",
+              "total": "2:15:45",
+              "diff": "+13:24",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "23",
+              "name": "東北大学",
+              "total": "2:19:48",
+              "diff": "+17:27",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "24",
+              "name": "環太平洋大学",
+              "total": "2:21:35",
+              "diff": "+19:14",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "24",
+              "name": "九州大学",
+              "total": "2:21:35",
+              "diff": "+19:14",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "26",
+              "name": "北海道大学",
+              "total": "2:21:58",
+              "diff": "+19:37",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "OP",
+              "name": "東北学連選抜",
+              "total": "2:19:29",
+              "diff": "+17:08",
+              "awards": "—",
+              "note": "オープン参加"
+            }
+          ],
+          "checks": {
+            "totalRows": 27,
+            "sumVerified": 27,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "leg-winners",
+          "label": "全6区間 区間賞",
+          "discipline": "women-zennihon",
+          "showInPodium": false,
+          "officialTitle": "第44回全日本大学女子駅伝 区間賞",
+          "sourceUrl": "https://www.iuau.jp/ev2026/44weki/44weki_result.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "区間",
+              "align": "center"
+            },
+            {
+              "key": "distance",
+              "label": "距離",
+              "align": "right"
+            },
+            {
+              "key": "name",
+              "label": "大学・チーム",
+              "align": "left"
+            },
+            {
+              "key": "runner",
+              "label": "区間賞走者",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "区間タイム",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1区",
+              "distance": "6.6km",
+              "name": "帝京科学大学",
+              "runner": "今西 紗世",
+              "total": "20:57",
+              "note": "—"
+            },
+            {
+              "rank": "2区",
+              "distance": "4.0km",
+              "name": "名城大学",
+              "runner": "近藤 希美",
+              "total": "12:36",
+              "note": "区間新"
+            },
+            {
+              "rank": "3区",
+              "distance": "5.8km",
+              "name": "城西大学",
+              "runner": "本澤 美桜",
+              "total": "18:54",
+              "note": "—"
+            },
+            {
+              "rank": "4区",
+              "distance": "4.8km",
+              "name": "城西大学",
+              "runner": "石川 苺",
+              "total": "15:41",
+              "note": "—"
+            },
+            {
+              "rank": "5区",
+              "distance": "9.2km",
+              "name": "名城大学",
+              "runner": "木村 真桜",
+              "total": "28:50",
+              "note": "—"
+            },
+            {
+              "rank": "6区",
+              "distance": "7.6km",
+              "name": "名城大学",
+              "runner": "橋本 和叶",
+              "total": "24:45",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 6,
+            "sumVerified": 6,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "wfujisan-2026",
+      "group": "women-big2",
+      "groupLabel": "大学女子 二大駅伝",
+      "name": "2026全日本大学女子選抜駅伝競走（富士山女子駅伝）",
+      "shortName": "富士山女子駅伝 2026",
+      "officialName": "2026全日本大学女子選抜駅伝競走",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "dateDisplay": "2026年12月30日",
+      "location": "静岡県富士宮市・富士市（7区間 43.4km）",
+      "venue": "富士山本宮浅間大社前〜富士総合運動公園陸上競技場",
+      "organizer": "公益社団法人日本学生陸上競技連合",
+      "sourceUrl": "https://www.iuau.jp/ev2026/wsenbatu/results.pdf",
+      "sourceLabel": "日本学生陸上競技連合 公式競技結果PDF",
+      "isDomestic": true,
+      "featured": true,
+      "divisions": [
+        {
+          "key": "overall",
+          "label": "総合成績（全23チーム）",
+          "discipline": "women-fujisan",
+          "showInPodium": true,
+          "officialTitle": "2026全日本大学女子選抜駅伝競走 総合成績",
+          "sourceUrl": "https://www.iuau.jp/ev2026/wsenbatu/results.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "大学・チーム",
+              "align": "left"
+            },
+            {
+              "key": "region",
+              "label": "地区",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "総合タイム",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "diff",
+              "label": "トップ差",
+              "align": "right"
+            },
+            {
+              "key": "awards",
+              "label": "区間賞",
+              "align": "center"
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "名城大学",
+              "region": "東海",
+              "total": "2:21:55",
+              "diff": "—",
+              "awards": "4区間",
+              "note": "女子二大駅伝2冠・2区区間新・1区区間新"
+            },
+            {
+              "rank": "2",
+              "name": "大東文化大学",
+              "region": "関東",
+              "total": "2:22:45",
+              "diff": "+0:50",
+              "awards": "1区間",
+              "note": "—"
+            },
+            {
+              "rank": "3",
+              "name": "東北福祉大学",
+              "region": "東北",
+              "total": "2:23:09",
+              "diff": "+1:14",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "4",
+              "name": "大阪学院大学",
+              "region": "関西",
+              "total": "2:23:37",
+              "diff": "+1:42",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "5",
+              "name": "城西大学",
+              "region": "関東",
+              "total": "2:23:47",
+              "diff": "+1:52",
+              "awards": "1区間",
+              "note": "—"
+            },
+            {
+              "rank": "6",
+              "name": "日本体育大学",
+              "region": "関東",
+              "total": "2:25:49",
+              "diff": "+3:54",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "7",
+              "name": "帝京科学大学",
+              "region": "関東",
+              "total": "2:25:57",
+              "diff": "+4:02",
+              "awards": "—",
+              "note": "2区区間新"
+            },
+            {
+              "rank": "8",
+              "name": "順天堂大学",
+              "region": "関東",
+              "total": "2:26:09",
+              "diff": "+4:14",
+              "awards": "1区間",
+              "note": "1区区間新"
+            },
+            {
+              "rank": "9",
+              "name": "東洋大学",
+              "region": "関東",
+              "total": "2:26:48",
+              "diff": "+4:53",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "10",
+              "name": "立命館大学",
+              "region": "関西",
+              "total": "2:27:22",
+              "diff": "+5:27",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "11",
+              "name": "筑波大学",
+              "region": "関東",
+              "total": "2:27:43",
+              "diff": "+5:48",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "12",
+              "name": "玉川大学",
+              "region": "関東",
+              "total": "2:27:57",
+              "diff": "+6:02",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "13",
+              "name": "大阪芸術大学",
+              "region": "関西",
+              "total": "2:29:21",
+              "diff": "+7:26",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "14",
+              "name": "関西大学",
+              "region": "関西",
+              "total": "2:29:30",
+              "diff": "+7:35",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "15",
+              "name": "白鷗大学",
+              "region": "関東",
+              "total": "2:29:54",
+              "diff": "+7:59",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "16",
+              "name": "兵庫大学",
+              "region": "関西",
+              "total": "2:30:32",
+              "diff": "+8:37",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "17",
+              "name": "亜細亜大学",
+              "region": "関東",
+              "total": "2:30:40",
+              "diff": "+8:45",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "18",
+              "name": "東京農業大学",
+              "region": "関東",
+              "total": "2:31:35",
+              "diff": "+9:40",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "19",
+              "name": "福岡大学",
+              "region": "九州",
+              "total": "2:32:08",
+              "diff": "+10:13",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "20",
+              "name": "日本福祉大学",
+              "region": "東海",
+              "total": "2:32:44",
+              "diff": "+10:49",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "21",
+              "name": "京都産業大学",
+              "region": "関西",
+              "total": "2:32:58",
+              "diff": "+11:03",
+              "awards": "—",
+              "note": "—"
+            },
+            {
+              "rank": "22",
+              "name": "静岡県学生選抜",
+              "region": "選抜",
+              "total": "2:33:43",
+              "diff": "+11:48",
+              "awards": "—",
+              "note": "選抜チーム"
+            },
+            {
+              "rank": "23",
+              "name": "拓殖大学",
+              "region": "関東",
+              "total": "2:34:47",
+              "diff": "+12:52",
+              "awards": "—",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 23,
+            "sumVerified": 23,
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "leg-winners",
+          "label": "全7区間 区間賞",
+          "discipline": "women-fujisan",
+          "showInPodium": false,
+          "officialTitle": "2026全日本大学女子選抜駅伝競走 区間賞",
+          "sourceUrl": "https://www.iuau.jp/ev2026/wsenbatu/results.pdf",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "区間",
+              "align": "center"
+            },
+            {
+              "key": "distance",
+              "label": "距離",
+              "align": "right"
+            },
+            {
+              "key": "name",
+              "label": "大学・チーム",
+              "align": "left"
+            },
+            {
+              "key": "runner",
+              "label": "区間賞走者",
+              "align": "left"
+            },
+            {
+              "key": "total",
+              "label": "区間タイム",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1区",
+              "distance": "4.1km",
+              "name": "順天堂大学",
+              "runner": "木田 美緒莉",
+              "total": "12:34",
+              "note": "区間新"
+            },
+            {
+              "rank": "2区",
+              "distance": "6.8km",
+              "name": "名城大学",
+              "runner": "真柴 愛里",
+              "total": "20:27",
+              "note": "区間新"
+            },
+            {
+              "rank": "3区",
+              "distance": "3.3km",
+              "name": "名城大学",
+              "runner": "瀬木 彩花",
+              "total": "10:06",
+              "note": "—"
+            },
+            {
+              "rank": "4区",
+              "distance": "4.4km",
+              "name": "名城大学",
+              "runner": "力丸 楓",
+              "total": "14:07",
+              "note": "—"
+            },
+            {
+              "rank": "5区",
+              "distance": "10.5km",
+              "name": "大東文化大学",
+              "runner": "サラ ワンジル",
+              "total": "33:44",
+              "note": "—"
+            },
+            {
+              "rank": "6区",
+              "distance": "6.0km",
+              "name": "名城大学",
+              "runner": "橋本 和叶",
+              "total": "19:33",
+              "note": "—"
+            },
+            {
+              "rank": "7区",
+              "distance": "8.3km",
+              "name": "城西大学",
+              "runner": "石川 苺",
+              "total": "29:21",
+              "note": "—"
+            }
+          ],
+          "checks": {
+            "totalRows": 7,
+            "sumVerified": 7,
+            "sumMismatch": 0
+          }
+        }
+      ]
+    }
+  ]
+}
