@@ -81,7 +81,7 @@ jobs:
           node-version: '22'
       - name: Check responsive rankings and navigation
         run: |
-          npm install --ignore-scripts --no-audit --no-fund --prefix "$RUNNER_TEMP/hakone" playwright-core@1.55.0
+          npm install --ignore-scripts --no-audit --no-fund --prefix "$RUNNER_TEMP/hakone" playwright-core@1.55.0 @fontsource/noto-sans-jp@5
           python3 -m http.server 8800 --bind 127.0.0.1 > "$RUNNER_TEMP/hakone-http.log" 2>&1 &
           server=$!
           trap 'kill "$server"' EXIT
