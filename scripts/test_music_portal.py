@@ -18,6 +18,7 @@ def main() -> int:
     cal = json.loads((DATA_DIR / "calendar-2027.json").read_text(encoding="utf-8"))
     evs = json.loads((DATA_DIR / "events-2027.json").read_text(encoding="utf-8"))
     jsdf = json.loads((DATA_DIR / "jsdf-bands.json").read_text(encoding="utf-8"))
+    orch = json.loads((DATA_DIR / "orchestras.json").read_text(encoding="utf-8"))
 
     assert reg["schemaVersion"] == "1.0"
     assert len(reg["genres"]) >= 5
@@ -47,6 +48,20 @@ def main() -> int:
     for br in jsdf["directory"]:
         for u in br["units"]:
             assert u["url"].startswith("https://"), f"Non-HTTPS directory url in {u['name']}"
+
+    assert len(orch["guideSections"]) >= 4, "orchestras needs at least 4 guide sections"
+    assert len(orch["concerts"]) >= 20, "orchestras needs at least 20 verified concerts"
+    seen_orch = set()
+    for c in orch["concerts"]:
+        assert c["id"] not in seen_orch, f"Duplicate orchestra concert id: {c['id']}"
+        seen_orch.add(c["id"])
+        assert c["area"] in {"tokyo", "regional"}, f"Invalid area in {c['id']}"
+        assert DATE_RE.match(c["startDate"]) and DATE_RE.match(c["endDate"])
+        assert c["endDate"] >= c["startDate"]
+        assert c["officialUrl"].startswith("https://"), f"Non-HTTPS officialUrl in {c['id']}"
+    for grp in orch["directory"]:
+        for it in grp["items"]:
+            assert it["url"].startswith("https://"), f"Non-HTTPS orchestra directory url in {it['name']}"
 
     published = 0
     total_entries = 0
@@ -96,6 +111,7 @@ def main() -> int:
         "music/guide/index.html",
         "music/practice/index.html",
         "music/jsdf/index.html",
+        "music/orchestras/index.html",
         "music/calendar/index.html",
         "music/events/index.html",
     ]:
