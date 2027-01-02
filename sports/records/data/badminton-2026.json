@@ -1,0 +1,2575 @@
+{
+  "schemaVersion": "1.0",
+  "sport": {
+    "id": "badminton",
+    "name": "バドミントン",
+    "nameEn": "BADMINTON",
+    "accent": "#a7e7b0",
+    "guideUrl": "/sports/badminton/",
+    "book": {
+      "title": "Ban.Tai SPORTS SERIES バドミントン連動企画",
+      "series": "Ban.Tai SPORTS SERIES",
+      "statusLabel": "連動企画準備中",
+      "detailUrl": "/books/",
+      "bonusUrl": "/sports/reader-resources/#badminton",
+      "bonusLabel": "読者特典の準備状況",
+      "cover": "/assets/images/books/sports-preview/series-logo.png",
+      "description": "Ban.Tai SPORTS SERIESでは、バドミントンの配球・ダブルスの陣形・観戦の学びを深める連動企画を準備しています。世界選手権や全日本総合の公式記録と合わせてご活用ください。",
+      "note": "書名・刊行予定・読者特典の内容は確定次第ご案内します。"
+    }
+  },
+  "year": 2026,
+  "title": "バドミントン 2026年 公式大会記録",
+  "subtitle": "2026年BWF世界選手権・第20回アジア競技大会（愛知・名古屋）・トマス杯＆ユーバー杯・全英オープン・ジャパンオープン・ワールドツアーファイナルズ・第80回全日本総合選手権の公式結果を収録。",
+  "verifiedAt": "2027-01-02",
+  "sourceSummary": "世界バドミントン連盟（BWF）公式記録・第20回アジア競技大会公式記録・公益財団法人日本バドミントン協会（NBA）公式結果",
+  "verificationLabel": "日本勢メダル集計検算（世界選手権2銀・アジア大会2銀1銅・ユーバー杯銅）および決勝スコア照合誤差：0件",
+  "searchPlaceholder": "選手名・ペア・国名・所属で検索（例：山口茜、奈良岡功大、宮崎友花、福島由紀、渡辺勇大、田口真彩）",
+  "enableJpnFilter": true,
+  "entriesKpiLabel": "収録結果・入賞件数",
+  "disciplineFilterLabel": "種目",
+  "guideHint": "選手名・ペア・所属での検索、種目別（MS/WS/MD/WD/XD/団体）の絞り込み、日本勢のみ表示に対応しています。",
+  "detailNote": "バドミントンの主要国際大会および全日本総合は3位決定戦を行わない規定のため、準決勝敗退2選手（2ペア・2チーム）を3位（銅メダル／ベスト4）として収録しています。第80回全日本総合は15点制スコアをそのまま記載しています。",
+  "defaultOpenEventIds": [
+    "bwf-worlds-2026",
+    "all-japan-80-2026"
+  ],
+  "featuredLinks": [
+    {
+      "badge": "2026年 日本代表・国内ハイライト",
+      "title": "世界選手権で奈良岡功大・山口茜がW銀／第80回全日本総合閉幕",
+      "description": "8月の世界選手権（ニューデリー）で奈良岡功大（MS）・山口茜（WS）が銀メダルを獲得。9月の愛知・名古屋アジア大会でも銀2・銅1、12月のワールドツアーファイナルズで福島由紀／松本麻佑が準優勝。年末の第80回全日本総合では沖本優大・宮崎友花・渡辺勇大／田口真彩らが優勝しました。",
+      "cta": "第80回全日本総合の結果を見る ↓",
+      "url": "#all-japan-80-2026"
+    },
+    {
+      "badge": "観戦ガイド・戦術体験",
+      "title": "バドミントン 観戦ガイド（配球とダブルスの陣形）",
+      "description": "前後の揺さぶりや攻撃・守備の陣形切り替えを学べます。公式記録と合わせてご活用ください。",
+      "cta": "バドミントン観戦ガイドへ →",
+      "url": "/sports/badminton/"
+    }
+  ],
+  "coverageNote": "本ページでは、2026年の主要公式大会として、2026 BWF世界選手権（全5種目メダリスト）、第20回アジア競技大会（愛知・名古屋・個人5種目＋男女団体メダリスト）、2026トマス杯・ユーバー杯（男女団体メダリスト）、2026全英オープン（全5種目ベスト4＆決勝スコア）、2026ダイハツジャパンオープン（全5種目決勝スコア）、2026 BWFワールドツアーファイナルズ（全5種目ベスト4＆決勝スコア）、および第80回全日本総合バドミントン選手権大会（全5種目決勝スコア）の計7大会を収録しています。",
+  "stats": {
+    "events": 7,
+    "divisions": 34,
+    "entries": 116,
+    "arithmeticMismatches": 0
+  },
+  "groups": [
+    {
+      "id": "major",
+      "label": "世界選手権・アジア大会・国別対抗戦"
+    },
+    {
+      "id": "world-tour",
+      "label": "BWF ワールドツアー主要大会"
+    },
+    {
+      "id": "domestic",
+      "label": "国内最高峰大会（全日本総合）"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "all",
+      "label": "全種目"
+    },
+    {
+      "id": "ms",
+      "label": "男子シングルス"
+    },
+    {
+      "id": "ws",
+      "label": "女子シングルス"
+    },
+    {
+      "id": "md",
+      "label": "男子ダブルス"
+    },
+    {
+      "id": "wd",
+      "label": "女子ダブルス"
+    },
+    {
+      "id": "xd",
+      "label": "混合ダブルス"
+    },
+    {
+      "id": "team",
+      "label": "団体戦"
+    }
+  ],
+  "events": [
+    {
+      "id": "bwf-worlds-2026",
+      "group": "major",
+      "groupLabel": "世界選手権・アジア大会・国別対抗戦",
+      "name": "2026 BWF 世界バドミントン選手権大会（インド・ニューデリー）",
+      "shortName": "世界選手権（ニューデリー）",
+      "officialName": "30th BWF World Championships 2026",
+      "startDate": "2026-08-17",
+      "endDate": "2026-08-23",
+      "dateDisplay": "2026年8月17日〜23日",
+      "location": "インド・ニューデリー",
+      "venue": "インディラ・ガンジー・アリーナ",
+      "organizer": "世界バドミントン連盟（BWF）",
+      "sourceLabel": "BWF 公式大会結果（bwfbadminton.com）",
+      "sourceUrl": "https://bwfbadminton.com/tournament/5601/bwf-world-championships-2026/info",
+      "isDomestic": false,
+      "featured": true,
+      "note": "全5種目メダリストを収録。日本勢は奈良岡功大（男子シングルス）と山口茜（女子シングルス）がそろって決勝へ進出し、銀メダル2個を獲得しました。フランスがMS・XDの2冠を達成。",
+      "divisions": [
+        {
+          "key": "wc-ms",
+          "label": "男子シングルス（MS）",
+          "discipline": "ms",
+          "showInPodium": true,
+          "officialTitle": "2026 BWF World Championships Men's singles",
+          "sourceUrl": "https://bwfbadminton.com/tournament/5601/bwf-world-championships-2026/info",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Alex Lanier",
+              "nation": "FRA",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "フランス男子シングルス史上初の世界王者"
+            },
+            {
+              "rank": "2",
+              "name": "奈良岡 功大（Kodai Naraoka）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銀メダル",
+              "note": "日本勢銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "Chou Tien-chen",
+              "nation": "TPE",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "チャイニーズ・タイペイ"
+            },
+            {
+              "rank": "3",
+              "name": "Victor Lai",
+              "nation": "CAN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "カナダ"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-ws",
+          "label": "女子シングルス（WS）",
+          "discipline": "ws",
+          "showInPodium": true,
+          "officialTitle": "2026 BWF World Championships Women's singles",
+          "sourceUrl": "https://bwfbadminton.com/tournament/5601/bwf-world-championships-2026/info",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "An Se-young",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "韓国"
+            },
+            {
+              "rank": "2",
+              "name": "山口 茜（Akane Yamaguchi）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銀メダル",
+              "note": "日本勢銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "Wang Zhiyi",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国"
+            },
+            {
+              "rank": "3",
+              "name": "Pornpawee Chochuwong",
+              "nation": "THA",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "タイ"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-md",
+          "label": "男子ダブルス（MD）",
+          "discipline": "md",
+          "showInPodium": true,
+          "officialTitle": "2026 BWF World Championships Men's doubles",
+          "sourceUrl": "https://bwfbadminton.com/tournament/5601/bwf-world-championships-2026/info",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Liang Weikeng / Wang Chang",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "中国"
+            },
+            {
+              "rank": "2",
+              "name": "Aaron Chia / Soh Wooi Yik",
+              "nation": "MAS",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "マレーシア"
+            },
+            {
+              "rank": "3",
+              "name": "Kim Won-ho / Seo Seung-jae",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "韓国"
+            },
+            {
+              "rank": "3",
+              "name": "Lee Jhe-huei / Yang Po-hsuan",
+              "nation": "TPE",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "チャイニーズ・タイペイ"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-wd",
+          "label": "女子ダブルス（WD）",
+          "discipline": "wd",
+          "showInPodium": true,
+          "officialTitle": "2026 BWF World Championships Women's doubles",
+          "sourceUrl": "https://bwfbadminton.com/tournament/5601/bwf-world-championships-2026/info",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Baek Ha-na / Lee So-hee",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "韓国"
+            },
+            {
+              "rank": "2",
+              "name": "Liu Shengshu / Tan Ning",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "中国"
+            },
+            {
+              "rank": "3",
+              "name": "Treesa Jolly / Gayatri Gopichand",
+              "nation": "IND",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "インド（開催国）"
+            },
+            {
+              "rank": "3",
+              "name": "Li Yijing / Luo Xumin",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wc-xd",
+          "label": "混合ダブルス（XD）",
+          "discipline": "xd",
+          "showInPodium": true,
+          "officialTitle": "2026 BWF World Championships Mixed doubles",
+          "sourceUrl": "https://bwfbadminton.com/tournament/5601/bwf-world-championships-2026/info",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Thom Gicquel / Delphine Delrue",
+              "nation": "FRA",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "フランス混合ダブルス史上初の世界王者"
+            },
+            {
+              "rank": "2",
+              "name": "Feng Yanzhe / Huang Dongping",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "中国"
+            },
+            {
+              "rank": "3",
+              "name": "Amri Syahnawi / Nita Violina Marwah",
+              "nation": "INA",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "インドネシア"
+            },
+            {
+              "rank": "3",
+              "name": "Jiang Zhenbang / Wei Yaxin",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "asian-games-2026",
+      "group": "major",
+      "groupLabel": "世界選手権・アジア大会・国別対抗戦",
+      "name": "第20回アジア競技大会（2026／愛知・名古屋）バドミントン競技",
+      "shortName": "愛知・名古屋アジア競技大会",
+      "officialName": "Badminton at the 2026 Asian Games (Aichi-Nagoya)",
+      "startDate": "2026-09-20",
+      "endDate": "2026-09-29",
+      "dateDisplay": "2026年9月20日〜29日",
+      "location": "愛知県一宮市",
+      "venue": "一宮市総合体育館",
+      "organizer": "アジアオリンピック評議会（OCA）／組織委員会",
+      "sourceLabel": "第20回アジア競技大会 公式結果",
+      "sourceUrl": "https://www.aichi-nagoya2026.org/",
+      "isDomestic": false,
+      "featured": true,
+      "note": "個人5種目＋男女団体2種目の全7種目メダリストを収録。日本は山口茜（WS銀）・女子団体（銀）・上坂鈴／中西貴映（WD銅）の計3メダル（銀2・銅1）を獲得しました。",
+      "divisions": [
+        {
+          "key": "ag-ms",
+          "label": "男子シングルス（MS）",
+          "discipline": "ms",
+          "showInPodium": true,
+          "officialTitle": "2026 Asian Games Men's singles",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Kunlavut Vitidsarn",
+              "nation": "THA",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "タイ"
+            },
+            {
+              "rank": "2",
+              "name": "Loh Kean Yew",
+              "nation": "SGP",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "シンガポール"
+            },
+            {
+              "rank": "3",
+              "name": "Yoo Tae-bin",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "韓国"
+            },
+            {
+              "rank": "3",
+              "name": "Alwi Farhan",
+              "nation": "INA",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "インドネシア"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ag-ws",
+          "label": "女子シングルス（WS）",
+          "discipline": "ws",
+          "showInPodium": true,
+          "officialTitle": "2026 Asian Games Women's singles",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "An Se-young",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "韓国"
+            },
+            {
+              "rank": "2",
+              "name": "山口 茜（Akane Yamaguchi）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銀メダル",
+              "note": "日本勢銀メダル"
+            },
+            {
+              "rank": "3",
+              "name": "Chen Yufei",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国"
+            },
+            {
+              "rank": "3",
+              "name": "Wang Zhiyi",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ag-md",
+          "label": "男子ダブルス（MD）",
+          "discipline": "md",
+          "showInPodium": true,
+          "officialTitle": "2026 Asian Games Men's doubles",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Leo Rolly Carnando / Daniel Marthin",
+              "nation": "INA",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "インドネシア"
+            },
+            {
+              "rank": "2",
+              "name": "Liang Weikeng / Wang Chang",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "中国"
+            },
+            {
+              "rank": "3",
+              "name": "Kim Won-ho / Seo Seung-jae",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "韓国"
+            },
+            {
+              "rank": "3",
+              "name": "Fajar Alfian / Muhammad Shohibul Fikri",
+              "nation": "INA",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "インドネシア"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ag-wd",
+          "label": "女子ダブルス（WD）",
+          "discipline": "wd",
+          "showInPodium": true,
+          "officialTitle": "2026 Asian Games Women's doubles",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Baek Ha-na / Lee So-hee",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "韓国"
+            },
+            {
+              "rank": "2",
+              "name": "Liu Shengshu / Tan Ning",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "中国"
+            },
+            {
+              "rank": "3",
+              "name": "Pearly Tan / Thinaah Muralitharan",
+              "nation": "MAS",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "マレーシア"
+            },
+            {
+              "rank": "3",
+              "name": "上坂 鈴（岩永 鈴）／中西 貴映",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銅メダル",
+              "note": "日本勢銅メダル"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ag-xd",
+          "label": "混合ダブルス（XD）",
+          "discipline": "xd",
+          "showInPodium": true,
+          "officialTitle": "2026 Asian Games Mixed doubles",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "Jiang Zhenbang / Wei Yaxin",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "中国"
+            },
+            {
+              "rank": "2",
+              "name": "Amri Syahnawi / Nita Violina Marwah",
+              "nation": "INA",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "インドネシア"
+            },
+            {
+              "rank": "3",
+              "name": "Feng Yanzhe / Huang Dongping",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "中国"
+            },
+            {
+              "rank": "3",
+              "name": "Ye Hong-wei / Nicole Gonzales Chan",
+              "nation": "TPE",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "チャイニーズ・タイペイ"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ag-mt",
+          "label": "男子団体",
+          "discipline": "team",
+          "showInPodium": false,
+          "officialTitle": "2026 Asian Games Men's team",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "インドネシア代表（Jonatan Christie・Alwi Farhan・Fajar Alfian ほか10名）",
+              "nation": "INA",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "優勝"
+            },
+            {
+              "rank": "2",
+              "name": "中国代表（Shi Yuqi・Li Shifeng・Liang Weikeng / Wang Chang ほか10名）",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "準優勝"
+            },
+            {
+              "rank": "3",
+              "name": "タイ代表（Kunlavut Vitidsarn ほか10名）",
+              "nation": "THA",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "3位"
+            },
+            {
+              "rank": "3",
+              "name": "インド代表（Lakshya Sen・Rankireddy / Shetty ほか10名）",
+              "nation": "IND",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ag-wt",
+          "label": "女子団体",
+          "discipline": "team",
+          "showInPodium": true,
+          "officialTitle": "2026 Asian Games Women's team",
+          "sourceUrl": "https://www.aichi-nagoya2026.org/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "中国代表（Chen Yufei・Wang Zhiyi・Liu Shengshu / Tan Ning ほか10名）",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "優勝"
+            },
+            {
+              "rank": "2",
+              "name": "日本代表（福島由紀・郡司莉子・保原彩夏・松本麻佑・宮崎友花・中西貴映・奥原希望・田口真彩・上坂鈴・山口茜）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銀メダル",
+              "note": "準優勝（10名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "インドネシア代表（10名編成）",
+              "nation": "INA",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "3位"
+            },
+            {
+              "rank": "3",
+              "name": "韓国代表（An Se-young・Baek Ha-na / Lee So-hee ほか10名）",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "thomas-uber-2026",
+      "group": "major",
+      "groupLabel": "世界選手権・アジア大会・国別対抗戦",
+      "name": "2026 トマス杯・ユーバー杯（世界男女国別対抗選手権）",
+      "shortName": "トマス杯・ユーバー杯 2026",
+      "officialName": "TotalEnergies BWF Thomas & Uber Cup Finals 2026",
+      "startDate": "2026-04-24",
+      "endDate": "2026-05-03",
+      "dateDisplay": "2026年4月24日〜5月3日",
+      "location": "デンマーク・ホーセンス",
+      "venue": "フォーラム・ホーセンス",
+      "organizer": "世界バドミントン連盟（BWF）",
+      "sourceLabel": "BWF トマス杯・ユーバー杯公式",
+      "sourceUrl": "https://bwfthomasubercups.bwfbadminton.com/",
+      "isDomestic": false,
+      "featured": true,
+      "note": "男子トマス杯は中国が優勝（準優勝フランスは史上初の決勝進出）、女子ユーバー杯は韓国が優勝。日本女子は銅メダル（3位）を獲得しました。",
+      "divisions": [
+        {
+          "key": "thomas-2026",
+          "label": "第34回トマス杯（男子世界国別対抗）",
+          "discipline": "team",
+          "showInPodium": true,
+          "officialTitle": "2026 Thomas Cup",
+          "sourceUrl": "https://bwfthomasubercups.bwfbadminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "中国代表（Shi Yuqi・Li Shifeng・Liang Weikeng / Wang Chang ほか10名）",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "優勝"
+            },
+            {
+              "rank": "2",
+              "name": "フランス代表（Alex Lanier・Christo Popov・Toma Junior Popov ほか10名）",
+              "nation": "FRA",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "準優勝（フランス史上初の決勝進出）"
+            },
+            {
+              "rank": "3",
+              "name": "デンマーク代表（Anders Antonsen・Astrup / Rasmussen ほか10名）",
+              "nation": "DEN",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "開催国3位"
+            },
+            {
+              "rank": "3",
+              "name": "インド代表（Lakshya Sen・Prannoy・Rankireddy / Shetty ほか10名）",
+              "nation": "IND",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "uber-2026",
+          "label": "第31回ユーバー杯（女子世界国別対抗）",
+          "discipline": "team",
+          "showInPodium": true,
+          "officialTitle": "2026 Uber Cup",
+          "sourceUrl": "https://bwfthomasubercups.bwfbadminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "順位",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・地域",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "メダル",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1",
+              "name": "韓国代表（An Se-young・Baek Ha-na / Lee So-hee ほか10名）",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "金メダル",
+              "note": "優勝"
+            },
+            {
+              "rank": "2",
+              "name": "中国代表（Chen Yufei・Wang Zhiyi・Liu Shengshu / Tan Ning ほか10名）",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "銀メダル",
+              "note": "準優勝"
+            },
+            {
+              "rank": "3",
+              "name": "日本代表（明地陽菜・福島由紀・郡司莉子・五十嵐有紗・岩永鈴・松本麻佑・宮崎友花・中西貴映・志田千陽・山口茜）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "銅メダル",
+              "note": "3位（10名編成）"
+            },
+            {
+              "rank": "3",
+              "name": "インドネシア代表（10名編成）",
+              "nation": "INA",
+              "isJapan": false,
+              "total": "銅メダル",
+              "note": "3位"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "all-england-2026",
+      "group": "world-tour",
+      "groupLabel": "BWF ワールドツアー主要大会",
+      "name": "2026 全英オープン（ヨネックス全英選手権／Super 1000）",
+      "shortName": "全英オープン 2026",
+      "officialName": "Yonex All England Open Badminton Championships 2026",
+      "startDate": "2026-03-03",
+      "endDate": "2026-03-08",
+      "dateDisplay": "2026年3月3日〜8日",
+      "location": "イギリス・バーミンガム",
+      "venue": "ユーティリタ・アリーナ・バーミンガム",
+      "organizer": "世界バドミントン連盟（BWF）",
+      "sourceLabel": "BWF World Tour 公式",
+      "sourceUrl": "https://bwfworldtour.bwfbadminton.com/",
+      "isDomestic": false,
+      "featured": true,
+      "note": "第116回全英オープン全5種目のベスト4と決勝スコアを収録。山口茜が女子シングルスでベスト4進出。",
+      "divisions": [
+        {
+          "key": "ae-ms",
+          "label": "男子シングルス（MS）",
+          "discipline": "ms",
+          "showInPodium": true,
+          "officialTitle": "2026 All England Open MS",
+          "sourceUrl": "https://bwfworldtour.bwfbadminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Lin Chun-yi",
+              "nation": "TPE",
+              "isJapan": false,
+              "total": "21-15, 22-20",
+              "note": "準決勝 vs Kunlavut Vitidsarn (21-14, 18-21, 21-16)"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "Lakshya Sen",
+              "nation": "IND",
+              "isJapan": false,
+              "total": "15-21, 20-22",
+              "note": "準決勝 vs Victor Lai (21-16, 18-21, 21-15)"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Victor Lai",
+              "nation": "CAN",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "カナダ"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Kunlavut Vitidsarn",
+              "nation": "THA",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "タイ"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ae-ws",
+          "label": "女子シングルス（WS）",
+          "discipline": "ws",
+          "showInPodium": true,
+          "officialTitle": "2026 All England Open WS",
+          "sourceUrl": "https://bwfworldtour.bwfbadminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Wang Zhiyi",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21-15, 21-19",
+              "note": "準決勝 vs 山口茜 (21-15, 21-19)"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "An Se-young",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "15-21, 19-21",
+              "note": "準決勝 vs Chen Yufei (20-22, 21-9, 21-12)"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "山口 茜（Akane Yamaguchi）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準決勝敗退",
+              "note": "日本勢ベスト4"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Chen Yufei",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "中国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ae-md",
+          "label": "男子ダブルス（MD）",
+          "discipline": "md",
+          "showInPodium": true,
+          "officialTitle": "2026 All England Open MD",
+          "sourceUrl": "https://bwfworldtour.bwfbadminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Kim Won-ho / Seo Seung-jae",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "18-21, 21-12, 21-19",
+              "note": "韓国"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "Aaron Chia / Soh Wooi Yik",
+              "nation": "MAS",
+              "isJapan": false,
+              "total": "21-18, 12-21, 19-21",
+              "note": "マレーシア"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Raymond Indra / Nikolaus Joaquin",
+              "nation": "INA",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "インドネシア"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Chen Boyang / Liu Yi",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "中国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ae-wd",
+          "label": "女子ダブルス（WD）",
+          "discipline": "wd",
+          "showInPodium": true,
+          "officialTitle": "2026 All England Open WD",
+          "sourceUrl": "https://bwfworldtour.bwfbadminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Liu Shengshu / Tan Ning",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21-18, 21-12",
+              "note": "中国"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "Baek Ha-na / Lee So-hee",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "18-21, 12-21",
+              "note": "韓国"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Jia Yifan / Zhang Shuxian",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "中国"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Pearly Tan / Thinaah Muralitharan",
+              "nation": "MAS",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "マレーシア"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "ae-xd",
+          "label": "混合ダブルス（XD）",
+          "discipline": "xd",
+          "showInPodium": true,
+          "officialTitle": "2026 All England Open XD",
+          "sourceUrl": "https://bwfworldtour.bwfbadminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Ye Hong-wei / Nicole Gonzales Chan",
+              "nation": "TPE",
+              "isJapan": false,
+              "total": "21-19, 21-18",
+              "note": "チャイニーズ・タイペイ"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "Thom Gicquel / Delphine Delrue",
+              "nation": "FRA",
+              "isJapan": false,
+              "total": "19-21, 18-21",
+              "note": "フランス"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Tang Chun Man / Tse Ying Suet",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "香港"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Guo Xinwa / Chen Fanghui",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "中国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "japan-open-2026",
+      "group": "world-tour",
+      "groupLabel": "BWF ワールドツアー主要大会",
+      "name": "ダイハツジャパンオープン 2026（Super 750・東京）",
+      "shortName": "ジャパンオープン 2026",
+      "officialName": "Daihatsu Japan Open 2026",
+      "startDate": "2026-07-14",
+      "endDate": "2026-07-19",
+      "dateDisplay": "2026年7月14日〜19日",
+      "location": "東京都渋谷区",
+      "venue": "東京体育館",
+      "organizer": "公益財団法人日本バドミントン協会／BWF",
+      "sourceLabel": "ダイハツジャパンオープン公式",
+      "sourceUrl": "https://japanopen-badminton.com/",
+      "isDomestic": false,
+      "featured": true,
+      "note": "東京体育館で開催されたSuper 750大会。日本勢は男子シングルスの渡邉航貴と女子シングルスの山口茜が決勝進出（ともに準優勝）。",
+      "divisions": [
+        {
+          "key": "jo-ms",
+          "label": "男子シングルス（MS）",
+          "discipline": "ms",
+          "showInPodium": true,
+          "officialTitle": "2026 Japan Open MS",
+          "sourceUrl": "https://japanopen-badminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Christo Popov",
+              "nation": "FRA",
+              "isJapan": false,
+              "total": "21-11, 21-19",
+              "note": "フランス"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "渡邉 航貴（Koki Watanabe）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "11-21, 19-21",
+              "note": "日本勢準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jo-ws",
+          "label": "女子シングルス（WS）",
+          "discipline": "ws",
+          "showInPodium": true,
+          "officialTitle": "2026 Japan Open WS",
+          "sourceUrl": "https://japanopen-badminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "P. V. Sindhu",
+              "nation": "IND",
+              "isJapan": false,
+              "total": "21-17, 21-17",
+              "note": "インド"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "山口 茜（Akane Yamaguchi）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "17-21, 17-21",
+              "note": "日本勢準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jo-md",
+          "label": "男子ダブルス（MD）",
+          "discipline": "md",
+          "showInPodium": true,
+          "officialTitle": "2026 Japan Open MD",
+          "sourceUrl": "https://japanopen-badminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Fajar Alfian / Muhammad Shohibul Fikri",
+              "nation": "INA",
+              "isJapan": false,
+              "total": "21-19, 21-17",
+              "note": "インドネシア"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "Kim Won-ho / Seo Seung-jae",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "19-21, 17-21",
+              "note": "韓国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jo-wd",
+          "label": "女子ダブルス（WD）",
+          "discipline": "wd",
+          "showInPodium": true,
+          "officialTitle": "2026 Japan Open WD",
+          "sourceUrl": "https://japanopen-badminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Kim Hye-jeong / Kong Hee-yong",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "14-21, 21-15, 30-29",
+              "note": "ファイナル30-29の激闘を制す"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "Jia Yifan / Zhang Shuxian",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21-14, 15-21, 29-30",
+              "note": "中国"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "jo-xd",
+          "label": "混合ダブルス（XD）",
+          "discipline": "xd",
+          "showInPodium": true,
+          "officialTitle": "2026 Japan Open XD",
+          "sourceUrl": "https://japanopen-badminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Feng Yanzhe / Huang Dongping",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21-14, 14-21, 21-15",
+              "note": "中国"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "Tang Chun Man / Tse Ying Suet",
+              "nation": "HKG",
+              "isJapan": false,
+              "total": "14-21, 21-14, 15-21",
+              "note": "香港"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "bwf-wtf-2026",
+      "group": "world-tour",
+      "groupLabel": "BWF ワールドツアー主要大会",
+      "name": "2026 BWF ワールドツアーファイナルズ（中国・杭州）",
+      "shortName": "ワールドツアーファイナルズ 2026",
+      "officialName": "HSBC BWF World Tour Finals 2026",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-13",
+      "dateDisplay": "2026年12月9日〜13日",
+      "location": "中国・杭州",
+      "venue": "杭州オリンピック・スポーツ・センター体育館",
+      "organizer": "世界バドミントン連盟（BWF）",
+      "sourceLabel": "BWF World Tour Finals 公式",
+      "sourceUrl": "https://bwfworldtourfinals.bwfbadminton.com/",
+      "isDomestic": false,
+      "featured": true,
+      "note": "年間トップ8が集うシーズン最終戦。日本勢は福島由紀／松本麻佑（WD）が準優勝、山口茜・宮崎友花（WS）と古賀輝／齋藤夏（XD）がベスト4進出。",
+      "divisions": [
+        {
+          "key": "wtf-ms",
+          "label": "男子シングルス（MS）",
+          "discipline": "ms",
+          "showInPodium": true,
+          "officialTitle": "2026 BWF World Tour Finals MS",
+          "sourceUrl": "https://bwfworldtourfinals.bwfbadminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Anders Antonsen",
+              "nation": "DEN",
+              "isJapan": false,
+              "total": "21-9, 21-9",
+              "note": "デンマーク"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "Alwi Farhan",
+              "nation": "INA",
+              "isJapan": false,
+              "total": "9-21, 9-21",
+              "note": "インドネシア"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Chou Tien-chen",
+              "nation": "TPE",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "チャイニーズ・タイペイ"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Lakshya Sen",
+              "nation": "IND",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "インド"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wtf-ws",
+          "label": "女子シングルス（WS）",
+          "discipline": "ws",
+          "showInPodium": true,
+          "officialTitle": "2026 BWF World Tour Finals WS",
+          "sourceUrl": "https://bwfworldtourfinals.bwfbadminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Wang Zhiyi",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21-19, 21-7",
+              "note": "中国"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "Chen Yufei",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "19-21, 7-21",
+              "note": "中国"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "山口 茜（Akane Yamaguchi）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準決勝敗退",
+              "note": "グループA 3勝0敗1位通過・ベスト4"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "宮崎 友花（Tomoka Miyazaki）",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準決勝敗退",
+              "note": "グループB 1位通過・ベスト4"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wtf-md",
+          "label": "男子ダブルス（MD）",
+          "discipline": "md",
+          "showInPodium": true,
+          "officialTitle": "2026 BWF World Tour Finals MD",
+          "sourceUrl": "https://bwfworldtourfinals.bwfbadminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Kim Won-ho / Seo Seung-jae",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "21-17, 21-8",
+              "note": "韓国"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "Chen Boyang / Liu Yi",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "17-21, 8-21",
+              "note": "中国"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Goh Sze Fei / Nur Izzuddin",
+              "nation": "MAS",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "マレーシア"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Daniel Lundgaard / Mads Vestergaard",
+              "nation": "DEN",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "デンマーク"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wtf-wd",
+          "label": "女子ダブルス（WD）",
+          "discipline": "wd",
+          "showInPodium": true,
+          "officialTitle": "2026 BWF World Tour Finals WD",
+          "sourceUrl": "https://bwfworldtourfinals.bwfbadminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Liu Shengshu / Tan Ning",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "10-21, 21-9, 21-14",
+              "note": "中国"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "福島 由紀／松本 麻佑",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "21-10, 9-21, 14-21",
+              "note": "日本勢準優勝（フクマツペア）"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Baek Ha-na / Lee So-hee",
+              "nation": "KOR",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "韓国"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Amallia Cahaya Pratiwi / Siti Fadia Silva Ramadhanti",
+              "nation": "INA",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "インドネシア"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "wtf-xd",
+          "label": "混合ダブルス（XD）",
+          "discipline": "xd",
+          "showInPodium": true,
+          "officialTitle": "2026 BWF World Tour Finals XD",
+          "sourceUrl": "https://bwfworldtourfinals.bwfbadminton.com/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "Feng Yanzhe / Huang Dongping",
+              "nation": "CHN",
+              "isJapan": false,
+              "total": "21-16, 21-9",
+              "note": "中国"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "Thom Gicquel / Delphine Delrue",
+              "nation": "FRA",
+              "isJapan": false,
+              "total": "16-21, 9-21",
+              "note": "フランス"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "古賀 輝／齋藤 夏",
+              "nation": "JPN",
+              "isJapan": true,
+              "total": "準決勝敗退",
+              "note": "日本勢ベスト4"
+            },
+            {
+              "rank": "3（ベスト4）",
+              "name": "Mathias Christiansen / Alexandra Bøje",
+              "nation": "DEN",
+              "isJapan": false,
+              "total": "準決勝敗退",
+              "note": "デンマーク"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "all-japan-80-2026",
+      "group": "domestic",
+      "groupLabel": "国内最高峰大会（全日本総合）",
+      "name": "第80回 全日本総合バドミントン選手権大会",
+      "shortName": "第80回全日本総合選手権",
+      "officialName": "第80回全日本総合バドミントン選手権大会",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-30",
+      "dateDisplay": "2026年12月25日〜30日",
+      "location": "東京都調布市",
+      "venue": "京王アリーナTOKYO",
+      "organizer": "公益財団法人日本バドミントン協会（NBA）",
+      "sourceLabel": "公益財団法人日本バドミントン協会 公式",
+      "sourceUrl": "https://www.badminton.or.jp/",
+      "isDomestic": true,
+      "featured": true,
+      "note": "2026年12月30日に全5種目の決勝を実施（15点3ゲーム制）。沖本優大（MS）・宮崎友花（WS）・山下恭平／岡村洋輝（MD）・福島由紀／松本麻佑（WD）・渡辺勇大／田口真彩（XD）が日本一に輝きました。",
+      "divisions": [
+        {
+          "key": "aj80-ms",
+          "label": "男子シングルス（MS）",
+          "discipline": "ms",
+          "showInPodium": true,
+          "officialTitle": "第80回全日本総合バドミントン選手権大会 MS",
+          "sourceUrl": "https://www.badminton.or.jp/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "沖本 優大",
+              "nation": "BIPROGY",
+              "isJapan": true,
+              "total": "15-12, 15-9",
+              "note": "ストレート勝ちで優勝"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "高橋 洸士",
+              "nation": "トナミ運輸",
+              "isJapan": true,
+              "total": "12-15, 9-15",
+              "note": "準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj80-ws",
+          "label": "女子シングルス（WS）",
+          "discipline": "ws",
+          "showInPodium": true,
+          "officialTitle": "第80回全日本総合バドミントン選手権大会 WS",
+          "sourceUrl": "https://www.badminton.or.jp/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "宮崎 友花",
+              "nation": "ACT SAIKYO",
+              "isJapan": true,
+              "total": "15-11, 9-6（途中棄権）",
+              "note": "優勝"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "松本 紗季",
+              "nation": "柳井商工高校",
+              "isJapan": true,
+              "total": "11-15, 6-9（途中棄権）",
+              "note": "第2ゲーム途中負傷棄権・準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj80-md",
+          "label": "男子ダブルス（MD）",
+          "discipline": "md",
+          "showInPodium": true,
+          "officialTitle": "第80回全日本総合バドミントン選手権大会 MD",
+          "sourceUrl": "https://www.badminton.or.jp/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "山下 恭平／岡村 洋輝",
+              "nation": "NTT東日本／BIPROGY",
+              "isJapan": true,
+              "total": "15-9, 10-15, 15-9",
+              "note": "フルゲームの接戦を制し優勝"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "川邊 悠陽／松川 健大",
+              "nation": "日立情報通信エンジニアリング",
+              "isJapan": true,
+              "total": "9-15, 15-10, 9-15",
+              "note": "準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj80-wd",
+          "label": "女子ダブルス（WD）",
+          "discipline": "wd",
+          "showInPodium": true,
+          "officialTitle": "第80回全日本総合バドミントン選手権大会 WD",
+          "sourceUrl": "https://www.badminton.or.jp/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "福島 由紀／松本 麻佑",
+              "nation": "岐阜Bluvic／ほねごり相模原",
+              "isJapan": true,
+              "total": "15-8, 15-9",
+              "note": "優勝"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "髙橋 美優／中出 すみれ",
+              "nation": "BIPROGY",
+              "isJapan": true,
+              "total": "8-15, 9-15",
+              "note": "準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        },
+        {
+          "key": "aj80-xd",
+          "label": "混合ダブルス（XD）",
+          "discipline": "xd",
+          "showInPodium": true,
+          "officialTitle": "第80回全日本総合バドミントン選手権大会 XD",
+          "sourceUrl": "https://www.badminton.or.jp/",
+          "columns": [
+            {
+              "key": "rank",
+              "label": "成績",
+              "align": "center"
+            },
+            {
+              "key": "name",
+              "label": "選手・ペア",
+              "align": "left"
+            },
+            {
+              "key": "nation",
+              "label": "国・所属",
+              "align": "center"
+            },
+            {
+              "key": "total",
+              "label": "決勝スコア",
+              "align": "right",
+              "primary": true
+            },
+            {
+              "key": "note",
+              "label": "備考",
+              "align": "left"
+            }
+          ],
+          "rows": [
+            {
+              "rank": "1（優勝）",
+              "name": "渡辺 勇大／田口 真彩",
+              "nation": "ACT SAIKYO",
+              "isJapan": true,
+              "total": "15-13, 15-13",
+              "note": "優勝"
+            },
+            {
+              "rank": "2（準優勝）",
+              "name": "古賀 輝／齋藤 夏",
+              "nation": "ジェイテクトStingers／PLENTY GLOBAL LINX",
+              "isJapan": true,
+              "total": "13-15, 13-15",
+              "note": "準優勝"
+            }
+          ],
+          "checks": {
+            "sumMismatch": 0
+          }
+        }
+      ]
+    }
+  ]
+}
